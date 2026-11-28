@@ -171,7 +171,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="109"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
-        <translation>Можете да настроите това към сървър за метаданни на трета страна, за да използвате пачнати библиотеки или други хакове.</translation>
+        <translation>Можете да зададете това на сървър за метаданни на трета страна, за да използвате библиотеки с пачове или други хакове.</translation>
     </message>
     <message>
         <source>Enter a custom URL for meta here.</source>
