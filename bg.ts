@@ -29,7 +29,7 @@
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="368"/>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="418"/>
         <source>Use Default</source>
-        <translation>По Подразбиране</translation>
+        <translation>Използвай настройки по подразбиране</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="90"/>
@@ -668,7 +668,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="112"/>
         <source>Move &amp;Up</source>
-        <translation>Премести &amp;Нагоре</translation>
+        <translation>Мръдни &amp;Нагоре</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="117"/>
@@ -887,7 +887,7 @@ Please update both your operating system and %1.</source>
     <message>
         <location filename="src/launcher/ui/widgets/AppearanceWidget.ui" line="209"/>
         <source>Enable cat</source>
-        <translation>Активиране на котка</translation>
+        <translation>Включи котка</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/AppearanceWidget.ui" line="351"/>
@@ -1303,7 +1303,7 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/minecraft/auth/AuthFlow.cpp" line="93"/>
         <source>Preparing to log in...</source>
-        <translation>Подготовка за влизане...</translation>
+        <translation>Приготвяме влизането...</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/AuthFlow.cpp" line="99"/>
@@ -1557,7 +1557,7 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/ui/dialogs/ChooseOfflineNameDialog.ui" line="26"/>
         <source>Message label placeholder.</source>
-        <translation>Запълнител за етикет-съобщение</translation>
+        <translation>Запълнител за етикет-съобщение.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ChooseOfflineNameDialog.ui" line="33"/>
@@ -1693,7 +1693,8 @@ Some versions of Minecraft may not launch.
         <location filename="src/launcher/tasks/ConcurrentTask.cpp" line="141"/>
         <source>Multiple subtasks failed
 %1</source>
-        <translation>Няколко подзадачи се провалиха</translation>
+        <translation>Няколко подзадачи се провалиха
+%1</translation>
     </message>
     <message>
         <location filename="src/launcher/tasks/ConcurrentTask.cpp" line="246"/>
@@ -2658,7 +2659,7 @@ Launch anyway? This may cause slowdowns in the game and your system.</source>
         <source>
 This instance cannot be launched because some libraries are missing or have not been downloaded yet. Please try again in online mode with a working Internet connection</source>
         <translation>
-Тази инстанция не може да бъде стартирана, защото някои библиотеки липсват или не са изтеглени. Моля, опитайте отново в онлайн режим с работеща интернет връзка.</translation>
+Тази инстанция не може да бъде стартирана, защото някои библиотеки липсват или не са изтеглени. Моля, опитайте отново в онлайн режим с работеща интернет връзка</translation>
     </message>
 </context>
 <context>
@@ -3438,7 +3439,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation type="unfinished">&amp;MCEdit</translation>
+        <translation>&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3552,7 +3553,7 @@ Are you sure you want to do this?</source>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="207"/>
         <source>VisualVM setup seems to be OK</source>
-        <translation type="unfinished">Настройката на VisualVM изглежда е в ред.</translation>
+        <translation>Настройката на VisualVM изглежда че е в ред</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="230"/>
@@ -4059,7 +4060,7 @@ Please try again.</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="350"/>
         <source>&lt;h1&gt;Hey there!&lt;/h1&gt;&lt;h4&gt;It seems like your Pack ID is null. This is because of a bug in older versions of the launcher.&lt;br/&gt;Unfortunately, we can&apos;t do the proper API requests without this information.&lt;br/&gt;&lt;br/&gt;So, in order for this feature to work, you will need to re-download the modpack from the built-in downloader.&lt;br/&gt;&lt;br/&gt;Don&apos;t worry though, it will ask you to update this instance instead, so you&apos;ll not lose this instance!&lt;/h4&gt;</source>
-        <translation>&lt;h1&gt;Здравейте!&lt;/h1&gt;&lt;h4&gt;Изглежда, че вашият ID на пакета е нулев. Това се дължи на грешка в по-стари версии на стартовия панел.&lt;br/&gt;За съжаление, не можем да направим правилните заявки за API без тази информация.&lt;br/&gt;&lt;br/&gt;Така че, за да работи тази функция, ще трябва да изтеглите отново modpack от вградената програма за изтегляне.&lt;br/&gt;&lt;br/&gt;Не се притеснявайте обаче, вместо това ще ви помоли да актуализирате този екземпляр, така че няма да го загубите!&lt; /h4&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;Здравейте!&lt;/h1&gt;&lt;br/&gt;&lt;h4&gt;Изглежда, че вашият ID на пакета е null. Това се дължи на грешка в по-стари версии на стартовия панел.&lt;br/&gt; За съжаление, не можем да направим правилните заявки за API без тази информация &lt;br/&gt;&lt;br/&gt;Така че, за да работи тази функция, ще трябва да изтеглите отново modpack от вградената програма за изтегляне.&lt;br/&gt;&lt;br/&gt;Не се притеснявайте обаче, вместо това ще ви помоли да актуализирате този екземпляр, така че няма да го загубите!&lt;/h4&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="392"/>
@@ -5197,7 +5198,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/InstanceList.cpp" line="1016"/>
         <source>Could not create staging folder</source>
-        <translation>Неуспешно създаване на staging папка.</translation>
+        <translation>Неуспешно създаване на staging папка</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceList.cpp" line="1036"/>
@@ -5351,7 +5352,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="68"/>
         <source>Extracting Java</source>
-        <translation>Java се екстрактира...</translation>
+        <translation>Java се извлича</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="72"/>
@@ -8797,7 +8798,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/minecraft/MinecraftInstance.cpp" line="1109"/>
         <source>Minecraft %1</source>
-        <translation type="unfinished">Minecraft %1</translation>
+        <translation>Minecraft%1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/MinecraftInstance.cpp" line="1114"/>
@@ -10731,7 +10732,7 @@ Please update %1!</source>
     <message>
         <location filename="src/launcher/ui/dialogs/NewComponentDialog.ui" line="37"/>
         <source>uid</source>
-        <translation>UID</translation>
+        <translation>Идентификационен номер на потребителя</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewComponentDialog.cpp" line="71"/>
