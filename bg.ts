@@ -1057,10 +1057,10 @@ Some versions of Minecraft may not launch.
 
 You may solve this issue by remounting /tmp as &apos;exec&apos; or setting the java.io.tmpdir JVM argument to a writeable directory in a filesystem where the &apos;exec&apos; flag is set (e.g., /home/user/.local/tmp)
 </source>
-        <translation>Вашата директория /tmp в момента е монтирана с активиран флаг &apos;noexec&apos;.
-Някои версии на Minecraft може да не стартират.
+        <translation>Вашата /tmp папка в момента е монтирана с активиран флаг &apos;noexec&apos;.
+Някои версии на Minecraft може да не се стартират.
 
-Можете да решите този проблем, като ремонтирате /tmp като &apos;exec&apos; или като зададете аргумента на JVM java.io.tmpdir на директория за запис във файлова система, където е зададен флагът &apos;exec&apos; (напр. /home/user/.local/tmp)
+Можете да решите този проблем, като премонтирате /tmp с флаг &apos;exec&apos; или зададете JVM аргумента java.io.tmpdir към папката с права за изпълнение във файлова система, където флагът &apos;exec&apos; е зададен (напр. /home/user/.local/tmp).
 </translation>
     </message>
     <message>
@@ -1356,7 +1356,7 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="95"/>
         <source>The automatic Java mechanism detected a 32-bit installation of Java.</source>
-        <translation>Автоматичният Java механизъм откри 32-битова инсталация на Java.</translation>
+        <translation>Автоматичният механизъм на Java откри 32-битова инсталация на Java.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="101"/>
@@ -1366,7 +1366,7 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="112"/>
         <source>Your system (%1-%2) is not compatible with automatic Java installation. Using the default Java path.</source>
-        <translation>Вашата система (%1-%2) не е съвместима с автоматичното инсталиране на Java. Използва се локацията на Java по подразбиране.</translation>
+        <translation>Вашата система (%1-%2) не е съвместима с автоматичната инсталация на Java. Използва се стандартният път за Java.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="120"/>
