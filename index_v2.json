@@ -43,11 +43,11 @@
       "untranslated": 743
     },
     "bg": {
-      "file": "4de02911d975ca131d5352f9fd12bded18b75fdc.class",
-      "sha1": "4de02911d975ca131d5352f9fd12bded18b75fdc",
-      "size": 182418,
-      "translated": 905,
-      "fuzzy": 394,
+      "file": "4a766c3a8b64d6ffbaa9d289e07bbd9d6099722f.class",
+      "sha1": "4a766c3a8b64d6ffbaa9d289e07bbd9d6099722f",
+      "size": 182500,
+      "translated": 907,
+      "fuzzy": 392,
       "untranslated": 1301
     },
     "bn": {
@@ -147,12 +147,12 @@
       "untranslated": 1128
     },
     "en@pirate": {
-      "file": "7cf6ad939f50660bff7bd3088c66b8640024336f.class",
-      "sha1": "7cf6ad939f50660bff7bd3088c66b8640024336f",
-      "size": 167746,
-      "translated": 973,
-      "fuzzy": 328,
-      "untranslated": 1299
+      "file": "0b27fae989c6326ec5da02a5ab287e6bc62ed2ac.class",
+      "sha1": "0b27fae989c6326ec5da02a5ab287e6bc62ed2ac",
+      "size": 171842,
+      "translated": 992,
+      "fuzzy": 327,
+      "untranslated": 1281
     },
     "en@uwu": {
       "file": "68b05e78829797c14327a8f894f115a7df58137d.class",
@@ -211,12 +211,12 @@
       "untranslated": 34
     },
     "es_AR": {
-      "file": "e4d39942970c1672c045e1a8185889e4de3fe141.class",
-      "sha1": "e4d39942970c1672c045e1a8185889e4de3fe141",
-      "size": 199273,
-      "translated": 1056,
+      "file": "f5552456750a2d5db8b81fae32a1217c0372c84e.class",
+      "sha1": "f5552456750a2d5db8b81fae32a1217c0372c84e",
+      "size": 199630,
+      "translated": 1060,
       "fuzzy": 265,
-      "untranslated": 1279
+      "untranslated": 1275
     },
     "es_UY": {
       "file": "64bc82817273811a5f6e17d8f7f106c0479d5d38.class",
@@ -603,12 +603,12 @@
       "untranslated": 173
     },
     "ru": {
-      "file": "fea4185cc34de7fd9c65f691bd0ffb5529a164ce.class",
-      "sha1": "fea4185cc34de7fd9c65f691bd0ffb5529a164ce",
-      "size": 396210,
-      "translated": 2598,
+      "file": "e8f3a225f372bb719074b2ceabdc6b71c23300b7.class",
+      "sha1": "e8f3a225f372bb719074b2ceabdc6b71c23300b7",
+      "size": 396609,
+      "translated": 2600,
       "fuzzy": 0,
-      "untranslated": 2
+      "untranslated": 0
     },
     "rue": {
       "file": "0199d5657f270f7ab5c128d2db6ae8df31ce05ba.class",
