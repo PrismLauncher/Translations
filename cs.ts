@@ -268,7 +268,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="947"/>
         <source>Failed to extract mods: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se extrahovat mody: %1</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -303,7 +303,7 @@
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="794"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="879"/>
         <source>Blocked path traversal in %1</source>
-        <translation type="unfinished">Zablokováno obcházení cesty v %1</translation>
+        <translation>Zablokováno obcházení cesty v %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="845"/>
@@ -332,7 +332,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1012"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se zkopírovat %1 do %2. Pro více podrobností zkontrolujte protokoly launcheru.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1021"/>
@@ -3453,10 +3453,19 @@ Jste si jisti?</translation>
 These items will be sent to your %1 if possible - if not they will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Chystáte se odstranit %n položku.
+Tyto položky budou odeslány do vašeho %1, pokud je to možné – pokud ne, budou trvale ztraceny!
+
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit %n položky.
+Tyto položky budou odeslány do vašeho %1, pokud je to možné – pokud ne, budou trvale ztraceny!
+
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit %n položek.
+Tyto položky budou odeslány do vašeho %1, pokud je to možné – pokud ne, budou trvale ztraceny!
+
+Jste si jisti?</numerusform>
         </translation>
     </message>
     <message>
@@ -3465,7 +3474,10 @@ Are you sure?</source>
 This folder will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Chystáte se složku „%1“.
+Tato složka bude odeslána do vašeho %1, pokud je to možné – pokud ne, bude trvale ztraceny!
+
+Jste si jisti?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="285"/>
@@ -3487,30 +3499,30 @@ Opravdu to chcete udělat?</translation>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="404"/>
         <source>%n items selected</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Vybrána %n položka</numerusform>
+            <numerusform>Vybrány %n položky</numerusform>
+            <numerusform>Vybráno %n položek</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="409"/>
         <source>%n search results</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n výsledek vyhledávání</numerusform>
+            <numerusform>%n výsledky vyhledávání</numerusform>
+            <numerusform>%n výsledků vyhledávání</numerusform>
         </translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="417"/>
         <source>%1 installed and enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 nainstalováno a povoleno</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="419"/>
         <source>%1 installed, %2 enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 nainstalováno, %2 povoleno</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
@@ -4602,7 +4614,7 @@ POZNÁMKA: Před aktualizací se ujistěte, že jste si vytvořili zálohu důle
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="190"/>
         <source>Failed to fetch information for dependency %1, it will not be installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodařilo se načíst informace o závislosti %1, nebude nainstalována.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="229"/>
@@ -4613,17 +4625,17 @@ POZNÁMKA: Před aktualizací se ujistěte, že jste si vytvořili zálohu důle
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="244"/>
         <source>Dependency %1 could not be resolved to a valid project, it will not be installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Závislost %1 se nepodařilo přiřadit k platnému projektu, nebude tedy nainstalována.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="253"/>
         <source>Dependency %1 was skipped because the dependency chain is too deep.</source>
-        <translation type="unfinished"></translation>
+        <translation>Závislost %1 byla přeskočena, protože je řetězec závislostí příliš hluboký.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="281"/>
         <source>Failed to resolve dependency %1, it will not be installed. The mod may not work correctly without it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Závislost %1 se nepodařilo vyřešit, nebude tedy nainstalována. Bez ní nemusí mod správně fungovat.</translation>
     </message>
 </context>
 <context>
@@ -5822,7 +5834,7 @@ Ujistěte se prosím, že maximální hodnota paměti je nižší.</translation>
     <message>
         <location filename="src/launcher/ui/java/InstallJavaDialog.cpp" line="222"/>
         <source>Recommended</source>
-        <translation type="unfinished"></translation>
+        <translation>Doporučeno</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/java/InstallJavaDialog.cpp" line="235"/>
@@ -5992,7 +6004,7 @@ Ujistěte se prosím, že maximální hodnota paměti je nižší.</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="39"/>
         <source>General</source>
-        <translation type="unfinished">Obecné</translation>
+        <translation>Obecné</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="80"/>
@@ -9850,7 +9862,10 @@ Podívejte se prosím do koše a ručně je obnovte.</translation>
 The instance will be sent to your %3 if possible. If this fails the instance will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Chystáte se odstranit „%1“%2.
+Pokud je to možné, bude instance odeslána do vašeho %3. Pokud tato akce selže, bude instance trvale smazána!
+
+Jste si jisti?</translation>
     </message>
     <message>
         <source>Metadata cache clear Failed!
@@ -10174,7 +10189,7 @@ Ujistěte se také, že důvěřujete adrese URL.
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="474"/>
         <source>Please enter a valid HTTP(S) URL.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zadejte prosím platnou adresu HTTP(S).</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="486"/>
@@ -13402,7 +13417,10 @@ POZNÁMKA: Před aktualizací se ujistěte, že jste si vytvořili zálohu důle
 This log will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Chystáte se odstranit „%1“.
+Tento protokol bude odeslán do vašeho %2, pokud je to možné – pokud ne, bude trvale ztracen!
+
+Jste si jisti?</translation>
     </message>
     <message>
         <source>The file (%1) is not readable.</source>
@@ -14637,12 +14655,12 @@ Pokračovat se zkrácením?</translation>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="262"/>
         <source>Recycle Bin</source>
-        <translation type="unfinished"></translation>
+        <translation>koše</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="264"/>
         <source>Trash</source>
-        <translation type="unfinished"></translation>
+        <translation>koše</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
@@ -15821,10 +15839,13 @@ Opravdu chcete zavřít tuto nabídku?</translation>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
         <source>You have %n selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Máte %n vybranou položku.
+Opravdu chcete zavřít tento dialog?</numerusform>
+            <numerusform>Máte %n vybrané položky.
+Opravdu chcete zavřít tento dialog?</numerusform>
+            <numerusform>Máte %n vybraných položek.
+Opravdu chcete zavřít tento dialog?</numerusform>
         </translation>
     </message>
     <message>
@@ -16451,10 +16472,13 @@ Varování: Tento zdroj je pevně propojen odjinud. Jeho úpravou se změní i o
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="206"/>
         <source>You are about to remove the metadata for %n resource packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Chystáte se odstranit metadata %b balíčku modifikací.
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit metadata %b balíčků modifikací.
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit metadata %b balíčků modifikací.
+Jste si jisti?</numerusform>
         </translation>
     </message>
     <message>
@@ -16905,7 +16929,7 @@ Jste si jisti?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="422"/>
         <source>Confirm Upload</source>
-        <translation type="unfinished">Potvrdit nahrání</translation>
+        <translation>Potvrdit nahrání</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="444"/>
@@ -16925,10 +16949,19 @@ Jste si jisti?</translation>
 These screenshots will be sent to your %1 if possible - if not they will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Chystáte se odstranit %n snímek obrazovky.
+Tyto snímky budou odeslány do vašeho %1, pokud je to možné – pokud ne, budou trvale smazány!
+
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit %n snímky obrazovky.
+Tyto snímky budou odeslány do vašeho %1, pokud je to možné – pokud ne, budou trvale smazány!
+
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit %n snímků obrazovky.
+Tyto snímky budou odeslány do vašeho %1, pokud je to možné – pokud ne, budou trvale smazány!
+
+Jste si jisti?</numerusform>
         </translation>
     </message>
     <message>
@@ -16937,7 +16970,10 @@ Are you sure?</source>
 This screenshot will be sent to your %2 if possible - if not it will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Chystáte se odstranit zvolený snímek obrazovky.
+Tento snímek bude odeslán do vašeho %2, pokud je to možné – pokud ne, bude trvale smazán!
+
+Jste si jisti?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="455"/>
@@ -17191,10 +17227,19 @@ Aktuálně nainstalovaná verze: %1</translation>
 This is permanent and the servers will be gone from your list forever (A LONG TIME).
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Chystáte se odstranit %n vybraný server.
+Tato akce je nevratná a server bude z vašeho seznamu navždy ztracen (FAKT NA DLOUHO).
+
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit %n vybrané servery.
+Tato akce je nevratná a servery budou z vašeho seznamu navždy ztraceny (FAKT NA DLOUHO).
+
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit %n vybraných serverů.
+Tato akce je nevratná a servery budou z vašeho seznamu navždy ztraceny (FAKT NA DLOUHO).
+
+Jste si jisti?</numerusform>
         </translation>
     </message>
     <message>
@@ -17309,10 +17354,13 @@ Jste si jisti?</translation>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="201"/>
         <source>You are about to remove the metadata for %n shader packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Chystáte se odstranit metadata %n balíčku shaderů.
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit metadata %n balíčků shaderů.
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit metadata %n balíčků shaderů.
+Jste si jisti?</numerusform>
         </translation>
     </message>
     <message>
@@ -18200,10 +18248,13 @@ Varování: Tento zdroj je pevně propojen odjinud. Jeho úpravou se změní i o
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="207"/>
         <source>You are about to remove the metadata for %n texture packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Chystáte se odstranit metadata %n balíčku textur.
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit metadata %n balíčků textur.
+Jste si jisti?</numerusform>
+            <numerusform>Chystáte se odstranit metadata %n balíčků textur.
+Jste si jisti?</numerusform>
         </translation>
     </message>
     <message>
@@ -18844,7 +18895,7 @@ Prosím vyberte jednu z následujících verzí Javy pro tuto instanci:</transla
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="150"/>
         <source>Del</source>
-        <translation type="unfinished">Del</translation>
+        <translation>Del</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="161"/>
