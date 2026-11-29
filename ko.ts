@@ -344,7 +344,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1012"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1(을)를 %2(으)로 복사하지 못했습니다. 자세한 내용은 런처 로그를 확인하세요.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1021"/>
@@ -3450,8 +3450,11 @@ Are you sure?</source>
 These items will be sent to your %1 if possible - if not they will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n개의 항목을 삭제하려고 합니다.
+가능한 경우 이 항목들은 %1(으)로 전송되며, 그렇지 않으면 영구적으로 삭제됩니다!
+
+삭제하시겠습니까?</numerusform>
         </translation>
     </message>
     <message>
@@ -3460,7 +3463,10 @@ Are you sure?</source>
 This folder will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>폴더 &quot;%1&quot;을(를) 삭제하려고 합니다.
+가능한 경우 이 폴더는 %2(으)로 전송되며, 그렇지 않으면 영구적으로 삭제됩니다!
+
+삭제하시겠습니까?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="285"/>
@@ -9791,7 +9797,10 @@ Please check your trashbin to manually restore them.</source>
 The instance will be sent to your %3 if possible. If this fails the instance will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot;%2를 삭제하려고 합니다.
+가능한 경우 이 인스턴스는 %3(으)로 전송되며, 그렇지 않으면 완전히 삭제됩니다.
+
+삭제하시겠습니까?</translation>
     </message>
     <message>
         <source>Metadata cache clear Failed!
@@ -13290,7 +13299,10 @@ NOTE: Make sure you made a backup of your important instance data before updatin
 This log will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot;을 삭제하려고 합니다.
+가능한 경우 이 로그는 %2(으)로 전송되며, 그렇지 않으면 영구적으로 삭제됩니다!
+
+삭제하시겠습니까?</translation>
     </message>
     <message>
         <source>The file (%1) is not readable.</source>
@@ -16815,8 +16827,11 @@ Are you sure?</source>
 These screenshots will be sent to your %1 if possible - if not they will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n개의 스크린샷을 삭제하려고 합니다.
+가능한 경우 %1(으)로 전송되며, 그렇지 않으면 영구적으로 삭제됩니다!
+
+삭제하시겠습니까?</numerusform>
         </translation>
     </message>
     <message>
@@ -16825,7 +16840,10 @@ Are you sure?</source>
 This screenshot will be sent to your %2 if possible - if not it will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>선택한 스크린샷을 삭제하려고 합니다.
+가능한 경우 이 스크린샷은 %2(으)로 전송되며, 그렇지 않으면 영구적으로 삭제됩니다!
+
+삭제하시겠습니까?</translation>
     </message>
     <message numerus="yes">
         <source>You are about to delete %n screenshots.
