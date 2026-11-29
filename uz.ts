@@ -215,12 +215,12 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="145"/>
         <source>Unsupported installation mode</source>
-        <translation type="unfinished">Qöllab-quvvatlanmagan örnatiş rejimi</translation>
+        <translation>Qöllab-quvvatlanmagan örnatiş rejimi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="187"/>
         <source>Deleting existing files...</source>
-        <translation type="unfinished">Bor bölgan fayllar öçirilyapti...</translation>
+        <translation>Mavjud fayllar öçirilmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="345"/>
@@ -240,7 +240,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="537"/>
         <source>Unknown or unsupported download type: %1</source>
-        <translation type="unfinished">Nomaʼlum yoki qöllab-quvvatlanmaydigan yuklab oliş turi: %1</translation>
+        <translation>Yuklab oliş turi nomaʼlum yoki qöllab-quvvatlanmaydi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="652"/>
@@ -260,7 +260,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="718"/>
         <source>Selecting optional mods...</source>
-        <translation type="unfinished">Ixtiyoriy modlarni tanlaş...</translation>
+        <translation>Ixtiyoriy modlarni tanlaş...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="727"/>
@@ -270,13 +270,13 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="730"/>
         <source>Mod download</source>
-        <translation type="unfinished">Mod yuklab oliş</translation>
+        <translation>Mod yuklab oliş</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="757"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="905"/>
         <source>Unknown download type: %1</source>
-        <translation type="unfinished">Nomaʼlum yuklab oliş turi: %1</translation>
+        <translation>Yuklab oliş turi nomaʼlum: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="794"/>
@@ -306,7 +306,7 @@
     </message>
     <message>
         <source>Failed to extract mods...</source>
-        <translation type="unfinished">Modlarni çiqarib bölmadi...</translation>
+        <translation>Modlarni çiqarib bölmadi...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="957"/>
@@ -321,7 +321,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1021"/>
         <source>Installing modpack</source>
-        <translation type="unfinished">Modpak örnatilmoqda</translation>
+        <translation>Modlar töplami örnatilmoqda</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1033"/>
@@ -331,7 +331,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1073"/>
         <source>Unknown loader type: </source>
-        <translation type="unfinished">Nomaʼlum yuklovçi turi: </translation>
+        <translation type="unfinished">Yuklovçi turi nomaʼlum: </translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1088"/>
@@ -505,7 +505,7 @@
     <message>
         <location filename="src/launcher/minecraft/auth/AccountList.cpp" line="377"/>
         <source>Minecraft username associated with the account.</source>
-        <translation type="unfinished">Akkauntga boğlangan Minecraft foydalanuvçi nomi.</translation>
+        <translation>Akkauntga boğlangan Minecraft foydalanuvçi nomi.</translation>
     </message>
     <message>
         <source>User name of the account.</source>
@@ -2981,12 +2981,12 @@ Haqiqatan ham buni qilmoqçimisiz?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="417"/>
         <source>%1 installed and enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 örnatilgan va yoqilgan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="419"/>
         <source>%1 installed, %2 enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 örnatilgan, %2 yoqilgan</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
@@ -3440,7 +3440,7 @@ Haqiqatan ham buni qilmoqçimisiz?</translation>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="265"/>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="270"/>
         <source>Failed to fetch the old files.</source>
-        <translation type="unfinished">Eski fayllarni yuklab bölmadi.</translation>
+        <translation>Eski fayllarni yuklab bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="266"/>
@@ -4755,7 +4755,7 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="182"/>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="170"/>
         <source>Pinned Java Installations</source>
-        <translation type="unfinished"></translation>
+        <translation>Qadalgan Java örnatmalari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="196"/>
@@ -4863,7 +4863,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="330"/>
         <source>Find Java %1 executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Java %1 bajariladigan faylini topiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="354"/>
@@ -4873,7 +4873,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="356"/>
         <source>No Java %1 installations were detected on this system.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uşbu tizimda heç qanday Java %1 örnatmasi aniqlanmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="397"/>
@@ -5095,7 +5095,7 @@ Java versiyasini keyinroq sozlamalarda özgartirişingiz mumkin.
     <message>
         <location filename="src/launcher/launch/steps/LaunchCommand.cpp" line="55"/>
         <source>%1 command is empty, skipping.</source>
-        <translation type="unfinished">%1 buyruği böş, ötkazib yuborilmoqda.</translation>
+        <translation>%1 buyruği böş, ötkazib yuborilmoqda.</translation>
     </message>
     <message>
         <location filename="src/launcher/launch/steps/LaunchCommand.cpp" line="67"/>
@@ -5201,12 +5201,12 @@ Java versiyasini keyinroq sozlamalarda özgartirişingiz mumkin.
         <location filename="src/launcher/LaunchController.cpp" line="375"/>
         <location filename="src/launcher/LaunchController.cpp" line="376"/>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation type="unfinished">Namuna profilini yuklab bölmadi.</translation>
+        <translation>Nusxa profilini yuklab bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="382"/>
         <source>Couldn&apos;t instantiate a launcher.</source>
-        <translation type="unfinished">Launçerni işga tuşirib bölmadi.</translation>
+        <translation>Launçerni işga tuşirib bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="431"/>
@@ -5454,7 +5454,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="132"/>
         <source>Always rename the folder</source>
-        <translation type="unfinished">Jildni har doim qayta nomlaş</translation>
+        <translation type="unfinished">Jildni har doim nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="191"/>
@@ -6142,7 +6142,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="57"/>
         <source>Wrap lines</source>
-        <translation type="unfinished">Qatorlarni öraş</translation>
+        <translation>Qatorlarni öraş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="67"/>
@@ -6270,7 +6270,7 @@ Sabab:
     <message>
         <location filename="src/launcher/archive/ExportToZipTask.cpp" line="40"/>
         <source>Failed to open output file: %1</source>
-        <translation type="unfinished">Çiqiş faylini oçib bölmadi: %1</translation>
+        <translation>Çiqiş faylini oçib bölmadi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExportToZipTask.cpp" line="47"/>
@@ -6285,7 +6285,7 @@ Sabab:
     <message>
         <location filename="src/launcher/archive/ExportToZipTask.cpp" line="74"/>
         <source>Failed to close output file: %1</source>
-        <translation type="unfinished">Çiqiş faylini yopib bölmadi: %1</translation>
+        <translation>Çiqiş faylini yopib bölmadi: %1</translation>
     </message>
     <message>
         <source>Could not create file</source>
@@ -6318,7 +6318,7 @@ Sabab:
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="96"/>
         <source>Failed to extract file %1 to %2: %3</source>
-        <translation type="unfinished">%1 faylini %2 ga çiqarib bölmadi: %3</translation>
+        <translation>%1 faylini %2ʼga çiqarib bölmadi: %3</translation>
     </message>
     <message>
         <source>Failed to parse file %1</source>
@@ -6780,7 +6780,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="465"/>
         <source>Prism Launcher (zip)</source>
-        <translation type="unfinished">Prism Launcher (zip)</translation>
+        <translation>Prism Launcher (zip)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="473"/>
@@ -6885,17 +6885,17 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="393"/>
         <source>Change the selected instance&apos;s icon.</source>
-        <translation type="unfinished">Tanlangan nusxaning ikonkasini özgartiring.</translation>
+        <translation>Tanlangan nusxaning ikonkasini özgartiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="368"/>
         <source>Rename</source>
-        <translation type="unfinished">Qayta nomlaş</translation>
+        <translation>Nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="371"/>
         <source>Rename the selected instance.</source>
-        <translation type="unfinished">Tanlangan nusxani qayta nomlaş.</translation>
+        <translation>Tanlangan nusxa nomini özgartiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="360"/>
@@ -6946,7 +6946,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="404"/>
         <source>Change the instance settings, mods and versions.</source>
-        <translation type="unfinished">Nusxa sozlamalari, modlar va versiyalarni özgartiring.</translation>
+        <translation>Nusxa sozlamalari, modlar va versiyalarni özgartiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="429"/>
@@ -6957,7 +6957,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="382"/>
         <source>Change the selected instance&apos;s group.</source>
-        <translation type="unfinished">Tanlangan nusxaning guruhini özgartiring.</translation>
+        <translation>Tanlangan nusxaning guruhini özgartiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="687"/>
@@ -7197,7 +7197,7 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1494"/>
         <source>Failed to add %1 to PATH</source>
-        <translation type="unfinished">%1 ni PATH ga qöşib bölmadi</translation>
+        <translation type="unfinished">%1ʼni PATHʼga qöşib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1495"/>
@@ -7217,9 +7217,9 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
     <message numerus="yes">
         <location filename="src/launcher/ui/MainWindow.cpp" line="1550"/>
         <source> and its %n registered shortcut(s)</source>
-        <translation type="unfinished">
-            <numerusform> va uning röyxatdan ötgan %nx ta yorliği</numerusform>
-            <numerusform> va uning röyxatdan ötgan %nx ta yorliqlari</numerusform>
+        <translation>
+            <numerusform> va uning röyxatdan ötgan %n ta yorliği</numerusform>
+            <numerusform> va uning röyxatdan ötgan %n ta yorliqlari</numerusform>
         </translation>
     </message>
     <message>
@@ -7230,14 +7230,14 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="578"/>
         <source>&amp;Rename group</source>
-        <translation type="unfinished">&amp;Guruhni qayta nomlaş</translation>
+        <translation>&amp;Guruh nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="185"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="454"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1764"/>
         <source>No Instance Selected</source>
-        <translation type="unfinished">Hech qanday nusxa tanlanmagan</translation>
+        <translation>Hech qanday nusxa tanlanmagan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="582"/>
@@ -7247,7 +7247,7 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="587"/>
         <source>Delete &amp;group icon</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Guruh ikonkasini öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1277"/>
@@ -7257,12 +7257,12 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1313"/>
         <source>Rename group</source>
-        <translation type="unfinished">Guruhni qayta nomlaş</translation>
+        <translation>Guruhni nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1322"/>
         <source>Cannot rename group</source>
-        <translation type="unfinished">Guruhni qayta nomlab bölmaydi</translation>
+        <translation>Guruhni nomini özgartirib bölmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1322"/>
@@ -7298,7 +7298,7 @@ Işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation type="unfinished">Nusxani qayta nomlaş</translation>
+        <translation type="unfinished">Nusxani nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -7507,7 +7507,7 @@ URLʼga ham işonçingiz komil bölsin.
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="465"/>
         <source>Enter the download URL of the modpack file:</source>
-        <translation type="unfinished"></translation>
+        <translation>Modlar töplamini yuklab oliş uçun URL manzilini kiriting:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="474"/>
@@ -7517,7 +7517,7 @@ URLʼga ham işonçingiz komil bölsin.
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="474"/>
         <source>Please enter a valid HTTP(S) URL.</source>
-        <translation type="unfinished"></translation>
+        <translation>Iltimos, yaroqli HTTP(S) havolasini kiriting.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="486"/>
@@ -7661,12 +7661,12 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/MinecraftInstance.cpp" line="1114"/>
         <source>, last played on %1 for %2</source>
-        <translation type="unfinished">, oxirgi marta %1 da öynalgan yoki %2</translation>
+        <translation>, oxirgi marta %1 da %2 öynaldi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/MinecraftInstance.cpp" line="1121"/>
         <source>, total played for %1</source>
-        <translation type="unfinished">, jami %1 davomida öynalgan</translation>
+        <translation>, jami %1 öynaldi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/MinecraftInstance.cpp" line="1126"/>
@@ -8004,22 +8004,22 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="713"/>
         <source>&amp;GLFW library path:</source>
-        <translation type="unfinished">&amp;glfw kutubxonasi yöli:</translation>
+        <translation>&amp;GLFW kutubxonasining yöli:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="755"/>
         <source>&amp;OpenAL library path:</source>
-        <translation type="unfinished">&amp;openal kutubxonasi yöli:</translation>
+        <translation>&amp;OpenAL kutubxonasining yöli:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="790"/>
         <source>Use system installation of SDL</source>
-        <translation type="unfinished">SDL ning tizim örnatmasidan foydalaniş</translation>
+        <translation>SDLʼning tizim örnatmasidan foydalaniş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="797"/>
         <source>&amp;SDL library path:</source>
-        <translation type="unfinished">&amp;SDL kutubxonasi yöli:</translation>
+        <translation>&amp;SDL kutubxonasining yöli:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="820"/>
@@ -9374,12 +9374,12 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="119"/>
         <source>Use instance template</source>
-        <translation type="unfinished"></translation>
+        <translation>Nusxa şablonini işlatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="125"/>
         <source>Template directory does not exist.</source>
-        <translation type="unfinished"></translation>
+        <translation>Şablon jildi mavjud emas.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="143"/>
@@ -10061,7 +10061,7 @@ StdErr: %2</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="94"/>
         <source>github repo url</source>
-        <translation>GitHub repo havolasi</translation>
+        <translation>GitHub repozitoriy havolasi</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="96"/>
@@ -10127,7 +10127,7 @@ Bu muammoni tuzatmaguningizça yangilagiç davom eta olmaydi.</translation>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="295"/>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="308"/>
         <source>Unsupported Installation</source>
-        <translation type="unfinished">Qöllab-quvvatlanmaydigan örnatma</translation>
+        <translation>Qöllab-quvvatlanmaydigan örnatma</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="296"/>
@@ -10147,7 +10147,7 @@ Bu muammoni tuzatmaguningizça yangilagiç davom eta olmaydi.</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="458"/>
         <source>Updating flatpack not supported</source>
-        <translation type="unfinished">Flatpackni yangilaş qöllab-quvvatlanmaydi</translation>
+        <translation>Flatpackʼni yangilaş qöllab-quvvatlanmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="458"/>
@@ -10164,7 +10164,7 @@ Bu muammoni tuzatmaguningizça yangilagiç davom eta olmaydi.</translation>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="520"/>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="1018"/>
         <source>Could not read manifest: %1</source>
-        <translation type="unfinished">Manifestni öqib bölmadi: %1</translation>
+        <translation>Manifestni öqib bölmadi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="531"/>
@@ -10838,12 +10838,12 @@ Qisqartiriş bilan davom etilsinmi?</translation>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="262"/>
         <source>Recycle Bin</source>
-        <translation type="unfinished"></translation>
+        <translation>Çiqindi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="264"/>
         <source>Trash</source>
-        <translation type="unfinished"></translation>
+        <translation>Çiqindi</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
@@ -11311,7 +11311,7 @@ Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni yöq qilişni xohla
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="64"/>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="104"/>
         <source>Cannot rename instance</source>
-        <translation type="unfinished">Nusxani qayta nomlab bölmaydi</translation>
+        <translation>Nusxani qayta nomlab bölmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="65"/>
@@ -11340,7 +11340,7 @@ Faqat nusxa nomi özgartiriladi. Jild hozirgi nomini saqlab qoladi.</translation
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="80"/>
         <source>Rename instance folder</source>
-        <translation type="unfinished">Nusxa jildini qayta nomlaş</translation>
+        <translation>Nusxa jildining nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="81"/>
@@ -11361,7 +11361,7 @@ Yangi nom: %2</translation>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="105"/>
         <source>An error occurred when performing the following renaming operation: &lt;br/&gt; - Old instance root: %1&lt;br/&gt; - New instance root: %2&lt;br/&gt;Only the metadata is renamed.</source>
-        <translation type="unfinished">Quyidagi qayta nomlaş amalini bajarişda xatolik yuz berdi: &lt;br/&gt; - Eski nusxa ildizi: %1&lt;br/&gt; - Yangi nusxa ildizi: %2&lt;br/&gt;Faqat metamaʼlumotlar qayta nomlandi.</translation>
+        <translation type="unfinished">Quyidagi nomini özgartiriş amalini bajarişda xatolik yuz berdi: &lt;br/&gt; - Eski nusxa ildizi: %1&lt;br/&gt; - Yangi nusxa ildizi: %2&lt;br/&gt;Faqat metamaʼlumotlar qayta nomlandi.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="119"/>
@@ -11926,7 +11926,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="320"/>
         <source>No version available for the selected pack</source>
-        <translation type="unfinished">Tanlangan töplam uçun versiya mavjud emas</translation>
+        <translation>Tanlangan töplam uçun versiya mavjud emas</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="324"/>
@@ -12065,7 +12065,7 @@ Muallif uçinçi tomon launçerlarini ehtimol bloklagan.</translation>
     <message>
         <location filename="src/launcher/ResourceDownloadTask.cpp" line="126"/>
         <source>Failed to rename shader config from &apos;%1&apos; to &apos;%2&apos;</source>
-        <translation type="unfinished">Şeyder konfiguratsiyasini &apos;%1&apos; dan &apos;%2&apos; ga qayta nomlab bölmadi</translation>
+        <translation>Şeyder konfiguratsiyasining nomini &apos;%1&apos;dan &apos;%2&apos;ga özgartirib bölmadi</translation>
     </message>
 </context>
 <context>
@@ -12074,8 +12074,8 @@ Muallif uçinçi tomon launçerlarini ehtimol bloklagan.</translation>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation type="unfinished">
-Ogohlantiriş: bu resurs boşqa joydan simvolik havola orqali boğlangan. Uni tahrirlaş asl nusxani ham özgartiradi.
+        <translation>
+Ogohlantiriş: bu resurs boşqa joydan simvolik havola orqali boğlangan. Uni tahrirlasangiz asl nusxani ham özgaradi.
 Kanonik yöl: %1</translation>
     </message>
     <message>
@@ -12319,7 +12319,7 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="69"/>
         <source>Change a mod&apos;s version.</source>
-        <translation type="unfinished">Mod versiyasini özgartiriş.</translation>
+        <translation>Mod versiyasini özgartiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="99"/>
@@ -12688,7 +12688,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="80"/>
         <source>Rename</source>
-        <translation type="unfinished">Qayta nomlaş</translation>
+        <translation>Nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="85"/>
@@ -12732,7 +12732,7 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="480"/>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="486"/>
         <source>Failed to upload screenshots!</source>
-        <translation type="unfinished">Skrinşotlarni yuklab qöyib bölmadi!</translation>
+        <translation>Skrinşotlarni yuklab qöyib bölmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="486"/>
@@ -12770,7 +12770,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation type="unfinished">Skrinşotlarni yuklab qöyiş bekor qilindi</translation>
+        <translation>Skrinşotlarni yuklab qöyiş bekor qilindi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
@@ -12857,7 +12857,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/UpdaterDialogs.cpp" line="123"/>
         <source>Select a version to install.</source>
-        <translation type="unfinished">Örnatiş uçun versiyani tanlang.</translation>
+        <translation>Örnatiş uçun versiyani tanlang.</translation>
     </message>
 </context>
 <context>
@@ -12865,7 +12865,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/SelectReleaseDialog.ui" line="14"/>
         <source>Select Release to Install</source>
-        <translation type="unfinished">Örnatiş uçun relizni tanlang</translation>
+        <translation>Örnatiş uçun relizni tanlang</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/SelectReleaseDialog.ui" line="23"/>
@@ -13272,7 +13272,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="65"/>
         <source>Preview Elytra</source>
-        <translation type="unfinished">Elitra körib çiqiş</translation>
+        <translation>Elitraga razm soliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="128"/>
@@ -13317,12 +13317,12 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="196"/>
         <source>&amp;Rename Skin</source>
-        <translation type="unfinished">&amp;Skinni qayta nomlaş</translation>
+        <translation>&amp;Skinni nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="199"/>
         <source>Rename selected skin</source>
-        <translation type="unfinished">Tanlangan skinni qayta nomlaş</translation>
+        <translation>Tanlangan skinni nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="202"/>
@@ -13761,7 +13761,7 @@ inheritsFrom yöq</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
         <source>Version</source>
-        <translation type="unfinished">Versiya</translation>
+        <translation>Versiya</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="138"/>
@@ -13776,7 +13776,7 @@ inheritsFrom yöq</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="142"/>
         <source>The version of the texture pack.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekstura töplamining versiyasi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="144"/>
@@ -14119,7 +14119,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="190"/>
         <source>Add to Minecraft.jar</source>
-        <translation type="unfinished">Minecraft.jarʼga qöşiş</translation>
+        <translation>Minecraft.jarʼga qöşiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="193"/>
@@ -14194,7 +14194,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="150"/>
         <source>Del</source>
-        <translation type="unfinished">Yöq</translation>
+        <translation>Del</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="161"/>
@@ -14615,12 +14615,12 @@ Işonçingiz komilmi?</translation>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation type="unfinished">Bu olam boşqa joydan ramziy havola qilingan.</translation>
+        <translation>Bu olam boşqa joydan simvolik havola qilingan.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation type="unfinished">
+        <translation>
 Bu olam boşqa joyga qattiq havola qilingan.</translation>
     </message>
     <message>
@@ -14637,7 +14637,8 @@ Kanonik yöl: %1</translation>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
         <source>This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ogohlantiriş: bu olam boşqa joydan simvolik havola qilingan. Uni tahrirlasangiz asl nusxani ham özgaradi.
+Kanonik yöl: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="217"/>
@@ -14715,7 +14716,7 @@ Canonical Path: %1</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="114"/>
         <source>Rename</source>
-        <translation type="unfinished">Qayta nomlaş</translation>
+        <translation>Qayta nomlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="119"/>
@@ -14813,12 +14814,12 @@ Uni qayta örnatiş kerak bölişi mumkin.</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="447"/>
         <source>Select a Minecraft world zip</source>
-        <translation type="unfinished">Minecraft olami zip faylini tanlang</translation>
+        <translation>Minecraft olami zip faylini tanlang</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="447"/>
         <source>Minecraft World Zip File</source>
-        <translation type="unfinished">Minecraft olami zip fayli</translation>
+        <translation>Minecraft olami .zip fayli</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="489"/>
@@ -14898,7 +14899,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="408"/>
         <source>The tool command is empty.</source>
-        <translation type="unfinished">Asbob buyruği böş.</translation>
+        <translation>Asbob buyruği böş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="417"/>
@@ -14926,7 +14927,7 @@ Xatolik: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="523"/>
         <source>Rename World</source>
-        <translation type="unfinished">Olamni qayta nomlaş</translation>
+        <translation>Olamni nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="531"/>
