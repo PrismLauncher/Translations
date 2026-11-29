@@ -3431,7 +3431,7 @@ Bạn có chắc bạn muốn làm điều này?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="419"/>
         <source>%1 installed, %2 enabled</source>
-        <translation type="unfinished">%1 đã cài, %2 đã bật</translation>
+        <translation>%1 đã cài đặt, %2 đã bật</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
