@@ -1358,7 +1358,7 @@ You may sowve this issue b-by wemounting /tmp as &apos;exec&apos; or setting the
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Aww mods fouwnd</translation>
+        <translation type="vanished">Aww mods fouwnd</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1442,11 +1442,11 @@ You may sowve this issue b-by wemounting /tmp as &apos;exec&apos; or setting the
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Equwipping cape</translation>
+        <translation type="vanished">Equwipping cape</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Wemoving capeywapey</translation>
+        <translation type="vanished">Wemoving capeywapey</translation>
     </message>
 </context>
 <context>
@@ -1999,7 +1999,7 @@ You may sowve this issue b-by wemounting /tmp as &apos;exec&apos; or setting the
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pwe-waunch command w-wuns befowe the instance waunches a-and post-exit command wuns aftew it exits.&lt;/p&gt;&lt;p&gt;Both wiww be w-wun in t-the waunchew&apos;s wowking fowdew with extwa enviwonment vawiabwes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Nyame of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its fowdew nyame)&lt;/li&gt;&lt;li&gt;$INST_DIR - absowute path o-of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absowute p-path o-of Minyecwaft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binyawy w-winyawy used fow waunch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-winye p-pawametews used fow waunch (wawnying: wiww nyot wowk cowwectwy wowwectwy if awguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wwappew command awwows waunching using an extwa wwappew pwogwam (wike &apos;optiwun&apos; on Winyux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pwe-waunch command w-wuns befowe the instance waunches a-and post-exit command wuns aftew it exits.&lt;/p&gt;&lt;p&gt;Both wiww be w-wun in t-the waunchew&apos;s wowking fowdew with extwa enviwonment vawiabwes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Nyame of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its fowdew nyame)&lt;/li&gt;&lt;li&gt;$INST_DIR - absowute path o-of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absowute p-path o-of Minyecwaft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binyawy w-winyawy used fow waunch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-winye p-pawametews used fow waunch (wawnying: wiww nyot wowk cowwectwy wowwectwy if awguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wwappew command awwows waunching using an extwa wwappew pwogwam (wike &apos;optiwun&apos; on Winyux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="29"/>
@@ -2164,7 +2164,7 @@ You may sowve this issue b-by wemounting /tmp as &apos;exec&apos; or setting the
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Unwecognized</translation>
+        <translation type="vanished">Unwecognized</translation>
     </message>
 </context>
 <context>
@@ -2238,11 +2238,11 @@ You may sowve this issue b-by wemounting /tmp as &apos;exec&apos; or setting the
     </message>
     <message>
         <source>Enable</source>
-        <translation>Enabwe</translation>
+        <translation type="vanished">Enabwe</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Image</translation>
+        <translation type="vanished">Image</translation>
     </message>
 </context>
 <context>
@@ -2347,24 +2347,24 @@ Are you suwe?</numerusform>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>You are about to wemove the metadata fow %1 data packs.
+        <translation type="vanished">You are about to wemove the metadata fow %1 data packs.
 Are you suwe?</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Abowted</translation>
+        <translation type="vanished">Abowted</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Downwoad stopped by usew.</translation>
+        <translation type="vanished">Downwoad stopped by usew.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abowt</translation>
+        <translation type="vanished">Abowt</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>The data pack updwater was abowted!</translation>
+        <translation type="vanished">The data pack updwater was abowted!</translation>
     </message>
 </context>
 <context>
@@ -2615,7 +2615,7 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abowt</translation>
+        <translation type="vanished">Abowt</translation>
     </message>
 </context>
 <context>
@@ -2718,15 +2718,15 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Task abowted</translation>
+        <translation type="vanished">Task abowted</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>The task hasw been abowted by the usew.</translation>
+        <translation type="vanished">The task hasw been abowted by the usew.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abowt</translation>
+        <translation type="vanished">Abowt</translation>
     </message>
 </context>
 <context>
@@ -3062,10 +3062,20 @@ This instance cannot be launched because some libraries are missing or have not 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>You awe about to wemuv %1 items.
+        <translation type="vanished">You awe about to wemuv %1 items.
 This may be pewmanyent and they wiww be gonye fwom the fowdew.
 
 Awe you suwe?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to remove the folder &quot;%1&quot;.
@@ -3076,6 +3086,14 @@ Are you sure?</source>
 This may be p-pewmanyent a-a-and it wiww be gonye fwom the pawent fowdew.
 
 Awe you suwe?</translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled, %3 selected)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="271"/>
@@ -3140,10 +3158,6 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source> (%1 installed, %2 selected)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -3335,21 +3349,21 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit Appwication</translation>
+        <translation type="vanished">MCEdit Appwication</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit Fowdew</translation>
+        <translation type="vanished">MCEdit Fowdew</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Ewwow whiwe checking MCEdit instaww:
+        <translation type="vanished">Ewwow whiwe checking MCEdit instaww:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEdit sewtup seems to be OK</translation>
+        <translation type="vanished">MCEdit sewtup seems to be OK</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3366,10 +3380,6 @@ Are you sure you want to do this?</source>
         <translation>The fiwe c-chosen does nyot seem t-to b-be an executabwe</translation>
     </message>
     <message>
-        <source>&amp;MCEdit</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.h" line="55"/>
         <source>Tools</source>
         <translation type="unfinished">Toows</translation>
@@ -3379,7 +3389,7 @@ Are you sure you want to do this?</source>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Couwdn&apos;t extwact n-n-nyative jaw &apos;%1&apos; to d-d-destinyation &apos;%2&apos;</translation>
+        <translation type="vanished">Couwdn&apos;t extwact n-n-nyative jaw &apos;%1&apos; to d-d-destinyation &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4281,17 +4291,6 @@ NYOTE: Make suwe you made a backup of youw impowtant instance d-data b-befowe up
         <source>Icons %1</source>
         <translation>Icons %1</translation>
     </message>
-    <message>
-        <source>Search...</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ImgurUpload</name>
-    <message>
-        <source>Could not open file %1 for reading: %2</source>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>ImportPage</name>
@@ -4377,7 +4376,7 @@ NYOTE: Make suwe you made a backup of youw impowtant instance d-data b-befowe up
     </message>
     <message>
         <source>Abort</source>
-        <translation type="unfinished">Abowt</translation>
+        <translation type="obsolete">Abowt</translation>
     </message>
 </context>
 <context>
@@ -4575,32 +4574,24 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>E-Ewwow w-whiwe cweating nyew instance:
+        <translation type="vanished">E-Ewwow w-whiwe cweating nyew instance:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Ewwow whiwe cweating nyew instance.</translation>
+        <translation type="vanished">Ewwow whiwe cweating nyew instance.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Wemoving owd confwicting fiwes...</translation>
+        <translation type="vanished">Wemoving owd confwicting fiwes...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Faiwed to wemove owd confwicting fiwes.</translation>
+        <translation type="vanished">Faiwed to wemove owd confwicting fiwes.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation type="unfinished">Skiwp</translation>
-    </message>
-    <message>
-        <source>Could not download game files: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Downloading game files</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Skiwp</translation>
     </message>
 </context>
 <context>
@@ -5068,10 +5059,6 @@ What would you like to do with %2?</source>
         <source>No files were found in the supplied zip file.</source>
         <translation type="unfinished"></translation>
     </message>
-    <message>
-        <source>Unable to open supplied zip file.</source>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>Java::InstallDialog</name>
@@ -5134,7 +5121,7 @@ What would you like to do with %2?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation type="unfinished">Abowt</translation>
+        <translation type="obsolete">Abowt</translation>
     </message>
 </context>
 <context>
@@ -6035,7 +6022,7 @@ Do you want to pway the demo??</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abowt</translation>
+        <translation type="vanished">Abowt</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="497"/>
@@ -6230,20 +6217,12 @@ You may have to fix youw mods because the game is stiww logging to fiwes and wik
         <translation>I&amp;nstawnces:</translation>
     </message>
     <message>
-        <source>&amp;Auto Java Download:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mowds:</translation>
+        <translation type="vanished">&amp;Mowds:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Icons:</translation>
-    </message>
-    <message>
-        <source>Retry Limit:</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">&amp;Icons:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="463"/>
@@ -6746,15 +6725,15 @@ Pwease twy a-again.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Pubwic Modpack</translation>
+        <translation type="vanished">Pubwic Modpack</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Thiwd Pawty Wawty Modpack</translation>
+        <translation type="vanished">Thiwd Pawty Wawty Modpack</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Pwivate Modpack</translation>
+        <translation type="vanished">Pwivate Modpack</translation>
     </message>
 </context>
 <context>
@@ -6860,11 +6839,11 @@ Pwease twy a-again.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Task abowted</translation>
+        <translation type="vanished">Task abowted</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>The task has been abowted by the usew.</translation>
+        <translation type="vanished">The task has been abowted by the usew.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -7149,22 +7128,6 @@ Weason:
         <source>Failed to close output file: %1</source>
         <translation type="unfinished"></translation>
     </message>
-    <message>
-        <source>Could not create file</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Could not add:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Could not read and compress %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>A zip error occurred</source>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>MMCZip::ExtractZipTask</name>
@@ -7181,18 +7144,6 @@ Weason:
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="96"/>
         <source>Failed to extract file %1 to %2: %3</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Failed to enumerate files in archive</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Failed to extract file %1 to %2</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Failed to parse file %1</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7226,7 +7177,7 @@ Weason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation type="unfinished">Task abowted</translation>
+        <translation type="obsolete">Task abowted</translation>
     </message>
 </context>
 <context>
@@ -7381,40 +7332,12 @@ Weason:
         <translation type="vanished">View &amp;Centwaw Mods Fowdew</translation>
     </message>
     <message>
-        <source>&amp;Instances</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Launcher &amp;Root</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>&amp;Central Mods</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Open the centwaw mods fowdew in a fiwe bwowsew.</translation>
-    </message>
-    <message>
-        <source>Instance Icons</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Logs</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>I&amp;con Theme</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Cat Packs</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Open the centwaw mods fowdew in a fiwe bwowsew.</translation>
     </message>
     <message>
         <source>Java</source>
-        <translation type="unfinished">J-Java</translation>
+        <translation type="obsolete">J-Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -8031,21 +7954,15 @@ Weason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Task abowted</translation>
+        <translation type="vanished">Task abowted</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>The task has been abowted by the usew.</translation>
+        <translation type="vanished">The task has been abowted by the usew.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abowt</translation>
-    </message>
-    <message>
-        <source>Metadata cache clear Failed!
-To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
-</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Abowt</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -8164,7 +8081,7 @@ Awe you suwe?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Wenyame Instance</translation>
+        <translation type="vanished">Wenyame Instance</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="185"/>
@@ -8570,15 +8487,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Task abowted</translation>
+        <translation type="vanished">Task abowted</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>The task has been a-abowted by the usew!</translation>
+        <translation type="vanished">The task has been a-abowted by the usew!</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abowt</translation>
+        <translation type="vanished">Abowt</translation>
     </message>
     <message>
         <source>Update pack</source>
@@ -9586,65 +9503,15 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <name>ModFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation type="unfinished">Enabwe</translation>
+        <translation type="obsolete">Enabwe</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation type="unfinished">Image</translation>
+        <translation type="obsolete">Image</translation>
     </message>
     <message>
         <source>Folder</source>
-        <translation>Fowdew</translation>
-    </message>
-    <message>
-        <source>Confirm enable</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message numerus="yes">
-        <source>The enabled mod(s) require %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Would you like to enable them as well?
-Ignoring them may break the game.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Only Enable Selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Enable Required</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Confirm disable</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message numerus="yes">
-        <source>The disabled mod(s) are required by %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Would you like to disable them as well?
-Ignoring them may break the game.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Only Disable Selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Disable Required</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Fowdew</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -9876,11 +9743,11 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Abowted</translation>
+        <translation type="vanished">Abowted</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Downwoad stawpped by usew.</translation>
+        <translation type="vanished">Downwoad stawpped by usew.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -9890,11 +9757,11 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abowt</translation>
+        <translation type="vanished">Abowt</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>The mod updatew was a-abowted!</translation>
+        <translation type="vanished">The mod updatew was a-abowted!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -10075,7 +9942,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Faiwed t-to cweate t-the custom Minecraft jaw fiwe.</translation>
+        <translation type="vanished">Faiwed t-to cweate t-the custom Minecraft jaw fiwe.</translation>
     </message>
 </context>
 <context>
@@ -10612,43 +10479,8 @@ NYOTE: Make suwe you made a backup of youw impowtant instance d-data b-befowe up
 <context>
     <name>Net::NetRequest</name>
     <message>
-        <source>Requesting %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>%1 / %2</source>
-        <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>unknown</source>
-        <translation type="unfinished">unknown</translation>
-    </message>
-    <message>
-        <source>%1 /s (%2)</source>
-        <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>0 B/s</source>
-        <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message numerus="yes">
-        <source>Request Rate Limited for %n second(s): Retry After %1</source>
-        <comment>seconds</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <source>Rate Limited: Waiting %n second(s)</source>
-        <comment>seconds</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
+        <translation type="obsolete">unknown</translation>
     </message>
 </context>
 <context>
@@ -11326,27 +11158,16 @@ Ewwow message: %3</translation>
     </message>
 </context>
 <context>
-    <name>PixmapCache</name>
-    <message>
-        <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Wunning Post-Waunch command: %1</translation>
+        <translation type="vanished">Wunning Post-Waunch command: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Post-Waunch command: faiwed wif cowde %1
+        <translation type="vanished">Post-Waunch command: faiwed wif cowde %1
 
 </translation>
     </message>
@@ -11354,7 +11175,7 @@ Ewwow message: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Post-Waunch command wan successfuwwy!
+        <translation type="vanished">Post-Waunch command wan successfuwwy!
 
 </translation>
     </message>
@@ -11363,13 +11184,13 @@ Ewwow message: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Wunning Pwe-Waunch command: %1</translation>
+        <translation type="vanished">Wunning Pwe-Waunch command: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Pwe-Waunch command faiwed wif cowde %1
+        <translation type="vanished">Pwe-Waunch command faiwed wif cowde %1
 
 </translation>
     </message>
@@ -11377,7 +11198,7 @@ Ewwow message: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Pwe-Waunch command wan successfuwwy!
+        <translation type="vanished">Pwe-Waunch command wan successfuwwy!
 
 </translation>
     </message>
@@ -12055,11 +11876,11 @@ Pwease wet us knyow why and how this happenyed.</translation>
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Unknown fowmat vewsion!!</translation>
+        <translation type="vanished">Unknown fowmat vewsion!!</translation>
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Pawth is empty!!</translation>
+        <translation type="vanished">Pawth is empty!!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="91"/>
@@ -12068,7 +11889,7 @@ Pwease wet us knyow why and how this happenyed.</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Pawth does nyot seem two be an MCEdit pawth!!</translation>
+        <translation type="vanished">Pawth does nyot seem two be an MCEdit pawth!!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -12087,7 +11908,7 @@ Pwease wet us knyow why and how this happenyed.</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Invawid owder fiwe vewsion, eyxpected %1</translation>
+        <translation type="vanished">Invawid owder fiwe vewsion, eyxpected %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -13136,28 +12957,12 @@ Ewwow message: %3</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Network error: %1</source>
-        <translation type="unfinished">Newwork ewwow: %1!</translation>
+        <translation type="obsolete">Newwork ewwow: %1!</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation type="unfinished">Ewwow: %1 wetuwnyed uwnexpyedted s-statyus cowde %2 %3</translation>
-    </message>
-    <message>
-        <source>Logs upload aborted</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The task has been aborted by the user.</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Ewwow: %1 wetuwnyed uwnexpyedted s-statyus cowde %2 %3</translation>
     </message>
 </context>
 <context>
@@ -13169,28 +12974,15 @@ Ewwow message: %3</translation>
     </message>
     <message>
         <source>Unknown</source>
-        <translation type="unfinished">Unknyown</translation>
-    </message>
-</context>
-<context>
-    <name>ResourceDownload::DataPackDownloadDialog</name>
-    <message>
-        <source>data packs</source>
-        <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Unknyown</translation>
     </message>
 </context>
 <context>
     <name>ResourceDownload::DataPackResourcePage</name>
     <message>
-        <source>data packs</source>
-        <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation type="unfinished">dyata pack</translation>
+        <translation type="obsolete">dyata pack</translation>
     </message>
 </context>
 <context>
@@ -13198,7 +12990,7 @@ Ewwow message: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>mowds</translation>
+        <translation type="vanished">mowds</translation>
     </message>
 </context>
 <context>
@@ -13206,12 +12998,12 @@ Ewwow message: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>mowds</translation>
+        <translation type="vanished">mowds</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mowd</translation>
+        <translation type="vanished">mowd</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -13237,11 +13029,6 @@ Ewwow message: %3</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="115"/>
         <source>Confirmation Needed</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>You have %1 selected resources.
-Are you sure you want to close this dialog?</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
@@ -13311,7 +13098,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>wesouwces</translation>
     </message>
     <message>
@@ -13321,7 +13107,7 @@ Are you sure you want to close this dialog?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation type="unfinished">Abowt</translation>
+        <translation type="obsolete">Abowt</translation>
     </message>
 </context>
 <context>
@@ -13367,7 +13153,7 @@ P-Pweease updayte %1!!!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>wesouwce packs</translation>
+        <translation type="vanished">wesouwce packs</translation>
     </message>
 </context>
 <context>
@@ -13375,12 +13161,12 @@ P-Pweease updayte %1!!!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>wesouwce packs</translation>
+        <translation type="vanished">wesouwce packs</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>wesouwce pack</translation>
+        <translation type="vanished">wesouwce pack</translation>
     </message>
 </context>
 <context>
@@ -13511,12 +13297,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>wesouwces</translation>
+        <translation type="vanished">wesouwces</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>wesouwce</translation>
+        <translation type="vanished">wesouwce</translation>
     </message>
 </context>
 <context>
@@ -13524,7 +13310,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>shaydew packs</translation>
+        <translation type="vanished">shaydew packs</translation>
     </message>
 </context>
 <context>
@@ -13532,12 +13318,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>shaydew packs</translation>
+        <translation type="vanished">shaydew packs</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>shaydew pack</translation>
+        <translation type="vanished">shaydew pack</translation>
     </message>
 </context>
 <context>
@@ -13545,7 +13331,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>textuwe packs</translation>
+        <translation type="vanished">textuwe packs</translation>
     </message>
 </context>
 <context>
@@ -13553,12 +13339,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>textuwe packs</translation>
+        <translation type="vanished">textuwe packs</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>textuwe pack</translation>
+        <translation type="vanished">textuwe pack</translation>
     </message>
 </context>
 <context>
@@ -13693,19 +13479,8 @@ This resource is hard linked elsewhere. Editing it will also change the original
         <translation type="unfinished">Image</translation>
     </message>
     <message>
-        <source>
-Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
-Canonical Path: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>
-Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Enable</source>
-        <translation type="unfinished">Enabwe</translation>
+        <translation type="obsolete">Enabwe</translation>
     </message>
 </context>
 <context>
@@ -13801,11 +13576,11 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation type="unfinished">Enabwe</translation>
+        <translation type="obsolete">Enabwe</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation type="unfinished">Image</translation>
+        <translation type="obsolete">Image</translation>
     </message>
 </context>
 <context>
@@ -13903,21 +13678,12 @@ Are you sure?</source>
         </translation>
     </message>
     <message>
-        <source>You are about to remove the metadata for %1 resource packs.
-Are you sure?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Aborted</source>
-        <translation>Abowted</translation>
+        <translation type="vanished">Abowted</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>D-Downwoad stopped by usew.</translation>
-    </message>
-    <message>
-        <source>The resource pack updater was aborted!</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">D-Downwoad stopped by usew.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -13927,7 +13693,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abowt</translation>
+        <translation type="vanished">Abowt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.h" line="53"/>
@@ -14112,7 +13878,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation type="unfinished">Abowt</translation>
+        <translation type="obsolete">Abowt</translation>
     </message>
 </context>
 <context>
@@ -14317,10 +14083,20 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>U awe abouwt two deweete %1 scweenshots.
+        <translation type="vanished">U awe abouwt two deweete %1 scweenshots.
 This may be p-permanent awnd they wiww be gone fwon the fowdew!
 
 Awe u sure??</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -14356,15 +14132,7 @@ Awe u sure??</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation type="unfinished">Abowt</translation>
-    </message>
-    <message>
-        <source>Screenshots upload aborted</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The task has been aborted by the user.</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Abowt</translation>
     </message>
 </context>
 <context>
@@ -14713,21 +14481,12 @@ Are you sure?</source>
         </translation>
     </message>
     <message>
-        <source>You are about to remove the metadata for %1 shader packs.
-Are you sure?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Aborted</source>
-        <translation>Abowted</translation>
+        <translation type="vanished">Abowted</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Downwoad stopped by usew.</translation>
-    </message>
-    <message>
-        <source>The shader pack updater was aborted!</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Downwoad stopped by usew.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -14737,7 +14496,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abowt</translation>
+        <translation type="vanished">Abowt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.h" line="50"/>
@@ -14749,7 +14508,7 @@ Are you sure?</source>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Deweting skin</translation>
+        <translation type="vanished">Deweting skin</translation>
     </message>
 </context>
 <context>
@@ -15027,20 +14786,12 @@ Are you sure?</source>
  because: %2.</source>
         <translation type="unfinished"></translation>
     </message>
-    <message>
-        <source>failed to parse get user UUID response</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>failed to parse get user profile response</source>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Upwoading skin</translation>
+        <translation type="vanished">Upwoading skin</translation>
     </message>
 </context>
 <context>
@@ -15175,7 +14926,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Faiwed two extwact modpack</translation>
+        <translation type="vanished">Faiwed two extwact modpack</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -15221,7 +14972,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Faiwed two extwact modpwack</translation>
+        <translation type="vanished">Faiwed two extwact modpwack</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -15238,15 +14989,15 @@ Are you sure?</source>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Unable two open &quot;bin/modpwack.jaw&quot; fiwe!</translation>
+        <translation type="vanished">Unable two open &quot;bin/modpwack.jaw&quot; fiwe!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Unable two open &quot;fmwvewsion.pwopewties&quot;!</translation>
+        <translation type="vanished">Unable two open &quot;fmwvewsion.pwopewties&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Unable two open &quot;vewsion.json&quot;!</translation>
+        <translation type="vanished">Unable two open &quot;vewsion.json&quot;!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -15277,7 +15028,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Unable two open &quot;fowgevewsion.pwoperties&quot;</translation>
+        <translation type="vanished">Unable two open &quot;fowgevewsion.pwoperties&quot;</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -15401,11 +15152,11 @@ inhewitsFwom is missing!</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation type="unfinished">Enabwe</translation>
+        <translation type="obsolete">Enabwe</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation type="unfinished">Image</translation>
+        <translation type="obsolete">Image</translation>
     </message>
 </context>
 <context>
@@ -15509,21 +15260,12 @@ Are you sure?</source>
         </translation>
     </message>
     <message>
-        <source>You are about to remove the metadata for %1 texture packs.
-Are you sure?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Aborted</source>
-        <translation>Abowted</translation>
+        <translation type="vanished">Abowted</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Downwoad stopped by uwser.</translation>
-    </message>
-    <message>
-        <source>The texture pack updater was aborted!</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Downwoad stopped by uwser.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -15533,7 +15275,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abowt</translation>
+        <translation type="vanished">Abowt</translation>
     </message>
 </context>
 <context>
@@ -16177,7 +15919,7 @@ Please add a Microsoft account.</source>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Couwdn&apos;t woad the instawnce pwofile.</translation>
+        <translation type="vanished">Couwdn&apos;t woad the instawnce pwofile.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -16515,7 +16257,7 @@ Awe u sure??</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Customize toowbaw actions</translation>
+        <translation type="vanished">Customize toowbaw actions</translation>
     </message>
 </context>
 <context>
@@ -16572,33 +16314,6 @@ Canonical Path: %1</source>
         <source>Size of the world on disk.</source>
         <translation>Size of the wowwd on disk.</translation>
     </message>
-    <message>
-        <source>This world is symbolically linked from elsewhere.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>
-This world is hard linked elsewhere.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
-Canonical Path: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Info</source>
-        <extracomment>special warnings?</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Information and warnings about the world.</source>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>WorldListPage</name>
@@ -16654,7 +16369,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -16715,26 +16430,26 @@ Do you w-want to continyue?</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Open Wowwd in MCEdit</translation>
+        <translation type="vanished">Open Wowwd in MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>Nyo MCEdit found ow set up!</translation>
+        <translation type="vanished">Nyo MCEdit found ow set up!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>You do nyot have M-MCEdit set up ow i-it was moved.
+        <translation type="vanished">You do nyot have M-MCEdit set up ow i-it was moved.
 You can set it up i-in the gwobaw s-s-settings.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit faiwed two stawt!!</translation>
+        <translation type="vanished">MCEdit faiwed two stawt!!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit faiwed two stawt!!
+        <translation type="vanished">MCEdit faiwed two stawt!!
 It may be nessessawwy two weinstaww it.</translation>
     </message>
     <message>

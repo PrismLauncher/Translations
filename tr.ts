@@ -1531,7 +1531,7 @@ Minecraft&apos;ın bazı sürümleri başlatılamayabilir.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Tüm modlar bulundu</translation>
+        <translation type="vanished">Tüm modlar bulundu</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1619,11 +1619,11 @@ Minecraft&apos;ın bazı sürümleri başlatılamayabilir.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Pelerin kuşanılıyor</translation>
+        <translation type="vanished">Pelerin kuşanılıyor</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Pelerin çıkarılıyor</translation>
+        <translation type="vanished">Pelerin çıkarılıyor</translation>
     </message>
 </context>
 <context>
@@ -2210,7 +2210,7 @@ Minecraft&apos;ın bazı sürümleri başlatılamayabilir.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Başlatma öncesi komut, profil başlatılmadan önce; çıkış sonrası komut ise kapandıktan sonra çalışır.&lt;/p&gt;&lt;p&gt;Her ikisi de başlatıcının çalışma klasöründe ek ortam değişkenleriyle çalıştırılacaktır:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Profilin adı&lt;/li&gt;&lt;li&gt;$INST_ID - Profilin kimliği (klasör adı)&lt;/li&gt;&lt;li&gt;$INST_DIR - Profilin mutlak yolu&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraft&apos;ın mutlak yolu&lt;/li&gt;&lt;li&gt;$INST_JAVA - Başlatma için kullanılan Java yolu&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Başlatma için kullanılan komut satırı parametreleri (uyarı: argümanlar boşluk içeriyorsa doğru çalışmayabilir)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Sarmalayıcı komut, ek bir sarmalayıcı program (Linux&apos;taki &apos;optirun&apos; gibi) kullanarak başlatmaya olanak tanır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Başlatma öncesi komut, profil başlatılmadan önce; çıkış sonrası komut ise kapandıktan sonra çalışır.&lt;/p&gt;&lt;p&gt;Her ikisi de başlatıcının çalışma klasöründe ek ortam değişkenleriyle çalıştırılacaktır:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Profilin adı&lt;/li&gt;&lt;li&gt;$INST_ID - Profilin kimliği (klasör adı)&lt;/li&gt;&lt;li&gt;$INST_DIR - Profilin mutlak yolu&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraft&apos;ın mutlak yolu&lt;/li&gt;&lt;li&gt;$INST_JAVA - Başlatma için kullanılan Java yolu&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Başlatma için kullanılan komut satırı parametreleri (uyarı: argümanlar boşluk içeriyorsa doğru çalışmayabilir)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Sarmalayıcı komut, ek bir sarmalayıcı program (Linux&apos;taki &apos;optirun&apos; gibi) kullanarak başlatmaya olanak tanır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2349,18 +2349,18 @@ Minecraft&apos;ın bazı sürümleri başlatılamayabilir.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Tanımlanamayan</translation>
+        <translation type="vanished">Tanımlanamayan</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Etkinleştir</translation>
+        <translation type="vanished">Etkinleştir</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Görsel</translation>
+        <translation type="vanished">Görsel</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2502,11 +2502,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>İptal Edildi</translation>
+        <translation type="vanished">İptal Edildi</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>İndirme kullanıcı tarafından durduruldu.</translation>
+        <translation type="vanished">İndirme kullanıcı tarafından durduruldu.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2517,7 +2517,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2541,7 +2541,7 @@ Bunu yapmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Veri paketi güncelleyicisi iptal edildi!</translation>
+        <translation type="vanished">Veri paketi güncelleyicisi iptal edildi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2571,7 +2571,7 @@ Bunu yapmak istediğinizden emin misiniz?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>%1 veri paketi için meta verileri kaldırmak üzeresiniz.
+        <translation type="vanished">%1 veri paketi için meta verileri kaldırmak üzeresiniz.
 Emin misiniz?</translation>
     </message>
 </context>
@@ -2865,7 +2865,7 @@ Bazı kütüphaneler eksik veya indirilmemiş olduğundan bu profil başlatılam
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
 </context>
 <context>
@@ -3052,15 +3052,15 @@ Bazı kütüphaneler eksik veya indirilmemiş olduğundan bu profil başlatılam
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Görev iptal edildi</translation>
+        <translation type="vanished">Görev iptal edildi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Görev kullanıcı tarafından iptal edildi.</translation>
+        <translation type="vanished">Görev kullanıcı tarafından iptal edildi.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
 </context>
 <context>
@@ -3421,7 +3421,7 @@ Bazı kütüphaneler eksik veya indirilmemiş olduğundan bu profil başlatılam
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>%1 öğeyi kaldırmak üzeresiniz.
+        <translation type="vanished">%1 öğeyi kaldırmak üzeresiniz.
 Bu işlem kalıcı olabilir ve öğeler klasörden tamamen silinecektir.
 
 Emin misiniz?</translation>
@@ -3495,13 +3495,22 @@ Bunu yapmak istediğinizden emin misiniz?</translation>
         <source>%1 installed, %2 enabled</source>
         <translation>%1 yüklendi, %2 etkinleştirildi</translation>
     </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
+    </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 yüklendi, %2 aktif, %3 seçildi)</translation>
+        <translation> (%1 yüklendi, %2 aktif, %3 seçildi)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 yüklendi, %2 aktif)</translation>
+        <translation> (%1 yüklendi, %2 aktif)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3515,7 +3524,7 @@ Bunu yapmak istediğinize emin misiniz?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 yüklendi, %2 seçildi)</translation>
+        <translation type="vanished"> (%1 yüklendi, %2 seçildi)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3578,7 +3587,7 @@ Bunu yapmak istediğinize emin misiniz?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3715,21 +3724,21 @@ Bunu yapmak istediğinize emin misiniz?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit Uygulaması</translation>
+        <translation type="vanished">MCEdit Uygulaması</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit Klasörü</translation>
+        <translation type="vanished">MCEdit Klasörü</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>MCEdit kurulumu kontrol edilirken hata oluştu:
+        <translation type="vanished">MCEdit kurulumu kontrol edilirken hata oluştu:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEdit kurulumu sorunsuz görünüyor</translation>
+        <translation type="vanished">MCEdit kurulumu sorunsuz görünüyor</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3755,7 +3764,7 @@ Bunu yapmak istediğinize emin misiniz?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>&apos;%1&apos; yerel jar dosyası &apos;%2&apos; hedefine çıkarılamadı</translation>
+        <translation type="vanished">&apos;%1&apos; yerel jar dosyası &apos;%2&apos; hedefine çıkarılamadı</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4672,7 +4681,7 @@ NOT: Güncellemeden önce önemli profil verilerinizin bir yedeklemesini aldığ
     </message>
     <message>
         <source>Search...</source>
-        <translation>Ara...</translation>
+        <translation type="vanished">Ara...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4740,7 +4749,7 @@ NOT: Güncellemeden önce önemli profil verilerinizin bir yedeklemesini aldığ
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>%1 dosyası okuma için açılamadı: %2</translation>
+        <translation type="vanished">%1 dosyası okuma için açılamadı: %2</translation>
     </message>
 </context>
 <context>
@@ -4808,7 +4817,7 @@ NOT: Güncellemeden önce önemli profil verilerinizin bir yedeklemesini aldığ
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -5057,32 +5066,32 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Yeni profil oluşturulurken hata oluştu:
+        <translation type="vanished">Yeni profil oluşturulurken hata oluştu:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Yeni profil oluşturulurken hata oluştu.</translation>
+        <translation type="vanished">Yeni profil oluşturulurken hata oluştu.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Eski çakışan dosyalar kaldırılıyor...</translation>
+        <translation type="vanished">Eski çakışan dosyalar kaldırılıyor...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Eski çakışan dosyalar kaldırılamadı.</translation>
+        <translation type="vanished">Eski çakışan dosyalar kaldırılamadı.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Atla</translation>
+        <translation type="vanished">Atla</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Oyun dosyaları indirilemedi: %1</translation>
+        <translation type="vanished">Oyun dosyaları indirilemedi: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Oyun dosyaları indiriliyor</translation>
+        <translation type="vanished">Oyun dosyaları indiriliyor</translation>
     </message>
 </context>
 <context>
@@ -5757,7 +5766,7 @@ Lütfen azami bellek değerinin daha düşük olduğundan emin olun.</translatio
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Sağlanan zip dosyası açılamıyor.</translation>
+        <translation type="vanished">Sağlanan zip dosyası açılamıyor.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5830,7 +5839,7 @@ Lütfen azami bellek değerinin daha düşük olduğundan emin olun.</translatio
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
 </context>
 <context>
@@ -6859,7 +6868,7 @@ Deneme sürümünü oynamak ister misiniz?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -7128,7 +7137,7 @@ Modlarınızı düzeltmeniz gerekebilir, çünkü oyun hala dosyalara günlük k
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Otomatik Java Yüklemesi:</translation>
+        <translation type="vanished">&amp;Otomatik Java Yüklemesi:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7142,11 +7151,11 @@ Modlarınızı düzeltmeniz gerekebilir, çünkü oyun hala dosyalara günlük k
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Modlar:</translation>
+        <translation type="vanished">&amp;Modlar:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Simgeler:</translation>
+        <translation type="vanished">&amp;Simgeler:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -7170,7 +7179,7 @@ Modlarınızı düzeltmeniz gerekebilir, çünkü oyun hala dosyalara günlük k
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Yeniden Deneme Sınırı:</translation>
+        <translation type="vanished">Yeniden Deneme Sınırı:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7873,15 +7882,15 @@ Lütfen tekrar deneyin.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Herkese Açık Mod Paketi</translation>
+        <translation type="vanished">Herkese Açık Mod Paketi</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Üçüncü Taraf Mod Paketi</translation>
+        <translation type="vanished">Üçüncü Taraf Mod Paketi</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Özel Mod Paketi</translation>
+        <translation type="vanished">Özel Mod Paketi</translation>
     </message>
 </context>
 <context>
@@ -7995,11 +8004,11 @@ Lütfen tekrar deneyin.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Görev iptal edildi</translation>
+        <translation type="vanished">Görev iptal edildi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Görev kullanıcı tarafından iptal edildi.</translation>
+        <translation type="vanished">Görev kullanıcı tarafından iptal edildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8351,11 +8360,11 @@ Sebep:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Dosya oluşturulamadı</translation>
+        <translation type="vanished">Dosya oluşturulamadı</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Eklenemedi:</translation>
+        <translation type="vanished">Eklenemedi:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8363,11 +8372,11 @@ Sebep:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>%1 okunamadı ve sıkıştırılamadı</translation>
+        <translation type="vanished">%1 okunamadı ve sıkıştırılamadı</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Bir zip hatası oluştu</translation>
+        <translation type="vanished">Bir zip hatası oluştu</translation>
     </message>
 </context>
 <context>
@@ -8378,7 +8387,7 @@ Sebep:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Arşivdeki dosyalar listelenemedi</translation>
+        <translation type="vanished">Arşivdeki dosyalar listelenemedi</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8392,7 +8401,7 @@ Sebep:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>%1 dosyası ayrıştırılamadı</translation>
+        <translation type="vanished">%1 dosyası ayrıştırılamadı</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8405,7 +8414,7 @@ Sebep:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>%1 dosyası %2 hedefine çıkarılamadı</translation>
+        <translation type="vanished">%1 dosyası %2 hedefine çıkarılamadı</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8436,7 +8445,7 @@ Sebep:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Görev iptal edildi</translation>
+        <translation type="vanished">Görev iptal edildi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8630,7 +8639,7 @@ Sebep:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Merkezi mod klasörünü dosya tarayıcısında aç.</translation>
+        <translation type="vanished">Merkezi mod klasörünü dosya tarayıcısında aç.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -8659,7 +8668,7 @@ Sebep:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Profiller</translation>
+        <translation type="vanished">&amp;Profiller</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8668,11 +8677,11 @@ Sebep:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Başlatıcı &amp;Root</translation>
+        <translation type="vanished">Başlatıcı &amp;Root</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Merkezi Modlar</translation>
+        <translation type="vanished">&amp;Merkezi Modlar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8686,7 +8695,7 @@ Sebep:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Profil Simgeleri</translation>
+        <translation type="vanished">Profil Simgeleri</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -8695,7 +8704,7 @@ Sebep:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Günlükler</translation>
+        <translation type="vanished">Günlükler</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -8741,7 +8750,7 @@ Sebep:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>Simge Teması</translation>
+        <translation type="vanished">Simge Teması</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8750,7 +8759,7 @@ Sebep:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Kedi Paketleri</translation>
+        <translation type="vanished">Kedi Paketleri</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8759,7 +8768,7 @@ Sebep:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9518,15 +9527,15 @@ Sebep:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Görev iptal edildi</translation>
+        <translation type="vanished">Görev iptal edildi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Görev, kullanıcı tarafından iptal edildi.</translation>
+        <translation type="vanished">Görev, kullanıcı tarafından iptal edildi.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9820,7 +9829,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Meta veri önbelleği temizleme Başarısız!
+        <translation type="vanished">Meta veri önbelleği temizleme Başarısız!
 Meta veri önbelleğini manuel olarak temizlemek için Klasörler -&gt; Launcher Root Klasörünü Görüntüle&apos;ye basın ve başlatıcıyı kapattıktan sonra “meta” adlı klasörü silin
 </translation>
     </message>
@@ -9894,7 +9903,7 @@ Emin misiniz?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Kurulumu Yeniden Adlandır</translation>
+        <translation type="vanished">Kurulumu Yeniden Adlandır</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -10056,15 +10065,15 @@ Bu yalnızca %1 biçimindeki bir dosya kullanılarak güncellenebilir
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Görev iptal edildi</translation>
+        <translation type="vanished">Görev iptal edildi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Görev kullanıcı tarafından iptal edildi.</translation>
+        <translation type="vanished">Görev kullanıcı tarafından iptal edildi.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -11353,7 +11362,7 @@ Büyük olasılıkla yolu değiştirmeniz gerekecektir - lütfen modun web sites
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Klasör</translation>
+        <translation type="vanished">Klasör</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -11400,11 +11409,11 @@ Uyarı: Bu kaynak başka bir yere sabit bağlantılıdır. Düzenlemek, orijinal
     </message>
     <message>
         <source>Enable</source>
-        <translation>Etkin</translation>
+        <translation type="vanished">Etkin</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Resim</translation>
+        <translation type="vanished">Resim</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -11560,12 +11569,12 @@ Yok sayılması, oyunun bozulmasına neden olabilir.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Etkinleştirmeyi onayla</translation>
+        <translation type="vanished">Etkinleştirmeyi onayla</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Etkinleştirilen mod, %n mod gerektiriyor.
 </numerusform>
         </translation>
@@ -11573,25 +11582,25 @@ Yok sayılması, oyunun bozulmasına neden olabilir.</translation>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Bunları da etkinleştirmek ister misiniz?
+        <translation type="vanished">Bunları da etkinleştirmek ister misiniz?
 Bunları göz ardı etmek oyunun bozulmasına neden olabilir.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Yalnızca seçili olanları etkinleştir</translation>
+        <translation type="vanished">Yalnızca seçili olanları etkinleştir</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Gerekli Olanı Etkinleştir</translation>
+        <translation type="vanished">Gerekli Olanı Etkinleştir</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Devre dışı bırakmayı onayla</translation>
+        <translation type="vanished">Devre dışı bırakmayı onayla</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Devre dışı bırakılan modlar %n modu tarafından gereklidir.
 </numerusform>
         </translation>
@@ -11599,16 +11608,16 @@ Bunları göz ardı etmek oyunun bozulmasına neden olabilir.</translation>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Bunları da devre dışı bırakmak ister misiniz?
+        <translation type="vanished">Bunları da devre dışı bırakmak ister misiniz?
 Bunları görmezden gelmek oyunun bozulmasına neden olabilir.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Yalnızca seçili olanları devre dışı bırak</translation>
+        <translation type="vanished">Yalnızca seçili olanları devre dışı bırak</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Gerekli olanı devre dışı bırak</translation>
+        <translation type="vanished">Gerekli olanı devre dışı bırak</translation>
     </message>
     <message>
         <source>Where the mod was downloaded from.</source>
@@ -11812,11 +11821,11 @@ Bunu yapmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>İptal edildi</translation>
+        <translation type="vanished">İptal edildi</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>İndirme kullanıcı tarafından durduruldu.</translation>
+        <translation type="vanished">İndirme kullanıcı tarafından durduruldu.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11826,7 +11835,7 @@ Bunu yapmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11853,7 +11862,7 @@ Bunu yapmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Mod güncelleyici iptal edildi!</translation>
+        <translation type="vanished">Mod güncelleyici iptal edildi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11990,7 +11999,7 @@ Devre dışı bırakmak ister misiniz?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Özel Minecraft jar dosyası oluşturulamadı.</translation>
+        <translation type="vanished">Özel Minecraft jar dosyası oluşturulamadı.</translation>
     </message>
 </context>
 <context>
@@ -12734,38 +12743,38 @@ NOT: Güncellemeden önce önemli profil verilerinizin bir yedeklemesini yaptı�
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>%1 isteniyor</translation>
+        <translation type="vanished">%1 isteniyor</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>bilinmeyen</translation>
+        <translation type="vanished">bilinmeyen</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1/sn (%2)</translation>
+        <translation type="vanished">%1/sn (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/sn</translation>
+        <translation type="vanished">0 B/sn</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>İstek oranı %n saniye boyunca sınırlandırıldı: %1 sonra tekrar deneyin</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Hız Sınırlı: %n saniye bekleniyor</numerusform>
         </translation>
     </message>
@@ -13609,24 +13618,24 @@ Hata mesajı: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>Pixmap önbelleği boyut sınırına ulaştığı ve isabet hataları çok sık yaşandığı için işlem yapılmıyor</translation>
+        <translation type="vanished">Pixmap önbelleği boyut sınırına ulaştığı ve isabet hataları çok sık yaşandığı için işlem yapılmıyor</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>Pixmap önbelleği isabet hataları çok sık yaşandığı için önbellek boyutu artırılıyor</translation>
+        <translation type="vanished">Pixmap önbelleği isabet hataları çok sık yaşandığı için önbellek boyutu artırılıyor</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Başlatma sonrası komut çalıştırılıyor: %1</translation>
+        <translation type="vanished">Başlatma sonrası komut çalıştırılıyor: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Başlatma sonrası komut %1 koduyla başarısız oldu.
+        <translation type="vanished">Başlatma sonrası komut %1 koduyla başarısız oldu.
 
 </translation>
     </message>
@@ -13634,7 +13643,7 @@ Hata mesajı: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Başlatma sonrası komut başarıyla çalıştı.
+        <translation type="vanished">Başlatma sonrası komut başarıyla çalıştı.
 
 </translation>
     </message>
@@ -13643,13 +13652,13 @@ Hata mesajı: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Başlatma öncesi komut çalıştırılıyor: %1</translation>
+        <translation type="vanished">Başlatma öncesi komut çalıştırılıyor: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Başlatma öncesi komut %1 koduyla başarısız oldu.
+        <translation type="vanished">Başlatma öncesi komut %1 koduyla başarısız oldu.
 
 </translation>
     </message>
@@ -13657,7 +13666,7 @@ Hata mesajı: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Başlatma öncesi komut başarıyla çalıştı.
+        <translation type="vanished">Başlatma öncesi komut başarıyla çalıştı.
 
 </translation>
     </message>
@@ -14549,11 +14558,11 @@ Kırpma işlemine devam edilsin mi?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Günlükleri yükleme işlemi iptal edildi</translation>
+        <translation type="vanished">Günlükleri yükleme işlemi iptal edildi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Görev kullanıcı tarafından iptal edildi.</translation>
+        <translation type="vanished">Görev kullanıcı tarafından iptal edildi.</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -14646,11 +14655,11 @@ Hata mesajı: %1</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>%1 okumak için açılamadı: %2</translation>
+        <translation type="vanished">%1 okumak için açılamadı: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>%1 json olarak ayrıştırılamadı: %2</translation>
+        <translation type="vanished">%1 json olarak ayrıştırılamadı: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -14714,7 +14723,7 @@ Hata mesajı: %1</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Geçersiz sıralama dosyası sürümü, beklenen: %1</translation>
+        <translation type="vanished">Geçersiz sıralama dosyası sürümü, beklenen: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14881,7 +14890,7 @@ Bu mesaj, ilgili argümanı JVM argümanlarından kaldırana kadar gösterilecek
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Bilinmeyen format sürümü!</translation>
+        <translation type="vanished">Bilinmeyen format sürümü!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -14905,11 +14914,11 @@ Bu mesaj, ilgili argümanı JVM argümanlarından kaldırana kadar gösterilecek
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Yol boş</translation>
+        <translation type="vanished">Yol boş</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Yol, bir MCEdit yolu gibi görünmüyor</translation>
+        <translation type="vanished">Yol, bir MCEdit yolu gibi görünmüyor</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -15470,11 +15479,11 @@ Devam etmek istiyor musunuz?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Ağ hatası: %1</translation>
+        <translation type="vanished">Ağ hatası: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Hata: %1 beklenmedik durum kodu döndürdü: %2 %3</translation>
+        <translation type="vanished">Hata: %1 beklenmedik durum kodu döndürdü: %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -15611,7 +15620,7 @@ Hata mesajı: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Bilinmeyen</translation>
+        <translation type="vanished">Bilinmeyen</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -15624,7 +15633,7 @@ Hata mesajı: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>veri paketleri</translation>
+        <translation type="vanished">veri paketleri</translation>
     </message>
 </context>
 <context>
@@ -15632,12 +15641,12 @@ Hata mesajı: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>veri paketleri</translation>
+        <translation type="vanished">veri paketleri</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>veri paketi</translation>
+        <translation type="vanished">veri paketi</translation>
     </message>
 </context>
 <context>
@@ -15645,7 +15654,7 @@ Hata mesajı: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>modları</translation>
+        <translation type="vanished">modları</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -15657,12 +15666,12 @@ Hata mesajı: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>modlar</translation>
+        <translation type="vanished">modlar</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -15693,7 +15702,7 @@ Hata mesajı: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>%1 adet seçili kaynağınız var.
+        <translation type="vanished">%1 adet seçili kaynağınız var.
 Bu pencereyi kapatmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
@@ -15718,7 +15727,7 @@ Bu pencereyi kapatmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -15766,7 +15775,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>kaynakları</translation>
     </message>
     <message>
@@ -15827,7 +15835,7 @@ Lütfen %1&apos;i güncelleyin!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>kaynak paketlerini</translation>
+        <translation type="vanished">kaynak paketlerini</translation>
     </message>
 </context>
 <context>
@@ -15835,12 +15843,12 @@ Lütfen %1&apos;i güncelleyin!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>kaynak paketleri</translation>
+        <translation type="vanished">kaynak paketleri</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>kaynak paketi</translation>
+        <translation type="vanished">kaynak paketi</translation>
     </message>
 </context>
 <context>
@@ -15972,12 +15980,12 @@ Geliştirici muhtemelen üçüncü taraf başlatıcıları engelledi.</translati
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>kaynaklar</translation>
+        <translation type="vanished">kaynaklar</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>kaynak</translation>
+        <translation type="vanished">kaynak</translation>
     </message>
 </context>
 <context>
@@ -15985,7 +15993,7 @@ Geliştirici muhtemelen üçüncü taraf başlatıcıları engelledi.</translati
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>shader paketlerini</translation>
+        <translation type="vanished">shader paketlerini</translation>
     </message>
 </context>
 <context>
@@ -15993,12 +16001,12 @@ Geliştirici muhtemelen üçüncü taraf başlatıcıları engelledi.</translati
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>shader paketleri</translation>
+        <translation type="vanished">shader paketleri</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>shader paketi</translation>
+        <translation type="vanished">shader paketi</translation>
     </message>
 </context>
 <context>
@@ -16006,7 +16014,7 @@ Geliştirici muhtemelen üçüncü taraf başlatıcıları engelledi.</translati
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>doku paketlerini</translation>
+        <translation type="vanished">doku paketlerini</translation>
     </message>
 </context>
 <context>
@@ -16014,12 +16022,12 @@ Geliştirici muhtemelen üçüncü taraf başlatıcıları engelledi.</translati
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>doku paketleri</translation>
+        <translation type="vanished">doku paketleri</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>doku paketi</translation>
+        <translation type="vanished">doku paketi</translation>
     </message>
 </context>
 <context>
@@ -16048,14 +16056,14 @@ Geliştirici muhtemelen üçüncü taraf başlatıcıları engelledi.</translati
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Uyarı: Bu kaynak başka bir yerden sembolik olarak bağlanmıştır. Düzenlenmesi orijinalini de değiştirir.
 Asıl Yol: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Uyarı: Bu kaynak başka bir yere sabit olarak bağlanmıştır. Düzenlenmesi orijinalini de değiştirir.</translation>
     </message>
     <message>
@@ -16065,7 +16073,7 @@ Uyarı: Bu kaynak başka bir yere sabit olarak bağlanmıştır. Düzenlenmesi o
     </message>
     <message>
         <source>Enable</source>
-        <translation>Etkin</translation>
+        <translation type="vanished">Etkin</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -16191,11 +16199,11 @@ Bu kaynak başka bir yere sabit olarak bağlanmış. Düzenlemek orijinalini de 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Etkin</translation>
+        <translation type="vanished">Etkin</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Resim</translation>
+        <translation type="vanished">Resim</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -16356,11 +16364,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>İptal edildi</translation>
+        <translation type="vanished">İptal edildi</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>İndirme kullanıcı tarafından durduruldu.</translation>
+        <translation type="vanished">İndirme kullanıcı tarafından durduruldu.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -16370,7 +16378,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -16394,7 +16402,7 @@ Bunu yapmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Kaynak paketi güncelleyicisi iptal edildi!</translation>
+        <translation type="vanished">Kaynak paketi güncelleyicisi iptal edildi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -16424,7 +16432,7 @@ Bunu yapmak istediğinizden emin misiniz?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>%1 kaynak paketi için meta veriyi kaldırmak üzeresiniz.
+        <translation type="vanished">%1 kaynak paketi için meta veriyi kaldırmak üzeresiniz.
 Emin misiniz?</translation>
     </message>
     <message>
@@ -16504,7 +16512,7 @@ Emin misiniz?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal</translation>
+        <translation type="vanished">İptal</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -16842,15 +16850,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Ekran görüntüsü yüklemesi iptal edildi</translation>
+        <translation type="vanished">Ekran görüntüsü yüklemesi iptal edildi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Görev kullanıcı tarafından iptal edildi.</translation>
+        <translation type="vanished">Görev kullanıcı tarafından iptal edildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -16867,10 +16875,19 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>%1 ekran görüntüsünü silmek üzeresiniz.
+        <translation type="vanished">%1 ekran görüntüsünü silmek üzeresiniz.
 Bu işlem kalıcı olabilir ve dosyalar klasörden silinecektir.
 
 Emin misiniz?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -17200,11 +17217,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>İptal edildi</translation>
+        <translation type="vanished">İptal edildi</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>İndirme, kullanıcı tarafından durduruldu.</translation>
+        <translation type="vanished">İndirme, kullanıcı tarafından durduruldu.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -17214,7 +17231,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -17238,7 +17255,7 @@ Bunu yapmak istediğine emin misin?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Gölgelendirici paketi güncelleyici durduruldu!</translation>
+        <translation type="vanished">Gölgelendirici paketi güncelleyici durduruldu!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -17268,7 +17285,7 @@ Bunu yapmak istediğine emin misin?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>%1 gölgelendirici paketleri için meta verileri kaldırmak üzeresiniz.
+        <translation type="vanished">%1 gölgelendirici paketleri için meta verileri kaldırmak üzeresiniz.
 Emin misin?</translation>
     </message>
     <message>
@@ -17281,7 +17298,7 @@ Emin misin?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Dış görünüş siliniyor</translation>
+        <translation type="vanished">Dış görünüş siliniyor</translation>
     </message>
 </context>
 <context>
@@ -17541,7 +17558,7 @@ Emin misiniz?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>kullanıcı UUID&apos;si alma yanıtı ayrıştırılamadı</translation>
+        <translation type="vanished">kullanıcı UUID&apos;si alma yanıtı ayrıştırılamadı</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -17550,7 +17567,7 @@ Emin misiniz?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>kullanıcı profili alma yanıtı ayrıştırılamadı</translation>
+        <translation type="vanished">kullanıcı profili alma yanıtı ayrıştırılamadı</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -17575,7 +17592,7 @@ Emin misiniz?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Dış görünüş yükleniyor</translation>
+        <translation type="vanished">Dış görünüş yükleniyor</translation>
     </message>
 </context>
 <context>
@@ -17737,7 +17754,7 @@ Emin misiniz?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Mod paketi çıkartımı başarısız</translation>
+        <translation type="vanished">Mod paketi çıkartımı başarısız</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -17803,7 +17820,7 @@ Emin misiniz?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Mod paketi çıkartımı başarısız</translation>
+        <translation type="vanished">Mod paketi çıkartımı başarısız</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -17820,15 +17837,15 @@ Emin misiniz?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>&quot;bin/modpack.jar&quot; dosyası açılamıyor!</translation>
+        <translation type="vanished">&quot;bin/modpack.jar&quot; dosyası açılamıyor!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>&quot;fmlversion.properties&quot; açılamıyor!</translation>
+        <translation type="vanished">&quot;fmlversion.properties&quot; açılamıyor!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>&quot;version.json&quot; açılamıyor!</translation>
+        <translation type="vanished">&quot;version.json&quot; açılamıyor!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -17853,7 +17870,7 @@ Emin misiniz?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>&quot;forgeversion.properties&quot; açılamıyor</translation>
+        <translation type="vanished">&quot;forgeversion.properties&quot; açılamıyor</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -17942,11 +17959,11 @@ inheritsFrom eksik</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Etkinleştir</translation>
+        <translation type="vanished">Etkinleştir</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Resim</translation>
+        <translation type="vanished">Resim</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -18085,11 +18102,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>İptal edildi</translation>
+        <translation type="vanished">İptal edildi</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>İndirme, kullanıcı tarafından durduruldu.</translation>
+        <translation type="vanished">İndirme, kullanıcı tarafından durduruldu.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -18099,7 +18116,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>İptal Et</translation>
+        <translation type="vanished">İptal Et</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -18123,7 +18140,7 @@ Bunu yapmak istediğine emin misin?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Doku paketi güncelleyici durduruldu!</translation>
+        <translation type="vanished">Doku paketi güncelleyici durduruldu!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -18153,7 +18170,7 @@ Bunu yapmak istediğine emin misin?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>%1 doku paketleri için meta verileri kaldırmak üzeresiniz.
+        <translation type="vanished">%1 doku paketleri için meta verileri kaldırmak üzeresiniz.
 Emin misiniz?</translation>
     </message>
 </context>
@@ -18836,7 +18853,7 @@ Lütfen bu profil için burdaki Java sürümlerinden birini seçin:</translation
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Profil menüsü yüklenemedi.</translation>
+        <translation type="vanished">Profil menüsü yüklenemedi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -19205,30 +19222,30 @@ Lütfen Mojang veya Minecraft hesabınızı ekleyin.</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Araç çubuğu eylemlerini özelleştir</translation>
+        <translation type="vanished">Araç çubuğu eylemlerini özelleştir</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Bu dünya sembolik olarak başka bir yerden bağlantılıdır.</translation>
+        <translation type="vanished">Bu dünya sembolik olarak başka bir yerden bağlantılıdır.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Bu dünya başka bir yere bağlı değil.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Uyarı: Bu dünya sembolik olarak başka bir yerden bağlantılıdır. Bunu düzenlemek orijinali de değiştirecektir.
+        <translation type="vanished">Uyarı: Bu dünya sembolik olarak başka bir yerden bağlantılıdır. Bunu düzenlemek orijinali de değiştirecektir.
 Kanonik Yol: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Uyarı: Bu dünya başka bir yere sabit bağlantılıdır. Düzenlemek orijinali de değiştirecektir.</translation>
+        <translation type="vanished">Uyarı: Bu dünya başka bir yere sabit bağlantılıdır. Düzenlemek orijinali de değiştirecektir.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -19265,7 +19282,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Bilgi</translation>
+        <translation type="vanished">Bilgi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -19289,7 +19306,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Dünya hakkında bilgiler ve uyarılar.</translation>
+        <translation type="vanished">Dünya hakkında bilgiler ve uyarılar.</translation>
     </message>
 </context>
 <context>
@@ -19330,7 +19347,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -19415,26 +19432,26 @@ Devam etmek istiyor musun?</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Dünyayı MCEdit&apos;te Aç</translation>
+        <translation type="vanished">Dünyayı MCEdit&apos;te Aç</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>MCEdit bulunmadı veya kurulmadı!</translation>
+        <translation type="vanished">MCEdit bulunmadı veya kurulmadı!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>MCEdit kurulumuna sahip değilsiniz ya da yeri değiştirilmiş.
+        <translation type="vanished">MCEdit kurulumuna sahip değilsiniz ya da yeri değiştirilmiş.
 Bunu toplu ayarlardan düzenleyebilirsiniz.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit başlatılırken bir hata oluştu!</translation>
+        <translation type="vanished">MCEdit başlatılırken bir hata oluştu!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit başlatılamadı.
+        <translation type="vanished">MCEdit başlatılamadı.
 Yeniden kurmak sorununuzu çözebilir.</translation>
     </message>
     <message>

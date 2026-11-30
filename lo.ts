@@ -1130,7 +1130,7 @@ Minecraft ບາງເວີຊັນອາດຈະເປີດບໍ່ໄດ�
     <name>BlockedModsDialog</name>
     <message>
         <source>All mods found</source>
-        <translation>ພົບມອດທັງໝົດແລ້ວ</translation>
+        <translation type="vanished">ພົບມອດທັງໝົດແລ້ວ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1202,11 +1202,11 @@ Minecraft ບາງເວີຊັນອາດຈະເປີດບໍ່ໄດ�
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>ກຳລັງໃສ່ຜ້າຄຸມ</translation>
+        <translation type="vanished">ກຳລັງໃສ່ຜ້າຄຸມ</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>ກຳລັງຖອດຜ້າຄຸມ</translation>
+        <translation type="vanished">ກຳລັງຖອດຜ້າຄຸມ</translation>
     </message>
 </context>
 <context>
@@ -1765,7 +1765,7 @@ Minecraft ບາງເວີຊັນອາດຈະເປີດບໍ່ໄດ�
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;body&gt;&lt;p&gt;ຄຳສັ່ງກ່ອນເລີ່ມເກມຈະເຮັດວຽກກ່ອນເກມຈະເປີດ ແລະ ຄຳສັ່ງຫຼັງປິດເກມຈະເຮັດວຽກຫຼັງຈາກປິດເກມແລ້ວ.&lt;/p&gt;&lt;p&gt;ທັງສອງຈະເຮັດວຽກໃນໂຟນເດີຂອງຕົວເປີດເກມພ້ອມກັບຕົວແປສະພາບແວດລ້ອມ (environment variables):&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - ຊື່ຂອງຊຸດເກມ&lt;/li&gt;&lt;li&gt;$INST_ID - ID ຂອງຊຸດເກມ (ຊື່ໂຟນເດີ)&lt;/li&gt;&lt;li&gt;$INST_DIR - ເສັ້ນທາງເຕັມຂອງຊຸດເກມ&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - ເສັ້ນທາງເຕັມຂອງ Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - ໄຟລ໌ Java ທີ່ໃຊ້ເປີດ&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - ພະລາມິເຕີຄຳສັ່ງທີ່ໃຊ້ເປີດ&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;ຄຳສັ່ງ Wrapper ຊ່ວຍໃຫ້ເປີດເກມໂດຍໃຊ້ໂປຣແກຣມເສີມ (ເຊັ່ນ &apos;optirun&apos; ໃນ Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;body&gt;&lt;p&gt;ຄຳສັ່ງກ່ອນເລີ່ມເກມຈະເຮັດວຽກກ່ອນເກມຈະເປີດ ແລະ ຄຳສັ່ງຫຼັງປິດເກມຈະເຮັດວຽກຫຼັງຈາກປິດເກມແລ້ວ.&lt;/p&gt;&lt;p&gt;ທັງສອງຈະເຮັດວຽກໃນໂຟນເດີຂອງຕົວເປີດເກມພ້ອມກັບຕົວແປສະພາບແວດລ້ອມ (environment variables):&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - ຊື່ຂອງຊຸດເກມ&lt;/li&gt;&lt;li&gt;$INST_ID - ID ຂອງຊຸດເກມ (ຊື່ໂຟນເດີ)&lt;/li&gt;&lt;li&gt;$INST_DIR - ເສັ້ນທາງເຕັມຂອງຊຸດເກມ&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - ເສັ້ນທາງເຕັມຂອງ Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - ໄຟລ໌ Java ທີ່ໃຊ້ເປີດ&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - ພະລາມິເຕີຄຳສັ່ງທີ່ໃຊ້ເປີດ&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;ຄຳສັ່ງ Wrapper ຊ່ວຍໃຫ້ເປີດເກມໂດຍໃຊ້ໂປຣແກຣມເສີມ (ເຊັ່ນ &apos;optirun&apos; ໃນ Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -1889,18 +1889,18 @@ Minecraft ບາງເວີຊັນອາດຈະເປີດບໍ່ໄດ�
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>ບໍ່ຮູ້ຈັກ</translation>
+        <translation type="vanished">ບໍ່ຮູ້ຈັກ</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>ເປີດໃຊ້</translation>
+        <translation type="vanished">ເປີດໃຊ້</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>ຮູບພາບ</translation>
+        <translation type="vanished">ຮູບພາບ</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2017,11 +2017,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>ຍົກເລີກແລ້ວ</translation>
+        <translation type="vanished">ຍົກເລີກແລ້ວ</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>ການດາວໂຫຼດຖືກຢຸດໂດຍຜູ້ໃຊ້.</translation>
+        <translation type="vanished">ການດາວໂຫຼດຖືກຢຸດໂດຍຜູ້ໃຊ້.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2032,7 +2032,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2056,7 +2056,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>ຕົວອັບເດດດາຕ້າແພັກຖືກຍົກເລີກ!</translation>
+        <translation type="vanished">ຕົວອັບເດດດາຕ້າແພັກຖືກຍົກເລີກ!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2086,7 +2086,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>ເຈົ້າກຳລັງຈະລຶບ metadata ຂອງ %1 ດາຕ້າແພັກ.
+        <translation type="vanished">ເຈົ້າກຳລັງຈະລຶບ metadata ຂອງ %1 ດາຕ້າແພັກ.
 ເຈົ້າແນ່ໃຈຫຼືບໍ່?</translation>
     </message>
 </context>
@@ -2313,7 +2313,7 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
 </context>
 <context>
@@ -2416,15 +2416,15 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>ວຽກຖືກຍົກເລີກ</translation>
+        <translation type="vanished">ວຽກຖືກຍົກເລີກ</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ວຽກຖືກຍົກເລີກໂດຍຜູ້ໃຊ້.</translation>
+        <translation type="vanished">ວຽກຖືກຍົກເລີກໂດຍຜູ້ໃຊ້.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
 </context>
 <context>
@@ -2728,10 +2728,20 @@ This instance cannot be launched because some libraries are missing or have not 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>ເຈົ້າກຳລັງຈະລຶບ %1 ລາຍການ.
+        <translation type="vanished">ເຈົ້າກຳລັງຈະລຶບ %1 ລາຍການ.
 ນີ້ອາດຈະເປັນການລຶບຖາວອນ ແລະ ພວກມັນຈະຫາຍໄປຈາກໂຟນເດີ.
 
 ເຈົ້າແນ່ໃຈຫຼືບໍ່?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to remove the folder &quot;%1&quot;.
@@ -2742,6 +2752,14 @@ Are you sure?</source>
 ນີ້ອາດຈະເປັນການລຶບຖາວອນ ແລະ ມັນຈະຫາຍໄປຈາກໂຟນເດີຫຼັກ.
 
 ທ່ານແນ່ໃຈບໍ່?</translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled, %3 selected)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="271"/>
@@ -2807,7 +2825,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (ຕິດຕັ້ງແລ້ວ %1, ເລືອກແລ້ວ %2)</translation>
+        <translation type="vanished"> (ຕິດຕັ້ງແລ້ວ %1, ເລືອກແລ້ວ %2)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -2870,7 +2888,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -2980,21 +2998,21 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>ແອັບພລິເຄຊັນ MCEdit</translation>
+        <translation type="vanished">ແອັບພລິເຄຊັນ MCEdit</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>ໂຟນເດີ MCEdit</translation>
+        <translation type="vanished">ໂຟນເດີ MCEdit</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ກວດສອບການຕິດຕັ້ງ MCEdit:
+        <translation type="vanished">ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ກວດສອບການຕິດຕັ້ງ MCEdit:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>ການຕັ້ງຄ່າ MCEdit ເບິ່ງຄືວ່າຮຽບຮ້ອຍດີ</translation>
+        <translation type="vanished">ການຕັ້ງຄ່າ MCEdit ເບິ່ງຄືວ່າຮຽບຮ້ອຍດີ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="248"/>
@@ -3016,7 +3034,7 @@ Are you sure you want to do this?</source>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>ບໍ່ສາມາດແຕກໄຟລ໌ native jar &apos;%1&apos; ໄປຫາປາຍທາງ &apos;%2&apos; ໄດ້</translation>
+        <translation type="vanished">ບໍ່ສາມາດແຕກໄຟລ໌ native jar &apos;%1&apos; ໄປຫາປາຍທາງ &apos;%2&apos; ໄດ້</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -3690,7 +3708,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Search...</source>
-        <translation>ຄົ້ນຫາ...</translation>
+        <translation type="vanished">ຄົ້ນຫາ...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -3758,7 +3776,7 @@ Are you sure you want to do this?</source>
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>ບໍ່ສາມາດເປີດໄຟລ໌ %1 ເພື່ອອ່ານໄດ້: %2</translation>
+        <translation type="vanished">ບໍ່ສາມາດເປີດໄຟລ໌ %1 ເພື່ອອ່ານໄດ້: %2</translation>
     </message>
 </context>
 <context>
@@ -3820,7 +3838,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4036,32 +4054,32 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ສ້າງອິນສະແຕນຊ໌ໃໝ່:
+        <translation type="vanished">ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ສ້າງອິນສະແຕນຊ໌ໃໝ່:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ສ້າງອິນສະແຕນຊ໌ໃໝ່.</translation>
+        <translation type="vanished">ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ສ້າງອິນສະແຕນຊ໌ໃໝ່.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>ກຳລັງລຶບໄຟລ໌ເກົ່າທີ່ຂັດແຍ້ງກັນ...</translation>
+        <translation type="vanished">ກຳລັງລຶບໄຟລ໌ເກົ່າທີ່ຂັດແຍ້ງກັນ...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>ລຶບໄຟລ໌ເກົ່າທີ່ຂັດແຍ້ງກັນບໍ່ສຳເລັດ.</translation>
+        <translation type="vanished">ລຶບໄຟລ໌ເກົ່າທີ່ຂັດແຍ້ງກັນບໍ່ສຳເລັດ.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>ຂ້າມ</translation>
+        <translation type="vanished">ຂ້າມ</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>ບໍ່ສາມາດດາວໂຫຼດໄຟລ໌ເກມໄດ້: %1</translation>
+        <translation type="vanished">ບໍ່ສາມາດດາວໂຫຼດໄຟລ໌ເກມໄດ້: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>ກຳລັງດາວໂຫຼດໄຟລ໌ເກມ</translation>
+        <translation type="vanished">ກຳລັງດາວໂຫຼດໄຟລ໌ເກມ</translation>
     </message>
 </context>
 <context>
@@ -4287,7 +4305,7 @@ What would you like to do with %2?</source>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>ບໍ່ສາມາດເປີດໄຟລ໌ zip ທີ່ລະບຸໄດ້.</translation>
+        <translation type="vanished">ບໍ່ສາມາດເປີດໄຟລ໌ zip ທີ່ລະບຸໄດ້.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -4356,7 +4374,7 @@ What would you like to do with %2?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
 </context>
 <context>
@@ -5036,7 +5054,7 @@ You can change the Java version in the settings later.
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -5183,7 +5201,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>ມອດ:</translation>
+        <translation type="vanished">ມອດ:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="122"/>
@@ -5197,7 +5215,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>ໄອຄອນ:</translation>
+        <translation type="vanished">ໄອຄອນ:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="463"/>
@@ -5283,7 +5301,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>ດາວໂຫຼດ Java ອັດຕະໂນມັດ:</translation>
+        <translation type="vanished">ດາວໂຫຼດ Java ອັດຕະໂນມັດ:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -5409,7 +5427,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>ຂີດຈຳກັດການລອງໃໝ່:</translation>
+        <translation type="vanished">ຂີດຈຳກັດການລອງໃໝ່:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -5717,15 +5735,15 @@ Please try again.</source>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>ມອດແພັກສາທາລະນະ</translation>
+        <translation type="vanished">ມອດແພັກສາທາລະນະ</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>ມອດແພັກພາກສ່ວນທີສາມ</translation>
+        <translation type="vanished">ມອດແພັກພາກສ່ວນທີສາມ</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>ມອດແພັກສ່ວນຕົວ</translation>
+        <translation type="vanished">ມອດແພັກສ່ວນຕົວ</translation>
     </message>
 </context>
 <context>
@@ -5819,11 +5837,11 @@ Please try again.</source>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>ຍົກເລີກວຽກງານແລ້ວ</translation>
+        <translation type="vanished">ຍົກເລີກວຽກງານແລ້ວ</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ວຽກງານຖືກຍົກເລີກໂດຍຜູ້ໃຊ້.</translation>
+        <translation type="vanished">ວຽກງານຖືກຍົກເລີກໂດຍຜູ້ໃຊ້.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -6082,26 +6100,26 @@ Reason:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>ບໍ່ສາມາດສ້າງໄຟລ໌ໄດ້</translation>
+        <translation type="vanished">ບໍ່ສາມາດສ້າງໄຟລ໌ໄດ້</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>ບໍ່ສາມາດເພີ່ມໄດ້:</translation>
+        <translation type="vanished">ບໍ່ສາມາດເພີ່ມໄດ້:</translation>
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>ບໍ່ສາມາດອ່ານ ແລະ ບີບອັດ %1 ໄດ້</translation>
+        <translation type="vanished">ບໍ່ສາມາດອ່ານ ແລະ ບີບອັດ %1 ໄດ້</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>ເກີດຂໍ້ຜິດພາດກ່ຽວກັບ zip</translation>
+        <translation type="vanished">ເກີດຂໍ້ຜິດພາດກ່ຽວກັບ zip</translation>
     </message>
 </context>
 <context>
     <name>MMCZip::ExtractZipTask</name>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>ບໍ່ສາມາດນັບໄຟລ໌ໃນແຟ້ມຈັດເກັບໄດ້</translation>
+        <translation type="vanished">ບໍ່ສາມາດນັບໄຟລ໌ໃນແຟ້ມຈັດເກັບໄດ້</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -6115,7 +6133,7 @@ Reason:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>ບໍ່ສາມາດວິເຄາະໄຟລ໌ %1 ໄດ້</translation>
+        <translation type="vanished">ບໍ່ສາມາດວິເຄາະໄຟລ໌ %1 ໄດ້</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="89"/>
@@ -6124,7 +6142,7 @@ Reason:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>ບໍ່ສາມາດແຕກໄຟລ໌ %1 ໄປຍັງ %2 ໄດ້</translation>
+        <translation type="vanished">ບໍ່ສາມາດແຕກໄຟລ໌ %1 ໄປຍັງ %2 ໄດ້</translation>
     </message>
 </context>
 <context>
@@ -6151,7 +6169,7 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>ຍົກເລີກງານແລ້ວ</translation>
+        <translation type="vanished">ຍົກເລີກງານແລ້ວ</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -6271,7 +6289,7 @@ Reason:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>ເປີດໂຟນເດີ mod ສູນກາງໃນໂປຣແກຣມຈັດການໄຟລ໌.</translation>
+        <translation type="vanished">ເປີດໂຟນເດີ mod ສູນກາງໃນໂປຣແກຣມຈັດການໄຟລ໌.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -6406,7 +6424,7 @@ Reason:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>ຕົວຢ່າງທັງໝົດ (&amp;I)</translation>
+        <translation type="vanished">ຕົວຢ່າງທັງໝົດ (&amp;I)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -6415,11 +6433,11 @@ Reason:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>ໂຟນເດີຫຼັກຂອງ Launcher (&amp;R)</translation>
+        <translation type="vanished">ໂຟນເດີຫຼັກຂອງ Launcher (&amp;R)</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>Mod ສູນກາງ (&amp;C)</translation>
+        <translation type="vanished">Mod ສູນກາງ (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -6433,7 +6451,7 @@ Reason:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>ໄອຄອນຕົວຢ່າງ</translation>
+        <translation type="vanished">ໄອຄອນຕົວຢ່າງ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -6442,7 +6460,7 @@ Reason:
     </message>
     <message>
         <source>Logs</source>
-        <translation>ບັນທຶກ</translation>
+        <translation type="vanished">ບັນທຶກ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -6488,7 +6506,7 @@ Reason:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>ຮູບແບບໄອຄອນ (&amp;C)</translation>
+        <translation type="vanished">ຮູບແບບໄອຄອນ (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -6497,7 +6515,7 @@ Reason:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Cat Packs</translation>
+        <translation type="vanished">Cat Packs</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -6506,7 +6524,7 @@ Reason:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -6856,15 +6874,15 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>ຍົກເລີກງານແລ້ວ</translation>
+        <translation type="vanished">ຍົກເລີກງານແລ້ວ</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ງານໄດ້ຖືກຍົກເລີກໂດຍຜູ້ໃຊ້.</translation>
+        <translation type="vanished">ງານໄດ້ຖືກຍົກເລີກໂດຍຜູ້ໃຊ້.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="956"/>
@@ -6975,7 +6993,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>ການລຶບແຄຊຂໍ້ມູນເມຕາລົ້ມເຫລວ!
+        <translation type="vanished">ການລຶບແຄຊຂໍ້ມູນເມຕາລົ້ມເຫລວ!
 ເພື່ອລຶບແຄຊຂໍ້ມູນເມຕາດ້ວຍຕົນເອງ, ໃຫ້ກົດທີ່ ໂຟນເດີ -&gt; ເບິ່ງໂຟນເດີຫຼັກຂອງ Launcher, ແລະ ຫຼັງຈາກປິດ launcher ແລ້ວໃຫ້ລຶບໂຟນເດີທີ່ມີຊື່ວ່າ &quot;meta&quot;
 </translation>
     </message>
@@ -7093,7 +7111,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>ປ່ຽນຊື່ຕົວຢ່າງ</translation>
+        <translation type="vanished">ປ່ຽນຊື່ຕົວຢ່າງ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -7225,15 +7243,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>ຍົກເລີກງານແລ້ວ</translation>
+        <translation type="vanished">ຍົກເລີກງານແລ້ວ</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ງານໄດ້ຖືກຍົກເລີກໂດຍຜູ້ໃຊ້.</translation>
+        <translation type="vanished">ງານໄດ້ຖືກຍົກເລີກໂດຍຜູ້ໃຊ້.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -8122,7 +8140,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>ໂຟນເດີ</translation>
+        <translation type="vanished">ໂຟນເດີ</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -8146,11 +8164,11 @@ It is most likely you will need to change the path - please refer to the mod&apo
     </message>
     <message>
         <source>Enable</source>
-        <translation>ເປີດໃຊ້ງານ</translation>
+        <translation type="vanished">ເປີດໃຊ້ງານ</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>ຮູບພາບ</translation>
+        <translation type="vanished">ຮູບພາບ</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -8325,12 +8343,12 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>ຢືນຢັນການເປີດໃຊ້</translation>
+        <translation type="vanished">ຢືນຢັນການເປີດໃຊ້</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>mod ທີ່ເປີດໃຊ້ງານຕ້ອງການອີກ %n mod.\n
 </numerusform>
             <numerusform>mod ທີ່ເປີດໃຊ້ງານຕ້ອງການອີກ %n mod.\n
@@ -8340,25 +8358,25 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>ທ່ານຕ້ອງການເປີດໃຊ້ພວກມັນນຳບໍ່?
+        <translation type="vanished">ທ່ານຕ້ອງການເປີດໃຊ້ພວກມັນນຳບໍ່?
 ການບໍ່ສົນໃຈພວກມັນອາດເຮັດໃຫ້ເກມເພໄດ້.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>ເປີດໃຊ້ສະເພາະອັນທີ່ເລືອກ</translation>
+        <translation type="vanished">ເປີດໃຊ້ສະເພາະອັນທີ່ເລືອກ</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>ເປີດໃຊ້ອັນທີ່ຈຳເປັນ</translation>
+        <translation type="vanished">ເປີດໃຊ້ອັນທີ່ຈຳເປັນ</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>ຢືນຢັນການປິດໃຊ້</translation>
+        <translation type="vanished">ຢືນຢັນການປິດໃຊ້</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>mod ທີ່ປິດໃຊ້ງານເປັນທີ່ຕ້ອງການຂອງອີກ %n mod.\n
 </numerusform>
             <numerusform>mod ທີ່ປິດໃຊ້ງານເປັນທີ່ຕ້ອງການຂອງອີກ %n mod.\n
@@ -8368,16 +8386,16 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>ທ່ານຕ້ອງການປິດໃຊ້ພວກມັນນຳບໍ່?
+        <translation type="vanished">ທ່ານຕ້ອງການປິດໃຊ້ພວກມັນນຳບໍ່?
 ການບໍ່ສົນໃຈພວກມັນອາດເຮັດໃຫ້ເກມເພໄດ້.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>ປິດໃຊ້ສະເພາະອັນທີ່ເລືອກ</translation>
+        <translation type="vanished">ປິດໃຊ້ສະເພາະອັນທີ່ເລືອກ</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>ປິດໃຊ້ອັນທີ່ຈຳເປັນ</translation>
+        <translation type="vanished">ປິດໃຊ້ອັນທີ່ຈຳເປັນ</translation>
     </message>
 </context>
 <context>
@@ -8454,11 +8472,11 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>ຍົກເລີກແລ້ວ</translation>
+        <translation type="vanished">ຍົກເລີກແລ້ວ</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>ການດາວໂຫຼດຖືກຢຸດໂດຍຜູ້ໃຊ້.</translation>
+        <translation type="vanished">ການດາວໂຫຼດຖືກຢຸດໂດຍຜູ້ໃຊ້.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -8468,7 +8486,7 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -8495,7 +8513,7 @@ Are you sure you want to do this?</oldsource>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>ຕົວອັບເດດ mod ຖືກຍົກເລີກ!</translation>
+        <translation type="vanished">ຕົວອັບເດດ mod ຖືກຍົກເລີກ!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -8603,7 +8621,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>ບໍ່ສາມາດສ້າງໄຟລ໌ Minecraft jar ແບບກຳນົດເອງໄດ້.</translation>
+        <translation type="vanished">ບໍ່ສາມາດສ້າງໄຟລ໌ Minecraft jar ແບບກຳນົດເອງໄດ້.</translation>
     </message>
 </context>
 <context>
@@ -8916,31 +8934,31 @@ Please update %1!</source>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>ກຳລັງຮ້ອງຂໍ %1</translation>
+        <translation type="vanished">ກຳລັງຮ້ອງຂໍ %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>ບໍ່ຮູ້ຈັກ</translation>
+        <translation type="vanished">ບໍ່ຮູ້ຈັກ</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>ການຮ້ອງຂໍຖືກຈຳກັດເວລາສຳລັບ %n ວິນາທີ: ລອງໃໝ່ຫຼັງຈາກ %1</numerusform>
             <numerusform>ການຮ້ອງຂໍຖືກຈຳກັດເວລາສຳລັບ %n ວິນາທີ: ລອງໃໝ່ຫຼັງຈາກ %1</numerusform>
         </translation>
@@ -8948,7 +8966,7 @@ Please update %1!</source>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>ຖືກຈຳກັດເວລາ: ກຳລັງລໍຖ້າ %n ວິນາທີ</numerusform>
             <numerusform>ຖືກຈຳກັດເວລາ: ກຳລັງລໍຖ້າ %n ວິນາທີ</numerusform>
         </translation>
@@ -9605,24 +9623,24 @@ Are you sure?</source>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>ການພາດແຄຊ pixmap ຈາກການຂັບອອກເກີດຂຶ້ນໄວເກີນໄປ, ຈະບໍ່ມີການດຳເນີນການໃດໆ ເພາະຂະໜາດແຄຊຮອດຂີດຈຳກັດແລ້ວ</translation>
+        <translation type="vanished">ການພາດແຄຊ pixmap ຈາກການຂັບອອກເກີດຂຶ້ນໄວເກີນໄປ, ຈະບໍ່ມີການດຳເນີນການໃດໆ ເພາະຂະໜາດແຄຊຮອດຂີດຈຳກັດແລ້ວ</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>ການພາດແຄຊ pixmap ຈາກການຂັບອອກເກີດຂຶ້ນໄວເກີນໄປ, ກຳລັງເພີ່ມຂະໜາດແຄຊເປັນ</translation>
+        <translation type="vanished">ການພາດແຄຊ pixmap ຈາກການຂັບອອກເກີດຂຶ້ນໄວເກີນໄປ, ກຳລັງເພີ່ມຂະໜາດແຄຊເປັນ</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>ກຳລັງເປີດໃຊ້ຄຳສັ່ງຫຼັງການເປີດຕົວ: %1</translation>
+        <translation type="vanished">ກຳລັງເປີດໃຊ້ຄຳສັ່ງຫຼັງການເປີດຕົວ: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>ຄຳສັ່ງຫຼັງການເປີດຕົວລົ້ມເຫຼວດ້ວຍລະຫັດ %1.
+        <translation type="vanished">ຄຳສັ່ງຫຼັງການເປີດຕົວລົ້ມເຫຼວດ້ວຍລະຫັດ %1.
 
 </translation>
     </message>
@@ -9630,7 +9648,7 @@ Are you sure?</source>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>ຄຳສັ່ງຫຼັງການເປີດຕົວເຮັດວຽກສຳເລັດແລ້ວ.
+        <translation type="vanished">ຄຳສັ່ງຫຼັງການເປີດຕົວເຮັດວຽກສຳເລັດແລ້ວ.
 
 </translation>
     </message>
@@ -9639,13 +9657,13 @@ Are you sure?</source>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>ກຳລັງເປີດໃຊ້ຄຳສັ່ງກ່ອນການເປີດຕົວ: %1</translation>
+        <translation type="vanished">ກຳລັງເປີດໃຊ້ຄຳສັ່ງກ່ອນການເປີດຕົວ: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>ຄຳສັ່ງກ່ອນການເປີດຕົວລົ້ມເຫຼວດ້ວຍລະຫັດ %1.
+        <translation type="vanished">ຄຳສັ່ງກ່ອນການເປີດຕົວລົ້ມເຫຼວດ້ວຍລະຫັດ %1.
 
 </translation>
     </message>
@@ -9653,7 +9671,7 @@ Are you sure?</source>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>ຄຳສັ່ງກ່ອນການເປີດຕົວເຮັດວຽກສຳເລັດແລ້ວ.
+        <translation type="vanished">ຄຳສັ່ງກ່ອນການເປີດຕົວເຮັດວຽກສຳເລັດແລ້ວ.
 
 </translation>
     </message>
@@ -10321,11 +10339,11 @@ HTTP Status: %2</source>
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>ບໍ່ຮູ້ຈັກເວີຊັນຮູບແບບນີ້!</translation>
+        <translation type="vanished">ບໍ່ຮູ້ຈັກເວີຊັນຮູບແບບນີ້!</translation>
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>ເສັ້ນທາງເປົ່າຫວ່າງ</translation>
+        <translation type="vanished">ເສັ້ນທາງເປົ່າຫວ່າງ</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="91"/>
@@ -10334,7 +10352,7 @@ HTTP Status: %2</source>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>ເສັ້ນທາງເບິ່ງຄືວ່າບໍ່ແມ່ນເສັ້ນທາງ MCEdit</translation>
+        <translation type="vanished">ເສັ້ນທາງເບິ່ງຄືວ່າບໍ່ແມ່ນເສັ້ນທາງ MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -10349,7 +10367,7 @@ HTTP Status: %2</source>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>ເວີຊັນໄຟລ໌ລຳດັບບໍ່ຖືກຕ້ອງ, ຄາດວ່າຈະເປັນ %1</translation>
+        <translation type="vanished">ເວີຊັນໄຟລ໌ລຳດັບບໍ່ຖືກຕ້ອງ, ຄາດວ່າຈະເປັນ %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -10428,11 +10446,11 @@ HTTP Status: %2</source>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>ບໍ່ສາມາດເປີດ %1 ເພື່ອອ່ານໄດ້: %2</translation>
+        <translation type="vanished">ບໍ່ສາມາດເປີດ %1 ເພື່ອອ່ານໄດ້: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>ບໍ່ສາມາດແຍກ %1 ເປັນ json ໄດ້: %2</translation>
+        <translation type="vanished">ບໍ່ສາມາດແຍກ %1 ເປັນ json ໄດ້: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -10549,11 +10567,11 @@ Launcher ສາມາດເກັບ %3 ແຖວທຳອິດ ແລະ %4 �
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>ການອັບໂຫຼດປູມບັນທຶກຖືກຍົກເລີກ</translation>
+        <translation type="vanished">ການອັບໂຫຼດປູມບັນທຶກຖືກຍົກເລີກ</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ວຽກງານນີ້ຖືກຍົກເລີກໂດຍຜູ້ໃຊ້ແລ້ວ.</translation>
+        <translation type="vanished">ວຽກງານນີ້ຖືກຍົກເລີກໂດຍຜູ້ໃຊ້ແລ້ວ.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="164"/>
@@ -11219,11 +11237,11 @@ Do you wish to proceed?</source>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>ເຄືອຂ່າຍຜິດພາດ: %1</translation>
+        <translation type="vanished">ເຄືອຂ່າຍຜິດພາດ: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>ຜິດພາດ: %1 ສົ່ງຄືນລະຫັດສະຖານະທີ່ບໍ່ຄາດຄິດ %2 %3</translation>
+        <translation type="vanished">ຜິດພາດ: %1 ສົ່ງຄືນລະຫັດສະຖານະທີ່ບໍ່ຄາດຄິດ %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -11356,7 +11374,7 @@ Error message: %3</source>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>ບໍ່ຮູ້ຈັກ</translation>
+        <translation type="vanished">ບໍ່ຮູ້ຈັກ</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -11369,7 +11387,7 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>ດາຕ້າແພັກ</translation>
+        <translation type="vanished">ດາຕ້າແພັກ</translation>
     </message>
 </context>
 <context>
@@ -11377,12 +11395,12 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>ດາຕ້າແພັກ</translation>
+        <translation type="vanished">ດາຕ້າແພັກ</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>ດາຕ້າແພັກ</translation>
+        <translation type="vanished">ດາຕ້າແພັກ</translation>
     </message>
 </context>
 <context>
@@ -11390,7 +11408,7 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>ມັອດ</translation>
+        <translation type="vanished">ມັອດ</translation>
     </message>
 </context>
 <context>
@@ -11398,12 +11416,12 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>ມັອດ</translation>
+        <translation type="vanished">ມັອດ</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>ມັອດ</translation>
+        <translation type="vanished">ມັອດ</translation>
     </message>
 </context>
 <context>
@@ -11426,7 +11444,7 @@ Error message: %3</source>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>ເຈົ້າໄດ້ເລືອກ %1 ຊັບພະຍາກອນ.
+        <translation type="vanished">ເຈົ້າໄດ້ເລືອກ %1 ຊັບພະຍາກອນ.
 ເຈົ້າແນ່ໃຈບໍ່ວ່າຕ້ອງການປິດໜ້າຕ່າງນີ້?</translation>
     </message>
     <message>
@@ -11451,7 +11469,7 @@ Are you sure you want to close this dialog?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -11500,7 +11518,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>ຊັບພະຍາກອນ</translation>
     </message>
     <message>
@@ -11553,7 +11570,7 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>ຊັບພະຍາກອນແພັກ</translation>
+        <translation type="vanished">ຊັບພະຍາກອນແພັກ</translation>
     </message>
 </context>
 <context>
@@ -11561,12 +11578,12 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>ຊັບພະຍາກອນແພັກ</translation>
+        <translation type="vanished">ຊັບພະຍາກອນແພັກ</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>ຊັບພະຍາກອນແພັກ</translation>
+        <translation type="vanished">ຊັບພະຍາກອນແພັກ</translation>
     </message>
 </context>
 <context>
@@ -11698,12 +11715,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>ຊັບພະຍາກອນ</translation>
+        <translation type="vanished">ຊັບພະຍາກອນ</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>ຊັບພະຍາກອນ</translation>
+        <translation type="vanished">ຊັບພະຍາກອນ</translation>
     </message>
 </context>
 <context>
@@ -11711,7 +11728,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>ຊາດເດີແພັກ</translation>
+        <translation type="vanished">ຊາດເດີແພັກ</translation>
     </message>
 </context>
 <context>
@@ -11719,12 +11736,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>ຊາດເດີແພັກ</translation>
+        <translation type="vanished">ຊາດເດີແພັກ</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>ຊາດເດີແພັກ</translation>
+        <translation type="vanished">ຊາດເດີແພັກ</translation>
     </message>
 </context>
 <context>
@@ -11732,7 +11749,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>ເທັກເຈີແພັກ</translation>
+        <translation type="vanished">ເທັກເຈີແພັກ</translation>
     </message>
 </context>
 <context>
@@ -11740,12 +11757,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>ແພັກພື້ນຜິວ</translation>
+        <translation type="vanished">ແພັກພື້ນຜິວ</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>ແພັກພື້ນຜິວ</translation>
+        <translation type="vanished">ແພັກພື້ນຜິວ</translation>
     </message>
 </context>
 <context>
@@ -11774,14 +11791,14 @@ The author likely blocked third-party launchers.</source>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 ຄຳເຕືອນ: ຊັບພະຍາກອນນີ້ຖືກເຊື່ອມໂຍງສັນຍະລັກມາຈາກບ່ອນອື່ນ. ການແກ້ໄຂມັນຈະປ່ຽນແປງຕົ້ນສະບັບນຳ.
 ເສັ້ນທາງມາດຕະຖານ: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 ຄຳເຕືອນ: ຊັບພະຍາກອນນີ້ຖືກເຊື່ອມໂຍງແບບຮາດລິ້ງໄວ້ບ່ອນອື່ນ. ການແກ້ໄຂມັນຈະປ່ຽນແປງຕົ້ນສະບັບນຳ.</translation>
     </message>
     <message>
@@ -11791,7 +11808,7 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>ເປີດໃຊ້ງານ</translation>
+        <translation type="vanished">ເປີດໃຊ້ງານ</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -11899,11 +11916,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>ເປີດໃຊ້ງານ</translation>
+        <translation type="vanished">ເປີດໃຊ້ງານ</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>ຮູບພາບ</translation>
+        <translation type="vanished">ຮູບພາບ</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -12024,11 +12041,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>ຍົກເລີກແລ້ວ</translation>
+        <translation type="vanished">ຍົກເລີກແລ້ວ</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>ການດາວໂຫຼດຖືກຢຸດໂດຍຜູ້ໃຊ້.</translation>
+        <translation type="vanished">ການດາວໂຫຼດຖືກຢຸດໂດຍຜູ້ໃຊ້.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -12038,7 +12055,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -12062,7 +12079,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>ຕົວອັບເດດແພັກຊັບພະຍາກອນຖືກຍົກເລີກແລ້ວ!</translation>
+        <translation type="vanished">ຕົວອັບເດດແພັກຊັບພະຍາກອນຖືກຍົກເລີກແລ້ວ!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -12092,7 +12109,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>ທ່ານກຳລັງຈະເອົາເມຕາເດຕາສຳລັບແພັກຊັບພະຍາກອນ %1 ອັນອອກ.
+        <translation type="vanished">ທ່ານກຳລັງຈະເອົາເມຕາເດຕາສຳລັບແພັກຊັບພະຍາກອນ %1 ອັນອອກ.
 ທ່ານແນ່ໃຈບໍ່?</translation>
     </message>
     <message>
@@ -12168,7 +12185,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -12450,15 +12467,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>ການອັບໂຫຼດພາບໜ້າຈໍຖືກຍົກເລີກແລ້ວ</translation>
+        <translation type="vanished">ການອັບໂຫຼດພາບໜ້າຈໍຖືກຍົກເລີກແລ້ວ</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ງານນີ້ຖືກຍົກເລີກໂດຍຜູ້ໃຊ້ແລ້ວ.</translation>
+        <translation type="vanished">ງານນີ້ຖືກຍົກເລີກໂດຍຜູ້ໃຊ້ແລ້ວ.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -12475,10 +12492,20 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>ທ່ານກຳລັງຈະລຶບ %1 ພາບໜ້າຈໍ.
+        <translation type="vanished">ທ່ານກຳລັງຈະລຶບ %1 ພາບໜ້າຈໍ.
 ນີ້ອາດຈະເປັນການລຶບແບບຖາວອນ ແລະ ພວກມັນຈະຫາຍໄປຈາກໂຟນເດີ.
 
 ທ່ານແນ່ໃຈບໍ່?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -12799,11 +12826,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>ຍົກເລີກແລ້ວ</translation>
+        <translation type="vanished">ຍົກເລີກແລ້ວ</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>ການດາວໂຫຼດຖືກຢຸດໂດຍຜູ້ໃຊ້.</translation>
+        <translation type="vanished">ການດາວໂຫຼດຖືກຢຸດໂດຍຜູ້ໃຊ້.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -12813,7 +12840,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -12837,7 +12864,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>ຕົວອັບເດດແພັກເຊດເດີຖືກຍົກເລີກແລ້ວ!</translation>
+        <translation type="vanished">ຕົວອັບເດດແພັກເຊດເດີຖືກຍົກເລີກແລ້ວ!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -12867,7 +12894,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>ທ່ານກຳລັງຈະເອົາເມຕາເດຕາສຳລັບແພັກເຊດເດີ %1 ອັນອອກ.
+        <translation type="vanished">ທ່ານກຳລັງຈະເອົາເມຕາເດຕາສຳລັບແພັກເຊດເດີ %1 ອັນອອກ.
 ທ່ານແນ່ໃຈບໍ່?</translation>
     </message>
     <message>
@@ -12880,7 +12907,7 @@ Are you sure?</source>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>ກຳລັງລຶບສະກິນ</translation>
+        <translation type="vanished">ກຳລັງລຶບສະກິນ</translation>
     </message>
 </context>
 <context>
@@ -13140,7 +13167,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>ການແຍກວິເຄາະການຕອບກັບການຮັບ UUID ຜູ້ໃຊ້ລົ້ມເຫຼວ</translation>
+        <translation type="vanished">ການແຍກວິເຄາະການຕອບກັບການຮັບ UUID ຜູ້ໃຊ້ລົ້ມເຫຼວ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -13149,7 +13176,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>ການແຍກວິເຄາະການຕອບກັບໂປຣໄຟລ໌ຜູ້ໃຊ້ລົ້ມເຫຼວ</translation>
+        <translation type="vanished">ການແຍກວິເຄາະການຕອບກັບໂປຣໄຟລ໌ຜູ້ໃຊ້ລົ້ມເຫຼວ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -13174,7 +13201,7 @@ Are you sure?</source>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>ກຳລັງອັບໂຫຼດສະກິນ</translation>
+        <translation type="vanished">ກຳລັງອັບໂຫຼດສະກິນ</translation>
     </message>
 </context>
 <context>
@@ -13246,7 +13273,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>ການແຕກໄຟລ໌ມັອດແພັກລົ້ມເຫຼວ</translation>
+        <translation type="vanished">ການແຕກໄຟລ໌ມັອດແພັກລົ້ມເຫຼວ</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -13292,7 +13319,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>ການແຕກໄຟລ໌ມັອດແພັກລົ້ມເຫຼວ</translation>
+        <translation type="vanished">ການແຕກໄຟລ໌ມັອດແພັກລົ້ມເຫຼວ</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -13309,15 +13336,15 @@ Are you sure?</source>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>ບໍ່ສາມາດເປີດໄຟລ໌ &quot;bin/modpack.jar&quot; ໄດ້!</translation>
+        <translation type="vanished">ບໍ່ສາມາດເປີດໄຟລ໌ &quot;bin/modpack.jar&quot; ໄດ້!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>ບໍ່ສາມາດເປີດ &quot;fmlversion.properties&quot; ໄດ້!</translation>
+        <translation type="vanished">ບໍ່ສາມາດເປີດ &quot;fmlversion.properties&quot; ໄດ້!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>ບໍ່ສາມາດເປີດ &quot;version.json&quot; ໄດ້!</translation>
+        <translation type="vanished">ບໍ່ສາມາດເປີດ &quot;version.json&quot; ໄດ້!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="80"/>
@@ -13327,7 +13354,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>ບໍ່ສາມາດເປີດ &quot;forgeversion.properties&quot; ໄດ້</translation>
+        <translation type="vanished">ບໍ່ສາມາດເປີດ &quot;forgeversion.properties&quot; ໄດ້</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -13399,11 +13426,11 @@ inheritsFrom is missing</source>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>ເປີດໃຊ້ງານ</translation>
+        <translation type="vanished">ເປີດໃຊ້ງານ</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>ຮູບພາບ</translation>
+        <translation type="vanished">ຮູບພາບ</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -13522,11 +13549,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>ຍົກເລີກແລ້ວ</translation>
+        <translation type="vanished">ຍົກເລີກແລ້ວ</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>ການດາວໂຫຼດຖືກຢຸດໂດຍຜູ້ໃຊ້.</translation>
+        <translation type="vanished">ການດາວໂຫຼດຖືກຢຸດໂດຍຜູ້ໃຊ້.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -13536,7 +13563,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>ຍົກເລີກ</translation>
+        <translation type="vanished">ຍົກເລີກ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -13560,7 +13587,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>ຕົວອັບເດດແພັກພື້ນຜິວຖືກຍົກເລີກແລ້ວ!</translation>
+        <translation type="vanished">ຕົວອັບເດດແພັກພື້ນຜິວຖືກຍົກເລີກແລ້ວ!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -13590,7 +13617,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>ທ່ານກຳລັງຈະເອົາເມຕາເດຕາສຳລັບແພັກພື້ນຜິວ %1 ອັນອອກ.
+        <translation type="vanished">ທ່ານກຳລັງຈະເອົາເມຕາເດຕາສຳລັບແພັກພື້ນຜິວ %1 ອັນອອກ.
 ທ່ານແນ່ໃຈບໍ່?</translation>
     </message>
 </context>
@@ -13976,7 +14003,7 @@ Please switch to one of the following Java versions for this instance:</source>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>ບໍ່ສາມາດໂຫຼດໂປຣໄຟລ໌ຂອງອິນສະແຕນໄດ້.</translation>
+        <translation type="vanished">ບໍ່ສາມາດໂຫຼດໂປຣໄຟລ໌ຂອງອິນສະແຕນໄດ້.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -14279,30 +14306,30 @@ Are you sure?</source>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>ປັບແຕ່ງການດຳເນີນການຂອງແຖບເຄື່ອງມື</translation>
+        <translation type="vanished">ປັບແຕ່ງການດຳເນີນການຂອງແຖບເຄື່ອງມື</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>ໂລກນີ້ຖືກເຊື່ອມໂຍງສັນຍະລັກມາຈາກບ່ອນອື່ນ.</translation>
+        <translation type="vanished">ໂລກນີ້ຖືກເຊື່ອມໂຍງສັນຍະລັກມາຈາກບ່ອນອື່ນ.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 ໂລກນີ້ຖືກເຊື່ອມໂຍງແບບຮາດລິ້ງໄວ້ບ່ອນອື່ນ.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>ຄຳເຕືອນ: ໂລກນີ້ຖືກເຊື່ອມໂຍງສັນຍະລັກມາຈາກບ່ອນອື່ນ. ການແກ້ໄຂມັນຈະປ່ຽນແປງຕົ້ນສະບັບນຳ.
+        <translation type="vanished">ຄຳເຕືອນ: ໂລກນີ້ຖືກເຊື່ອມໂຍງສັນຍະລັກມາຈາກບ່ອນອື່ນ. ການແກ້ໄຂມັນຈະປ່ຽນແປງຕົ້ນສະບັບນຳ.
 ເສັ້ນທາງມາດຕະຖານ: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>ຄຳເຕືອນ: ໂລກນີ້ຖືກເຊື່ອມໂຍງແບບຮາດລິ້ງໄວ້ບ່ອນອື່ນ. ການແກ້ໄຂມັນຈະປ່ຽນແປງຕົ້ນສະບັບນຳ.</translation>
+        <translation type="vanished">ຄຳເຕືອນ: ໂລກນີ້ຖືກເຊື່ອມໂຍງແບບຮາດລິ້ງໄວ້ບ່ອນອື່ນ. ການແກ້ໄຂມັນຈະປ່ຽນແປງຕົ້ນສະບັບນຳ.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -14339,7 +14366,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>ຂໍ້ມູນ</translation>
+        <translation type="vanished">ຂໍ້ມູນ</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -14363,7 +14390,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>ຂໍ້ມູນ ແລະ ຄຳເຕືອນກ່ຽວກັບໂລກນີ້.</translation>
+        <translation type="vanished">ຂໍ້ມູນ ແລະ ຄຳເຕືອນກ່ຽວກັບໂລກນີ້.</translation>
     </message>
 </context>
 <context>
@@ -14400,7 +14427,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -14459,26 +14486,26 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>ເປີດໂລກໃນ MCEdit</translation>
+        <translation type="vanished">ເປີດໂລກໃນ MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>ບໍ່ພົບ ຫຼື ບໍ່ໄດ້ຕັ້ງຄ່າ MCEdit ໄວ້!</translation>
+        <translation type="vanished">ບໍ່ພົບ ຫຼື ບໍ່ໄດ້ຕັ້ງຄ່າ MCEdit ໄວ້!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>ທ່ານບໍ່ໄດ້ຕັ້ງຄ່າ MCEdit ໄວ້ ຫຼື ມັນຖືກຍ້າຍໄປ.
+        <translation type="vanished">ທ່ານບໍ່ໄດ້ຕັ້ງຄ່າ MCEdit ໄວ້ ຫຼື ມັນຖືກຍ້າຍໄປ.
 ທ່ານສາມາດຕັ້ງຄ່າມັນໄດ້ໃນການຕັ້ງຄ່າລວມ (global settings).</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit ບໍ່ສາມາດເລີ່ມຕົ້ນໄດ້!</translation>
+        <translation type="vanished">MCEdit ບໍ່ສາມາດເລີ່ມຕົ້ນໄດ້!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit ບໍ່ສາມາດເລີ່ມຕົ້ນໄດ້.
+        <translation type="vanished">MCEdit ບໍ່ສາມາດເລີ່ມຕົ້ນໄດ້.
 ມັນອາດຈະຈຳເປັນຕ້ອງໄດ້ຕິດຕັ້ງໃໝ່.</translation>
     </message>
     <message>

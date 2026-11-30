@@ -1485,7 +1485,7 @@ Sommige versies van Minecraft starten mogelijk niet op.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Alle mods gevonden</translation>
+        <translation type="vanished">Alle mods gevonden</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1573,11 +1573,11 @@ Sommige versies van Minecraft starten mogelijk niet op.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Cape aan doen</translation>
+        <translation type="vanished">Cape aan doen</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Cape uit doen</translation>
+        <translation type="vanished">Cape uit doen</translation>
     </message>
 </context>
 <context>
@@ -2164,7 +2164,7 @@ Sommige versies van Minecraft starten mogelijk niet op.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;De pre-launch opdracht wordt uitgevoerd voordat de instantie wordt gestart en de post-exit opdracht wordt uitgevoerd nadat ze afgesloten wordt.&lt;/p&gt;&lt;p&gt;Beide worden uitgevoerd in de werkmap van de launcher met extra omgevingsvariabelen:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Naam van de instantie&lt;/li&gt;&lt;li&gt;$INST_ID - ID van de instantie (de mapnaam)&lt;/li&gt;&lt;li&gt;$INST_DIR - Het absolute pad van de instantie&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Het absolute pad van Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary die gebruikt wordt bij het starten&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Opdrachtregelparameters die worden gebruikt voor het starten (waarschuwing: werkt niet correct als argumenten spaties bevatten)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Met de wrapper-opdracht kan worden gestart met behulp van een extra wrapperprogramma (zoals &apos;optirun&apos; op Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;De pre-launch opdracht wordt uitgevoerd voordat de instantie wordt gestart en de post-exit opdracht wordt uitgevoerd nadat ze afgesloten wordt.&lt;/p&gt;&lt;p&gt;Beide worden uitgevoerd in de werkmap van de launcher met extra omgevingsvariabelen:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Naam van de instantie&lt;/li&gt;&lt;li&gt;$INST_ID - ID van de instantie (de mapnaam)&lt;/li&gt;&lt;li&gt;$INST_DIR - Het absolute pad van de instantie&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Het absolute pad van Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary die gebruikt wordt bij het starten&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Opdrachtregelparameters die worden gebruikt voor het starten (waarschuwing: werkt niet correct als argumenten spaties bevatten)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Met de wrapper-opdracht kan worden gestart met behulp van een extra wrapperprogramma (zoals &apos;optirun&apos; op Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2303,18 +2303,18 @@ Sommige versies van Minecraft starten mogelijk niet op.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Onbekend</translation>
+        <translation type="vanished">Onbekend</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Inschakelen</translation>
+        <translation type="vanished">Inschakelen</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Afbeelding</translation>
+        <translation type="vanished">Afbeelding</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2459,11 +2459,11 @@ Weet je het zeker?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Afgebroken</translation>
+        <translation type="vanished">Afgebroken</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Download gestopt door gebruiker.</translation>
+        <translation type="vanished">Download gestopt door gebruiker.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2474,7 +2474,7 @@ Weet je het zeker?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Breek af</translation>
+        <translation type="vanished">Breek af</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2498,7 +2498,7 @@ Weet je zeker dat je dit wilt doen?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>De datapackupdater was beëindigt!</translation>
+        <translation type="vanished">De datapackupdater was beëindigt!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2528,7 +2528,7 @@ Weet je zeker dat je dit wilt doen?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>U staat op het punt de metadata voor %1 datpacks te verwijderen.
+        <translation type="vanished">U staat op het punt de metadata voor %1 datpacks te verwijderen.
 Weet u dat zeker?</translation>
     </message>
 </context>
@@ -2822,7 +2822,7 @@ Deze instantie kan niet worden gestart omdat sommige bibliotheken ontbreken of n
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
 </context>
 <context>
@@ -3009,15 +3009,15 @@ Deze instantie kan niet worden gestart omdat sommige bibliotheken ontbreken of n
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Taak afgebroken</translation>
+        <translation type="vanished">Taak afgebroken</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>De taak is afgebroken door de gebruiker.</translation>
+        <translation type="vanished">De taak is afgebroken door de gebruiker.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
 </context>
 <context>
@@ -3370,7 +3370,7 @@ Deze instantie kan niet worden gestart omdat sommige bibliotheken ontbreken of n
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>U staat op het punt %1 items te verwijderen
+        <translation type="vanished">U staat op het punt %1 items te verwijderen
 Dit kan misschien niet meer ongedaan worden, en ze zullen worden verwijderd uit de map.
 
 Weet u het zeker?</translation>
@@ -3380,7 +3380,7 @@ Weet u het zeker?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>Je staat op het punt om %n item te verwijderen.
 Dit kan permanent zijn en ze zullen worden verwijderd uit deze map.
 
@@ -3465,11 +3465,11 @@ Weet u zeker dat je dit wilt doen?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 geïnstalleerd, %2 ingeschakeld, %3 geselecteerd)</translation>
+        <translation> (%1 geïnstalleerd, %2 ingeschakeld, %3 geselecteerd)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 geïnstalleerd, %2 ingeschakeld)</translation>
+        <translation> (%1 geïnstalleerd, %2 ingeschakeld)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3483,7 +3483,7 @@ Weet u zeker dat je dit wilt doen?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 Geïnstalleerd, %2 Geselecteerd)</translation>
+        <translation type="vanished"> (%1 Geïnstalleerd, %2 Geselecteerd)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3546,7 +3546,7 @@ Weet u zeker dat je dit wilt doen?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3683,21 +3683,21 @@ Weet u zeker dat je dit wilt doen?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit-toepassing</translation>
+        <translation type="vanished">MCEdit-toepassing</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit-map</translation>
+        <translation type="vanished">MCEdit-map</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Fout bij het controleren van de MCEdit-installatie:
+        <translation type="vanished">Fout bij het controleren van de MCEdit-installatie:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEdit installatie lijkt in orde te zijn</translation>
+        <translation type="vanished">MCEdit installatie lijkt in orde te zijn</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3723,7 +3723,7 @@ Weet u zeker dat je dit wilt doen?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Kon de native jar &apos;%1&apos; niet naar bestemming &apos;%2&apos; uitpakken</translation>
+        <translation type="vanished">Kon de native jar &apos;%1&apos; niet naar bestemming &apos;%2&apos; uitpakken</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4649,7 +4649,7 @@ NB: Zorg dat je een back-up hebt gemaakt van je belangrijke instantie-data voord
     </message>
     <message>
         <source>Search...</source>
-        <translation>Zoek...</translation>
+        <translation type="vanished">Zoek...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4717,7 +4717,7 @@ NB: Zorg dat je een back-up hebt gemaakt van je belangrijke instantie-data voord
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Kan niet openen bestand %1 voor lezen: %2</translation>
+        <translation type="vanished">Kan niet openen bestand %1 voor lezen: %2</translation>
     </message>
 </context>
 <context>
@@ -4785,7 +4785,7 @@ NB: Zorg dat je een back-up hebt gemaakt van je belangrijke instantie-data voord
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -5034,32 +5034,32 @@ Wat wilt u doen met %2?</translation>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Fout tijdens het maken van de nieuwe instantie
+        <translation type="vanished">Fout tijdens het maken van de nieuwe instantie
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Er is iets misgegaan met het creëren van een nieuwe installatie.</translation>
+        <translation type="vanished">Er is iets misgegaan met het creëren van een nieuwe installatie.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Oude conflicterende bestanden verwijderen...</translation>
+        <translation type="vanished">Oude conflicterende bestanden verwijderen...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Het verwijderen van oude conflicterende bestanden is mislukt.</translation>
+        <translation type="vanished">Het verwijderen van oude conflicterende bestanden is mislukt.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Overslaan</translation>
+        <translation type="vanished">Overslaan</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Kon de game bestanden niet downloaden: %1</translation>
+        <translation type="vanished">Kon de game bestanden niet downloaden: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Spelbestanden downloaden</translation>
+        <translation type="vanished">Spelbestanden downloaden</translation>
     </message>
 </context>
 <context>
@@ -5716,7 +5716,7 @@ Zorg ervoor dat de maximumwaarde van het RAM-geheugen kleiner is dan dat.</trans
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Het geleverde zip-bestand kan niet worden geopend.</translation>
+        <translation type="vanished">Het geleverde zip-bestand kan niet worden geopend.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5789,7 +5789,7 @@ Zorg ervoor dat de maximumwaarde van het RAM-geheugen kleiner is dan dat.</trans
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
 </context>
 <context>
@@ -6802,7 +6802,7 @@ Wilt u de demo spelen?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -7071,7 +7071,7 @@ Misschien moet u uw mods eens fixen. Het spel is nog steeds naar bestanden aan h
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Automatische Java Download:</translation>
+        <translation type="vanished">&amp;Automatische Java Download:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7085,11 +7085,11 @@ Misschien moet u uw mods eens fixen. Het spel is nog steeds naar bestanden aan h
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mods:</translation>
+        <translation type="vanished">&amp;Mods:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>P&amp;ictogrammen:</translation>
+        <translation type="vanished">P&amp;ictogrammen:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -7113,7 +7113,7 @@ Misschien moet u uw mods eens fixen. Het spel is nog steeds naar bestanden aan h
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Limiet voor opnieuw proberen:</translation>
+        <translation type="vanished">Limiet voor opnieuw proberen:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7796,15 +7796,15 @@ Probeer het opnieuw.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Openbaar modpack</translation>
+        <translation type="vanished">Openbaar modpack</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Modpack van derden</translation>
+        <translation type="vanished">Modpack van derden</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Privé modpack</translation>
+        <translation type="vanished">Privé modpack</translation>
     </message>
 </context>
 <context>
@@ -7914,11 +7914,11 @@ Probeer het opnieuw.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Taak afgebroken</translation>
+        <translation type="vanished">Taak afgebroken</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>De taak is door de gebruiker afgebroken.</translation>
+        <translation type="vanished">De taak is door de gebruiker afgebroken.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8270,11 +8270,11 @@ Reden:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Kon bestand niet aanmaken</translation>
+        <translation type="vanished">Kon bestand niet aanmaken</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Kon niet toevoegen:</translation>
+        <translation type="vanished">Kon niet toevoegen:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8282,11 +8282,11 @@ Reden:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Kon niet lezen en comprimeren: %1</translation>
+        <translation type="vanished">Kon niet lezen en comprimeren: %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Een zip fout heeft plaatsgevonden</translation>
+        <translation type="vanished">Een zip fout heeft plaatsgevonden</translation>
     </message>
 </context>
 <context>
@@ -8297,7 +8297,7 @@ Reden:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Het is niet gelukt om bestanden in het archief te inventariseren</translation>
+        <translation type="vanished">Het is niet gelukt om bestanden in het archief te inventariseren</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8311,7 +8311,7 @@ Reden:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Verwerken van bestand %1 mislukt</translation>
+        <translation type="vanished">Verwerken van bestand %1 mislukt</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8324,7 +8324,7 @@ Reden:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Bestanden %1 en %2 konden niet uitgepakt worden</translation>
+        <translation type="vanished">Bestanden %1 en %2 konden niet uitgepakt worden</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8355,7 +8355,7 @@ Reden:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Taak geannuleerd</translation>
+        <translation type="vanished">Taak geannuleerd</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8549,7 +8549,7 @@ Reden:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Open de centrale mods-map in een bestandsbrowser.</translation>
+        <translation type="vanished">Open de centrale mods-map in een bestandsbrowser.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -8578,7 +8578,7 @@ Reden:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Instanties</translation>
+        <translation type="vanished">&amp;Instanties</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8587,11 +8587,11 @@ Reden:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Hoofdmap van launcher</translation>
+        <translation type="vanished">Hoofdmap van launcher</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Centrale Mods</translation>
+        <translation type="vanished">&amp;Centrale Mods</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8605,7 +8605,7 @@ Reden:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Instantie-pictogrammen</translation>
+        <translation type="vanished">Instantie-pictogrammen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -8614,7 +8614,7 @@ Reden:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Logs</translation>
+        <translation type="vanished">Logs</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -8660,7 +8660,7 @@ Reden:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>P&amp;ictogramthema</translation>
+        <translation type="vanished">P&amp;ictogramthema</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8669,7 +8669,7 @@ Reden:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Katten Pakketten</translation>
+        <translation type="vanished">Katten Pakketten</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8678,7 +8678,7 @@ Reden:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9368,15 +9368,15 @@ Reden:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Taak afgebroken</translation>
+        <translation type="vanished">Taak afgebroken</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>De taak is afgebroken door de gebruiker.</translation>
+        <translation type="vanished">De taak is afgebroken door de gebruiker.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9663,7 +9663,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Metadata cache opruiming mislukt!
+        <translation type="vanished">Metadata cache opruiming mislukt!
 Om de metadata-cache handmatig op te ruimen, druk je op Mappen -&gt; Hoofdmap van launcher weergeven. Verwijder na het sluiten van de launcher de map &quot;meta&quot;
 </translation>
     </message>
@@ -9726,7 +9726,7 @@ Weet je het zeker?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Instantie hernoemen</translation>
+        <translation type="vanished">Instantie hernoemen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -9882,15 +9882,15 @@ Dit kan alleen worden bijgewerkt met een bestand in %1 formaat
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Taak afgebroken</translation>
+        <translation type="vanished">Taak afgebroken</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>De taak is afgebroken door de gebruiker.</translation>
+        <translation type="vanished">De taak is afgebroken door de gebruiker.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -11132,7 +11132,7 @@ Je gaat hoogst waarschijnlijk het pad moeten veranderen - kijk hiervoor naar de 
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Map</translation>
+        <translation type="vanished">Map</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -11179,11 +11179,11 @@ Waarschuwing: Deze bron is ergens ander hard gelinkt. Hem bijwerken zal ook de o
     </message>
     <message>
         <source>Enable</source>
-        <translation>Inschakelen</translation>
+        <translation type="vanished">Inschakelen</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Afbeelding</translation>
+        <translation type="vanished">Afbeelding</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -11337,12 +11337,12 @@ Ze negeren kan het spel beschadigen.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Inschakelen bevestigen</translation>
+        <translation type="vanished">Inschakelen bevestigen</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>De ingeschakelde mod vereist %n mod.
 </numerusform>
             <numerusform>De ingeschakelde mods vereisen %n mods.
@@ -11352,25 +11352,25 @@ Ze negeren kan het spel beschadigen.</translation>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Wil je deze ook inschakelen?
+        <translation type="vanished">Wil je deze ook inschakelen?
 Als je dit niet doet kan het problemen veroorzaken met het spel.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Alleen geselecteerde inschakelen</translation>
+        <translation type="vanished">Alleen geselecteerde inschakelen</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Vereiste inschakelen</translation>
+        <translation type="vanished">Vereiste inschakelen</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Uitschakeling bevestigen</translation>
+        <translation type="vanished">Uitschakeling bevestigen</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>De uitgeschakelde mod is vereist door %n mod.
 </numerusform>
             <numerusform>De uitgeschakelde mods zijn vereist door %n mod.
@@ -11380,16 +11380,16 @@ Als je dit niet doet kan het problemen veroorzaken met het spel.</translation>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Wil je deze ook uitschakelen?
+        <translation type="vanished">Wil je deze ook uitschakelen?
 Ze negeren kan problemen veroozaken met het spel.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Alleen geselecteerde uitschakelen</translation>
+        <translation type="vanished">Alleen geselecteerde uitschakelen</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Vereiste uitschakelen</translation>
+        <translation type="vanished">Vereiste uitschakelen</translation>
     </message>
     <message>
         <source>Where the mod was downloaded from.</source>
@@ -11593,11 +11593,11 @@ Weet je zeker dat je dit wilt doen?</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Geannuleerd</translation>
+        <translation type="vanished">Geannuleerd</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Downloaden gestopt door gebruiker.</translation>
+        <translation type="vanished">Downloaden gestopt door gebruiker.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11607,7 +11607,7 @@ Weet je zeker dat je dit wilt doen?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11634,7 +11634,7 @@ Weet je zeker dat je dit wilt doen?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>De mod-updater is afgebroken!</translation>
+        <translation type="vanished">De mod-updater is afgebroken!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11769,7 +11769,7 @@ Weet je zeker dat je ze wil uitschakelen?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Kon het aangepaste Minecraft jar-bestand niet aanmaken.</translation>
+        <translation type="vanished">Kon het aangepaste Minecraft jar-bestand niet aanmaken.</translation>
     </message>
 </context>
 <context>
@@ -12514,31 +12514,31 @@ NB: Zorg dat je een back-up hebt gemaakt van je belangrijke instantie-data voord
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Verzoek %1</translation>
+        <translation type="vanished">Verzoek %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>onbekend</translation>
+        <translation type="vanished">onbekend</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Verzoekfrequentie beperkt gedurende %n seconde: Opnieuw proberen na %1</numerusform>
             <numerusform>Verzoekfrequentie beperkt gedurende %n seconden: Opnieuw proberen na %1</numerusform>
         </translation>
@@ -12546,7 +12546,7 @@ NB: Zorg dat je een back-up hebt gemaakt van je belangrijke instantie-data voord
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Verzoekssnelheid beperkt: %n seconde wachten</numerusform>
             <numerusform>Verzoekssnelheid beperkt: %n seconden wachten</numerusform>
         </translation>
@@ -13393,24 +13393,24 @@ Foutmelding: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>pixmap cache misses by eviction gebeurde te snel en deed niets omdat de cache zijn limiet bereikte</translation>
+        <translation type="vanished">pixmap cache misses by eviction gebeurde te snel en deed niets omdat de cache zijn limiet bereikte</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>pixmap cache misses by eviction gebeurde te snel, vergroten van cache grootte tot</translation>
+        <translation type="vanished">pixmap cache misses by eviction gebeurde te snel, vergroten van cache grootte tot</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Uitvoeren van post-lanceringsopdracht: %1</translation>
+        <translation type="vanished">Uitvoeren van post-lanceringsopdracht: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Post-lanceringsopdracht mislukt, code %1.
+        <translation type="vanished">Post-lanceringsopdracht mislukt, code %1.
 
 </translation>
     </message>
@@ -13418,7 +13418,7 @@ Foutmelding: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Post-lanceringsopdracht succesvol uitgevoerd.
+        <translation type="vanished">Post-lanceringsopdracht succesvol uitgevoerd.
 
 </translation>
     </message>
@@ -13427,13 +13427,13 @@ Foutmelding: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Uitvoeren van pre-lanceringsopdracht: %1</translation>
+        <translation type="vanished">Uitvoeren van pre-lanceringsopdracht: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Pre-lanceringsopdracht mislukt, code %1.
+        <translation type="vanished">Pre-lanceringsopdracht mislukt, code %1.
 
 </translation>
     </message>
@@ -13441,7 +13441,7 @@ Foutmelding: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Pre-lanceringsopdracht succesvol uitgevoerd.
+        <translation type="vanished">Pre-lanceringsopdracht succesvol uitgevoerd.
 
 </translation>
     </message>
@@ -14323,11 +14323,11 @@ Doorgaan met inkorten?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Log upload afgebroken</translation>
+        <translation type="vanished">Log upload afgebroken</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>De taak is afgebroken door de gebruiker.</translation>
+        <translation type="vanished">De taak is afgebroken door de gebruiker.</translation>
     </message>
     <message>
         <source>Upload failed</source>
@@ -14410,11 +14410,11 @@ Doorgaan met inkorten?</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>Kon %1 niet openen om te lezen: %2</translation>
+        <translation type="vanished">Kon %1 niet openen om te lezen: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>Kon %1 niet doorgeven als json: %2</translation>
+        <translation type="vanished">Kon %1 niet doorgeven als json: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -14478,7 +14478,7 @@ Doorgaan met inkorten?</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Ongeldige volgordebestands-versie, verwachtte %1</translation>
+        <translation type="vanished">Ongeldige volgordebestands-versie, verwachtte %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14645,7 +14645,7 @@ Dit bericht zal worden weergegeven totdat u dit van de JVM-argumenten verwijdert
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Onbekende opmaakversie!</translation>
+        <translation type="vanished">Onbekende opmaakversie!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -14669,11 +14669,11 @@ Dit bericht zal worden weergegeven totdat u dit van de JVM-argumenten verwijdert
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Pad is leeg</translation>
+        <translation type="vanished">Pad is leeg</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Pad lijkt geen MCEdit pad te zijn</translation>
+        <translation type="vanished">Pad lijkt geen MCEdit pad te zijn</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -15239,11 +15239,11 @@ Wenst u door te gaan?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Netwerkfout: %1</translation>
+        <translation type="vanished">Netwerkfout: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Fout: %1 heeft onverwachte statuscode %2 %3 gegeven</translation>
+        <translation type="vanished">Fout: %1 heeft onverwachte statuscode %2 %3 gegeven</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -15376,7 +15376,7 @@ Foutmelding: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Onbekend</translation>
+        <translation type="vanished">Onbekend</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -15389,7 +15389,7 @@ Foutmelding: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>datapacks</translation>
+        <translation type="vanished">datapacks</translation>
     </message>
 </context>
 <context>
@@ -15397,12 +15397,12 @@ Foutmelding: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>datapacks</translation>
+        <translation type="vanished">datapacks</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>gegevenspakket</translation>
+        <translation type="vanished">gegevenspakket</translation>
     </message>
 </context>
 <context>
@@ -15410,7 +15410,7 @@ Foutmelding: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>mods</translation>
+        <translation type="vanished">mods</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -15422,12 +15422,12 @@ Foutmelding: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>mods</translation>
+        <translation type="vanished">mods</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -15458,7 +15458,7 @@ Foutmelding: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>U heeft %1 middelen geselecteerd.
+        <translation type="vanished">U heeft %1 middelen geselecteerd.
 Weet u zeker dat u dit venster wil afsluiten?</translation>
     </message>
     <message>
@@ -15483,7 +15483,7 @@ Weet u zeker dat u dit venster wil afsluiten?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -15532,7 +15532,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>bronnen</translation>
     </message>
     <message>
@@ -15593,7 +15592,7 @@ Gelieve %1 bij te werken!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>Bronpaketten</translation>
+        <translation type="vanished">Bronpaketten</translation>
     </message>
 </context>
 <context>
@@ -15601,12 +15600,12 @@ Gelieve %1 bij te werken!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>Bronpaketten</translation>
+        <translation type="vanished">Bronpaketten</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>bronpakket</translation>
+        <translation type="vanished">bronpakket</translation>
     </message>
 </context>
 <context>
@@ -15738,12 +15737,12 @@ De auteur heeft waarschijnlijk derdepartijlaunchers geblokeerd.</translation>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>gegevens</translation>
+        <translation type="vanished">gegevens</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>bron</translation>
+        <translation type="vanished">bron</translation>
     </message>
 </context>
 <context>
@@ -15751,7 +15750,7 @@ De auteur heeft waarschijnlijk derdepartijlaunchers geblokeerd.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>shaderpaketten</translation>
+        <translation type="vanished">shaderpaketten</translation>
     </message>
 </context>
 <context>
@@ -15759,12 +15758,12 @@ De auteur heeft waarschijnlijk derdepartijlaunchers geblokeerd.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>shaderpaketten</translation>
+        <translation type="vanished">shaderpaketten</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>shaderpakket</translation>
+        <translation type="vanished">shaderpakket</translation>
     </message>
 </context>
 <context>
@@ -15772,7 +15771,7 @@ De auteur heeft waarschijnlijk derdepartijlaunchers geblokeerd.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>textuurpaketten</translation>
+        <translation type="vanished">textuurpaketten</translation>
     </message>
 </context>
 <context>
@@ -15780,12 +15779,12 @@ De auteur heeft waarschijnlijk derdepartijlaunchers geblokeerd.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>textuurpaketten</translation>
+        <translation type="vanished">textuurpaketten</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>textuurpakket</translation>
+        <translation type="vanished">textuurpakket</translation>
     </message>
 </context>
 <context>
@@ -15814,14 +15813,14 @@ De auteur heeft waarschijnlijk derdepartijlaunchers geblokeerd.</translation>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Waarschuwing: Deze bron is al ergens anders symbolisch gelinkt. Hem bijwerken zal ook de originele veranderen.
 Canoniek Pad: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Waarschuwing: Deze bron is al ergens anders hard gelinkt. Hem bijwerken zal ook de originele veranderen.</translation>
     </message>
     <message>
@@ -15831,7 +15830,7 @@ Waarschuwing: Deze bron is al ergens anders hard gelinkt. Hem bijwerken zal ook 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Inschakelen</translation>
+        <translation type="vanished">Inschakelen</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -15952,11 +15951,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     </message>
     <message>
         <source>Enable</source>
-        <translation>Inschakelen</translation>
+        <translation type="vanished">Inschakelen</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Afbeelding</translation>
+        <translation type="vanished">Afbeelding</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -16114,11 +16113,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Afgebroken</translation>
+        <translation type="vanished">Afgebroken</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Downloaden gestopt door gebruiker.</translation>
+        <translation type="vanished">Downloaden gestopt door gebruiker.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -16128,7 +16127,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -16152,7 +16151,7 @@ Weet je zeker dat je dit wilt doen?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>De resourcepackupdater is geannuleerd!</translation>
+        <translation type="vanished">De resourcepackupdater is geannuleerd!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -16182,7 +16181,7 @@ Weet je zeker dat je dit wilt doen?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Je staat op het punt om de metadata voor %1 bronpakketten te verwijderen.
+        <translation type="vanished">Je staat op het punt om de metadata voor %1 bronpakketten te verwijderen.
 Weet je het zeker?</translation>
     </message>
     <message>
@@ -16262,7 +16261,7 @@ Weet je het zeker?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -16601,15 +16600,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Upload screenshots afgebroken</translation>
+        <translation type="vanished">Upload screenshots afgebroken</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>De taak is afgebroken door de gebruiker.</translation>
+        <translation type="vanished">De taak is afgebroken door de gebruiker.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -16626,10 +16625,20 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>U staat op het punt om %1 schermafbeeldingen te verwijderen.
+        <translation type="vanished">U staat op het punt om %1 schermafbeeldingen te verwijderen.
 Dit kan permanent zijn en ze zullen verdwijnen uit de map.
 
 Weet u het zeker?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -16961,11 +16970,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Afgebroken</translation>
+        <translation type="vanished">Afgebroken</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Downloaden gestopt door gebruiker.</translation>
+        <translation type="vanished">Downloaden gestopt door gebruiker.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -16975,7 +16984,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -16999,7 +17008,7 @@ Weet je zeker dat je dit wilt doen?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>De update van het shaderpakket is afgebroken!</translation>
+        <translation type="vanished">De update van het shaderpakket is afgebroken!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -17029,7 +17038,7 @@ Weet je zeker dat je dit wilt doen?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Je staat op het punt om de metadata voor %1 shaderpakketten te verwijderen.
+        <translation type="vanished">Je staat op het punt om de metadata voor %1 shaderpakketten te verwijderen.
 Weet je het zeker?</translation>
     </message>
     <message>
@@ -17042,7 +17051,7 @@ Weet je het zeker?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Skin verwijderen</translation>
+        <translation type="vanished">Skin verwijderen</translation>
     </message>
 </context>
 <context>
@@ -17302,7 +17311,7 @@ Ben je zeker?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>Kan het antwoord voor het ophalen van de UUID van de gebruiker niet verwerken</translation>
+        <translation type="vanished">Kan het antwoord voor het ophalen van de UUID van de gebruiker niet verwerken</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -17311,7 +17320,7 @@ Ben je zeker?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>Kan het antwoord voor het ophalen van het gebruikersprofiel niet verwerken</translation>
+        <translation type="vanished">Kan het antwoord voor het ophalen van het gebruikersprofiel niet verwerken</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -17336,7 +17345,7 @@ Ben je zeker?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Skin uploaden</translation>
+        <translation type="vanished">Skin uploaden</translation>
     </message>
 </context>
 <context>
@@ -17475,7 +17484,7 @@ Ben je zeker?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Uitpakken van modpack mislukt</translation>
+        <translation type="vanished">Uitpakken van modpack mislukt</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -17541,7 +17550,7 @@ Ben je zeker?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Uitpakken van modpack mislukt</translation>
+        <translation type="vanished">Uitpakken van modpack mislukt</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -17558,15 +17567,15 @@ Ben je zeker?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Kan het &quot;bin/modpack.jar&quot; bestand niet openen!</translation>
+        <translation type="vanished">Kan het &quot;bin/modpack.jar&quot; bestand niet openen!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Kan &quot;fmlversion.properties&quot; niet openen!</translation>
+        <translation type="vanished">Kan &quot;fmlversion.properties&quot; niet openen!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Kan &quot;version.json&quot; niet openen!</translation>
+        <translation type="vanished">Kan &quot;version.json&quot; niet openen!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -17591,7 +17600,7 @@ Ben je zeker?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Kan &quot;forgeversion.properties&quot; niet openen</translation>
+        <translation type="vanished">Kan &quot;forgeversion.properties&quot; niet openen</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -17680,11 +17689,11 @@ inheritsFrom ontbreekt</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Inschakelen</translation>
+        <translation type="vanished">Inschakelen</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Afbeelding</translation>
+        <translation type="vanished">Afbeelding</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -17824,11 +17833,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Afgebroken</translation>
+        <translation type="vanished">Afgebroken</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Downloaden gestopt door gebruiker.</translation>
+        <translation type="vanished">Downloaden gestopt door gebruiker.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -17838,7 +17847,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbreken</translation>
+        <translation type="vanished">Afbreken</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -17862,7 +17871,7 @@ Weet je zeker dat je dit wilt doen?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>De texture pack updater is afgebroken!</translation>
+        <translation type="vanished">De texture pack updater is afgebroken!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -17892,7 +17901,7 @@ Weet je zeker dat je dit wilt doen?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>U staat op punt om de metadata van %1 texture packs te verwijderen.
+        <translation type="vanished">U staat op punt om de metadata van %1 texture packs te verwijderen.
 Bent u zeker?</translation>
     </message>
 </context>
@@ -18575,7 +18584,7 @@ Wissel alstublieft naar een van de volgende Javaversies voor deze instantie:</tr
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Kon het profiel van deze instantie niet laden.</translation>
+        <translation type="vanished">Kon het profiel van deze instantie niet laden.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -18944,30 +18953,30 @@ Voeg uw Mojang of Minecraft-account toe.</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Pas de toolbar acties aan</translation>
+        <translation type="vanished">Pas de toolbar acties aan</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Deze wereld is al ergens anders symbolisch gelinkt.</translation>
+        <translation type="vanished">Deze wereld is al ergens anders symbolisch gelinkt.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Deze wereld is al ergens anders hard gelinkt.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Waarschuwing: Deze wereld is al ergens anders symbolisch gelinkt. Hem bijwerken zal ook de originele veranderen.
+        <translation type="vanished">Waarschuwing: Deze wereld is al ergens anders symbolisch gelinkt. Hem bijwerken zal ook de originele veranderen.
 Canoniek Pad: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Waarschuwing: Deze wereld is al ergens anders hard gelinkt. Hem bijwerken zal ook de originele veranderen.</translation>
+        <translation type="vanished">Waarschuwing: Deze wereld is al ergens anders hard gelinkt. Hem bijwerken zal ook de originele veranderen.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -19004,7 +19013,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Informatie</translation>
+        <translation type="vanished">Informatie</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -19028,7 +19037,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Informatie en waarschuwing over de wereld.</translation>
+        <translation type="vanished">Informatie en waarschuwing over de wereld.</translation>
     </message>
 </context>
 <context>
@@ -19069,7 +19078,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -19154,26 +19163,26 @@ Wilt u doorgaan?</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Open Wereld in MCEdit</translation>
+        <translation type="vanished">Open Wereld in MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>Geen MCEdit gevonden of ingesteld!</translation>
+        <translation type="vanished">Geen MCEdit gevonden of ingesteld!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>U heeft geen MCEdit ingesteld of het is verplaatst.
+        <translation type="vanished">U heeft geen MCEdit ingesteld of het is verplaatst.
 U kunt het instellen in de algemene instellingen.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit kon niet worden gestart!</translation>
+        <translation type="vanished">MCEdit kon niet worden gestart!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit kon niet worden gestart.
+        <translation type="vanished">MCEdit kon niet worden gestart.
 Het kan nodig zijn om dit te herinstalleren.</translation>
     </message>
     <message>

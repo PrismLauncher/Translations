@@ -1537,7 +1537,7 @@ Some versions of Minecraft may not launch.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>已找到所有 Mod</translation>
+        <translation type="vanished">已找到所有 Mod</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1625,11 +1625,11 @@ Some versions of Minecraft may not launch.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>装备披风</translation>
+        <translation type="vanished">装备披风</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>移除披风</translation>
+        <translation type="vanished">移除披风</translation>
     </message>
 </context>
 <context>
@@ -2216,7 +2216,7 @@ Some versions of Minecraft may not launch.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;预启动命令会在实例启动之前运行，退出后命令会在实例退出之后运行。&lt;/p&gt;&lt;p&gt;它们均会在启动器的工作目录运行，并带有以下额外环境变量：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME——实例名&lt;/li&gt;&lt;li&gt;$INST_ID——实例 ID（其所在文件夹名）&lt;/li&gt;&lt;li&gt;$INST_DIR——实例文件夹的绝对路径&lt;/li&gt;&lt;li&gt;$INST_MC_DIR——Minecraft 的绝对路径&lt;/li&gt;&lt;li&gt;$INST_JAVA——运行所使用的 Java 可执行文件&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS——运行所使用的命令行参数&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;包装器命令允许使用一个额外的包装器程序来运行游戏（例如 Linux 上的“optirun”）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;预启动命令会在实例启动之前运行，退出后命令会在实例退出之后运行。&lt;/p&gt;&lt;p&gt;它们均会在启动器的工作目录运行，并带有以下额外环境变量：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME——实例名&lt;/li&gt;&lt;li&gt;$INST_ID——实例 ID（其所在文件夹名）&lt;/li&gt;&lt;li&gt;$INST_DIR——实例文件夹的绝对路径&lt;/li&gt;&lt;li&gt;$INST_MC_DIR——Minecraft 的绝对路径&lt;/li&gt;&lt;li&gt;$INST_JAVA——运行所使用的 Java 可执行文件&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS——运行所使用的命令行参数&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;包装器命令允许使用一个额外的包装器程序来运行游戏（例如 Linux 上的“optirun”）&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2355,18 +2355,18 @@ Some versions of Minecraft may not launch.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>未识别</translation>
+        <translation type="vanished">未识别</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>启用</translation>
+        <translation type="vanished">启用</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>图标</translation>
+        <translation type="vanished">图标</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2509,11 +2509,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>已中止</translation>
+        <translation type="vanished">已中止</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>下载被用户中止。</translation>
+        <translation type="vanished">下载被用户中止。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2524,7 +2524,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2548,7 +2548,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>数据包更新程序已中止！</translation>
+        <translation type="vanished">数据包更新程序已中止！</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2578,7 +2578,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>你将要删除 %1 个数据包的元数据。
+        <translation type="vanished">你将要删除 %1 个数据包的元数据。
 你确定要这样做吗？</translation>
     </message>
 </context>
@@ -2872,7 +2872,7 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
 </context>
 <context>
@@ -3059,15 +3059,15 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>任务已中止</translation>
+        <translation type="vanished">任务已中止</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>任务已被用户中止。</translation>
+        <translation type="vanished">任务已被用户中止。</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
 </context>
 <context>
@@ -3428,7 +3428,7 @@ This instance cannot be launched because some libraries are missing or have not 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>你将要删除 %1 个项目。
+        <translation type="vanished">你将要删除 %1 个项目。
 这可能是永久性的，它们将从文件夹中消失。
 
 你确定要这样做吗？</translation>
@@ -3438,7 +3438,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>你将要删除 %1 个项目。
 这可能是永久性的，它们将从文件夹中消失。
 
@@ -3522,11 +3522,11 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> （已安装 %1 个，已启用 %2 个，已选中 %3 个）</translation>
+        <translation> （已安装 %1 个，已启用 %2 个，已选中 %3 个）</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> （已安装 %1 个，已启用 %2 个）</translation>
+        <translation> （已安装 %1 个，已启用 %2 个）</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3540,7 +3540,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> （已安装 %1 个，已选择 %2 个）</translation>
+        <translation type="vanished"> （已安装 %1 个，已选择 %2 个）</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3603,7 +3603,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>MCEdit (&amp;M)</translation>
+        <translation type="vanished">MCEdit (&amp;M)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3740,21 +3740,21 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit 应用程序</translation>
+        <translation type="vanished">MCEdit 应用程序</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit 文件夹</translation>
+        <translation type="vanished">MCEdit 文件夹</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>在检查 MCEdit 安装时出现错误：
+        <translation type="vanished">在检查 MCEdit 安装时出现错误：
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEdit 配置正确</translation>
+        <translation type="vanished">MCEdit 配置正确</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3780,7 +3780,7 @@ Are you sure you want to do this?</source>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>无法解压原 Jar 文件 “%1” 到目标位置 “%2”</translation>
+        <translation type="vanished">无法解压原 Jar 文件 “%1” 到目标位置 “%2”</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4702,7 +4702,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     </message>
     <message>
         <source>Search...</source>
-        <translation>搜索……</translation>
+        <translation type="vanished">搜索……</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4770,7 +4770,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>无法打开 %1 文件进行读取：%2</translation>
+        <translation type="vanished">无法打开 %1 文件进行读取：%2</translation>
     </message>
 </context>
 <context>
@@ -4842,7 +4842,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -5091,32 +5091,32 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>创建新实例时出现错误：
+        <translation type="vanished">创建新实例时出现错误：
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>创建新实例时出现错误。</translation>
+        <translation type="vanished">创建新实例时出现错误。</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>正在删除旧的冲突文件…</translation>
+        <translation type="vanished">正在删除旧的冲突文件…</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>无法删除旧的冲突文件。</translation>
+        <translation type="vanished">无法删除旧的冲突文件。</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>跳过</translation>
+        <translation type="vanished">跳过</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>无法下载游戏文件：%1</translation>
+        <translation type="vanished">无法下载游戏文件：%1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>正在下载游戏文件</translation>
+        <translation type="vanished">正在下载游戏文件</translation>
     </message>
 </context>
 <context>
@@ -5805,7 +5805,7 @@ Please make sure that the maximum memory value is lower.</source>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>无法打开提供的 zip 文件。</translation>
+        <translation type="vanished">无法打开提供的 zip 文件。</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5878,7 +5878,7 @@ Please make sure that the maximum memory value is lower.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
 </context>
 <context>
@@ -6909,7 +6909,7 @@ Do you want to play the demo?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -7178,7 +7178,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>自动下载的 Java (&amp;A)：</translation>
+        <translation type="vanished">自动下载的 Java (&amp;A)：</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7192,11 +7192,11 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>Mod (&amp;M)：</translation>
+        <translation type="vanished">Mod (&amp;M)：</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>图标 (&amp;I)：</translation>
+        <translation type="vanished">图标 (&amp;I)：</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -7220,7 +7220,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>重试上限：</translation>
+        <translation type="vanished">重试上限：</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7923,15 +7923,15 @@ Please try again.</source>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>公开整合包</translation>
+        <translation type="vanished">公开整合包</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>第三方整合包</translation>
+        <translation type="vanished">第三方整合包</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>私有整合包</translation>
+        <translation type="vanished">私有整合包</translation>
     </message>
 </context>
 <context>
@@ -8045,11 +8045,11 @@ Please try again.</source>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>任务已中止</translation>
+        <translation type="vanished">任务已中止</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>任务已被用户中止。</translation>
+        <translation type="vanished">任务已被用户中止。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8401,11 +8401,11 @@ Reason:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>无法创建文件</translation>
+        <translation type="vanished">无法创建文件</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>无法添加：</translation>
+        <translation type="vanished">无法添加：</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8413,11 +8413,11 @@ Reason:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>无法读取和压缩 %1</translation>
+        <translation type="vanished">无法读取和压缩 %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>尝试用 ZIP 解压文件时出现错误</translation>
+        <translation type="vanished">尝试用 ZIP 解压文件时出现错误</translation>
     </message>
 </context>
 <context>
@@ -8428,7 +8428,7 @@ Reason:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>无法枚举存档中的文件</translation>
+        <translation type="vanished">无法枚举存档中的文件</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8442,7 +8442,7 @@ Reason:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>解析文件 %1 失败</translation>
+        <translation type="vanished">解析文件 %1 失败</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8455,7 +8455,7 @@ Reason:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>无法将 %1 解压至 %2</translation>
+        <translation type="vanished">无法将 %1 解压至 %2</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8486,7 +8486,7 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>任务已中止</translation>
+        <translation type="vanished">任务已中止</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8680,7 +8680,7 @@ Reason:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>在文件管理器中打开公共 Mod 文件夹。</translation>
+        <translation type="vanished">在文件管理器中打开公共 Mod 文件夹。</translation>
     </message>
     <message>
         <source>Dele&amp;te Instance</source>
@@ -8936,7 +8936,7 @@ Reason:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>实例 (&amp;I)</translation>
+        <translation type="vanished">实例 (&amp;I)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8945,11 +8945,11 @@ Reason:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>启动器根目录 (&amp;R)</translation>
+        <translation type="vanished">启动器根目录 (&amp;R)</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>公共 Mod (&amp;C)</translation>
+        <translation type="vanished">公共 Mod (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8963,7 +8963,7 @@ Reason:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>实例图标</translation>
+        <translation type="vanished">实例图标</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -8972,7 +8972,7 @@ Reason:
     </message>
     <message>
         <source>Logs</source>
-        <translation>日志</translation>
+        <translation type="vanished">日志</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -9043,7 +9043,7 @@ Reason:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>图标主题 (&amp;C)</translation>
+        <translation type="vanished">图标主题 (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -9052,7 +9052,7 @@ Reason:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>猫主题</translation>
+        <translation type="vanished">猫主题</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -9061,7 +9061,7 @@ Reason:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9580,15 +9580,15 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>任务已中止</translation>
+        <translation type="vanished">任务已中止</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>任务已被用户中止。</translation>
+        <translation type="vanished">任务已被用户中止。</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9887,7 +9887,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>元数据缓存清除失败！
+        <translation type="vanished">元数据缓存清除失败！
 若要手动清除元数据缓存，请点击文件夹 -&gt; 启动器根目录，接着关闭启动器并删除名为“meta”的文件夹
 </translation>
     </message>
@@ -9961,7 +9961,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>重命名实例</translation>
+        <translation type="vanished">重命名实例</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -10128,15 +10128,15 @@ This can be updated only using a file in %1 format
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>任务已中止</translation>
+        <translation type="vanished">任务已中止</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>任务已被用户中止。</translation>
+        <translation type="vanished">任务已被用户中止。</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -11425,7 +11425,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>文件夹</translation>
+        <translation type="vanished">文件夹</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -11472,11 +11472,11 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>启用</translation>
+        <translation type="vanished">启用</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>图标</translation>
+        <translation type="vanished">图标</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -11630,12 +11630,12 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>确认启用</translation>
+        <translation type="vanished">确认启用</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>被启用的这个 Mod 依赖于 %n 个 Mod
 </numerusform>
         </translation>
@@ -11643,25 +11643,25 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>你想把它们也启用吗？
+        <translation type="vanished">你想把它们也启用吗？
 忽略这些 Mod 可能会损坏游戏。</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>只启用选定 Mod</translation>
+        <translation type="vanished">只启用选定 Mod</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>启用依赖 Mod</translation>
+        <translation type="vanished">启用依赖 Mod</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>确认禁用</translation>
+        <translation type="vanished">确认禁用</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>被禁用的这个 Mod 被 %n 个 Mod 依赖。
 </numerusform>
         </translation>
@@ -11669,16 +11669,16 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>你想把它们也禁用吗？
+        <translation type="vanished">你想把它们也禁用吗？
 忽略这些 Mod 可能会损坏游戏。</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>只禁用选定 Mod</translation>
+        <translation type="vanished">只禁用选定 Mod</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>禁用依赖 Mod</translation>
+        <translation type="vanished">禁用依赖 Mod</translation>
     </message>
     <message>
         <source>Where the mod was downloaded from.</source>
@@ -11874,11 +11874,11 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>已中止</translation>
+        <translation type="vanished">已中止</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>下载被用户中止。</translation>
+        <translation type="vanished">下载被用户中止。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11888,7 +11888,7 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11915,7 +11915,7 @@ Are you sure you want to do this?</oldsource>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Mod 更新已中止！</translation>
+        <translation type="vanished">Mod 更新已中止！</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -12068,7 +12068,7 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>无法创建自定义 Minecraft.jar 文件。</translation>
+        <translation type="vanished">无法创建自定义 Minecraft.jar 文件。</translation>
     </message>
 </context>
 <context>
@@ -12841,38 +12841,38 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>正在请求 %1</translation>
+        <translation type="vanished">正在请求 %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>未知</translation>
+        <translation type="vanished">未知</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>请求频率过高，持续 %n 秒：请在 %1 之后重试</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>请求频率过高：等待 %n 秒后自动重试</numerusform>
         </translation>
     </message>
@@ -13723,24 +13723,24 @@ Error message: %3</source>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>由于过于频繁的驱逐（eviction）导致无法命中 PixMap 缓存，在缓存达到容量限制时不执行任何操作</translation>
+        <translation type="vanished">由于过于频繁的驱逐（eviction）导致无法命中 PixMap 缓存，在缓存达到容量限制时不执行任何操作</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>由于过于频繁的驱逐（eviction）导致无法命中 PixMap 缓存，在缓存达到容量限制时，将其大小增至</translation>
+        <translation type="vanished">由于过于频繁的驱逐（eviction）导致无法命中 PixMap 缓存，在缓存达到容量限制时，将其大小增至</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>执行后执行命令：%1</translation>
+        <translation type="vanished">执行后执行命令：%1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>退出后命令执行失败，错误代码 %1。
+        <translation type="vanished">退出后命令执行失败，错误代码 %1。
 
 </translation>
     </message>
@@ -13748,7 +13748,7 @@ Error message: %3</source>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>退出后命令成功执行。
+        <translation type="vanished">退出后命令成功执行。
 
 </translation>
     </message>
@@ -13757,13 +13757,13 @@ Error message: %3</source>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>执行预执行命令：%1</translation>
+        <translation type="vanished">执行预执行命令：%1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>预启动命令执行失败，代码：%1。
+        <translation type="vanished">预启动命令执行失败，代码：%1。
 
 </translation>
     </message>
@@ -13771,7 +13771,7 @@ Error message: %3</source>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>预启动命令成功执行。
+        <translation type="vanished">预启动命令成功执行。
 
 </translation>
     </message>
@@ -14667,11 +14667,11 @@ Proceed with truncation?</source>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>日志上传已被终止</translation>
+        <translation type="vanished">日志上传已被终止</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>该任务已被用户终止。</translation>
+        <translation type="vanished">该任务已被用户终止。</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -14764,11 +14764,11 @@ Error message: %1</source>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>无法打开 %1 以读取：%2</translation>
+        <translation type="vanished">无法打开 %1 以读取：%2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>无法解析 %1 为 JSON：%2</translation>
+        <translation type="vanished">无法解析 %1 为 JSON：%2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -14832,7 +14832,7 @@ Error message: %1</source>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>无效文件版本，应为 %1</translation>
+        <translation type="vanished">无效文件版本，应为 %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14999,7 +14999,7 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>未知格式版本！</translation>
+        <translation type="vanished">未知格式版本！</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -15023,11 +15023,11 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>空路径</translation>
+        <translation type="vanished">空路径</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>这个路径似乎不是 MCEdit 的路径</translation>
+        <translation type="vanished">这个路径似乎不是 MCEdit 的路径</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -15588,11 +15588,11 @@ Do you wish to proceed?</source>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>网络错误：%1</translation>
+        <translation type="vanished">网络错误：%1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>错误：%1 返回了意外状态码 %2 %3</translation>
+        <translation type="vanished">错误：%1 返回了意外状态码 %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -15729,7 +15729,7 @@ Error message: %3</source>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>未知</translation>
+        <translation type="vanished">未知</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -15742,7 +15742,7 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>数据包</translation>
+        <translation type="vanished">数据包</translation>
     </message>
 </context>
 <context>
@@ -15750,12 +15750,12 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>数据包</translation>
+        <translation type="vanished">数据包</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>数据包</translation>
+        <translation type="vanished">数据包</translation>
     </message>
 </context>
 <context>
@@ -15763,7 +15763,7 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>Mod</translation>
+        <translation type="vanished">Mod</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -15775,12 +15775,12 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>Mod</translation>
+        <translation type="vanished">Mod</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>Mod</translation>
+        <translation type="vanished">Mod</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -15811,7 +15811,7 @@ Error message: %3</source>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>你已经选中了%1项资源。
+        <translation type="vanished">你已经选中了%1项资源。
 确定要关闭这个对话框吗？</translation>
     </message>
     <message>
@@ -15836,7 +15836,7 @@ Are you sure you want to close this dialog?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -15885,7 +15885,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>资源</translation>
     </message>
     <message>
@@ -15946,7 +15945,7 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>资源包</translation>
+        <translation type="vanished">资源包</translation>
     </message>
 </context>
 <context>
@@ -15954,12 +15953,12 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>资源包</translation>
+        <translation type="vanished">资源包</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>资源包</translation>
+        <translation type="vanished">资源包</translation>
     </message>
 </context>
 <context>
@@ -16091,12 +16090,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>资源</translation>
+        <translation type="vanished">资源</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>资源</translation>
+        <translation type="vanished">资源</translation>
     </message>
 </context>
 <context>
@@ -16104,7 +16103,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>光影包</translation>
+        <translation type="vanished">光影包</translation>
     </message>
 </context>
 <context>
@@ -16112,12 +16111,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>光影包</translation>
+        <translation type="vanished">光影包</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>光影包</translation>
+        <translation type="vanished">光影包</translation>
     </message>
 </context>
 <context>
@@ -16125,7 +16124,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>纹理包</translation>
+        <translation type="vanished">纹理包</translation>
     </message>
 </context>
 <context>
@@ -16133,12 +16132,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>纹理包</translation>
+        <translation type="vanished">纹理包</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>纹理包</translation>
+        <translation type="vanished">纹理包</translation>
     </message>
 </context>
 <context>
@@ -16167,14 +16166,14 @@ The author likely blocked third-party launchers.</source>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 警告：此资源使用符号链接链接到其他资源，编辑它原资源也会改变。
 规范路径：%1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 警告：此资源使用硬链接链接到其他地方，编辑它原资源也会改变。</translation>
     </message>
     <message>
@@ -16184,7 +16183,7 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>启用</translation>
+        <translation type="vanished">启用</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -16312,11 +16311,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     </message>
     <message>
         <source>Enable</source>
-        <translation>启用</translation>
+        <translation type="vanished">启用</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>图标</translation>
+        <translation type="vanished">图标</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -16478,11 +16477,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>已中止</translation>
+        <translation type="vanished">已中止</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>下载被用户停止。</translation>
+        <translation type="vanished">下载被用户停止。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -16492,7 +16491,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -16516,7 +16515,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>资源包更新程序已中止！</translation>
+        <translation type="vanished">资源包更新程序已中止！</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -16546,7 +16545,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>你将要删除 %1 个资源包的元数据。
+        <translation type="vanished">你将要删除 %1 个资源包的元数据。
 你确定要这样做吗？</translation>
     </message>
     <message>
@@ -16626,7 +16625,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -16967,7 +16966,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>你将要删除 %1 张截图。
 这可能将其从文件夹中永久删除。
 
@@ -16982,15 +16981,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>截图已中止上传</translation>
+        <translation type="vanished">截图已中止上传</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>任务已被用户中止。</translation>
+        <translation type="vanished">任务已被用户中止。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -17007,7 +17006,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>你将要删除 %1 张截图。
+        <translation type="vanished">你将要删除 %1 张截图。
 这可能将其从文件夹中永久删除。
 
 你确定要这样做吗？</translation>
@@ -17352,11 +17351,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>已中止</translation>
+        <translation type="vanished">已中止</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>下载被用户停止。</translation>
+        <translation type="vanished">下载被用户停止。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -17366,7 +17365,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -17390,7 +17389,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>光影包更新程序已中止！</translation>
+        <translation type="vanished">光影包更新程序已中止！</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -17420,7 +17419,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>你将要删除 %1 个光影包的元数据。
+        <translation type="vanished">你将要删除 %1 个光影包的元数据。
 你确定要这样做吗？</translation>
     </message>
     <message>
@@ -17433,7 +17432,7 @@ Are you sure?</source>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>正在删除皮肤</translation>
+        <translation type="vanished">正在删除皮肤</translation>
     </message>
 </context>
 <context>
@@ -17693,7 +17692,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>无法解析获取的用户 UUID 响应</translation>
+        <translation type="vanished">无法解析获取的用户 UUID 响应</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -17702,7 +17701,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>无法解析获取的用户个人资料响应</translation>
+        <translation type="vanished">无法解析获取的用户个人资料响应</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -17727,7 +17726,7 @@ Are you sure?</source>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>上传皮肤中</translation>
+        <translation type="vanished">上传皮肤中</translation>
     </message>
 </context>
 <context>
@@ -17889,7 +17888,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>解压整合包时发生错误</translation>
+        <translation type="vanished">解压整合包时发生错误</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -17955,7 +17954,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>解压整合包时发生错误</translation>
+        <translation type="vanished">解压整合包时发生错误</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -17972,15 +17971,15 @@ Are you sure?</source>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>无法打开“bin/modpack.jar”文件！</translation>
+        <translation type="vanished">无法打开“bin/modpack.jar”文件！</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>无法打开“fmlversion.properties”！</translation>
+        <translation type="vanished">无法打开“fmlversion.properties”！</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>无法打开“version.json”！</translation>
+        <translation type="vanished">无法打开“version.json”！</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -18005,7 +18004,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>无法打开“forgeversion.properties”</translation>
+        <translation type="vanished">无法打开“forgeversion.properties”</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -18094,11 +18093,11 @@ inheritsFrom is missing</source>
     </message>
     <message>
         <source>Enable</source>
-        <translation>启用</translation>
+        <translation type="vanished">启用</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>图标</translation>
+        <translation type="vanished">图标</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -18242,11 +18241,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>已中止</translation>
+        <translation type="vanished">已中止</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>下载被用户停止。</translation>
+        <translation type="vanished">下载被用户停止。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -18256,7 +18255,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -18280,7 +18279,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>纹理包更新程序已中止！</translation>
+        <translation type="vanished">纹理包更新程序已中止！</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -18310,7 +18309,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>你将要删除 %1 个纹理包的元数据。
+        <translation type="vanished">你将要删除 %1 个纹理包的元数据。
 你确定要这样做吗？</translation>
     </message>
 </context>
@@ -18993,7 +18992,7 @@ Please switch to one of the following Java versions for this instance:</source>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>无法加载实例配置。</translation>
+        <translation type="vanished">无法加载实例配置。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -19362,30 +19361,30 @@ Please add your Mojang or Minecraft account.</source>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>自定义工具栏操作</translation>
+        <translation type="vanished">自定义工具栏操作</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>这个世界被符号链接链接到了其他地方。</translation>
+        <translation type="vanished">这个世界被符号链接链接到了其他地方。</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 这个世界被硬链接到了其他地方。</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>警告：这个世界被符号链接链接到了其他地方，如果修改也会同步修改原位置的存档。
+        <translation type="vanished">警告：这个世界被符号链接链接到了其他地方，如果修改也会同步修改原位置的存档。
 规范路径：%1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>警告：这个世界被硬链接到了其他地方，如果修改也会同步修改原位置的存档。</translation>
+        <translation type="vanished">警告：这个世界被硬链接到了其他地方，如果修改也会同步修改原位置的存档。</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -19423,7 +19422,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>信息</translation>
+        <translation type="vanished">信息</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -19447,7 +19446,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>世界的警告和信息。</translation>
+        <translation type="vanished">世界的警告和信息。</translation>
     </message>
 </context>
 <context>
@@ -19488,7 +19487,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -19573,26 +19572,26 @@ Do you want to continue?</source>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>在 MCEdit 中打开世界</translation>
+        <translation type="vanished">在 MCEdit 中打开世界</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>未找到 MCEdit 或未设置！</translation>
+        <translation type="vanished">未找到 MCEdit 或未设置！</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>没有设置好 MCEdit 的路径或它被移动了。
+        <translation type="vanished">没有设置好 MCEdit 的路径或它被移动了。
 你可以在全局设置里面设置它。</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit 启动失败！</translation>
+        <translation type="vanished">MCEdit 启动失败！</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit 启动失败。
+        <translation type="vanished">MCEdit 启动失败。
 可能需要重新安装它。</translation>
     </message>
     <message>

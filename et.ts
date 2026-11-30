@@ -1481,7 +1481,7 @@ Te saate selle probleem lahendada sellega, et te paigaldate uuesti /tmp &apos;ex
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Kõik modid leiti üles</translation>
+        <translation type="vanished">Kõik modid leiti üles</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1561,11 +1561,11 @@ Te saate selle probleem lahendada sellega, et te paigaldate uuesti /tmp &apos;ex
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Keebi peale panemine</translation>
+        <translation type="vanished">Keebi peale panemine</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Keebi eemaldamine</translation>
+        <translation type="vanished">Keebi eemaldamine</translation>
     </message>
 </context>
 <context>
@@ -2152,7 +2152,7 @@ Te saate selle probleem lahendada sellega, et te paigaldate uuesti /tmp &apos;ex
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Käivituse-eelne käsklus käivitub enne eksemplari käivitumist ning väljumise-järgne käsklus käivitub pärast selle sulgemist.&lt;/p&gt;&lt;p&gt;Mõlemad käitatakse käivitaja töötamiskaustas koos täiendavate keskkonnamuutujatega:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - eksemplari nimi&lt;/li&gt;&lt;li&gt;$INST_ID - eksemplari ID (selle kausta nimi)&lt;/li&gt;&lt;li&gt;$INST_DIR - eksemplari täielik failitee&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - kausta &quot;minecraft&quot; täielik failitee&lt;/li&gt;&lt;li&gt;$INST_JAVA - käivituseks kasutatav Java täitmisfail&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - käivituseks kasutatavad käsurea parameetrid (hoiatus: ei tööta korralikult, kui argumendid sisaldavad tühikuid)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ümbriskäsklus võimaldab täiendava ümbrisprogrammi käivitamist (näiteks Linuxil &quot;optirun&quot;)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Käivituse-eelne käsklus käivitub enne eksemplari käivitumist ning väljumise-järgne käsklus käivitub pärast selle sulgemist.&lt;/p&gt;&lt;p&gt;Mõlemad käitatakse käivitaja töötamiskaustas koos täiendavate keskkonnamuutujatega:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - eksemplari nimi&lt;/li&gt;&lt;li&gt;$INST_ID - eksemplari ID (selle kausta nimi)&lt;/li&gt;&lt;li&gt;$INST_DIR - eksemplari täielik failitee&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - kausta &quot;minecraft&quot; täielik failitee&lt;/li&gt;&lt;li&gt;$INST_JAVA - käivituseks kasutatav Java täitmisfail&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - käivituseks kasutatavad käsurea parameetrid (hoiatus: ei tööta korralikult, kui argumendid sisaldavad tühikuid)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ümbriskäsklus võimaldab täiendava ümbrisprogrammi käivitamist (näiteks Linuxil &quot;optirun&quot;)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2291,18 +2291,18 @@ Te saate selle probleem lahendada sellega, et te paigaldate uuesti /tmp &apos;ex
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation type="unfinished">Tuvastamata</translation>
+        <translation type="obsolete">Tuvastamata</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Luba</translation>
+        <translation type="vanished">Luba</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Pilt</translation>
+        <translation type="vanished">Pilt</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2427,11 +2427,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Tühistatud</translation>
+        <translation type="vanished">Tühistatud</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Allalaadimine kasutaja poolt peatatud.</translation>
+        <translation type="vanished">Allalaadimine kasutaja poolt peatatud.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2442,7 +2442,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Loobu</translation>
+        <translation type="vanished">Loobu</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2464,7 +2464,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Andmepakki uuendaja oli katkestatud!</translation>
+        <translation type="vanished">Andmepakki uuendaja oli katkestatud!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2490,11 +2490,6 @@ Are you sure you want to do this?</source>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="187"/>
         <source>Confirm Removal</source>
         <translation>Kinnita eemaldamist</translation>
-    </message>
-    <message>
-        <source>You are about to remove the metadata for %1 data packs.
-Are you sure?</source>
-        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -2778,7 +2773,7 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Abort</source>
-        <translation>Katkesta</translation>
+        <translation type="vanished">Katkesta</translation>
     </message>
 </context>
 <context>
@@ -2965,15 +2960,15 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tegevus tühistatud</translation>
+        <translation type="vanished">Tegevus tühistatud</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tegevus on kasutaja poolt tühistatud.</translation>
+        <translation type="vanished">Tegevus on kasutaja poolt tühistatud.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Katkesta</translation>
+        <translation type="vanished">Katkesta</translation>
     </message>
 </context>
 <context>
@@ -3317,10 +3312,20 @@ This instance cannot be launched because some libraries are missing or have not 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Hakkad %1 üksust eemaldama.
+        <translation type="vanished">Hakkad %1 üksust eemaldama.
 See võib olla püsiv ning need eemaldatakse kaustast.
 
 Kas oled kindel?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to remove the folder &quot;%1&quot;.
@@ -3331,6 +3336,14 @@ Are you sure?</source>
 See võib olla püsiv ning need eemaldatakse kaustast.
 
 Kas oled kindel?</translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled, %3 selected)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="271"/>
@@ -3406,7 +3419,7 @@ Kas soovid kindlasti seda teha?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 paigaldatud, %2 valitud)</translation>
+        <translation type="vanished"> (%1 paigaldatud, %2 valitud)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3465,10 +3478,6 @@ Kas soovid kindlasti seda teha?</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="316"/>
         <source>Command</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>&amp;MCEdit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3606,21 +3615,21 @@ Kas soovid kindlasti seda teha?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEditi rakendus</translation>
+        <translation type="vanished">MCEditi rakendus</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEditi kaust</translation>
+        <translation type="vanished">MCEditi kaust</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>MCEditi paigalduse kontrollimisel ilmnes tõrge:
+        <translation type="vanished">MCEditi paigalduse kontrollimisel ilmnes tõrge:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEditi seadistus tundub olevat korras</translation>
+        <translation type="vanished">MCEditi seadistus tundub olevat korras</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3646,7 +3655,7 @@ Kas soovid kindlasti seda teha?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Ei õnnestunud ekstraheerida originaalpakendit &apos;%1&apos; sihtkohta &apos;%2&apos;</translation>
+        <translation type="vanished">Ei õnnestunud ekstraheerida originaalpakendit &apos;%1&apos; sihtkohta &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4548,7 +4557,7 @@ MÄRKUS: Veendu, et oled enne uuendamist varundanud eksemplari olulised andmed, 
     </message>
     <message>
         <source>Search...</source>
-        <translation>Otsi...</translation>
+        <translation type="vanished">Otsi...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4610,13 +4619,6 @@ MÄRKUS: Veendu, et oled enne uuendamist varundanud eksemplari olulised andmed, 
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="211"/>
         <source>Icons %1</source>
         <translation>Ikoonid %1</translation>
-    </message>
-</context>
-<context>
-    <name>ImgurUpload</name>
-    <message>
-        <source>Could not open file %1 for reading: %2</source>
-        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4684,7 +4686,7 @@ MÄRKUS: Veendu, et oled enne uuendamist varundanud eksemplari olulised andmed, 
     </message>
     <message>
         <source>Abort</source>
-        <translation>Katkesta</translation>
+        <translation type="vanished">Katkesta</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4931,32 +4933,24 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Uue eksemplari loomisel esines viga:
+        <translation type="vanished">Uue eksemplari loomisel esines viga:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Uue eksemplari loomisel esines viga.</translation>
+        <translation type="vanished">Uue eksemplari loomisel esines viga.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Vanade konfliktsete failide eemaldamine...</translation>
+        <translation type="vanished">Vanade konfliktsete failide eemaldamine...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Vanade konfliktsete failide eemaldamine ebaõnnestus.</translation>
+        <translation type="vanished">Vanade konfliktsete failide eemaldamine ebaõnnestus.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation type="unfinished">Jäta vahele</translation>
-    </message>
-    <message>
-        <source>Could not download game files: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Downloading game files</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Jäta vahele</translation>
     </message>
 </context>
 <context>
@@ -5571,7 +5565,7 @@ Palun veendu, et maksimaalne mälujaotus on sellest madalam.</translation>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Pakutud ZIP-faili avamine ebaõnnestus.</translation>
+        <translation type="vanished">Pakutud ZIP-faili avamine ebaõnnestus.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5644,7 +5638,7 @@ Palun veendu, et maksimaalne mälujaotus on sellest madalam.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tühista</translation>
+        <translation type="vanished">Tühista</translation>
     </message>
 </context>
 <context>
@@ -6602,7 +6596,7 @@ Kas soovid proovirežiimi mängida?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Katkesta</translation>
+        <translation type="vanished">Katkesta</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -6853,10 +6847,6 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>Iga </translation>
     </message>
     <message>
-        <source>&amp;Auto Java Download:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
         <source>Folder where Prism Launcher stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
         <translation type="unfinished"></translation>
@@ -6868,11 +6858,11 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Modid:</translation>
+        <translation type="vanished">&amp;Modid:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Ikoonid:</translation>
+        <translation type="vanished">&amp;Ikoonid:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -6892,10 +6882,6 @@ You may have to fix your mods because the game is still logging to files and lik
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="664"/>
         <source>Tasks</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Retry Limit:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -7536,15 +7522,15 @@ Palun proovi uuesti.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Avalik modipakk</translation>
+        <translation type="vanished">Avalik modipakk</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>3. osapoole modipakk</translation>
+        <translation type="vanished">3. osapoole modipakk</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Privaatne modipakk</translation>
+        <translation type="vanished">Privaatne modipakk</translation>
     </message>
 </context>
 <context>
@@ -7654,11 +7640,11 @@ Palun proovi uuesti.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tegevus tühistatud</translation>
+        <translation type="vanished">Tegevus tühistatud</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tegevus on kasutaja poolt tühistatud.</translation>
+        <translation type="vanished">Tegevus on kasutaja poolt tühistatud.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8002,11 +7988,7 @@ Põhjus:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Faili ei suudetud luua</translation>
-    </message>
-    <message>
-        <source>Could not add:</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Faili ei suudetud luua</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8014,11 +7996,11 @@ Põhjus:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Ei suudetud %1 lugeda ja kompressida</translation>
+        <translation type="vanished">Ei suudetud %1 lugeda ja kompressida</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Esines ZIP-i viga</translation>
+        <translation type="vanished">Esines ZIP-i viga</translation>
     </message>
 </context>
 <context>
@@ -8028,10 +8010,6 @@ Põhjus:
         <translation type="vanished">Pakutud ZIP-faili avamine ebaõnnestus.</translation>
     </message>
     <message>
-        <source>Failed to enumerate files in archive</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
         <source>Extracting empty archives seems odd...</source>
         <translation type="unfinished"></translation>
@@ -8039,10 +8017,6 @@ Põhjus:
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="96"/>
         <source>Failed to extract file %1 to %2: %3</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Failed to parse file %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -8056,7 +8030,7 @@ Põhjus:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Faili %1 ekstraktimine asukohta %2 ebaõnnestus</translation>
+        <translation type="vanished">Faili %1 ekstraktimine asukohta %2 ebaõnnestus</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8087,7 +8061,7 @@ Põhjus:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tegevus tühistatud</translation>
+        <translation type="vanished">Tegevus tühistatud</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8261,7 +8235,7 @@ Põhjus:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Ava failihalduris keskne modide kaust.</translation>
+        <translation type="vanished">Ava failihalduris keskne modide kaust.</translation>
     </message>
     <message>
         <source>Dele&amp;te Instance</source>
@@ -8512,7 +8486,7 @@ Põhjus:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Eksemplarid</translation>
+        <translation type="vanished">&amp;Eksemplarid</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8521,11 +8495,11 @@ Põhjus:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Käivitaja &amp;juurkaust</translation>
+        <translation type="vanished">Käivitaja &amp;juurkaust</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Kesksed modid</translation>
+        <translation type="vanished">&amp;Kesksed modid</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8539,7 +8513,7 @@ Põhjus:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Eksemplariikoonid</translation>
+        <translation type="vanished">Eksemplariikoonid</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -8548,7 +8522,7 @@ Põhjus:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Logid</translation>
+        <translation type="vanished">Logid</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -8619,7 +8593,7 @@ Põhjus:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>I&amp;kooniteema</translation>
+        <translation type="vanished">I&amp;kooniteema</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8628,7 +8602,7 @@ Põhjus:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Kassipakid</translation>
+        <translation type="vanished">Kassipakid</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8637,7 +8611,7 @@ Põhjus:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9108,15 +9082,15 @@ Põhjus:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tegevus tühistatud</translation>
+        <translation type="vanished">Tegevus tühistatud</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tegevus on kasutaja poolt tühistatud.</translation>
+        <translation type="vanished">Tegevus on kasutaja poolt tühistatud.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Katkesta</translation>
+        <translation type="vanished">Katkesta</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="185"/>
@@ -9232,12 +9206,6 @@ Please check your trashbin to manually restore them.</source>
 The instance will be sent to your %3 if possible. If this fails the instance will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Metadata cache clear Failed!
-To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
-</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -9408,7 +9376,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Nimeta eksemplar ümber</translation>
+        <translation type="vanished">Nimeta eksemplar ümber</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -9571,15 +9539,15 @@ Seda saab uuendada vaid %1-vormingus failiga
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tegevus tühistatud</translation>
+        <translation type="vanished">Tegevus tühistatud</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tegevus on kasutaja poolt tühistatud.</translation>
+        <translation type="vanished">Tegevus on kasutaja poolt tühistatud.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Katkesta</translation>
+        <translation type="vanished">Katkesta</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -10776,7 +10744,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Kaust</translation>
+        <translation type="vanished">Kaust</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -10809,11 +10777,11 @@ It is most likely you will need to change the path - please refer to the mod&apo
     </message>
     <message>
         <source>Enable</source>
-        <translation>Luba</translation>
+        <translation type="vanished">Luba</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Pilt</translation>
+        <translation type="vanished">Pilt</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -10960,54 +10928,8 @@ Ignoring them may break the game.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Confirm enable</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message numerus="yes">
-        <source>The enabled mod(s) require %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Would you like to enable them as well?
-Ignoring them may break the game.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Only Enable Selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Enable Required</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Confirm disable</source>
-        <translation type="unfinished">Kinnita keelamist</translation>
-    </message>
-    <message numerus="yes">
-        <source>The disabled mod(s) are required by %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Would you like to disable them as well?
-Ignoring them may break the game.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Only Disable Selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Disable Required</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Kinnita keelamist</translation>
     </message>
     <message>
         <source>Where the mod was downloaded from.</source>
@@ -11199,11 +11121,11 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Tühistatud</translation>
+        <translation type="vanished">Tühistatud</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Allalaadimised kasutaja poolt peatatud.</translation>
+        <translation type="vanished">Allalaadimised kasutaja poolt peatatud.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11213,7 +11135,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Katkesta</translation>
+        <translation type="vanished">Katkesta</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11238,7 +11160,7 @@ Are you sure you want to do this?</oldsource>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Modiuuendaja kasutamine tühistati!</translation>
+        <translation type="vanished">Modiuuendaja kasutamine tühistati!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11371,7 +11293,7 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Kohandatud Minecrafti jar-faili loomine ebaõnnestus.</translation>
+        <translation type="vanished">Kohandatud Minecrafti jar-faili loomine ebaõnnestus.</translation>
     </message>
 </context>
 <context>
@@ -12077,42 +11999,26 @@ MÄRKUS: Veendu, et oled enne uuendamist varundanud eksemplari olulised andmed, 
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>%1 taotlemine</translation>
+        <translation type="vanished">%1 taotlemine</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>tundmatu</translation>
+        <translation type="vanished">tundmatu</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
-    </message>
-    <message numerus="yes">
-        <source>Request Rate Limited for %n second(s): Retry After %1</source>
-        <comment>seconds</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <source>Rate Limited: Waiting %n second(s)</source>
-        <comment>seconds</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
 </context>
 <context>
@@ -12938,27 +12844,16 @@ Veateade: %3</translation>
     </message>
 </context>
 <context>
-    <name>PixmapCache</name>
-    <message>
-        <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Peale-käivitust käskluse käivitamine: %1</translation>
+        <translation type="vanished">Peale-käivitust käskluse käivitamine: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Peale-käivitust käsklus ebaõnnestus koodiga %1.
+        <translation type="vanished">Peale-käivitust käsklus ebaõnnestus koodiga %1.
 
 </translation>
     </message>
@@ -12966,7 +12861,7 @@ Veateade: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Peale-käivitust käsklus käivitus edukalt.
+        <translation type="vanished">Peale-käivitust käsklus käivitus edukalt.
 
 </translation>
     </message>
@@ -12975,13 +12870,13 @@ Veateade: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Käivituse-eelse käskluse käivitamine: %1</translation>
+        <translation type="vanished">Käivituse-eelse käskluse käivitamine: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Käivituse-eelne käsklus ebaõnnestus koodiga %1.
+        <translation type="vanished">Käivituse-eelne käsklus ebaõnnestus koodiga %1.
 
 </translation>
     </message>
@@ -12989,7 +12884,7 @@ Veateade: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Käivituse-eelne käsklus käivitus edukalt.
+        <translation type="vanished">Käivituse-eelne käsklus käivitus edukalt.
 
 </translation>
     </message>
@@ -13800,12 +13695,8 @@ Proceed with truncation?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Logs upload aborted</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>The task has been aborted by the user.</source>
-        <translation type="unfinished">Tegevus on kasutaja poolt tühistatud.</translation>
+        <translation type="obsolete">Tegevus on kasutaja poolt tühistatud.</translation>
     </message>
     <message>
         <source>Upload failed</source>
@@ -13887,14 +13778,6 @@ Proceed with truncation?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
         <source>Couldn&apos;t parse file: %1</source>
         <translation type="unfinished"></translation>
@@ -13953,10 +13836,6 @@ Proceed with truncation?</source>
         <location filename="src/launcher/minecraft/AssetsUtils.cpp" line="301"/>
         <source>Assets for %1</source>
         <translation>%1 varad</translation>
-    </message>
-    <message>
-        <source>Invalid order file version, expected %1</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14094,7 +13973,7 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Tundmatu vorminguversioon!</translation>
+        <translation type="vanished">Tundmatu vorminguversioon!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -14118,11 +13997,11 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Failitee on tühi</translation>
+        <translation type="vanished">Failitee on tühi</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Failiteelt ei leia MCEditit</translation>
+        <translation type="vanished">Failiteelt ei leia MCEditit</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -14675,11 +14554,11 @@ Do you wish to proceed?</source>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation type="unfinished">Võrgu viga: %1</translation>
+        <translation type="obsolete">Võrgu viga: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation type="unfinished">Viga: %1 tagastas ootamatu olekukoodi %2 %3</translation>
+        <translation type="obsolete">Viga: %1 tagastas ootamatu olekukoodi %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -14812,7 +14691,7 @@ Veateade: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation type="unfinished">Tundmatu</translation>
+        <translation type="obsolete">Tundmatu</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -14825,7 +14704,7 @@ Veateade: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>andmepakke</translation>
+        <translation type="vanished">andmepakke</translation>
     </message>
 </context>
 <context>
@@ -14833,12 +14712,12 @@ Veateade: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>andmepakid</translation>
+        <translation type="vanished">andmepakid</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation type="unfinished">andmepakk</translation>
+        <translation type="obsolete">andmepakk</translation>
     </message>
 </context>
 <context>
@@ -14846,7 +14725,7 @@ Veateade: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>modi</translation>
+        <translation type="vanished">modi</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -14858,12 +14737,12 @@ Veateade: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>modid</translation>
+        <translation type="vanished">modid</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -14892,11 +14771,6 @@ Veateade: %3</translation>
         <translation>Kinnitus nõutud</translation>
     </message>
     <message>
-        <source>You have %1 selected resources.
-Are you sure you want to close this dialog?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="156"/>
         <source>Opens a new popup to review your selected %1 and confirm your selection. Shortcut: Ctrl+Return</source>
         <translation type="unfinished"></translation>
@@ -14918,7 +14792,7 @@ Are you sure you want to close this dialog?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Katkesta</translation>
+        <translation type="vanished">Katkesta</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -14967,7 +14841,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>ressurssi</translation>
     </message>
     <message>
@@ -15020,7 +14893,7 @@ Palun uuenda %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>ressursipakke</translation>
+        <translation type="vanished">ressursipakke</translation>
     </message>
 </context>
 <context>
@@ -15028,12 +14901,12 @@ Palun uuenda %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>ressursipakid</translation>
+        <translation type="vanished">ressursipakid</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>ressursipakk</translation>
+        <translation type="vanished">ressursipakk</translation>
     </message>
 </context>
 <context>
@@ -15164,12 +15037,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>ressursid</translation>
+        <translation type="vanished">ressursid</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>ressurss</translation>
+        <translation type="vanished">ressurss</translation>
     </message>
 </context>
 <context>
@@ -15177,7 +15050,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>varjutajapakke</translation>
+        <translation type="vanished">varjutajapakke</translation>
     </message>
 </context>
 <context>
@@ -15185,12 +15058,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>varjutajapakid</translation>
+        <translation type="vanished">varjutajapakid</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>varjutajapakk</translation>
+        <translation type="vanished">varjutajapakk</translation>
     </message>
 </context>
 <context>
@@ -15198,7 +15071,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>tekstuuripakke</translation>
+        <translation type="vanished">tekstuuripakke</translation>
     </message>
 </context>
 <context>
@@ -15206,12 +15079,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>tekstuuripakid</translation>
+        <translation type="vanished">tekstuuripakid</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>tekstuuripakk</translation>
+        <translation type="vanished">tekstuuripakk</translation>
     </message>
 </context>
 <context>
@@ -15237,24 +15110,13 @@ The author likely blocked third-party launchers.</source>
 <context>
     <name>ResourceFolderModel</name>
     <message>
-        <source>
-Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
-Canonical Path: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>
-Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Luba</translation>
+        <translation type="vanished">Luba</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -15369,11 +15231,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Luba</translation>
+        <translation type="vanished">Luba</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Pilt</translation>
+        <translation type="vanished">Pilt</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -15514,11 +15376,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Tühistatud</translation>
+        <translation type="vanished">Tühistatud</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Allalaadimine kasutaja poolt peatatud.</translation>
+        <translation type="vanished">Allalaadimine kasutaja poolt peatatud.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -15528,7 +15390,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Katkesta</translation>
+        <translation type="vanished">Katkesta</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -15546,10 +15408,6 @@ Are you sure?</source>
         <source>Updating resource packs while the game is running may cause pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The resource pack updater was aborted!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15576,11 +15434,6 @@ Are you sure you want to do this?</source>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="205"/>
         <source>Confirm Removal</source>
         <translation type="unfinished">Kinnita eemaldamist</translation>
-    </message>
-    <message>
-        <source>You are about to remove the metadata for %1 resource packs.
-Are you sure?</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.h" line="53"/>
@@ -15656,10 +15509,6 @@ Are you sure?</source>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="239"/>
         <source>Warnings</source>
         <translation type="unfinished">Hoiatused</translation>
-    </message>
-    <message>
-        <source>Abort</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -15984,15 +15833,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tühista</translation>
-    </message>
-    <message>
-        <source>Screenshots upload aborted</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Tühista</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tegevus on kasutaja poolt tühistatud.</translation>
+        <translation type="vanished">Tegevus on kasutaja poolt tühistatud.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -16009,10 +15854,20 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Hakkad kustutama &quot;%1&quot;
+        <translation type="vanished">Hakkad kustutama &quot;%1&quot;
 See võib olla püsiv ning see kaob kaustast.
 
 Kas oled kindel?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -16338,11 +16193,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Tühistatud</translation>
+        <translation type="vanished">Tühistatud</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Allalaadimine kasutaja poolt peatatud.</translation>
+        <translation type="vanished">Allalaadimine kasutaja poolt peatatud.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -16352,7 +16207,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Katkesta</translation>
+        <translation type="vanished">Katkesta</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -16370,10 +16225,6 @@ Are you sure?</source>
         <source>Updating shader packs while the game is running may pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The shader pack updater was aborted!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -16402,11 +16253,6 @@ Are you sure you want to do this?</source>
         <translation type="unfinished">Kinnita eemaldamist</translation>
     </message>
     <message>
-        <source>You are about to remove the metadata for %1 shader packs.
-Are you sure?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.h" line="50"/>
         <source>Shader Packs</source>
         <translation>Varjutajapakid</translation>
@@ -16416,7 +16262,7 @@ Are you sure?</source>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Välimuse kustutamine</translation>
+        <translation type="vanished">Välimuse kustutamine</translation>
     </message>
 </context>
 <context>
@@ -16675,16 +16521,8 @@ Kas oled kindel?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>failed to parse get user UUID response</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
         <source>user id is empty</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>failed to parse get user profile response</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -16709,7 +16547,7 @@ Kas oled kindel?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Välimuse üleslaadimine</translation>
+        <translation type="vanished">Välimuse üleslaadimine</translation>
     </message>
 </context>
 <context>
@@ -16844,7 +16682,7 @@ Kas oled kindel?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Modipaki ekstraktimine ebaõnnestus</translation>
+        <translation type="vanished">Modipaki ekstraktimine ebaõnnestus</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -16910,7 +16748,7 @@ Kas oled kindel?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Modipaki ekstraktimine ebaõnnestus</translation>
+        <translation type="vanished">Modipaki ekstraktimine ebaõnnestus</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -16926,25 +16764,9 @@ Kas oled kindel?</translation>
 <context>
     <name>Technic::TechnicPackProcessor</name>
     <message>
-        <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Unable to open &quot;version.json&quot;!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="80"/>
         <source>Could not find &quot;version.json&quot; inside &quot;bin/modpack.jar&quot;, but Minecraft version is unknown</source>
         <oldsource>Could not find &quot;version.json&quot; inside &quot;bin/modpack.jar&quot;, but minecraft version is unknown</oldsource>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Unable to open &quot;forgeversion.properties&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -17023,11 +16845,11 @@ inheritsFrom is missing</source>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Luba</translation>
+        <translation type="vanished">Luba</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Pilt</translation>
+        <translation type="vanished">Pilt</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -17164,11 +16986,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Tühistatud</translation>
+        <translation type="vanished">Tühistatud</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Allalaadimine kasutaja poolt peatatud.</translation>
+        <translation type="vanished">Allalaadimine kasutaja poolt peatatud.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -17178,7 +17000,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Katkesta</translation>
+        <translation type="vanished">Katkesta</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -17196,10 +17018,6 @@ Are you sure?</source>
         <source>Updating texture packs while the game is running may cause pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The texture pack updater was aborted!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -17226,11 +17044,6 @@ Are you sure you want to do this?</source>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="206"/>
         <source>Confirm Removal</source>
         <translation type="unfinished">Kinnita eemaldamist</translation>
-    </message>
-    <message>
-        <source>You are about to remove the metadata for %1 texture packs.
-Are you sure?</source>
-        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17884,7 +17697,7 @@ Please switch to one of the following Java versions for this instance:</source>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Eksemplari profiili laadimine ebaõnnestus.</translation>
+        <translation type="vanished">Eksemplari profiili laadimine ebaõnnestus.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -18246,29 +18059,11 @@ Palun lisa oma Mojangi või Minecrafti konto.</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Kohanda tööriistaribategvusi</translation>
+        <translation type="vanished">Kohanda tööriistaribategvusi</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
-    <message>
-        <source>This world is symbolically linked from elsewhere.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>
-This world is hard linked elsewhere.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
-Canonical Path: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation type="unfinished"></translation>
-    </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
         <source>This world is symbolically linked from elsewhere. Editing it will also change the original.
@@ -18304,7 +18099,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Info</translation>
+        <translation type="vanished">Info</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -18324,10 +18119,6 @@ Canonical Path: %1</source>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="277"/>
         <source>Size of the world on disk.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Information and warnings about the world.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -18369,7 +18160,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -18446,26 +18237,26 @@ Kas soovid jätkata?</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Ava maailm MCEditis</translation>
+        <translation type="vanished">Ava maailm MCEditis</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>MCEditit ei leitud või see pole seadistatud!</translation>
+        <translation type="vanished">MCEditit ei leitud või see pole seadistatud!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>MCEdit ei ole seadistatud või see on teisaldatud.
+        <translation type="vanished">MCEdit ei ole seadistatud või see on teisaldatud.
 Seda saab seadistada üldsätetes.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEditi käivitamine ebaõnnestus!</translation>
+        <translation type="vanished">MCEditi käivitamine ebaõnnestus!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEditi käivitamine ebaõnnestus!
+        <translation type="vanished">MCEditi käivitamine ebaõnnestus!
 Võimalik, et on vaja see uuesti paigaldada.</translation>
     </message>
     <message>

@@ -1546,7 +1546,7 @@ Manche Versionen von Minecraft starten vielleicht nicht.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Alle Mods gefunden</translation>
+        <translation type="vanished">Alle Mods gefunden</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1634,11 +1634,11 @@ Manche Versionen von Minecraft starten vielleicht nicht.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Umhang auswählen</translation>
+        <translation type="vanished">Umhang auswählen</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Umhang entfernen</translation>
+        <translation type="vanished">Umhang entfernen</translation>
     </message>
 </context>
 <context>
@@ -2225,7 +2225,7 @@ Manche Versionen von Minecraft starten vielleicht nicht.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch-Befehle werden ausgeführt, bevor die Instanz startet und Post-exit-Befehle werden ausgeführt, nachdem die Instanz beendet wurde.&lt;/p&gt;&lt;p&gt;Beide werden im Hauptverzeichnis vom Launcher mit zusätzlichen Umgebungsvariablen gestartet:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name der Instanz&lt;/li&gt;&lt;li&gt;$INST_ID - ID der Instanz (der Name des Instanzordners)&lt;/li&gt;&lt;li&gt;$INST_DIR - Absoluter Pfad der Instanz&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Absoluter Pfad von Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Für den Start genutzte Java-Instanz&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Für den Start genutzte Konsolen-Parameter (Warnung: funktioniert nicht korrekt, wenn die Argumente Leerzeichen enthalten)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper-Befehle erlauben es, Java mittels eines Wrapper-Programms auszuführen (wie z.B. &apos;optirun&apos; unter Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch-Befehle werden ausgeführt, bevor die Instanz startet und Post-exit-Befehle werden ausgeführt, nachdem die Instanz beendet wurde.&lt;/p&gt;&lt;p&gt;Beide werden im Hauptverzeichnis vom Launcher mit zusätzlichen Umgebungsvariablen gestartet:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name der Instanz&lt;/li&gt;&lt;li&gt;$INST_ID - ID der Instanz (der Name des Instanzordners)&lt;/li&gt;&lt;li&gt;$INST_DIR - Absoluter Pfad der Instanz&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Absoluter Pfad von Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Für den Start genutzte Java-Instanz&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Für den Start genutzte Konsolen-Parameter (Warnung: funktioniert nicht korrekt, wenn die Argumente Leerzeichen enthalten)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper-Befehle erlauben es, Java mittels eines Wrapper-Programms auszuführen (wie z.B. &apos;optirun&apos; unter Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2364,18 +2364,18 @@ Manche Versionen von Minecraft starten vielleicht nicht.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Nicht erkannt</translation>
+        <translation type="vanished">Nicht erkannt</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktivieren</translation>
+        <translation type="vanished">Aktivieren</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Bild</translation>
+        <translation type="vanished">Bild</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2520,11 +2520,11 @@ Bist du dir sicher?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Abgebrochen</translation>
+        <translation type="vanished">Abgebrochen</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Herunterladen vom Benutzer gestoppt.</translation>
+        <translation type="vanished">Herunterladen vom Benutzer gestoppt.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2535,7 +2535,7 @@ Bist du dir sicher?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2559,7 +2559,7 @@ Sind Sie sicher, dass Sie das tun möchten?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Das Datenpaket-Update wurde abgebrochen!</translation>
+        <translation type="vanished">Das Datenpaket-Update wurde abgebrochen!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2589,7 +2589,7 @@ Sind Sie sicher, dass Sie das tun möchten?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Du bist dabei, die Metadaten für %1 Datenpakete zu entfernen.
+        <translation type="vanished">Du bist dabei, die Metadaten für %1 Datenpakete zu entfernen.
 Bist du dir sicher?</translation>
     </message>
 </context>
@@ -2883,7 +2883,7 @@ Diese Instanz kann nicht gestartet werden, da einige Bibliotheken fehlen oder no
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
 </context>
 <context>
@@ -3070,15 +3070,15 @@ Diese Instanz kann nicht gestartet werden, da einige Bibliotheken fehlen oder no
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Aufgabe abgebrochen</translation>
+        <translation type="vanished">Aufgabe abgebrochen</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
+        <translation type="vanished">Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbruch</translation>
+        <translation type="vanished">Abbruch</translation>
     </message>
 </context>
 <context>
@@ -3439,7 +3439,7 @@ Diese Instanz kann nicht gestartet werden, da einige Bibliotheken fehlen oder no
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Du bist dabei, %1 Elemente zu entfernen.
+        <translation type="vanished">Du bist dabei, %1 Elemente zu entfernen.
 Die Elemente aus dem Ordner werden wahrscheinlich unwiderruflich gelöscht.
 
 Bist Du Dir sicher?</translation>
@@ -3449,7 +3449,7 @@ Bist Du Dir sicher?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>Du bist dabei, %n Elemente zu entfernen
 Diese werden wahrscheinlich permanent gelöscht.
 
@@ -3543,11 +3543,11 @@ Bist du dir sicher, du willst das tun?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 installiert, %2 aktiviert, %3 ausgewählt)</translation>
+        <translation> (%1 installiert, %2 aktiviert, %3 ausgewählt)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 installiert, %2 aktiviert)</translation>
+        <translation> (%1 installiert, %2 aktiviert)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3561,7 +3561,7 @@ Bist du dir sicher, du willst das tun?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 Installiert, %2 Ausgewählt)</translation>
+        <translation type="vanished"> (%1 Installiert, %2 Ausgewählt)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3624,7 +3624,7 @@ Bist du dir sicher, du willst das tun?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3761,21 +3761,21 @@ Bist du dir sicher, du willst das tun?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit-Programm</translation>
+        <translation type="vanished">MCEdit-Programm</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit-Ordner</translation>
+        <translation type="vanished">MCEdit-Ordner</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Fehler bei der Überprüfung der MCEdit-Installation:
+        <translation type="vanished">Fehler bei der Überprüfung der MCEdit-Installation:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>Die MCEdit Konfiguration scheint OK zu sein</translation>
+        <translation type="vanished">Die MCEdit Konfiguration scheint OK zu sein</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3801,7 +3801,7 @@ Bist du dir sicher, du willst das tun?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Konnte Native Jar &apos;%1&apos; nicht nach &apos;%2&apos; entpacken</translation>
+        <translation type="vanished">Konnte Native Jar &apos;%1&apos; nicht nach &apos;%2&apos; entpacken</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4751,7 +4751,7 @@ HINWEIS: Stellen Sie sicher, dass Sie vor der Aktualisierung eine Sicherungskopi
     </message>
     <message>
         <source>Search...</source>
-        <translation>Suche...</translation>
+        <translation type="vanished">Suche...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4819,7 +4819,7 @@ HINWEIS: Stellen Sie sicher, dass Sie vor der Aktualisierung eine Sicherungskopi
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Datei %1 konnte nicht zum lesen geöffnet werden: %2</translation>
+        <translation type="vanished">Datei %1 konnte nicht zum lesen geöffnet werden: %2</translation>
     </message>
 </context>
 <context>
@@ -4891,7 +4891,7 @@ HINWEIS: Stellen Sie sicher, dass Sie vor der Aktualisierung eine Sicherungskopi
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -5140,32 +5140,32 @@ Was möchten sie mit %2 tun?</translation>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Fehler beim Erstellen einer neuen Instanz:
+        <translation type="vanished">Fehler beim Erstellen einer neuen Instanz:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Fehler beim Erstellen einer neuen Instanz.</translation>
+        <translation type="vanished">Fehler beim Erstellen einer neuen Instanz.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Entfernen alter, kollidierender Dateien...</translation>
+        <translation type="vanished">Entfernen alter, kollidierender Dateien...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Alte kollidierende Dateien konnten nicht entfernt werden.</translation>
+        <translation type="vanished">Alte kollidierende Dateien konnten nicht entfernt werden.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Überspringen</translation>
+        <translation type="vanished">Überspringen</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Herunterladen der Spieldateien fehlgeschlagen: %1</translation>
+        <translation type="vanished">Herunterladen der Spieldateien fehlgeschlagen: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Spieldateien werden heruntergeladen</translation>
+        <translation type="vanished">Spieldateien werden heruntergeladen</translation>
     </message>
 </context>
 <context>
@@ -5842,7 +5842,7 @@ Achten Sie darauf, dass der maximale Speicherwert niedriger ist.</translation>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Die bereitgestellte Zip-Datei konnte nicht geöffnet werden.</translation>
+        <translation type="vanished">Die bereitgestellte Zip-Datei konnte nicht geöffnet werden.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5915,7 +5915,7 @@ Achten Sie darauf, dass der maximale Speicherwert niedriger ist.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
 </context>
 <context>
@@ -6946,7 +6946,7 @@ Möchtest du die Demo starten?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -7215,7 +7215,7 @@ Möglicherweise musst du deine Mods anpassen, da das Spiel immer noch in Dateien
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Automatischer Java-Download</translation>
+        <translation type="vanished">&amp;Automatischer Java-Download</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7229,11 +7229,11 @@ Möglicherweise musst du deine Mods anpassen, da das Spiel immer noch in Dateien
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mods:</translation>
+        <translation type="vanished">&amp;Mods:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Symbole:</translation>
+        <translation type="vanished">&amp;Symbole:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -7257,7 +7257,7 @@ Möglicherweise musst du deine Mods anpassen, da das Spiel immer noch in Dateien
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Wiederholungsgrenze:</translation>
+        <translation type="vanished">Wiederholungsgrenze:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7964,15 +7964,15 @@ Bitte versuche es erneut.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Öffentliches Modpack</translation>
+        <translation type="vanished">Öffentliches Modpack</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Drittanbieter-Modpacks</translation>
+        <translation type="vanished">Drittanbieter-Modpacks</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Private Modpacks</translation>
+        <translation type="vanished">Private Modpacks</translation>
     </message>
 </context>
 <context>
@@ -8086,11 +8086,11 @@ Bitte versuche es erneut.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Aufgabe abgebrochen</translation>
+        <translation type="vanished">Aufgabe abgebrochen</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
+        <translation type="vanished">Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8442,11 +8442,11 @@ Grund:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Datei konnte nicht erstellt werden</translation>
+        <translation type="vanished">Datei konnte nicht erstellt werden</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Konnte nicht hinzugefügt werden:</translation>
+        <translation type="vanished">Konnte nicht hinzugefügt werden:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8454,11 +8454,11 @@ Grund:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Lesen und Komprimieren fehlgeschlagen für %1</translation>
+        <translation type="vanished">Lesen und Komprimieren fehlgeschlagen für %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Ein ZIP-Fehler ist aufgetreten</translation>
+        <translation type="vanished">Ein ZIP-Fehler ist aufgetreten</translation>
     </message>
 </context>
 <context>
@@ -8469,7 +8469,7 @@ Grund:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Dateiaufzählung im Archiv fehlgeschlagen</translation>
+        <translation type="vanished">Dateiaufzählung im Archiv fehlgeschlagen</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8483,7 +8483,7 @@ Grund:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Die Datei %1 konnte nicht bearbeitet werden</translation>
+        <translation type="vanished">Die Datei %1 konnte nicht bearbeitet werden</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8496,7 +8496,7 @@ Grund:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Extrahierung der Datei %1 nach %2 fehlgeschlagen</translation>
+        <translation type="vanished">Extrahierung der Datei %1 nach %2 fehlgeschlagen</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8527,7 +8527,7 @@ Grund:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Aufgabe abgebrochen</translation>
+        <translation type="vanished">Aufgabe abgebrochen</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8721,7 +8721,7 @@ Grund:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Zentralen Mod-Ordner in einem Dateimanager öffnen.</translation>
+        <translation type="vanished">Zentralen Mod-Ordner in einem Dateimanager öffnen.</translation>
     </message>
     <message>
         <source>Dele&amp;te Instance</source>
@@ -8977,7 +8977,7 @@ Grund:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Instanzen</translation>
+        <translation type="vanished">&amp;Instanzen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8986,11 +8986,11 @@ Grund:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Startprogramm &amp;Wurzel</translation>
+        <translation type="vanished">Startprogramm &amp;Wurzel</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Zentrale Mods</translation>
+        <translation type="vanished">&amp;Zentrale Mods</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -9004,7 +9004,7 @@ Grund:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Instanzen Symbole</translation>
+        <translation type="vanished">Instanzen Symbole</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -9013,7 +9013,7 @@ Grund:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Protokolle</translation>
+        <translation type="vanished">Protokolle</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -9084,7 +9084,7 @@ Grund:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>I&amp;con Design</translation>
+        <translation type="vanished">I&amp;con Design</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -9093,7 +9093,7 @@ Grund:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Katzenpakete</translation>
+        <translation type="vanished">Katzenpakete</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -9102,7 +9102,7 @@ Grund:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9621,15 +9621,15 @@ Grund:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Aufgabe abgebrochen</translation>
+        <translation type="vanished">Aufgabe abgebrochen</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
+        <translation type="vanished">Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9927,7 +9927,7 @@ Bist du sicher?</translation>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Bereinigen des Metadaten-Caches fehlgeschlagen!
+        <translation type="vanished">Bereinigen des Metadaten-Caches fehlgeschlagen!
 Um den Metadaten-Cache manuell zu bereinigen, klicke auf Ordner -&gt; Launcher-Stammordner, und nach dem Schließen des Launchers, lösche den Ordner &quot;meta&quot;
 </translation>
     </message>
@@ -10002,7 +10002,7 @@ Fortfahren?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Instanz umbenennen</translation>
+        <translation type="vanished">Instanz umbenennen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -10169,15 +10169,15 @@ Es kann nur mit einer Datei im %1 Format aktualisiert werden
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Aufgabe abgebrochen</translation>
+        <translation type="vanished">Aufgabe abgebrochen</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
+        <translation type="vanished">Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -11454,7 +11454,7 @@ Du musst wahrscheinlich den Pfad ändern - berücksichtige hierzu die Mods Websi
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Ordner</translation>
+        <translation type="vanished">Ordner</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -11501,11 +11501,11 @@ Warnung: Diese Resource ist anderswo fest verknüpft. Durch die Bearbeitung wird
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktivieren</translation>
+        <translation type="vanished">Aktivieren</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Bild</translation>
+        <translation type="vanished">Bild</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -11663,12 +11663,12 @@ Ignorieren könnte das Spiel unspielbar machen.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Aktivieren bestätigen</translation>
+        <translation type="vanished">Aktivieren bestätigen</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Die aktivierte Mod erfordert %n Mod.
 </numerusform>
             <numerusform>Die aktivierte Mod erfordert %n Mods.
@@ -11678,25 +11678,25 @@ Ignorieren könnte das Spiel unspielbar machen.</translation>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Möchten Sie diese ebenfalls aktivieren?
+        <translation type="vanished">Möchten Sie diese ebenfalls aktivieren?
 Sie zu ignorieren könnte das Spiel unspielbar machen.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Aktiviere nur ausgewählte</translation>
+        <translation type="vanished">Aktiviere nur ausgewählte</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Aktiviere erforderliche</translation>
+        <translation type="vanished">Aktiviere erforderliche</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Deaktivierung bestätigen</translation>
+        <translation type="vanished">Deaktivierung bestätigen</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Die deaktivierte Mod wird von %n Mod erfordert.
 </numerusform>
             <numerusform>Die deaktivierte Mod wird von %n Mods erfordert.
@@ -11706,16 +11706,16 @@ Sie zu ignorieren könnte das Spiel unspielbar machen.</translation>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Möchten Sie sie ebenfalls deaktivieren?
+        <translation type="vanished">Möchten Sie sie ebenfalls deaktivieren?
 Sie zu ignorieren könnte das Spiel unspielbar machen.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Deaktiviere nur ausgewählte</translation>
+        <translation type="vanished">Deaktiviere nur ausgewählte</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Deaktiviere Erforderliche</translation>
+        <translation type="vanished">Deaktiviere Erforderliche</translation>
     </message>
     <message>
         <source>Where the mod was downloaded from.</source>
@@ -11911,11 +11911,11 @@ Sie zu ignorieren könnte das Spiel unspielbar machen.</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Abgebrochen</translation>
+        <translation type="vanished">Abgebrochen</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Herunterladen vom Benutzer gestoppt.</translation>
+        <translation type="vanished">Herunterladen vom Benutzer gestoppt.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11925,7 +11925,7 @@ Sie zu ignorieren könnte das Spiel unspielbar machen.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11952,7 +11952,7 @@ Bist du dir sicher, dass du fortfahren möchtest?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Das Mod-Update wurde abgebrochen!</translation>
+        <translation type="vanished">Das Mod-Update wurde abgebrochen!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -12105,7 +12105,7 @@ Möchten Sie sie deaktivieren?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Benutzerdefinierte Minecraft-Jar Datei konnte nicht erstellt werden.</translation>
+        <translation type="vanished">Benutzerdefinierte Minecraft-Jar Datei konnte nicht erstellt werden.</translation>
     </message>
 </context>
 <context>
@@ -12908,31 +12908,31 @@ HINWEIS: Stellen Sie sicher, dass Sie vor der Aktualisierung eine Sicherungskopi
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>%1 wird angefragt</translation>
+        <translation type="vanished">%1 wird angefragt</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>unbekannt</translation>
+        <translation type="vanished">unbekannt</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 pro Sekunde (ca. %2 verbleibend)</translation>
+        <translation type="vanished">%1 pro Sekunde (ca. %2 verbleibend)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B pro Sekunde</translation>
+        <translation type="vanished">0 B pro Sekunde</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Anforderungsrate für %n Sekunde begrenzt: Versuchen Sie es nach %1</numerusform>
             <numerusform>Anforderungsrate für %n Sekunden begrenzt: Versuchen Sie es nach %1</numerusform>
         </translation>
@@ -12940,7 +12940,7 @@ HINWEIS: Stellen Sie sicher, dass Sie vor der Aktualisierung eine Sicherungskopi
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Rate begrenzt: Warte %1 Sekunde</numerusform>
             <numerusform>Rate begrenzt: Warte %1 Sekunden</numerusform>
         </translation>
@@ -13798,24 +13798,24 @@ Fehlermeldung: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>Pixmap Cache-Fehler durch Verdrängung passierten zu schnell, da Cache Limit erreicht hat wird nichts unternommen</translation>
+        <translation type="vanished">Pixmap Cache-Fehler durch Verdrängung passierten zu schnell, da Cache Limit erreicht hat wird nichts unternommen</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>Pixmap Cache-Fehler durch Verdrängung passierten zu schnell, Cache-Größe wird erhöht auf</translation>
+        <translation type="vanished">Pixmap Cache-Fehler durch Verdrängung passierten zu schnell, Cache-Größe wird erhöht auf</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Starte Nach-Start-Befehl: %1</translation>
+        <translation type="vanished">Starte Nach-Start-Befehl: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Nach-Start-Befehl fehlgeschlagen mit Status %1.
+        <translation type="vanished">Nach-Start-Befehl fehlgeschlagen mit Status %1.
 
 </translation>
     </message>
@@ -13823,7 +13823,7 @@ Fehlermeldung: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Nach-Start-Befehl erfolgreich ausgeführt.
+        <translation type="vanished">Nach-Start-Befehl erfolgreich ausgeführt.
 
 </translation>
     </message>
@@ -13832,13 +13832,13 @@ Fehlermeldung: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Vor-Start-Befehl wird ausgeführt: %1</translation>
+        <translation type="vanished">Vor-Start-Befehl wird ausgeführt: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Vor-Start-Befehl fehlgeschlagen mit Status %1.
+        <translation type="vanished">Vor-Start-Befehl fehlgeschlagen mit Status %1.
 
 </translation>
     </message>
@@ -13846,7 +13846,7 @@ Fehlermeldung: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Vor-Start-Befehl erfolgreich ausgeführt.
+        <translation type="vanished">Vor-Start-Befehl erfolgreich ausgeführt.
 
 </translation>
     </message>
@@ -14743,11 +14743,11 @@ Wollen Sie mit der Verkürzung fortfahren?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Hochladen der Logs abgebrochen</translation>
+        <translation type="vanished">Hochladen der Logs abgebrochen</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
+        <translation type="vanished">Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -14840,11 +14840,11 @@ Fehlermeldung: %1</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>Konnte %1 nicht zum Lesen öffnen: %2</translation>
+        <translation type="vanished">Konnte %1 nicht zum Lesen öffnen: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>Konnte %1 nicht als json laden: %2</translation>
+        <translation type="vanished">Konnte %1 nicht als json laden: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -14908,7 +14908,7 @@ Fehlermeldung: %1</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Ungültige Order-Datei Version, %1 erwartet</translation>
+        <translation type="vanished">Ungültige Order-Datei Version, %1 erwartet</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -15075,7 +15075,7 @@ Diese Meldung wird so lange angezeigt, bis Sie dieses Argument aus den JVM-Argum
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Unbekannte Format-Version!</translation>
+        <translation type="vanished">Unbekannte Format-Version!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -15099,11 +15099,11 @@ Diese Meldung wird so lange angezeigt, bis Sie dieses Argument aus den JVM-Argum
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Pfad ist leer</translation>
+        <translation type="vanished">Pfad ist leer</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Der Pfad scheint kein MCEdit Pfad zu sein</translation>
+        <translation type="vanished">Der Pfad scheint kein MCEdit Pfad zu sein</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -15671,11 +15671,11 @@ Möchtest du fortfahren?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Netzwerk-Fehler: %1</translation>
+        <translation type="vanished">Netzwerk-Fehler: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Fehler: %1 hat den unerwarteten Status-Code %2 ausgegeben. %3</translation>
+        <translation type="vanished">Fehler: %1 hat den unerwarteten Status-Code %2 ausgegeben. %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -15808,7 +15808,7 @@ Fehlermeldung: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Unbekannt</translation>
+        <translation type="vanished">Unbekannt</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -15821,7 +15821,7 @@ Fehlermeldung: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>Datenpakete</translation>
+        <translation type="vanished">Datenpakete</translation>
     </message>
 </context>
 <context>
@@ -15829,12 +15829,12 @@ Fehlermeldung: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>Datenpakete</translation>
+        <translation type="vanished">Datenpakete</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>Datenpaket</translation>
+        <translation type="vanished">Datenpaket</translation>
     </message>
 </context>
 <context>
@@ -15842,7 +15842,7 @@ Fehlermeldung: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>Mods</translation>
+        <translation type="vanished">Mods</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -15854,12 +15854,12 @@ Fehlermeldung: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>Modifikationen</translation>
+        <translation type="vanished">Modifikationen</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>Mod</translation>
+        <translation type="vanished">Mod</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -15890,7 +15890,7 @@ Fehlermeldung: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Du hast %1 ausgwewählte Ressourcen
+        <translation type="vanished">Du hast %1 ausgwewählte Ressourcen
 Bist du dir sicher, dass du diesen Dialog schließen möchtest?</translation>
     </message>
     <message>
@@ -15915,7 +15915,7 @@ Bist du dir sicher, dass du diesen Dialog schließen möchtest?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -15966,7 +15966,6 @@ Bist du sicher das du diesen dialog schließen willst?</numerusform>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>Ressourcen</translation>
     </message>
     <message>
@@ -16027,7 +16026,7 @@ Bitte aktualisiere %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>Ressourcenpakete</translation>
+        <translation type="vanished">Ressourcenpakete</translation>
     </message>
 </context>
 <context>
@@ -16035,12 +16034,12 @@ Bitte aktualisiere %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>Ressourcenpakete</translation>
+        <translation type="vanished">Ressourcenpakete</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>Ressourcenpaket</translation>
+        <translation type="vanished">Ressourcenpaket</translation>
     </message>
 </context>
 <context>
@@ -16172,12 +16171,12 @@ Vermutlich hat der Autor Launcher von Drittanbietern blockiert.</translation>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>Ressourcen</translation>
+        <translation type="vanished">Ressourcen</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>Ressource</translation>
+        <translation type="vanished">Ressource</translation>
     </message>
 </context>
 <context>
@@ -16185,7 +16184,7 @@ Vermutlich hat der Autor Launcher von Drittanbietern blockiert.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>Shaderpakete</translation>
+        <translation type="vanished">Shaderpakete</translation>
     </message>
 </context>
 <context>
@@ -16193,12 +16192,12 @@ Vermutlich hat der Autor Launcher von Drittanbietern blockiert.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>Shaderpakete</translation>
+        <translation type="vanished">Shaderpakete</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>Shaderpaket</translation>
+        <translation type="vanished">Shaderpaket</translation>
     </message>
 </context>
 <context>
@@ -16206,7 +16205,7 @@ Vermutlich hat der Autor Launcher von Drittanbietern blockiert.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>Texturpakete</translation>
+        <translation type="vanished">Texturpakete</translation>
     </message>
 </context>
 <context>
@@ -16214,12 +16213,12 @@ Vermutlich hat der Autor Launcher von Drittanbietern blockiert.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>Texturpakete</translation>
+        <translation type="vanished">Texturpakete</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>Texturpaket</translation>
+        <translation type="vanished">Texturpaket</translation>
     </message>
 </context>
 <context>
@@ -16248,14 +16247,14 @@ Vermutlich hat der Autor Launcher von Drittanbietern blockiert.</translation>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Achtung: Diese Ressource ist symbolisch von woanders verlinkt. Durch die Bearbeitung wird auch das Original verändert.
 Absoluter Pfad: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Warnung: Diese Resource ist anderswo fest verknüpft. Durch die Bearbeitung wird auch das Original verändert.</translation>
     </message>
     <message>
@@ -16265,7 +16264,7 @@ Warnung: Diese Resource ist anderswo fest verknüpft. Durch die Bearbeitung wird
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktivieren</translation>
+        <translation type="vanished">Aktivieren</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -16393,11 +16392,11 @@ Diese Ressource ist an anderer Stelle fest verlinkt. Durch Bearbeiten wird auch 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktivieren</translation>
+        <translation type="vanished">Aktivieren</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Bild</translation>
+        <translation type="vanished">Bild</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -16561,11 +16560,11 @@ Bist du sicher?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Abgebrochen</translation>
+        <translation type="vanished">Abgebrochen</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Herunterladen vom Benutzer gestoppt.</translation>
+        <translation type="vanished">Herunterladen vom Benutzer gestoppt.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -16575,7 +16574,7 @@ Bist du sicher?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -16599,7 +16598,7 @@ Sind Sie sicher, dass Sie das tun möchten?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Der Ressourcenpakets Updater wurde abgebrochen!</translation>
+        <translation type="vanished">Der Ressourcenpakets Updater wurde abgebrochen!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -16629,7 +16628,7 @@ Sind Sie sicher, dass Sie das tun möchten?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Sie sind im Begriff, die Metadaten für %1 Ressource Paket zu entfernen.
+        <translation type="vanished">Sie sind im Begriff, die Metadaten für %1 Ressource Paket zu entfernen.
 Bist du sicher?</translation>
     </message>
     <message>
@@ -16709,7 +16708,7 @@ Bist du sicher?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -17057,15 +17056,15 @@ Bist du sicher?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbruch</translation>
+        <translation type="vanished">Abbruch</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Screenshot hochladen abgebrochen</translation>
+        <translation type="vanished">Screenshot hochladen abgebrochen</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
+        <translation type="vanished">Die Aufgabe wurde vom Benutzer abgebrochen.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -17082,10 +17081,20 @@ Bist du sicher?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Du bist dabei, %1 Bildschirmfotos zu löschen.
+        <translation type="vanished">Du bist dabei, %1 Bildschirmfotos zu löschen.
 Diese Elemente werden wahrscheinlich unwiderruflich gelöscht.
 
 Bist Du Dir sicher?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -17433,11 +17442,11 @@ Bist du sicher?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Abgebrochen</translation>
+        <translation type="vanished">Abgebrochen</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Herunterladen vom Benutzer gestoppt.</translation>
+        <translation type="vanished">Herunterladen vom Benutzer gestoppt.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -17447,7 +17456,7 @@ Bist du sicher?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -17471,7 +17480,7 @@ Sind Sie sicher, dass Sie das tun möchten?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Der Shader-Paket-Updater wurde abgebrochen!</translation>
+        <translation type="vanished">Der Shader-Paket-Updater wurde abgebrochen!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -17501,7 +17510,7 @@ Sind Sie sicher, dass Sie das tun möchten?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Sie sind dabei, die Metadaten für %1 Shaderpakete zu entfernen.
+        <translation type="vanished">Sie sind dabei, die Metadaten für %1 Shaderpakete zu entfernen.
 Sind Sie sicher?</translation>
     </message>
     <message>
@@ -17514,7 +17523,7 @@ Sind Sie sicher?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Skin wird gelöscht</translation>
+        <translation type="vanished">Skin wird gelöscht</translation>
     </message>
 </context>
 <context>
@@ -17774,7 +17783,7 @@ Bist du dir sicher?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>Deutung der Antwort vom Abrufen der Nutzer*In-UUID fehlgeschlagen</translation>
+        <translation type="vanished">Deutung der Antwort vom Abrufen der Nutzer*In-UUID fehlgeschlagen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -17783,7 +17792,7 @@ Bist du dir sicher?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>Deutung der Antwort aus dem Abrufen des Nutzer*In-Profils fehlgeschlagen</translation>
+        <translation type="vanished">Deutung der Antwort aus dem Abrufen des Nutzer*In-Profils fehlgeschlagen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -17808,7 +17817,7 @@ Bist du dir sicher?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Skin wird hochgeladen</translation>
+        <translation type="vanished">Skin wird hochgeladen</translation>
     </message>
 </context>
 <context>
@@ -17970,7 +17979,7 @@ Bist du dir sicher?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Modpack konnte nicht entpackt werden</translation>
+        <translation type="vanished">Modpack konnte nicht entpackt werden</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -18036,7 +18045,7 @@ Bist du dir sicher?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Modpack konnte nicht entpackt werden</translation>
+        <translation type="vanished">Modpack konnte nicht entpackt werden</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -18053,15 +18062,15 @@ Bist du dir sicher?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Konnte &quot;bin/modpack.jar&quot; nicht öffnen!</translation>
+        <translation type="vanished">Konnte &quot;bin/modpack.jar&quot; nicht öffnen!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Konnte &quot;fmlversion.properties&quot; nicht öffnen!</translation>
+        <translation type="vanished">Konnte &quot;fmlversion.properties&quot; nicht öffnen!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Konnte &quot;version.json&quot; nicht öffnen!</translation>
+        <translation type="vanished">Konnte &quot;version.json&quot; nicht öffnen!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -18086,7 +18095,7 @@ Bist du dir sicher?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Konnte &quot;forgeversion.properties&quot; nicht öffnen</translation>
+        <translation type="vanished">Konnte &quot;forgeversion.properties&quot; nicht öffnen</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -18175,11 +18184,11 @@ inheritsFrom nicht gefunden</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktivieren</translation>
+        <translation type="vanished">Aktivieren</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Bild</translation>
+        <translation type="vanished">Bild</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -18325,11 +18334,11 @@ Bist du sicher?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Abgebrochen</translation>
+        <translation type="vanished">Abgebrochen</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Herunterladen vom Benutzer gestoppt.</translation>
+        <translation type="vanished">Herunterladen vom Benutzer gestoppt.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -18339,7 +18348,7 @@ Bist du sicher?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abbrechen</translation>
+        <translation type="vanished">Abbrechen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -18363,7 +18372,7 @@ Sind Sie sicher, dass Sie das tun möchten?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Der Texturpaket-Updater wurde abgebrochen!</translation>
+        <translation type="vanished">Der Texturpaket-Updater wurde abgebrochen!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -18393,7 +18402,7 @@ Sind Sie sicher, dass Sie das tun möchten?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Sie sind dabei, die Metadaten für %1 Texturpakete zu entfernen.
+        <translation type="vanished">Sie sind dabei, die Metadaten für %1 Texturpakete zu entfernen.
 Bist Sie sicher?</translation>
     </message>
 </context>
@@ -19076,7 +19085,7 @@ Bitte wechsel zu einer der folgenden Java-Versionen für diese Instanz:</transla
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Instanz-Profil konnte nicht geladen werden.</translation>
+        <translation type="vanished">Instanz-Profil konnte nicht geladen werden.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -19445,30 +19454,30 @@ Bitte füge dein Mojang- oder Minecraft-Konto hinzu.</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Symbolleistenaktionen anpassen</translation>
+        <translation type="vanished">Symbolleistenaktionen anpassen</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Diese Welt ist symbolisch mit einer anderen verlinkt.</translation>
+        <translation type="vanished">Diese Welt ist symbolisch mit einer anderen verlinkt.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Diese Welt ist woanders fest verknüpft.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Achtung: Diese Welt ist symbolisch von anderswo verbunden. Durch die Bearbeitung wird auch das Original verändert.
+        <translation type="vanished">Achtung: Diese Welt ist symbolisch von anderswo verbunden. Durch die Bearbeitung wird auch das Original verändert.
 Kanonischer Pfad: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Achtung: Diese Welt ist woanders fest verknüpft.</translation>
+        <translation type="vanished">Achtung: Diese Welt ist woanders fest verknüpft.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -19506,7 +19515,7 @@ Kanonischer Pfad: %1</translation>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Info</translation>
+        <translation type="vanished">Info</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -19530,7 +19539,7 @@ Kanonischer Pfad: %1</translation>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Informationen und Warnungen über die Welt.</translation>
+        <translation type="vanished">Informationen und Warnungen über die Welt.</translation>
     </message>
 </context>
 <context>
@@ -19571,7 +19580,7 @@ Kanonischer Pfad: %1</translation>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -19656,26 +19665,26 @@ Willst du fortfahren?</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Öffne Welt in MCEdit</translation>
+        <translation type="vanished">Öffne Welt in MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>Kein MCEdit gefunden oder aufgesetzt!</translation>
+        <translation type="vanished">Kein MCEdit gefunden oder aufgesetzt!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>Du hast kein MCEdit aufgesetzt oder es wurde verschoben.
+        <translation type="vanished">Du hast kein MCEdit aufgesetzt oder es wurde verschoben.
 Du kannst es in den globalen Einstellungen aufsetzen.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>Fehler beim Starten von MCEdit!</translation>
+        <translation type="vanished">Fehler beim Starten von MCEdit!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit konnte nicht gestartet werden.
+        <translation type="vanished">MCEdit konnte nicht gestartet werden.
 Es muss vielleicht neu installiert werden.</translation>
     </message>
     <message>

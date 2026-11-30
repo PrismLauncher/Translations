@@ -1257,7 +1257,7 @@ Is féidir leat an fhadhb seo a réiteach trí /tmp a athfheistiú mar &apos;exe
     <name>BlockedModsDialog</name>
     <message>
         <source>All mods found</source>
-        <translation>Thángthas ar gach leasuithe</translation>
+        <translation type="vanished">Thángthas ar gach leasuithe</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1337,11 +1337,11 @@ Is féidir leat an fhadhb seo a réiteach trí /tmp a athfheistiú mar &apos;exe
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Cápa a threalmhú</translation>
+        <translation type="vanished">Cápa a threalmhú</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Ag baint an chlóca</translation>
+        <translation type="vanished">Ag baint an chlóca</translation>
     </message>
 </context>
 <context>
@@ -1928,7 +1928,7 @@ Is féidir leat an fhadhb seo a réiteach trí /tmp a athfheistiú mar &apos;exe
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ritheann an t-ordú réamhlainseála sula seoltar an sampla agus ritheann an t-ordú iar-scoir tar éis dó scoir.&lt;/p&gt;&lt;p&gt;Rithfear an dá cheann i bhfillteán oibre an lainseálaí le hathróga comhshaoil breise:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Ainm an sampla&lt;/li&gt;&lt;li&gt;$INST_ID - ID an sampla (ainm a fhillteáin)&lt;/li&gt;&lt;li&gt;$INST_DIR - cosán absalóideach an sampla&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - cosán absalóideach Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - dénártha Java a úsáidtear le haghaidh lainseála&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - paraiméadair líne ordaithe a úsáidtear le haghaidh lainseála (rabhadh: ní oibreoidh sé i gceart má tá spásanna sna hargóintí)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ceadaíonn an t-ordú fillteáin lainseáil ag baint úsáide as clár fillteáin breise (cosúil le &apos;optirun&apos; ar Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ritheann an t-ordú réamhlainseála sula seoltar an sampla agus ritheann an t-ordú iar-scoir tar éis dó scoir.&lt;/p&gt;&lt;p&gt;Rithfear an dá cheann i bhfillteán oibre an lainseálaí le hathróga comhshaoil breise:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Ainm an sampla&lt;/li&gt;&lt;li&gt;$INST_ID - ID an sampla (ainm a fhillteáin)&lt;/li&gt;&lt;li&gt;$INST_DIR - cosán absalóideach an sampla&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - cosán absalóideach Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - dénártha Java a úsáidtear le haghaidh lainseála&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - paraiméadair líne ordaithe a úsáidtear le haghaidh lainseála (rabhadh: ní oibreoidh sé i gceart má tá spásanna sna hargóintí)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ceadaíonn an t-ordú fillteáin lainseáil ag baint úsáide as clár fillteáin breise (cosúil le &apos;optirun&apos; ar Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2063,18 +2063,18 @@ Is féidir leat an fhadhb seo a réiteach trí /tmp a athfheistiú mar &apos;exe
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Gan aitheantas</translation>
+        <translation type="vanished">Gan aitheantas</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Cumasaigh</translation>
+        <translation type="vanished">Cumasaigh</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Íomhá</translation>
+        <translation type="vanished">Íomhá</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2221,11 +2221,11 @@ An bhfuil tú cinnte?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Tobscortha</translation>
+        <translation type="vanished">Tobscortha</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Stopadh an íoslódáil ag an úsáideoir.</translation>
+        <translation type="vanished">Stopadh an íoslódáil ag an úsáideoir.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2236,7 +2236,7 @@ An bhfuil tú cinnte?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2260,7 +2260,7 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Cuireadh deireadh leis an nuashonraitheoir pacáiste sonraí!</translation>
+        <translation type="vanished">Cuireadh deireadh leis an nuashonraitheoir pacáiste sonraí!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2290,7 +2290,7 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Tá tú ar tí na meiteashonraí a bhaint do %1 phacáiste sonraí.
+        <translation type="vanished">Tá tú ar tí na meiteashonraí a bhaint do %1 phacáiste sonraí.
 An bhfuil tú cinnte?</translation>
     </message>
 </context>
@@ -2536,7 +2536,7 @@ Ní féidir an sampla seo a sheoladh mar gheall ar easpa leabharlann nó nár í
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
 </context>
 <context>
@@ -2652,15 +2652,15 @@ Ní féidir an sampla seo a sheoladh mar gheall ar easpa leabharlann nó nár í
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tasc tobscortha</translation>
+        <translation type="vanished">Tasc tobscortha</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
+        <translation type="vanished">Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
 </context>
 <context>
@@ -2964,7 +2964,7 @@ Ní féidir an sampla seo a sheoladh mar gheall ar easpa leabharlann nó nár í
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Tá tú ar tí %1 mhír a bhaint.
+        <translation type="vanished">Tá tú ar tí %1 mhír a bhaint.
 D’fhéadfadh sé seo a bheith buan agus imeoidh siad as an bhfillteán.
 
 An bhfuil tú cinnte?</translation>
@@ -2974,7 +2974,7 @@ An bhfuil tú cinnte?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>Tá tú ar tí %n mír a bhaint amach.
 D’fhéadfadh sé seo a bheith buan, agus imeoidh siad ón bhfillteán.
 
@@ -3078,15 +3078,15 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 suiteáilte, %2 cumasaithe, %3 roghnaithe)</translation>
+        <translation> (%1 suiteáilte, %2 cumasaithe, %3 roghnaithe)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 suiteáilte, %2 cumasaithe)</translation>
+        <translation> (%1 suiteáilte, %2 cumasaithe)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 suiteáilte, %2 roghnaithe)</translation>
+        <translation type="vanished"> (%1 suiteáilte, %2 roghnaithe)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3207,7 +3207,7 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3330,21 +3330,21 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>Feidhmchlár MCEdit</translation>
+        <translation type="vanished">Feidhmchlár MCEdit</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>Fillteán MCEdit</translation>
+        <translation type="vanished">Fillteán MCEdit</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Earráid agus suiteáil MCEdit á seiceáil:
+        <translation type="vanished">Earráid agus suiteáil MCEdit á seiceáil:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>Is cosúil go bhfuil socrú MCEdit ceart go leor</translation>
+        <translation type="vanished">Is cosúil go bhfuil socrú MCEdit ceart go leor</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="248"/>
@@ -3384,7 +3384,7 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Níorbh fhéidir an jar dúchasach &apos;%1&apos; a bhaint go dtí an ceann scríbe &apos;%2&apos;</translation>
+        <translation type="vanished">Níorbh fhéidir an jar dúchasach &apos;%1&apos; a bhaint go dtí an ceann scríbe &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4128,7 +4128,7 @@ Déan iarracht arís.</translation>
     </message>
     <message>
         <source>Search...</source>
-        <translation>Cuardaigh...</translation>
+        <translation type="vanished">Cuardaigh...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4196,7 +4196,7 @@ Déan iarracht arís.</translation>
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Níorbh fhéidir comhad %1 a oscailt le léamh: %2</translation>
+        <translation type="vanished">Níorbh fhéidir comhad %1 a oscailt le léamh: %2</translation>
     </message>
 </context>
 <context>
@@ -4258,7 +4258,7 @@ Déan iarracht arís.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4487,32 +4487,32 @@ Cad ba mhaith leat a dhéanamh le %2?</translation>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Earráid ag cruthú ásc nua: 
+        <translation type="vanished">Earráid ag cruthú ásc nua: 
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Earráid ag cruthú ásc nua.</translation>
+        <translation type="vanished">Earráid ag cruthú ásc nua.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Seanchomhaid choimhlintí á mbaint...</translation>
+        <translation type="vanished">Seanchomhaid choimhlintí á mbaint...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Theip ar chomhaid choinbhleacha seanchaite a bhaint.</translation>
+        <translation type="vanished">Theip ar chomhaid choinbhleacha seanchaite a bhaint.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Léim</translation>
+        <translation type="vanished">Léim</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Níorbh fhéidir comhaid chluiche a íoslódáil: %1</translation>
+        <translation type="vanished">Níorbh fhéidir comhaid chluiche a íoslódáil: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Comhaid chluiche á n-íoslódáil</translation>
+        <translation type="vanished">Comhaid chluiche á n-íoslódáil</translation>
     </message>
 </context>
 <context>
@@ -5018,7 +5018,7 @@ Déan cinnte go bhfuil an luach cuimhne uasta níos ísle.</translation>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Ní féidir an comhad zip a cuireadh ar fáil a oscailt.</translation>
+        <translation type="vanished">Ní féidir an comhad zip a cuireadh ar fáil a oscailt.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5103,7 +5103,7 @@ Déan cinnte go bhfuil an luach cuimhne uasta níos ísle.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
 </context>
 <context>
@@ -6028,7 +6028,7 @@ Ar mhaith leat an taispeántas a imirt?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -6323,7 +6323,7 @@ B’fhéidir go mbeidh ort do mhodhanna a shocrú mar tá an cluiche fós ag log
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Leasuithe:</translation>
+        <translation type="vanished">&amp;Leasuithe:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="122"/>
@@ -6337,7 +6337,7 @@ B’fhéidir go mbeidh ort do mhodhanna a shocrú mar tá an cluiche fós ag log
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>De&amp;ilbhíní:</translation>
+        <translation type="vanished">De&amp;ilbhíní:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="463"/>
@@ -6427,7 +6427,7 @@ B’fhéidir go mbeidh ort do mhodhanna a shocrú mar tá an cluiche fós ag log
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Íoslódáil Uathoibríoch Java:</translation>
+        <translation type="vanished">&amp;Íoslódáil Uathoibríoch Java:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -6552,7 +6552,7 @@ B’fhéidir go mbeidh ort do mhodhanna a shocrú mar tá an cluiche fós ag log
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Teorainn Athiarrachta:</translation>
+        <translation type="vanished">Teorainn Athiarrachta:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -6935,15 +6935,15 @@ Déan iarracht arís.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Modpack Poiblí</translation>
+        <translation type="vanished">Modpack Poiblí</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Modpack Tríú Páirtí</translation>
+        <translation type="vanished">Modpack Tríú Páirtí</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Modpack Príobháideach</translation>
+        <translation type="vanished">Modpack Príobháideach</translation>
     </message>
 </context>
 <context>
@@ -7041,11 +7041,11 @@ Déan iarracht arís.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tasc tobscortha</translation>
+        <translation type="vanished">Tasc tobscortha</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
+        <translation type="vanished">Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -7325,19 +7325,19 @@ Cúis:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Níorbh fhéidir comhad a chruthú</translation>
+        <translation type="vanished">Níorbh fhéidir comhad a chruthú</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Níorbh fhéidir a chur leis:</translation>
+        <translation type="vanished">Níorbh fhéidir a chur leis:</translation>
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Níorbh fhéidir %1 a léamh agus a chomhbhrú</translation>
+        <translation type="vanished">Níorbh fhéidir %1 a léamh agus a chomhbhrú</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Tharla earráid zip</translation>
+        <translation type="vanished">Tharla earráid zip</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -7348,7 +7348,7 @@ Cúis:
     <name>MMCZip::ExtractZipTask</name>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Theip ar chomhaid a liostú sa chartlann</translation>
+        <translation type="vanished">Theip ar chomhaid a liostú sa chartlann</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -7362,7 +7362,7 @@ Cúis:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Theip ar chomhad %1 a pharsáil</translation>
+        <translation type="vanished">Theip ar chomhad %1 a pharsáil</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="89"/>
@@ -7371,7 +7371,7 @@ Cúis:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Theip ar an gcomhad %1 a bhaint go %2</translation>
+        <translation type="vanished">Theip ar an gcomhad %1 a bhaint go %2</translation>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
@@ -7410,7 +7410,7 @@ Cúis:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tasc tobscortha</translation>
+        <translation type="vanished">Tasc tobscortha</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -7546,7 +7546,7 @@ Cúis:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Oscail an fillteán mods lárnach i mbrabhsálaí comhad.</translation>
+        <translation type="vanished">Oscail an fillteán mods lárnach i mbrabhsálaí comhad.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -7681,7 +7681,7 @@ Cúis:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>Á&amp;isc</translation>
+        <translation type="vanished">Á&amp;isc</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -7690,11 +7690,11 @@ Cúis:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Tosaitheoir &amp; Fréamh</translation>
+        <translation type="vanished">Tosaitheoir &amp; Fréamh</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>Lárleasuithe</translation>
+        <translation type="vanished">Lárleasuithe</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -7708,7 +7708,7 @@ Cúis:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Deilbhíní Áisc</translation>
+        <translation type="vanished">Deilbhíní Áisc</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -7717,7 +7717,7 @@ Cúis:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Logaí</translation>
+        <translation type="vanished">Logaí</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -7763,7 +7763,7 @@ Cúis:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>Téama Deilbhín</translation>
+        <translation type="vanished">Téama Deilbhín</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -7772,7 +7772,7 @@ Cúis:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Pacáistí Cat</translation>
+        <translation type="vanished">Pacáistí Cat</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -7781,7 +7781,7 @@ Cúis:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -8136,15 +8136,15 @@ Cúis:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tasc tobscortha</translation>
+        <translation type="vanished">Tasc tobscortha</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
+        <translation type="vanished">Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="185"/>
@@ -8277,7 +8277,7 @@ An bhfuil tú cinnte?</translation>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Theip ar ghlanadh taisce meiteashonraí!
+        <translation type="vanished">Theip ar ghlanadh taisce meiteashonraí!
 Chun an taisce meiteashonraí a ghlanadh de láimh, brúigh Fillteáin -&gt; Féach ar Fhillteán Fréimhe an Lainseálaí, agus tar éis duit an lainseálaí a dhúnadh scrios an fillteán darb ainm &quot;meta&quot;
 </translation>
     </message>
@@ -8475,7 +8475,7 @@ An bhfuil tú cinnte?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Athainmnigh an Cás</translation>
+        <translation type="vanished">Athainmnigh an Cás</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -8623,15 +8623,15 @@ Ní féidir é seo a nuashonrú ach amháin trí chomhad i bhformáid %1 a úsá
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tasc tobscortha</translation>
+        <translation type="vanished">Tasc tobscortha</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
+        <translation type="vanished">Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -9709,7 +9709,7 @@ Is dóichí go mbeidh ort an cosán a athrú - féach ar shuíomh Gréasáin an 
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Fillteán</translation>
+        <translation type="vanished">Fillteán</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -9747,11 +9747,11 @@ Rabhadh: Tá nasc crua ag an acmhainn seo in áit eile. Má dhéantar í a chur 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Cumasaigh</translation>
+        <translation type="vanished">Cumasaigh</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Íomhá</translation>
+        <translation type="vanished">Íomhá</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -9938,12 +9938,12 @@ D’fhéadfadh neamhaird a dhéanamh orthu an cluiche a bhriseadh.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Deimhnigh cumasú</translation>
+        <translation type="vanished">Deimhnigh cumasú</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Éilíonn an mod cumasaithe %n mod.
 </numerusform>
             <numerusform>Éilíonn na modhanna cumasaithe %n modhanna.
@@ -9955,25 +9955,25 @@ D’fhéadfadh neamhaird a dhéanamh orthu an cluiche a bhriseadh.</translation>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Ar mhaith leat iad a chumasú chomh maith?
+        <translation type="vanished">Ar mhaith leat iad a chumasú chomh maith?
 D’fhéadfadh neamhaird a dhéanamh orthu cur isteach ar an gcluiche.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Cumasaigh Roghnaithe Amháin</translation>
+        <translation type="vanished">Cumasaigh Roghnaithe Amháin</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Cumasaigh Riachtanach</translation>
+        <translation type="vanished">Cumasaigh Riachtanach</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Deimhnigh díchumasú</translation>
+        <translation type="vanished">Deimhnigh díchumasú</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Tá an mod díchumasaithe ag teastáil ó %n mod.
 </numerusform>
             <numerusform>Tá na mod díchumasaithe ag teastáil ó %n modhanna.
@@ -9985,16 +9985,16 @@ D’fhéadfadh neamhaird a dhéanamh orthu cur isteach ar an gcluiche.</translat
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Ar mhaith leat iad a dhíchumasú chomh maith?
+        <translation type="vanished">Ar mhaith leat iad a dhíchumasú chomh maith?
 D’fhéadfadh neamhaird a dhéanamh orthu an cluiche a chur as feidhm.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Díchumasaigh Roghnaithe Amháin</translation>
+        <translation type="vanished">Díchumasaigh Roghnaithe Amháin</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Díchumasaigh Riachtanach</translation>
+        <translation type="vanished">Díchumasaigh Riachtanach</translation>
     </message>
     <message>
         <source>Unknown</source>
@@ -10080,11 +10080,11 @@ Ar mhaith leat iad a dhíchumasú?</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Tobscortha</translation>
+        <translation type="vanished">Tobscortha</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Stopadh an íoslódáil ag an úsáideoir.</translation>
+        <translation type="vanished">Stopadh an íoslódáil ag an úsáideoir.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -10094,7 +10094,7 @@ Ar mhaith leat iad a dhíchumasú?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -10121,7 +10121,7 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Cuireadh deireadh leis an nuashonraitheoir mod!</translation>
+        <translation type="vanished">Cuireadh deireadh leis an nuashonraitheoir mod!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -10287,7 +10287,7 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Theip ar an gcomhad jar Minecraft saincheaptha a chruthú.</translation>
+        <translation type="vanished">Theip ar an gcomhad jar Minecraft saincheaptha a chruthú.</translation>
     </message>
 </context>
 <context>
@@ -10732,31 +10732,31 @@ Nuashonraigh %1 le do thoil!</translation>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Ag iarraidh %1</translation>
+        <translation type="vanished">Ag iarraidh %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>anaithnid</translation>
+        <translation type="vanished">anaithnid</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Ráta Iarratais Teoranta ar feadh %n soicind: Déan iarracht arís tar éis %1</numerusform>
             <numerusform>Ráta Iarratais Teoranta ar feadh %n soicindí: Déan iarracht arís tar éis %1</numerusform>
             <numerusform>Ráta Iarratais Teoranta ar feadh %n soicindí: Déan iarracht arís tar éis %1</numerusform>
@@ -10765,7 +10765,7 @@ Nuashonraigh %1 le do thoil!</translation>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Ráta Teoranta: Ag fanacht %n soicind</numerusform>
             <numerusform>Ráta Teoranta: Ag fanacht %n soicindí</numerusform>
             <numerusform>Ráta Teoranta: Ag fanacht %n soicindí</numerusform>
@@ -11558,24 +11558,24 @@ Teachtaireacht earráide: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>Tharla cailleadh taisce picteillín trí dhíbirt ró-thapa, gan aon rud a dhéanamh mar shroich méid an taisce a theorainn</translation>
+        <translation type="vanished">Tharla cailleadh taisce picteillín trí dhíbirt ró-thapa, gan aon rud a dhéanamh mar shroich méid an taisce a theorainn</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>Tharla cailleadh taisce picteilíní trí dhíbirt ró-thapa, ag méadú méid an taisce go</translation>
+        <translation type="vanished">Tharla cailleadh taisce picteilíní trí dhíbirt ró-thapa, ag méadú méid an taisce go</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Ag rith an ordaithe Iar-Lainseála: %1</translation>
+        <translation type="vanished">Ag rith an ordaithe Iar-Lainseála: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Theip ar an ordú iar-lainseála leis an gcód %1.
+        <translation type="vanished">Theip ar an ordú iar-lainseála leis an gcód %1.
 
 </translation>
     </message>
@@ -11583,7 +11583,7 @@ Teachtaireacht earráide: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Rith an t-ordú Iar-Launch go rathúil.
+        <translation type="vanished">Rith an t-ordú Iar-Launch go rathúil.
 
 </translation>
     </message>
@@ -11592,13 +11592,13 @@ Teachtaireacht earráide: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Ag rith an ordaithe réamhlainseála: %1</translation>
+        <translation type="vanished">Ag rith an ordaithe réamhlainseála: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Theip ar an ordú réamhlainseála leis an gcód %1.
+        <translation type="vanished">Theip ar an ordú réamhlainseála leis an gcód %1.
 
 </translation>
     </message>
@@ -11606,7 +11606,7 @@ Teachtaireacht earráide: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Rith an t-ordú réamhlainseála go rathúil.
+        <translation type="vanished">Rith an t-ordú réamhlainseála go rathúil.
 
 </translation>
     </message>
@@ -12329,11 +12329,11 @@ Stádas HTTP: %2</translation>
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Leagan formáide anaithnid!</translation>
+        <translation type="vanished">Leagan formáide anaithnid!</translation>
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Tá an cosán folamh</translation>
+        <translation type="vanished">Tá an cosán folamh</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="91"/>
@@ -12342,7 +12342,7 @@ Stádas HTTP: %2</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Ní cosúil gur cosán MCEdit é an cosán</translation>
+        <translation type="vanished">Ní cosúil gur cosán MCEdit é an cosán</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -12357,7 +12357,7 @@ Stádas HTTP: %2</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Leagan neamhbhailí den chomhad ordaithe, bhíothas ag súil le %1</translation>
+        <translation type="vanished">Leagan neamhbhailí den chomhad ordaithe, bhíothas ag súil le %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -12444,11 +12444,11 @@ Stádas HTTP: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>Níorbh fhéidir %1 a oscailt le haghaidh léitheoireachta: %2</translation>
+        <translation type="vanished">Níorbh fhéidir %1 a oscailt le haghaidh léitheoireachta: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>Níorbh fhéidir %1 a pharsáil mar json: %2</translation>
+        <translation type="vanished">Níorbh fhéidir %1 a pharsáil mar json: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -12569,11 +12569,11 @@ Lean ar aghaidh leis an ngearradh?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Cuireadh deireadh le huaslódáil logaí</translation>
+        <translation type="vanished">Cuireadh deireadh le huaslódáil logaí</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
+        <translation type="vanished">Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="164"/>
@@ -13248,11 +13248,11 @@ Ar mhaith leat dul ar aghaidh?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Earráid líonra: %1</translation>
+        <translation type="vanished">Earráid líonra: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Earráid: D’fhill %1 cód stádais gan choinne %2 %3</translation>
+        <translation type="vanished">Earráid: D’fhill %1 cód stádais gan choinne %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -13424,7 +13424,7 @@ Teachtaireacht earráide: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Anaithnid</translation>
+        <translation type="vanished">Anaithnid</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -13437,7 +13437,7 @@ Teachtaireacht earráide: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>pacáistí sonraí</translation>
+        <translation type="vanished">pacáistí sonraí</translation>
     </message>
 </context>
 <context>
@@ -13445,12 +13445,12 @@ Teachtaireacht earráide: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>pacáistí sonraí</translation>
+        <translation type="vanished">pacáistí sonraí</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>pacáiste sonraí</translation>
+        <translation type="vanished">pacáiste sonraí</translation>
     </message>
 </context>
 <context>
@@ -13458,7 +13458,7 @@ Teachtaireacht earráide: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>leasuithe</translation>
+        <translation type="vanished">leasuithe</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -13470,12 +13470,12 @@ Teachtaireacht earráide: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>leasuithe</translation>
+        <translation type="vanished">leasuithe</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>modh</translation>
+        <translation type="vanished">modh</translation>
     </message>
 </context>
 <context>
@@ -13498,7 +13498,7 @@ Teachtaireacht earráide: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Tá %1 acmhainn roghnaithe agat.
+        <translation type="vanished">Tá %1 acmhainn roghnaithe agat.
 An bhfuil tú cinnte gur mian leat an dialóg seo a dhúnadh?</translation>
     </message>
     <message>
@@ -13523,7 +13523,7 @@ An bhfuil tú cinnte gur mian leat an dialóg seo a dhúnadh?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -13576,7 +13576,6 @@ An bhfuil tú cinnte gur mian leat an dialóg seo a dhúnadh?</numerusform>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>acmhainní</translation>
     </message>
     <message>
@@ -13629,7 +13628,7 @@ Nuashonraigh %1 le do thoil!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>bearta acmhainní</translation>
+        <translation type="vanished">bearta acmhainní</translation>
     </message>
 </context>
 <context>
@@ -13637,12 +13636,12 @@ Nuashonraigh %1 le do thoil!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>bearta acmhainní</translation>
+        <translation type="vanished">bearta acmhainní</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>pacáiste acmhainní</translation>
+        <translation type="vanished">pacáiste acmhainní</translation>
     </message>
 </context>
 <context>
@@ -13774,12 +13773,12 @@ Is dócha gur chuir an t-údar bac ar lainseálaithe tríú páirtí.</translati
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>acmhainní</translation>
+        <translation type="vanished">acmhainní</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>acmhainn</translation>
+        <translation type="vanished">acmhainn</translation>
     </message>
 </context>
 <context>
@@ -13787,7 +13786,7 @@ Is dócha gur chuir an t-údar bac ar lainseálaithe tríú páirtí.</translati
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>bearta scáilitheora</translation>
+        <translation type="vanished">bearta scáilitheora</translation>
     </message>
 </context>
 <context>
@@ -13795,12 +13794,12 @@ Is dócha gur chuir an t-údar bac ar lainseálaithe tríú páirtí.</translati
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>bearta scáilitheora</translation>
+        <translation type="vanished">bearta scáilitheora</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>pacáiste scáthaithe</translation>
+        <translation type="vanished">pacáiste scáthaithe</translation>
     </message>
 </context>
 <context>
@@ -13808,7 +13807,7 @@ Is dócha gur chuir an t-údar bac ar lainseálaithe tríú páirtí.</translati
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>pacáistí uigeachta</translation>
+        <translation type="vanished">pacáistí uigeachta</translation>
     </message>
 </context>
 <context>
@@ -13816,12 +13815,12 @@ Is dócha gur chuir an t-údar bac ar lainseálaithe tríú páirtí.</translati
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>pacáistí uigeachta</translation>
+        <translation type="vanished">pacáistí uigeachta</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>pacáiste uigeachta</translation>
+        <translation type="vanished">pacáiste uigeachta</translation>
     </message>
 </context>
 <context>
@@ -13850,14 +13849,14 @@ Is dócha gur chuir an t-údar bac ar lainseálaithe tríú páirtí.</translati
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Rabhadh: Tá nasc siombalach idir an acmhainn seo agus áit eile. Má dhéantar í a chur in eagar, athrófar an bunleagan freisin.
 Cosán Canónach: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Rabhadh: Tá nasc crua ag an acmhainn seo in áit eile. Má dhéantar í a chur in eagar, athrófar an bunleagan freisin.</translation>
     </message>
     <message>
@@ -13867,7 +13866,7 @@ Rabhadh: Tá nasc crua ag an acmhainn seo in áit eile. Má dhéantar í a chur 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Cumasaigh</translation>
+        <translation type="vanished">Cumasaigh</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -13986,11 +13985,11 @@ Tá an t-acmhainn seo nasctha go docht in áit eile. Má dhéantar é a chur in 
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Cumasaigh</translation>
+        <translation type="vanished">Cumasaigh</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Íomhá</translation>
+        <translation type="vanished">Íomhá</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -14149,11 +14148,11 @@ An bhfuil tú cinnte?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Tobscortha</translation>
+        <translation type="vanished">Tobscortha</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Stopadh an íoslódáil ag an úsáideoir.</translation>
+        <translation type="vanished">Stopadh an íoslódáil ag an úsáideoir.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -14163,7 +14162,7 @@ An bhfuil tú cinnte?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -14187,7 +14186,7 @@ An bhfuil tú cinnte gur mian leat é seo a dhéanamh?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Cuireadh deireadh leis an nuashonraitheoir pacáiste acmhainní!</translation>
+        <translation type="vanished">Cuireadh deireadh leis an nuashonraitheoir pacáiste acmhainní!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -14217,7 +14216,7 @@ An bhfuil tú cinnte gur mian leat é seo a dhéanamh?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Tá tú ar tí na meiteashonraí a bhaint do na pacáistí acmhainní %1. 
+        <translation type="vanished">Tá tú ar tí na meiteashonraí a bhaint do na pacáistí acmhainní %1. 
 An bhfuil tú cinnte?</translation>
     </message>
     <message>
@@ -14301,7 +14300,7 @@ An bhfuil tú cinnte?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -14601,7 +14600,7 @@ An bhfuil tú cinnte?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>Tá tú ar tí %n ghabháil scáileáin a scriosadh.
 D’fhéadfadh sé seo a bheith buan, agus imeoidh siad ón bhfillteán.
 
@@ -14624,15 +14623,15 @@ An bhfuil tú cinnte?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Cuireadh deireadh le huaslódáil na ngrianghraf</translation>
+        <translation type="vanished">Cuireadh deireadh le huaslódáil na ngrianghraf</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
+        <translation type="vanished">Tá an tasc curtha ar ceal ag an úsáideoir.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -14649,7 +14648,7 @@ An bhfuil tú cinnte?</numerusform>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Tá tú ar tí %1 scáileáin a scriosadh.
+        <translation type="vanished">Tá tú ar tí %1 scáileáin a scriosadh.
 D’fhéadfadh sé seo a bheith buan agus imeoidh siad as an bhfillteán.
 
 An bhfuil tú cinnte?</translation>
@@ -15003,11 +15002,11 @@ An bhfuil tú cinnte?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Tobscortha</translation>
+        <translation type="vanished">Tobscortha</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Stopadh an íoslódáil ag an úsáideoir.</translation>
+        <translation type="vanished">Stopadh an íoslódáil ag an úsáideoir.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -15017,7 +15016,7 @@ An bhfuil tú cinnte?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -15041,7 +15040,7 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Cuireadh deireadh leis an nuashonrú ar an bpacáiste scáthaithe!</translation>
+        <translation type="vanished">Cuireadh deireadh leis an nuashonrú ar an bpacáiste scáthaithe!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -15071,7 +15070,7 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Tá tú ar tí na meiteashonraí a bhaint do %1 phacáiste scáthaithe.
+        <translation type="vanished">Tá tú ar tí na meiteashonraí a bhaint do %1 phacáiste scáthaithe.
 An bhfuil tú cinnte?</translation>
     </message>
     <message>
@@ -15092,7 +15091,7 @@ An bhfuil tú cinnte?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Ag scrios culaith</translation>
+        <translation type="vanished">Ag scrios culaith</translation>
     </message>
 </context>
 <context>
@@ -15352,7 +15351,7 @@ An bhfuil tú cinnte?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>theip ar pharsáil freagra UUID an úsáideora a fháil</translation>
+        <translation type="vanished">theip ar pharsáil freagra UUID an úsáideora a fháil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -15361,7 +15360,7 @@ An bhfuil tú cinnte?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>theip ar pharsáil freagra phróifíl úsáideora a fháil</translation>
+        <translation type="vanished">theip ar pharsáil freagra phróifíl úsáideora a fháil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -15386,7 +15385,7 @@ An bhfuil tú cinnte?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Ag uaslódáil craicinn</translation>
+        <translation type="vanished">Ag uaslódáil craicinn</translation>
     </message>
 </context>
 <context>
@@ -15458,7 +15457,7 @@ An bhfuil tú cinnte?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Theip ar an modpack a bhaint amach</translation>
+        <translation type="vanished">Theip ar an modpack a bhaint amach</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -15508,7 +15507,7 @@ An bhfuil tú cinnte?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Theip ar an modpack a bhaint amach</translation>
+        <translation type="vanished">Theip ar an modpack a bhaint amach</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -15525,15 +15524,15 @@ An bhfuil tú cinnte?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Ní féidir an comhad &quot;bin/modpack.jar&quot; a oscailt!</translation>
+        <translation type="vanished">Ní féidir an comhad &quot;bin/modpack.jar&quot; a oscailt!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Ní féidir &quot;fmlversion.properties&quot; a oscailt!</translation>
+        <translation type="vanished">Ní féidir &quot;fmlversion.properties&quot; a oscailt!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Ní féidir &quot;version.json&quot; a oscailt!</translation>
+        <translation type="vanished">Ní féidir &quot;version.json&quot; a oscailt!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="80"/>
@@ -15543,7 +15542,7 @@ An bhfuil tú cinnte?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Ní féidir &quot;forgeversion.properties&quot; a oscailt</translation>
+        <translation type="vanished">Ní féidir &quot;forgeversion.properties&quot; a oscailt</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -15615,11 +15614,11 @@ tá inheritsFrom ar iarraidh</translation>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Cumasaigh</translation>
+        <translation type="vanished">Cumasaigh</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Íomhá</translation>
+        <translation type="vanished">Íomhá</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -15764,11 +15763,11 @@ An bhfuil tú cinnte?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Tobscortha</translation>
+        <translation type="vanished">Tobscortha</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Stopadh an íoslódáil ag an úsáideoir.</translation>
+        <translation type="vanished">Stopadh an íoslódáil ag an úsáideoir.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -15778,7 +15777,7 @@ An bhfuil tú cinnte?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Tobscoir</translation>
+        <translation type="vanished">Tobscoir</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -15802,7 +15801,7 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Cuireadh deireadh leis an nuashonraitheoir pacáiste uigeachta!</translation>
+        <translation type="vanished">Cuireadh deireadh leis an nuashonraitheoir pacáiste uigeachta!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -15832,7 +15831,7 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Tá tú ar tí na meiteashonraí a bhaint do phacáistí uigeachta %1. 
+        <translation type="vanished">Tá tú ar tí na meiteashonraí a bhaint do phacáistí uigeachta %1. 
 An bhfuil tú cinnte?</translation>
     </message>
     <message>
@@ -16285,7 +16284,7 @@ Aistrigh go ceann de na leaganacha Java seo a leanas don sampla seo:</translatio
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Níorbh fhéidir próifíl an sampla a lódáil.</translation>
+        <translation type="vanished">Níorbh fhéidir próifíl an sampla a lódáil.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -16592,30 +16591,30 @@ An bhfuil tú cinnte?</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Saincheap gníomhartha an bharra uirlisí</translation>
+        <translation type="vanished">Saincheap gníomhartha an bharra uirlisí</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Tá an domhan seo nasctha go siombalach ó áit eile.</translation>
+        <translation type="vanished">Tá an domhan seo nasctha go siombalach ó áit eile.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Tá an domhan seo ceangailte go docht le háiteanna eile.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Rabhadh: Tá nasc siombalach idir an domhan seo agus áit eile. Athróidh eagarthóireacht air an bunleagan freisin.
+        <translation type="vanished">Rabhadh: Tá nasc siombalach idir an domhan seo agus áit eile. Athróidh eagarthóireacht air an bunleagan freisin.
 Cosán Canónach: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Rabhadh: Tá an domhan seo nasctha go docht le háit eile. Má dhéantar é a chur in eagar, athrófar an bunleagan freisin.</translation>
+        <translation type="vanished">Rabhadh: Tá an domhan seo nasctha go docht le háit eile. Má dhéantar é a chur in eagar, athrófar an bunleagan freisin.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -16653,7 +16652,7 @@ Conair Chanónta: %1</translation>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Eolas</translation>
+        <translation type="vanished">Eolas</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -16677,7 +16676,7 @@ Conair Chanónta: %1</translation>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Faisnéis agus rabhaidh faoin domhan.</translation>
+        <translation type="vanished">Faisnéis agus rabhaidh faoin domhan.</translation>
     </message>
 </context>
 <context>
@@ -16714,7 +16713,7 @@ Conair Chanónta: %1</translation>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -16773,26 +16772,26 @@ Conair Chanónta: %1</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Domhan Oscailte i MCEdit</translation>
+        <translation type="vanished">Domhan Oscailte i MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>Níor aimsíodh ná níor socraíodh MCEdit!</translation>
+        <translation type="vanished">Níor aimsíodh ná níor socraíodh MCEdit!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>Níl MCEdit socraithe agat nó aistríodh é.
+        <translation type="vanished">Níl MCEdit socraithe agat nó aistríodh é.
 Is féidir leat é a shocrú sna socruithe domhanda.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>Theip ar MCEdit tosú!</translation>
+        <translation type="vanished">Theip ar MCEdit tosú!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>Theip ar MCEdit tosú. 
+        <translation type="vanished">Theip ar MCEdit tosú. 
 B’fhéidir go mbeadh gá é a athshuiteáil.</translation>
     </message>
     <message>

@@ -1522,7 +1522,7 @@ Előfordulhat, hogy a Minecraft egyes verziói nem indulnak el.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Minden mod megtalálva</translation>
+        <translation type="vanished">Minden mod megtalálva</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1610,11 +1610,11 @@ Előfordulhat, hogy a Minecraft egyes verziói nem indulnak el.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Köpeny felvétele</translation>
+        <translation type="vanished">Köpeny felvétele</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Köpeny levétele</translation>
+        <translation type="vanished">Köpeny levétele</translation>
     </message>
 </context>
 <context>
@@ -2201,7 +2201,7 @@ Előfordulhat, hogy a Minecraft egyes verziói nem indulnak el.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az indítás előtti parancs a példány indítása előtt, a kilépés utáni parancs pedig a példány bezáródása után fut le.&lt;/p&gt;&lt;p&gt;Mindkettő a launcher munkamappájában fog futni extra környezeti változókkal:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME – Példány neve&lt;/li&gt;&lt;li&gt;$INST_ID – Példány azonosítója (mappa neve)&lt;/li&gt;&lt;li&gt;$INST_DIR – Példány abszolút elérési útja&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraft abszolút elérési útja&lt;/li&gt;&lt;li&gt;$INST_JAVA - Indításhoz használt Java bináris fájl&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Indításhoz használt parancssori paraméterek (figyelmeztetés: nem működik megfelelően, ha az argumentumok szóközt tartalmaznak)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A Wrapper parancs lehetővé teszi az indítást egy extra wrapper program használatával (például „optirun” Linuxon)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az indítás előtti parancs a példány indítása előtt, a kilépés utáni parancs pedig a példány bezáródása után fut le.&lt;/p&gt;&lt;p&gt;Mindkettő a launcher munkamappájában fog futni extra környezeti változókkal:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME – Példány neve&lt;/li&gt;&lt;li&gt;$INST_ID – Példány azonosítója (mappa neve)&lt;/li&gt;&lt;li&gt;$INST_DIR – Példány abszolút elérési útja&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraft abszolút elérési útja&lt;/li&gt;&lt;li&gt;$INST_JAVA - Indításhoz használt Java bináris fájl&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Indításhoz használt parancssori paraméterek (figyelmeztetés: nem működik megfelelően, ha az argumentumok szóközt tartalmaznak)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A Wrapper parancs lehetővé teszi az indítást egy extra wrapper program használatával (például „optirun” Linuxon)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2340,18 +2340,18 @@ Előfordulhat, hogy a Minecraft egyes verziói nem indulnak el.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Felismerhetetlen</translation>
+        <translation type="vanished">Felismerhetetlen</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Engedélyezés</translation>
+        <translation type="vanished">Engedélyezés</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Kép</translation>
+        <translation type="vanished">Kép</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2489,11 +2489,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Megszakítva</translation>
+        <translation type="vanished">Megszakítva</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>A letöltést a felhasználó megszakította.</translation>
+        <translation type="vanished">A letöltést a felhasználó megszakította.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2504,7 +2504,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2528,7 +2528,7 @@ Biztosan ezt akarod csinálni?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Az adatcsomag frissítő megszakítva!</translation>
+        <translation type="vanished">Az adatcsomag frissítő megszakítva!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2558,7 +2558,7 @@ Biztosan ezt akarod csinálni?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>%1 adatcsomag metaadatainak eltávolítására készülsz.
+        <translation type="vanished">%1 adatcsomag metaadatainak eltávolítására készülsz.
 Biztos vagy ebben?</translation>
     </message>
 </context>
@@ -2852,7 +2852,7 @@ Ez a példány nem indítható el, mert néhány könyvtár hiányzik, vagy még
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
 </context>
 <context>
@@ -3039,15 +3039,15 @@ Ez a példány nem indítható el, mert néhány könyvtár hiányzik, vagy még
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Feladat megszakítva</translation>
+        <translation type="vanished">Feladat megszakítva</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>A feladatot a felhasználó megszakította.</translation>
+        <translation type="vanished">A feladatot a felhasználó megszakította.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
 </context>
 <context>
@@ -3408,10 +3408,19 @@ Ez a példány nem indítható el, mert néhány könyvtár hiányzik, vagy még
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>%1 elem eltávolítására készülsz.
+        <translation type="vanished">%1 elem eltávolítására készülsz.
 Ez végleges lehet, és az elemek el fognak tűnni a mappából.
 
 Biztos vagy ebben?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to remove the folder &quot;%1&quot;.
@@ -3422,6 +3431,14 @@ Are you sure?</source>
 Ez végleges lehet, és a mappa el fog tűnni a szülőmappából.
 
 Biztos vagy ebben?</translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled, %3 selected)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="271"/>
@@ -3494,7 +3511,7 @@ Biztosan ezt akarod csinálni?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 telepítve, %2 kiválasztva)</translation>
+        <translation type="vanished"> (%1 telepítve, %2 kiválasztva)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3557,7 +3574,7 @@ Biztosan ezt akarod csinálni?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3694,21 +3711,21 @@ Biztosan ezt akarod csinálni?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit alkalmazás</translation>
+        <translation type="vanished">MCEdit alkalmazás</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit mappa</translation>
+        <translation type="vanished">MCEdit mappa</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Hiba az MCEdit telepítésének ellenőrzése közben:
+        <translation type="vanished">Hiba az MCEdit telepítésének ellenőrzése közben:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>Úgy tűnik, az MCEdit beállítás rendben van</translation>
+        <translation type="vanished">Úgy tűnik, az MCEdit beállítás rendben van</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3734,7 +3751,7 @@ Biztosan ezt akarod csinálni?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Nem sikerült kicsomagolni a(z) „%1” natív jar-t a(z) „%2” célhelyre</translation>
+        <translation type="vanished">Nem sikerült kicsomagolni a(z) „%1” natív jar-t a(z) „%2” célhelyre</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4648,7 +4665,7 @@ MEGJEGYZÉS: Győződjön meg róla, hogy a frissítés előtt biztonsági máso
     </message>
     <message>
         <source>Search...</source>
-        <translation>Keresés…</translation>
+        <translation type="vanished">Keresés…</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4716,7 +4733,7 @@ MEGJEGYZÉS: Győződjön meg róla, hogy a frissítés előtt biztonsági máso
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Nem sikerült megnyitni a fájlt (%1) olvasásra: %2</translation>
+        <translation type="vanished">Nem sikerült megnyitni a fájlt (%1) olvasásra: %2</translation>
     </message>
 </context>
 <context>
@@ -4784,7 +4801,7 @@ MEGJEGYZÉS: Győződjön meg róla, hogy a frissítés előtt biztonsági máso
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -5031,32 +5048,32 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Hiba az új példány létrehozásakor:
+        <translation type="vanished">Hiba az új példány létrehozásakor:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Hiba az új példány létrehozásakor.</translation>
+        <translation type="vanished">Hiba az új példány létrehozásakor.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Régi ütköző fájlok eltávolítása…</translation>
+        <translation type="vanished">Régi ütköző fájlok eltávolítása…</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Nem sikerült eltávolítani a régi ütköző fájlokat.</translation>
+        <translation type="vanished">Nem sikerült eltávolítani a régi ütköző fájlokat.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Átugrás</translation>
+        <translation type="vanished">Átugrás</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Nem sikerült letölteni a játék fájljait: %1</translation>
+        <translation type="vanished">Nem sikerült letölteni a játék fájljait: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Játékfájlok letöltése</translation>
+        <translation type="vanished">Játékfájlok letöltése</translation>
     </message>
 </context>
 <context>
@@ -5731,7 +5748,7 @@ Győződj meg róla, hogy a maximális memóriaérték ennél alacsonyabb.</tran
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Nem lehet megnyitni a mellékelt zip fájlt.</translation>
+        <translation type="vanished">Nem lehet megnyitni a mellékelt zip fájlt.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5804,7 +5821,7 @@ Győződj meg róla, hogy a maximális memóriaérték ennél alacsonyabb.</tran
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
 </context>
 <context>
@@ -6829,7 +6846,7 @@ Szeretnél játszani a demóval?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -7100,7 +7117,7 @@ Lehet, hogy ellenőrizned kell a modjaid, mert a játék még mindig naplóz, é
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>Java &amp;automatikus letöltése:</translation>
+        <translation type="vanished">Java &amp;automatikus letöltése:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7114,11 +7131,11 @@ Lehet, hogy ellenőrizned kell a modjaid, mert a játék még mindig naplóz, é
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Modok:</translation>
+        <translation type="vanished">&amp;Modok:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Ikonok:</translation>
+        <translation type="vanished">&amp;Ikonok:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -7142,7 +7159,7 @@ Lehet, hogy ellenőrizned kell a modjaid, mert a játék még mindig naplóz, é
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Újrapróbálkozások korlátja:</translation>
+        <translation type="vanished">Újrapróbálkozások korlátja:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7833,15 +7850,15 @@ Próbáld újra.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Nyilvános modcsomag</translation>
+        <translation type="vanished">Nyilvános modcsomag</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Harmadik féltől származó modcsomag</translation>
+        <translation type="vanished">Harmadik féltől származó modcsomag</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Privát modcsomag</translation>
+        <translation type="vanished">Privát modcsomag</translation>
     </message>
 </context>
 <context>
@@ -7955,11 +7972,11 @@ Próbáld újra.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Feladat megszakítva</translation>
+        <translation type="vanished">Feladat megszakítva</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>A feladatot a felhasználó megszakította.</translation>
+        <translation type="vanished">A feladatot a felhasználó megszakította.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8308,11 +8325,11 @@ Indok:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Nem sikerült létrehozni a fájlt</translation>
+        <translation type="vanished">Nem sikerült létrehozni a fájlt</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Nem sikerült hozzáadni:</translation>
+        <translation type="vanished">Nem sikerült hozzáadni:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8320,11 +8337,11 @@ Indok:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Nem sikerült beolvasni és tömöríteni a(z) %1</translation>
+        <translation type="vanished">Nem sikerült beolvasni és tömöríteni a(z) %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Zip hiba történt</translation>
+        <translation type="vanished">Zip hiba történt</translation>
     </message>
 </context>
 <context>
@@ -8335,7 +8352,7 @@ Indok:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Nem sikerült kiolvasni a fájlokat az archívumból</translation>
+        <translation type="vanished">Nem sikerült kiolvasni a fájlokat az archívumból</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8349,7 +8366,7 @@ Indok:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>%1 fájl feldolgozása sikertelen volt</translation>
+        <translation type="vanished">%1 fájl feldolgozása sikertelen volt</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8362,7 +8379,7 @@ Indok:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Nem sikerült kibontani a(z) %1 fájlt a(z) %2 fájlba</translation>
+        <translation type="vanished">Nem sikerült kibontani a(z) %1 fájlt a(z) %2 fájlba</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8393,7 +8410,7 @@ Indok:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Feladat megszakítva</translation>
+        <translation type="vanished">Feladat megszakítva</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8587,7 +8604,7 @@ Indok:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Központi modok mappájának megnyitása a fájlkezelőben.</translation>
+        <translation type="vanished">Központi modok mappájának megnyitása a fájlkezelőben.</translation>
     </message>
     <message>
         <source>Dele&amp;te Instance</source>
@@ -8834,7 +8851,7 @@ Indok:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Példányok</translation>
+        <translation type="vanished">&amp;Példányok</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8843,11 +8860,11 @@ Indok:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>&amp;Launcher gyökér</translation>
+        <translation type="vanished">&amp;Launcher gyökér</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Központi modok</translation>
+        <translation type="vanished">&amp;Központi modok</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8861,7 +8878,7 @@ Indok:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Példányikonok</translation>
+        <translation type="vanished">Példányikonok</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -8870,7 +8887,7 @@ Indok:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Naplók</translation>
+        <translation type="vanished">Naplók</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -8941,7 +8958,7 @@ Indok:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>&amp;Ikon téma</translation>
+        <translation type="vanished">&amp;Ikon téma</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8950,7 +8967,7 @@ Indok:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Cica csomagok</translation>
+        <translation type="vanished">Cica csomagok</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8959,7 +8976,7 @@ Indok:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9469,15 +9486,15 @@ Indok:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Feladat megszakítva</translation>
+        <translation type="vanished">Feladat megszakítva</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>A feladatot a felhasználó megszakította.</translation>
+        <translation type="vanished">A feladatot a felhasználó megszakította.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9765,7 +9782,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>A metaadat gyorsítótár törlése sikertelen!
+        <translation type="vanished">A metaadat gyorsítótár törlése sikertelen!
 A metaadat gyorsítótár manuális törléséhez nyomd meg a Mappák -&gt; Launcher gyökér gombot, majd a launcher bezárása után töröld a „meta” nevű mappát.
 </translation>
     </message>
@@ -9839,7 +9856,7 @@ Biztos vagy ebben?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Példány átnevezése</translation>
+        <translation type="vanished">Példány átnevezése</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -10002,15 +10019,15 @@ Ez csak a(z) %1 formátumú fájl használatával frissíthető
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Feladat megszakítva</translation>
+        <translation type="vanished">Feladat megszakítva</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>A feladatot a felhasználó megszakította.</translation>
+        <translation type="vanished">A feladatot a felhasználó megszakította.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -11283,7 +11300,7 @@ Valószínűleg meg kell változtatnod az elérési utat - lásd a mod weboldal�
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Mappa</translation>
+        <translation type="vanished">Mappa</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -11330,11 +11347,11 @@ Figyelmeztetés: Ez az erőforrás hard linkelve van. A szerkesztéssel az erede
     </message>
     <message>
         <source>Enable</source>
-        <translation>Engedélyezés</translation>
+        <translation type="vanished">Engedélyezés</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Kép</translation>
+        <translation type="vanished">Kép</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -11454,12 +11471,12 @@ Ha figyelmen kívül hagyod őket, az megzavarhatja a játék működését.</tr
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Engedélyezés megerősítése</translation>
+        <translation type="vanished">Engedélyezés megerősítése</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Az engedélyezett modhoz %n mod szükséges.
 </numerusform>
         </translation>
@@ -11467,25 +11484,25 @@ Ha figyelmen kívül hagyod őket, az megzavarhatja a játék működését.</tr
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Szeretnéd ezeket is engedélyezni?
+        <translation type="vanished">Szeretnéd ezeket is engedélyezni?
 Ha figyelmen kívül hagyod őket, az megzavarhatja a játék működését.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Csak a kijelöltek engedélyezése</translation>
+        <translation type="vanished">Csak a kijelöltek engedélyezése</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Követelt(ek) engedélyezése</translation>
+        <translation type="vanished">Követelt(ek) engedélyezése</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Letiltást megerősítése</translation>
+        <translation type="vanished">Letiltást megerősítése</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>A letiltott modot %n mod követeli.
 </numerusform>
         </translation>
@@ -11493,16 +11510,16 @@ Ha figyelmen kívül hagyod őket, az megzavarhatja a játék működését.</tr
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Szeretnéd ezeket is letiltani?
+        <translation type="vanished">Szeretnéd ezeket is letiltani?
 Ha figyelmen kívül hagyod őket, az megzavarhatja a játék működését.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Csak a kijelöltek letiltása</translation>
+        <translation type="vanished">Csak a kijelöltek letiltása</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Követelt(ek) letiltása</translation>
+        <translation type="vanished">Követelt(ek) letiltása</translation>
     </message>
     <message>
         <source>Miecraft Versions</source>
@@ -11725,11 +11742,11 @@ Ha figyelmen kívül hagyod őket, az megzavarhatja a játék működését.</tr
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Megszakítva</translation>
+        <translation type="vanished">Megszakítva</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>A letöltést a felhasználó megszakította.</translation>
+        <translation type="vanished">A letöltést a felhasználó megszakította.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11739,7 +11756,7 @@ Ha figyelmen kívül hagyod őket, az megzavarhatja a játék működését.</tr
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11766,7 +11783,7 @@ Biztosan ezt akarod csinálni?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>A mod frissítő megszakítva!</translation>
+        <translation type="vanished">A mod frissítő megszakítva!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11917,7 +11934,7 @@ Szeretnéd letiltani őket?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Nem sikerült létrehozni az egyéni Minecraft jar fájlt.</translation>
+        <translation type="vanished">Nem sikerült létrehozni az egyéni Minecraft jar fájlt.</translation>
     </message>
 </context>
 <context>
@@ -12674,38 +12691,38 @@ MEGJEGYZÉS: Győződjön meg róla, hogy a frissítés előtt biztonsági máso
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>%1 kérése</translation>
+        <translation type="vanished">%1 kérése</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>ismeretlen</translation>
+        <translation type="vanished">ismeretlen</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1/mp. (%2)</translation>
+        <translation type="vanished">%1/mp. (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/mp.</translation>
+        <translation type="vanished">0 B/mp.</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Kéréskorlátozás %n másodpercig: Újrapróbálkozás %1 múlva</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Kéréskorlátozás: Várakozás %n másodpercig</numerusform>
         </translation>
     </message>
@@ -13550,24 +13567,24 @@ Hibaüzenet: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>A pixmap gyorsítótár kihagyása túl gyorsan történt, nem történt semmit, mivel a gyorsítótár mérete elérte a határértékét</translation>
+        <translation type="vanished">A pixmap gyorsítótár kihagyása túl gyorsan történt, nem történt semmit, mivel a gyorsítótár mérete elérte a határértékét</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>A pixmap gyorsítótár kihagyása túl gyorsan történt, így a gyorsítótár mérete a következőre nőtt</translation>
+        <translation type="vanished">A pixmap gyorsítótár kihagyása túl gyorsan történt, így a gyorsítótár mérete a következőre nőtt</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>A Post-Launch parancs futtatása: %1</translation>
+        <translation type="vanished">A Post-Launch parancs futtatása: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Az indítás utáni parancs nem sikerült a(z) %1 kóddal.
+        <translation type="vanished">Az indítás utáni parancs nem sikerült a(z) %1 kóddal.
 
 </translation>
     </message>
@@ -13575,7 +13592,7 @@ Hibaüzenet: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Az indítás utáni parancs sikeresen futott.
+        <translation type="vanished">Az indítás utáni parancs sikeresen futott.
 
 </translation>
     </message>
@@ -13584,13 +13601,13 @@ Hibaüzenet: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Az indítás előtti parancs futtatása: %1</translation>
+        <translation type="vanished">Az indítás előtti parancs futtatása: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Az indítás előtti parancs nem sikerült a(z) %1 kóddal.
+        <translation type="vanished">Az indítás előtti parancs nem sikerült a(z) %1 kóddal.
 
 </translation>
     </message>
@@ -13598,7 +13615,7 @@ Hibaüzenet: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Az indítás előtti parancs sikeresen futott.
+        <translation type="vanished">Az indítás előtti parancs sikeresen futott.
 
 </translation>
     </message>
@@ -14485,11 +14502,11 @@ Folytatod a csonkolást?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Naplók feltöltése megszakítva</translation>
+        <translation type="vanished">Naplók feltöltése megszakítva</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>A feladatot a felhasználó megszakította.</translation>
+        <translation type="vanished">A feladatot a felhasználó megszakította.</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -14582,11 +14599,11 @@ Hibaüzenet: %1</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>A(z) %1 nem nyitható meg olvasásra: %2</translation>
+        <translation type="vanished">A(z) %1 nem nyitható meg olvasásra: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>A(z) %1 nem elemezhető json-ként: %2</translation>
+        <translation type="vanished">A(z) %1 nem elemezhető json-ként: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -14650,7 +14667,7 @@ Hibaüzenet: %1</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Érvénytelen rendelési fájl verzió, várt %1</translation>
+        <translation type="vanished">Érvénytelen rendelési fájl verzió, várt %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14817,7 +14834,7 @@ Ez az üzenet addig lesz megjelenítve, amíg el nem távolítod ezt a JVM-argum
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Ismeretlen verzióformátumú!</translation>
+        <translation type="vanished">Ismeretlen verzióformátumú!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -14841,11 +14858,11 @@ Ez az üzenet addig lesz megjelenítve, amíg el nem távolítod ezt a JVM-argum
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Üres elérési út</translation>
+        <translation type="vanished">Üres elérési út</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Az útvonal nem tűnik MCEdit útvonalnak</translation>
+        <translation type="vanished">Az útvonal nem tűnik MCEdit útvonalnak</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -15406,11 +15423,11 @@ Szeretnéd folytatni?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Hálózati hiba: %1</translation>
+        <translation type="vanished">Hálózati hiba: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Hiba: A(z) %1 váratlan állapotkódot adott vissza %2 %3</translation>
+        <translation type="vanished">Hiba: A(z) %1 váratlan állapotkódot adott vissza %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -15543,7 +15560,7 @@ Hibaüzenet: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Ismeretlen</translation>
+        <translation type="vanished">Ismeretlen</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -15556,7 +15573,7 @@ Hibaüzenet: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>adatcsomagok</translation>
+        <translation type="vanished">adatcsomagok</translation>
     </message>
 </context>
 <context>
@@ -15564,12 +15581,12 @@ Hibaüzenet: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>adatcsomagok</translation>
+        <translation type="vanished">adatcsomagok</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>adatcsomag</translation>
+        <translation type="vanished">adatcsomag</translation>
     </message>
 </context>
 <context>
@@ -15577,7 +15594,7 @@ Hibaüzenet: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>modok</translation>
+        <translation type="vanished">modok</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -15589,12 +15606,12 @@ Hibaüzenet: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>modok</translation>
+        <translation type="vanished">modok</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -15625,7 +15642,7 @@ Hibaüzenet: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>%1 kiválasztott erőforrás van.
+        <translation type="vanished">%1 kiválasztott erőforrás van.
 Biztosan bezárod ezt a párbeszédpanelt?</translation>
     </message>
     <message>
@@ -15650,7 +15667,7 @@ Biztosan bezárod ezt a párbeszédpanelt?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -15698,7 +15715,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>erőforrások</translation>
     </message>
     <message>
@@ -15759,7 +15775,7 @@ Frissítsd a következőt: %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>forráscsomagok</translation>
+        <translation type="vanished">forráscsomagok</translation>
     </message>
 </context>
 <context>
@@ -15767,12 +15783,12 @@ Frissítsd a következőt: %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>forráscsomagok</translation>
+        <translation type="vanished">forráscsomagok</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>forráscsomag</translation>
+        <translation type="vanished">forráscsomag</translation>
     </message>
 </context>
 <context>
@@ -15904,12 +15920,12 @@ A szerző valószínűleg blokkolta a harmadik féltől származó launchereket.
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>erőforrások</translation>
+        <translation type="vanished">erőforrások</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>erőforrás</translation>
+        <translation type="vanished">erőforrás</translation>
     </message>
 </context>
 <context>
@@ -15917,7 +15933,7 @@ A szerző valószínűleg blokkolta a harmadik féltől származó launchereket.
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>shadercsomagok</translation>
+        <translation type="vanished">shadercsomagok</translation>
     </message>
 </context>
 <context>
@@ -15925,12 +15941,12 @@ A szerző valószínűleg blokkolta a harmadik féltől származó launchereket.
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>shadercsomagok</translation>
+        <translation type="vanished">shadercsomagok</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>shadercsomag</translation>
+        <translation type="vanished">shadercsomag</translation>
     </message>
 </context>
 <context>
@@ -15938,7 +15954,7 @@ A szerző valószínűleg blokkolta a harmadik féltől származó launchereket.
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>textúracsomagok</translation>
+        <translation type="vanished">textúracsomagok</translation>
     </message>
 </context>
 <context>
@@ -15946,12 +15962,12 @@ A szerző valószínűleg blokkolta a harmadik féltől származó launchereket.
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>textúracsomagok</translation>
+        <translation type="vanished">textúracsomagok</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>textúracsomag</translation>
+        <translation type="vanished">textúracsomag</translation>
     </message>
 </context>
 <context>
@@ -15980,14 +15996,14 @@ A szerző valószínűleg blokkolta a harmadik féltől származó launchereket.
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Figyelmeztetés: Ez az erőforrás szimbolikusan máshonnan kapcsolódik. A szerkesztéssel az eredeti is megváltozik.
 Kanonikus elérési út: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Figyelmeztetés: Ez az erőforrás hard linkelve van. A szerkesztéssel az eredeti is megváltozik.</translation>
     </message>
     <message>
@@ -15997,7 +16013,7 @@ Figyelmeztetés: Ez az erőforrás hard linkelve van. A szerkesztéssel az erede
     </message>
     <message>
         <source>Enable</source>
-        <translation>Engedélyezés</translation>
+        <translation type="vanished">Engedélyezés</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -16118,11 +16134,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     </message>
     <message>
         <source>Enable</source>
-        <translation>Engedélyezés</translation>
+        <translation type="vanished">Engedélyezés</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Kép</translation>
+        <translation type="vanished">Kép</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -16279,11 +16295,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Megszakítva</translation>
+        <translation type="vanished">Megszakítva</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>A letöltést a felhasználó megszakította.</translation>
+        <translation type="vanished">A letöltést a felhasználó megszakította.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -16293,7 +16309,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -16317,7 +16333,7 @@ Biztosan ezt akarod csinálni?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>A forráscsomag frissítő megszakítva!</translation>
+        <translation type="vanished">A forráscsomag frissítő megszakítva!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -16347,7 +16363,7 @@ Biztosan ezt akarod csinálni?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>%1 forráscsomag metaadatainak eltávolításra készülsz.
+        <translation type="vanished">%1 forráscsomag metaadatainak eltávolításra készülsz.
 Biztos vagy ebben?</translation>
     </message>
     <message>
@@ -16427,7 +16443,7 @@ Biztos vagy ebben?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -16765,15 +16781,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>A képernyőképek feltöltése megszakadt</translation>
+        <translation type="vanished">A képernyőképek feltöltése megszakadt</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>A feladatot a felhasználó megszakította.</translation>
+        <translation type="vanished">A feladatot a felhasználó megszakította.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -16790,10 +16806,19 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>%1 képernyőkép törlésére készülsz.
+        <translation type="vanished">%1 képernyőkép törlésére készülsz.
 Ez végleges lehet, és a képernyőképek el fognak tűnni a mappából.
 
 Biztos vagy benne?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -17123,11 +17148,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Megszakítva</translation>
+        <translation type="vanished">Megszakítva</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>A letöltést a felhasználó megszakította.</translation>
+        <translation type="vanished">A letöltést a felhasználó megszakította.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -17137,7 +17162,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -17161,7 +17186,7 @@ Biztosan ezt akarod csinálni?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>A shadercsomag frissítő megszakítva!</translation>
+        <translation type="vanished">A shadercsomag frissítő megszakítva!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -17191,7 +17216,7 @@ Biztosan ezt akarod csinálni?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>%1 shadercsomag metaadatainak eltávolítására készülsz.
+        <translation type="vanished">%1 shadercsomag metaadatainak eltávolítására készülsz.
 Biztos vagy ebben?</translation>
     </message>
     <message>
@@ -17204,7 +17229,7 @@ Biztos vagy ebben?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Skin törlődik</translation>
+        <translation type="vanished">Skin törlődik</translation>
     </message>
 </context>
 <context>
@@ -17464,7 +17489,7 @@ Biztos vagy ebben?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>nem sikerült elemezni a get user UUID választ</translation>
+        <translation type="vanished">nem sikerült elemezni a get user UUID választ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -17473,7 +17498,7 @@ Biztos vagy ebben?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>nem sikerült elemezni a felhasználói profil válaszát</translation>
+        <translation type="vanished">nem sikerült elemezni a felhasználói profil válaszát</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -17498,7 +17523,7 @@ ok: %2.</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Skin feltöltése</translation>
+        <translation type="vanished">Skin feltöltése</translation>
     </message>
 </context>
 <context>
@@ -17660,7 +17685,7 @@ ok: %2.</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Nem sikerült kicsomagolni a modcsomagot</translation>
+        <translation type="vanished">Nem sikerült kicsomagolni a modcsomagot</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -17726,7 +17751,7 @@ ok: %2.</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Nem sikerült kicsomagolni a modcsomagot</translation>
+        <translation type="vanished">Nem sikerült kicsomagolni a modcsomagot</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -17743,15 +17768,15 @@ ok: %2.</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Nem lehet megnyitni a „bin/modpack.jar” fájlt!</translation>
+        <translation type="vanished">Nem lehet megnyitni a „bin/modpack.jar” fájlt!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Nem lehet megnyitni az „fmlversion.properties” fájlt!</translation>
+        <translation type="vanished">Nem lehet megnyitni az „fmlversion.properties” fájlt!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Nem lehet megnyitni a „version.json” fájlt!</translation>
+        <translation type="vanished">Nem lehet megnyitni a „version.json” fájlt!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -17776,7 +17801,7 @@ ok: %2.</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Nem lehet megnyitni a „forgeversion.properties” fájlt</translation>
+        <translation type="vanished">Nem lehet megnyitni a „forgeversion.properties” fájlt</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -17861,11 +17886,11 @@ inheritsFrom hiányzik</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Engedélyezés</translation>
+        <translation type="vanished">Engedélyezés</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Kép</translation>
+        <translation type="vanished">Kép</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -18004,11 +18029,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Megszakítva</translation>
+        <translation type="vanished">Megszakítva</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>A letöltést a felhasználó megszakította.</translation>
+        <translation type="vanished">A letöltést a felhasználó megszakította.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -18018,7 +18043,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Megszakítás</translation>
+        <translation type="vanished">Megszakítás</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -18042,7 +18067,7 @@ Biztosan ezt akarod csinálni?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>A textúracsomag-frissítő megszakítva!</translation>
+        <translation type="vanished">A textúracsomag-frissítő megszakítva!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -18072,7 +18097,7 @@ Biztosan ezt akarod csinálni?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>%1 textúracsomag metaadatainak eltávolítására készülsz.
+        <translation type="vanished">%1 textúracsomag metaadatainak eltávolítására készülsz.
 Biztos vagy ebben?</translation>
     </message>
 </context>
@@ -18739,7 +18764,7 @@ Válts a következő Java-verziók egyikére:</translation>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Nem sikerült betölteni a példány profilt.</translation>
+        <translation type="vanished">Nem sikerült betölteni a példány profilt.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -19110,30 +19135,30 @@ Kérjük, adja meg Mojang vagy Minecraft fiókját.</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Eszköztár műveletek testreszabása</translation>
+        <translation type="vanished">Eszköztár műveletek testreszabása</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Ez a világ szimbolikusan van összekapcsolva máshonnan.</translation>
+        <translation type="vanished">Ez a világ szimbolikusan van összekapcsolva máshonnan.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Ez a világ hard linkelve van máshova.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Figyelmeztetés: Ez a világ szimbolikusan van összekapcsolva máshonnan. A szerkesztéssel az eredeti is megváltozik.
+        <translation type="vanished">Figyelmeztetés: Ez a világ szimbolikusan van összekapcsolva máshonnan. A szerkesztéssel az eredeti is megváltozik.
 Kanonikus elérési út: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Figyelmeztetés: Ez a világ hard linkelve van máshova. A szerkesztéssel az eredeti is megváltozik.</translation>
+        <translation type="vanished">Figyelmeztetés: Ez a világ hard linkelve van máshova. A szerkesztéssel az eredeti is megváltozik.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -19170,7 +19195,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Információ</translation>
+        <translation type="vanished">Információ</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -19194,7 +19219,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Információk és figyelmeztetések a világról.</translation>
+        <translation type="vanished">Információk és figyelmeztetések a világról.</translation>
     </message>
 </context>
 <context>
@@ -19232,10 +19257,6 @@ Canonical Path: %1</source>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="124"/>
         <source>Delete</source>
         <translation>Törlés</translation>
-    </message>
-    <message>
-        <source>MCEdit</source>
-        <translation></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -19320,26 +19341,26 @@ Akarod folytatni?</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Világ megnyitása az MCEdit-ben</translation>
+        <translation type="vanished">Világ megnyitása az MCEdit-ben</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>Az MCEdit nem található vagy nincs beállítva!</translation>
+        <translation type="vanished">Az MCEdit nem található vagy nincs beállítva!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>Nincs beállítva az MCEdit, vagy áthelyezték.
+        <translation type="vanished">Nincs beállítva az MCEdit, vagy áthelyezték.
 Ezt a globális beállításokban tudod beállítani.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>Az MCEdit nem indult el!</translation>
+        <translation type="vanished">Az MCEdit nem indult el!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>Az MCEdit nem indult el.
+        <translation type="vanished">Az MCEdit nem indult el.
 Lehet, hogy újra kell telepíteni.</translation>
     </message>
     <message>

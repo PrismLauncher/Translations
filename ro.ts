@@ -1481,7 +1481,7 @@ Anumite versiuni Minecraft s-ar putea să nu se lanseze.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Toate modurile au fost găsite</translation>
+        <translation type="vanished">Toate modurile au fost găsite</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1561,11 +1561,11 @@ Anumite versiuni Minecraft s-ar putea să nu se lanseze.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Echipează pelerina</translation>
+        <translation type="vanished">Echipează pelerina</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Dezbracă pelerina</translation>
+        <translation type="vanished">Dezbracă pelerina</translation>
     </message>
 </context>
 <context>
@@ -2152,7 +2152,7 @@ Anumite versiuni Minecraft s-ar putea să nu se lanseze.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Comanda pre-lansate rulează înainte de lansarea instanței și comanda post-ieșire rulează după ce instanța a ieșit.&lt;/p&gt;&lt;p&gt;Amândouă vor fi rulate în fișierul lucrător al lansatorului cu variabile de mediu extra:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Numele instanței&lt;/li&gt;&lt;li&gt;$INST_ID - ID-ul instanței (numele fișierul său)&lt;/li&gt;&lt;li&gt;$INST_DIR - calea absolută a instanței&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - calea absolută a Minecraft-ului&lt;/li&gt;&lt;li&gt;$INST_JAVA - Fișierul Java binar folosit pentru lansare&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - parametri liniei de comandă folosiți pentru lansare (atenție: nu va funcționa corect dacă argumentele conțin spații)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Comanda &quot;Wrapper&quot; permite lansare unui program extra wrapper (cum ar fi &apos;optirun&apos; pe Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Comanda pre-lansate rulează înainte de lansarea instanței și comanda post-ieșire rulează după ce instanța a ieșit.&lt;/p&gt;&lt;p&gt;Amândouă vor fi rulate în fișierul lucrător al lansatorului cu variabile de mediu extra:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Numele instanței&lt;/li&gt;&lt;li&gt;$INST_ID - ID-ul instanței (numele fișierul său)&lt;/li&gt;&lt;li&gt;$INST_DIR - calea absolută a instanței&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - calea absolută a Minecraft-ului&lt;/li&gt;&lt;li&gt;$INST_JAVA - Fișierul Java binar folosit pentru lansare&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - parametri liniei de comandă folosiți pentru lansare (atenție: nu va funcționa corect dacă argumentele conțin spații)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Comanda &quot;Wrapper&quot; permite lansare unui program extra wrapper (cum ar fi &apos;optirun&apos; pe Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2291,18 +2291,18 @@ Anumite versiuni Minecraft s-ar putea să nu se lanseze.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Necunoscut</translation>
+        <translation type="vanished">Necunoscut</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Permite</translation>
+        <translation type="vanished">Permite</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Imagine</translation>
+        <translation type="vanished">Imagine</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2446,11 +2446,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Anulat</translation>
+        <translation type="vanished">Anulat</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Descărcare oprită de utilizator.</translation>
+        <translation type="vanished">Descărcare oprită de utilizator.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2461,7 +2461,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2485,7 +2485,7 @@ Sigur doriți să faceți acest lucru?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Actualizarea pachetului de date a fost anulată!</translation>
+        <translation type="vanished">Actualizarea pachetului de date a fost anulată!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2515,7 +2515,7 @@ Sigur doriți să faceți acest lucru?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Urmează să eliminați metadatele pentru %1 pachete de date.
+        <translation type="vanished">Urmează să eliminați metadatele pentru %1 pachete de date.
 Sigur doriți să continuați?</translation>
     </message>
 </context>
@@ -2809,7 +2809,7 @@ Această instanță nu a putut fi lansată deoarece unele librării lipsesc sau 
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
 </context>
 <context>
@@ -2992,15 +2992,15 @@ Această instanță nu a putut fi lansată deoarece unele librării lipsesc sau 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Sarcină anulată</translation>
+        <translation type="vanished">Sarcină anulată</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Sarcina a fost anulată de utilizator.</translation>
+        <translation type="vanished">Sarcina a fost anulată de utilizator.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
 </context>
 <context>
@@ -3361,7 +3361,7 @@ Această instanță nu a putut fi lansată deoarece unele librării lipsesc sau 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Ești pe cale de a șterge %i elementele.
+        <translation type="vanished">Ești pe cale de a șterge %i elementele.
 Asta ar putea fi permanent și ele for dispărea din fișier.
 
 Sunteți sigur(ă)?</translation>
@@ -3441,13 +3441,24 @@ Sunteți sigur(ă) că veți face asta?</translation>
         <source>%1 installed, %2 enabled</source>
         <translation type="unfinished"></translation>
     </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 instalat, %2 activat, %3 selectat)</translation>
+        <translation> (%1 instalat, %2 activat, %3 selectat)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 instalat, %2 activat)</translation>
+        <translation> (%1 instalat, %2 activat)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3461,7 +3472,7 @@ Sunteți sigur că vreți face asta?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 instalate, %2 selectate)</translation>
+        <translation type="vanished"> (%1 instalate, %2 selectate)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3524,7 +3535,7 @@ Sunteți sigur că vreți face asta?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3661,21 +3672,21 @@ Sunteți sigur că vreți face asta?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>Aplicația MCEdit</translation>
+        <translation type="vanished">Aplicația MCEdit</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>Fișierul MCEdit</translation>
+        <translation type="vanished">Fișierul MCEdit</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Eroare la verificarea instalării MCEdit
+        <translation type="vanished">Eroare la verificarea instalării MCEdit
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>Configurarea MCEdit pare să fie OK</translation>
+        <translation type="vanished">Configurarea MCEdit pare să fie OK</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3701,7 +3712,7 @@ Sunteți sigur că vreți face asta?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Nu s-a putut extrage jar-ul nativ &apos;%1&apos; la destinația &apos;%2&apos;</translation>
+        <translation type="vanished">Nu s-a putut extrage jar-ul nativ &apos;%1&apos; la destinația &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4586,7 +4597,7 @@ Vă rugăm să încercați din nou.</translation>
     </message>
     <message>
         <source>Search...</source>
-        <translation>Căutare...</translation>
+        <translation type="vanished">Căutare...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4654,7 +4665,7 @@ Vă rugăm să încercați din nou.</translation>
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Nu s-a putut deschide fișierul %1 pentru citire: %2</translation>
+        <translation type="vanished">Nu s-a putut deschide fișierul %1 pentru citire: %2</translation>
     </message>
 </context>
 <context>
@@ -4726,7 +4737,7 @@ Vă rugăm să încercați din nou.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4975,32 +4986,32 @@ Ce doriți să faceți cu %2?</translation>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Eroare la crearea noii instanțe:
+        <translation type="vanished">Eroare la crearea noii instanțe:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Eroare la crearea noii instanțe.</translation>
+        <translation type="vanished">Eroare la crearea noii instanțe.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Ștergând fișiere vechi cu conflicte...</translation>
+        <translation type="vanished">Ștergând fișiere vechi cu conflicte...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Eșec la ștergerea fișierelor vechi cu conflicte.</translation>
+        <translation type="vanished">Eșec la ștergerea fișierelor vechi cu conflicte.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Treci peste</translation>
+        <translation type="vanished">Treci peste</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Nu s-a putut descărca fișierele jocului: %1</translation>
+        <translation type="vanished">Nu s-a putut descărca fișierele jocului: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Descărcarea fișierelor de joc</translation>
+        <translation type="vanished">Descărcarea fișierelor de joc</translation>
     </message>
 </context>
 <context>
@@ -5671,7 +5682,7 @@ Vă rugăm să vă asigurați că valoarea maximă a memoriei este mai mică.</t
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Nu s-a putut deschide fișierul zip dat.</translation>
+        <translation type="vanished">Nu s-a putut deschide fișierul zip dat.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5744,7 +5755,7 @@ Vă rugăm să vă asigurați că valoarea maximă a memoriei este mai mică.</t
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
 </context>
 <context>
@@ -6745,7 +6756,7 @@ Doriți să jucați demo-ul?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -7000,7 +7011,7 @@ Ar trebui să vă reparați mod-urile, deoarece jocul încă scrie în fișiere 
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>Descărcare %Automată Java:</translation>
+        <translation type="vanished">Descărcare %Automată Java:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7014,11 +7025,11 @@ Ar trebui să vă reparați mod-urile, deoarece jocul încă scrie în fișiere 
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mod-uri:</translation>
+        <translation type="vanished">&amp;Mod-uri:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Pictograme:</translation>
+        <translation type="vanished">&amp;Pictograme:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -7042,7 +7053,7 @@ Ar trebui să vă reparați mod-urile, deoarece jocul încă scrie în fișiere 
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Limită de reîncercări:</translation>
+        <translation type="vanished">Limită de reîncercări:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7668,15 +7679,15 @@ Vă rugăm să încercați din nou.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Modpack Public</translation>
+        <translation type="vanished">Modpack Public</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Modpack de terță parte</translation>
+        <translation type="vanished">Modpack de terță parte</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Modpack Privat</translation>
+        <translation type="vanished">Modpack Privat</translation>
     </message>
 </context>
 <context>
@@ -7786,11 +7797,11 @@ Vă rugăm să încercați din nou.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Sarcină anulată</translation>
+        <translation type="vanished">Sarcină anulată</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Sarcina a fost anulată de utilizator.</translation>
+        <translation type="vanished">Sarcina a fost anulată de utilizator.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8139,11 +8150,11 @@ Motiv:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Nu s-a putut crea fișierul</translation>
+        <translation type="vanished">Nu s-a putut crea fișierul</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Adăugare eșuată pentru:</translation>
+        <translation type="vanished">Adăugare eșuată pentru:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8151,11 +8162,11 @@ Motiv:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Nu poate citi si compresa %1</translation>
+        <translation type="vanished">Nu poate citi si compresa %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>A apărut o eroare zip</translation>
+        <translation type="vanished">A apărut o eroare zip</translation>
     </message>
 </context>
 <context>
@@ -8170,7 +8181,7 @@ Motiv:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Nu s-au putut enumera fișierele din arhivă</translation>
+        <translation type="vanished">Nu s-au putut enumera fișierele din arhivă</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8184,7 +8195,7 @@ Motiv:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Nu s-a putut interpreta fișierul %1</translation>
+        <translation type="vanished">Nu s-a putut interpreta fișierul %1</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="89"/>
@@ -8193,7 +8204,7 @@ Motiv:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Nu s-a putut extrage fișierul %1 în %2</translation>
+        <translation type="vanished">Nu s-a putut extrage fișierul %1 în %2</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8224,7 +8235,7 @@ Motiv:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Sarcină anulată</translation>
+        <translation type="vanished">Sarcină anulată</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8448,7 +8459,7 @@ Motiv:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Deschide fișierul de mod-uri centrale într-un browser de fișiere.</translation>
+        <translation type="vanished">Deschide fișierul de mod-uri centrale într-un browser de fișiere.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="607"/>
@@ -8648,7 +8659,7 @@ Motiv:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Instanțe</translation>
+        <translation type="vanished">&amp;Instanțe</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8657,11 +8668,11 @@ Motiv:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>%Rădăcina Lansatorului</translation>
+        <translation type="vanished">%Rădăcina Lansatorului</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>Și mod-urile centrale</translation>
+        <translation type="vanished">Și mod-urile centrale</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8675,7 +8686,7 @@ Motiv:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Pictograme instanță</translation>
+        <translation type="vanished">Pictograme instanță</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -8684,7 +8695,7 @@ Motiv:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Jurnale</translation>
+        <translation type="vanished">Jurnale</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -8735,7 +8746,7 @@ Motiv:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>Teme I&amp;conițe</translation>
+        <translation type="vanished">Teme I&amp;conițe</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8744,7 +8755,7 @@ Motiv:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Pachete de Pisici</translation>
+        <translation type="vanished">Pachete de Pisici</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8753,7 +8764,7 @@ Motiv:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9148,15 +9159,15 @@ Esti sigur?</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Sarcină anulată</translation>
+        <translation type="vanished">Sarcină anulată</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Sarcina a fost anulată de utilizator.</translation>
+        <translation type="vanished">Sarcina a fost anulată de utilizator.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9285,7 +9296,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Curățarea stocării temporare de metadata a eșuat!
+        <translation type="vanished">Curățarea stocării temporare de metadata a eșuat!
 Pentru a curăța manual stocarea temporară de metadate, apasă pe Dosare -&gt; Vezi Dosarul de Rădăcină a Lansatorului și, după închiderea lansatorului, șterge dosarul numit &quot;meta&quot;
 </translation>
     </message>
@@ -9473,7 +9484,7 @@ Sunteți sigur(ă)?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Renumește Instanța</translation>
+        <translation type="vanished">Renumește Instanța</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -9619,15 +9630,15 @@ Acesta pate fi actualizat doar cu un fisier cu formatul %1.
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Sarcină anulată</translation>
+        <translation type="vanished">Sarcină anulată</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Sarcina a fost anulată de utilizator.</translation>
+        <translation type="vanished">Sarcina a fost anulată de utilizator.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -10774,7 +10785,7 @@ Cel mai probabil va trebui să modificați calea de acces - vă rugăm să consu
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Dosar</translation>
+        <translation type="vanished">Dosar</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -10817,11 +10828,11 @@ Avertizare: Această resursă este legată strâns în altă parte. Editarea ei 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Permite</translation>
+        <translation type="vanished">Permite</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Imagine</translation>
+        <translation type="vanished">Imagine</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -10979,12 +10990,12 @@ Ignorarea lor ar putea afecta funcționarea jocului.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Confirmă activarea</translation>
+        <translation type="vanished">Confirmă activarea</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Modul activat necesită %n mod.
 </numerusform>
             <numerusform>Moduri activate necesită %n moduri.
@@ -10996,25 +11007,25 @@ Ignorarea lor ar putea afecta funcționarea jocului.</translation>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Doriți să le activați și pe acestea?
+        <translation type="vanished">Doriți să le activați și pe acestea?
 Ignorarea lor ar putea ceda funcționarea jocului.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Activează numai cele selectate</translation>
+        <translation type="vanished">Activează numai cele selectate</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Necesită activare</translation>
+        <translation type="vanished">Necesită activare</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Confirmați dezactivare</translation>
+        <translation type="vanished">Confirmați dezactivare</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Modul dezactivat este necesar pentru modul %n.
 </numerusform>
             <numerusform>Modurile dezactivate sunt necesare pentru moduri %n.
@@ -11026,16 +11037,16 @@ Ignorarea lor ar putea ceda funcționarea jocului.</translation>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Doriți să le dezactivați și pe acestea?
+        <translation type="vanished">Doriți să le dezactivați și pe acestea?
 Ignorarea lor ar putea ceda funcționarea jocului.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Numai selecția dezactivată</translation>
+        <translation type="vanished">Numai selecția dezactivată</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Necesită dezactivat</translation>
+        <translation type="vanished">Necesită dezactivat</translation>
     </message>
     <message>
         <source>Where the mod was downloaded from.</source>
@@ -11171,11 +11182,11 @@ Ignorarea lor ar putea ceda funcționarea jocului.</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Anulat</translation>
+        <translation type="vanished">Anulat</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Descărcare oprită de utilizator.</translation>
+        <translation type="vanished">Descărcare oprită de utilizator.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11185,7 +11196,7 @@ Ignorarea lor ar putea ceda funcționarea jocului.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11212,7 +11223,7 @@ Sunteți sigur(ă) că vreți să faceți asta?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Actualizatorul de moduri a fost anulat!</translation>
+        <translation type="vanished">Actualizatorul de moduri a fost anulat!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11359,7 +11370,7 @@ Vrei să le dezactivezi?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Crearea unui fișier Minecraft jar personalizat a eșuat.</translation>
+        <translation type="vanished">Crearea unui fișier Minecraft jar personalizat a eșuat.</translation>
     </message>
 </context>
 <context>
@@ -11940,31 +11951,31 @@ Te rugăm actualizează %1!</translation>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Solicitare %1</translation>
+        <translation type="vanished">Solicitare %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>necunoscut</translation>
+        <translation type="vanished">necunoscut</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Limitare a frecvenței cererilor pentru %n secundă: Reîncercare după %1</numerusform>
             <numerusform>Limitare a frecvenței cererilor pentru %n secunde: Reîncercare după %1</numerusform>
             <numerusform>Limitare a frecvenței cererilor pentru %n secunde: Reîncercare după %1</numerusform>
@@ -11973,7 +11984,7 @@ Te rugăm actualizează %1!</translation>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Limită de rată: Așteptare %n secundă</numerusform>
             <numerusform>Limită de rată: Așteptare %n secunde</numerusform>
             <numerusform>Limită de rată: Așteptare %n secunde</numerusform>
@@ -12767,24 +12778,24 @@ Mesaj de eroare: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>pixmap cache ratat prin evacuare care s-a întâmplat prea repede, fără a face nimic, deoarece dimensiunea memoriei cache a atins limita</translation>
+        <translation type="vanished">pixmap cache ratat prin evacuare care s-a întâmplat prea repede, fără a face nimic, deoarece dimensiunea memoriei cache a atins limita</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>pixmap cache ratat prin evacuare s-a întâmplat prea repede, crescând mărimea cache-ului la</translation>
+        <translation type="vanished">pixmap cache ratat prin evacuare s-a întâmplat prea repede, crescând mărimea cache-ului la</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Rulare comenzi Post-Lansare: %1</translation>
+        <translation type="vanished">Rulare comenzi Post-Lansare: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Comenzile Post-Lansare au eșuat cu codul %1.
+        <translation type="vanished">Comenzile Post-Lansare au eșuat cu codul %1.
 
 </translation>
     </message>
@@ -12792,7 +12803,7 @@ Mesaj de eroare: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Comanda Post-Launch a rulat cu succes.
+        <translation type="vanished">Comanda Post-Launch a rulat cu succes.
 
 </translation>
     </message>
@@ -12801,13 +12812,13 @@ Mesaj de eroare: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Rulare comenzi Pre-Lansare: %1</translation>
+        <translation type="vanished">Rulare comenzi Pre-Lansare: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Comanda Pre-Lansare a eșuat cu codul %1.
+        <translation type="vanished">Comanda Pre-Lansare a eșuat cu codul %1.
 
 </translation>
     </message>
@@ -12815,7 +12826,7 @@ Mesaj de eroare: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Comanda Pre-Lansare a rulat cu succes.
+        <translation type="vanished">Comanda Pre-Lansare a rulat cu succes.
 
 </translation>
     </message>
@@ -13672,11 +13683,11 @@ Procedați cu trunchierea?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Încărcarea jurnalelor abortată</translation>
+        <translation type="vanished">Încărcarea jurnalelor abortată</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Sarcina a fost anulată de utilizator.</translation>
+        <translation type="vanished">Sarcina a fost anulată de utilizator.</translation>
     </message>
     <message>
         <source>Upload failed</source>
@@ -13759,11 +13770,11 @@ Procedați cu trunchierea?</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>Nu s-a putut deschide %1 pentru citire: %2</translation>
+        <translation type="vanished">Nu s-a putut deschide %1 pentru citire: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>Nu s-a putut analiza %1 ca json: %2</translation>
+        <translation type="vanished">Nu s-a putut analiza %1 ca json: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -13827,7 +13838,7 @@ Procedați cu trunchierea?</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Ordinea fișierelor nu este validă, se aștepta să fie %1</translation>
+        <translation type="vanished">Ordinea fișierelor nu este validă, se aștepta să fie %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -13954,7 +13965,7 @@ Acest mesaj va fi afișat până ștergi acest argument din argumentele JVM-ului
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Versiune formatare necunoscută!</translation>
+        <translation type="vanished">Versiune formatare necunoscută!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -13978,11 +13989,11 @@ Acest mesaj va fi afișat până ștergi acest argument din argumentele JVM-ului
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Calea e goală</translation>
+        <translation type="vanished">Calea e goală</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Calea nu pare a fi o cale MCEdit</translation>
+        <translation type="vanished">Calea nu pare a fi o cale MCEdit</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -14535,11 +14546,11 @@ Doriți să continuați?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Eroare de rețea: %1</translation>
+        <translation type="vanished">Eroare de rețea: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Eroare: %1 a returnat un cod de stare neașteptat %2 %3</translation>
+        <translation type="vanished">Eroare: %1 a returnat un cod de stare neașteptat %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -14672,7 +14683,7 @@ Mesaj de eroare: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Necunoscut</translation>
+        <translation type="vanished">Necunoscut</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -14685,7 +14696,7 @@ Mesaj de eroare: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>pachete de date</translation>
+        <translation type="vanished">pachete de date</translation>
     </message>
 </context>
 <context>
@@ -14693,12 +14704,12 @@ Mesaj de eroare: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>pachete de date</translation>
+        <translation type="vanished">pachete de date</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>pachet de date</translation>
+        <translation type="vanished">pachet de date</translation>
     </message>
 </context>
 <context>
@@ -14706,7 +14717,7 @@ Mesaj de eroare: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>moduri</translation>
+        <translation type="vanished">moduri</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -14718,12 +14729,12 @@ Mesaj de eroare: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>moduri</translation>
+        <translation type="vanished">moduri</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -14754,7 +14765,7 @@ Mesaj de eroare: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Ai %1 resurse selectate.
+        <translation type="vanished">Ai %1 resurse selectate.
 Sigur dorești să închizi acest dialog?</translation>
     </message>
     <message>
@@ -14779,7 +14790,7 @@ Sigur dorești să închizi acest dialog?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -14829,7 +14840,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>resurse</translation>
     </message>
     <message>
@@ -14886,7 +14896,7 @@ Te rugăm să o actualizezi %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>pachete de resurse</translation>
+        <translation type="vanished">pachete de resurse</translation>
     </message>
 </context>
 <context>
@@ -14894,12 +14904,12 @@ Te rugăm să o actualizezi %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>pachete de resurse</translation>
+        <translation type="vanished">pachete de resurse</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>pachet de resurse</translation>
+        <translation type="vanished">pachet de resurse</translation>
     </message>
 </context>
 <context>
@@ -15031,12 +15041,12 @@ Probabil că autorul a blocat programele de lansare ale unor terți.</translatio
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>resurse</translation>
+        <translation type="vanished">resurse</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>resursă</translation>
+        <translation type="vanished">resursă</translation>
     </message>
 </context>
 <context>
@@ -15044,7 +15054,7 @@ Probabil că autorul a blocat programele de lansare ale unor terți.</translatio
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>pachete de shadere</translation>
+        <translation type="vanished">pachete de shadere</translation>
     </message>
 </context>
 <context>
@@ -15052,12 +15062,12 @@ Probabil că autorul a blocat programele de lansare ale unor terți.</translatio
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>pachete de shadere</translation>
+        <translation type="vanished">pachete de shadere</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>pachet de shader</translation>
+        <translation type="vanished">pachet de shader</translation>
     </message>
 </context>
 <context>
@@ -15065,7 +15075,7 @@ Probabil că autorul a blocat programele de lansare ale unor terți.</translatio
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>pachete de texturi</translation>
+        <translation type="vanished">pachete de texturi</translation>
     </message>
 </context>
 <context>
@@ -15073,12 +15083,12 @@ Probabil că autorul a blocat programele de lansare ale unor terți.</translatio
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>pachete de texturi</translation>
+        <translation type="vanished">pachete de texturi</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>pachet de texturi</translation>
+        <translation type="vanished">pachet de texturi</translation>
     </message>
 </context>
 <context>
@@ -15107,14 +15117,14 @@ Probabil că autorul a blocat programele de lansare ale unor terți.</translatio
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Avertizare: Această resursă este legată simbolic din altă parte. Editarea ei va schimba și originalul.
 Cale Canonică: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Avertizare: Această resursă este legată strâns în altă parte. Editarea ei va schimba și originalul.</translation>
     </message>
     <message>
@@ -15124,7 +15134,7 @@ Avertizare: Această resursă este legată strâns în altă parte. Editarea ei 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Permite</translation>
+        <translation type="vanished">Permite</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -15236,11 +15246,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Permite</translation>
+        <translation type="vanished">Permite</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Imagine</translation>
+        <translation type="vanished">Imagine</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -15400,11 +15410,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Anulat</translation>
+        <translation type="vanished">Anulat</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Descărcare oprită de utilizator.</translation>
+        <translation type="vanished">Descărcare oprită de utilizator.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -15414,7 +15424,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -15438,7 +15448,7 @@ Ești sigur(ă) că vrei să faci asta?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Procesul de actualizare a pachetului de resurse a fost abordată!</translation>
+        <translation type="vanished">Procesul de actualizare a pachetului de resurse a fost abordată!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -15468,7 +15478,7 @@ Ești sigur(ă) că vrei să faci asta?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Sunteți pe punctul de a șterge metadatele pentru %1 pachete de resurse.
+        <translation type="vanished">Sunteți pe punctul de a șterge metadatele pentru %1 pachete de resurse.
 Sunteți sigur(ă)?</translation>
     </message>
     <message>
@@ -15548,7 +15558,7 @@ Sunteți sigur(ă)?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -15860,15 +15870,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Încărcarea capturilor de ecran a fost anulată</translation>
+        <translation type="vanished">Încărcarea capturilor de ecran a fost anulată</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Sarcina a fost anulată de utilizator.</translation>
+        <translation type="vanished">Sarcina a fost anulată de utilizator.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -15885,10 +15895,21 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Ești pe cale de a șterge %1 captură(i) de ecran.
+        <translation type="vanished">Ești pe cale de a șterge %1 captură(i) de ecran.
 Asta va fi permanent și vor dispărea din dosar.
 
 Ești sigur(ă)?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -16218,11 +16239,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Anulat</translation>
+        <translation type="vanished">Anulat</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Descărcare oprită de utilizator.</translation>
+        <translation type="vanished">Descărcare oprită de utilizator.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -16232,7 +16253,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -16256,7 +16277,7 @@ Ești sigur(ă) că vrei să faci asta?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Procesul de actualizare a pachetului de shadere a fost abordată!</translation>
+        <translation type="vanished">Procesul de actualizare a pachetului de shadere a fost abordată!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -16286,7 +16307,7 @@ Ești sigur(ă) că vrei să faci asta?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Sunteți pe punctul de a șterge metadatele pentru %1 pachete de shadere.
+        <translation type="vanished">Sunteți pe punctul de a șterge metadatele pentru %1 pachete de shadere.
 Sunteți sigur(ă)?</translation>
     </message>
     <message>
@@ -16299,7 +16320,7 @@ Sunteți sigur(ă)?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Ștergere skin</translation>
+        <translation type="vanished">Ștergere skin</translation>
     </message>
 </context>
 <context>
@@ -16559,7 +16580,7 @@ Sunteți sigur(ă)?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>nu s-a putut analiza răspunsul la solicitarea de obținere a UUID-ului utilizatorului</translation>
+        <translation type="vanished">nu s-a putut analiza răspunsul la solicitarea de obținere a UUID-ului utilizatorului</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -16568,7 +16589,7 @@ Sunteți sigur(ă)?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>nu s-a putut analiza răspunsul la solicitarea de preluare a profilului utilizatorului</translation>
+        <translation type="vanished">nu s-a putut analiza răspunsul la solicitarea de preluare a profilului utilizatorului</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -16593,7 +16614,7 @@ Sunteți sigur(ă)?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Încărcare skin</translation>
+        <translation type="vanished">Încărcare skin</translation>
     </message>
 </context>
 <context>
@@ -16732,7 +16753,7 @@ Sunteți sigur(ă)?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Extragerea pachetului de moduri a eșuat</translation>
+        <translation type="vanished">Extragerea pachetului de moduri a eșuat</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -16778,7 +16799,7 @@ Sunteți sigur(ă)?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Extragerea pachetului de moduri a eșuat</translation>
+        <translation type="vanished">Extragerea pachetului de moduri a eșuat</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -16795,15 +16816,15 @@ Sunteți sigur(ă)?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Nu se poate deschide fișierul &quot;bin/modpack.jar&quot;!</translation>
+        <translation type="vanished">Nu se poate deschide fișierul &quot;bin/modpack.jar&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Nu se poate deschide &quot;fmlversion.properties&quot;!</translation>
+        <translation type="vanished">Nu se poate deschide &quot;fmlversion.properties&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Nu se poate deschide &quot;version.json&quot;!</translation>
+        <translation type="vanished">Nu se poate deschide &quot;version.json&quot;!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -16828,7 +16849,7 @@ Sunteți sigur(ă)?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Nu s-a putut deschide &quot;forgeversion.properties&quot;</translation>
+        <translation type="vanished">Nu s-a putut deschide &quot;forgeversion.properties&quot;</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -16893,11 +16914,11 @@ inheritsFrom lipsește</translation>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Permite</translation>
+        <translation type="vanished">Permite</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Imagine</translation>
+        <translation type="vanished">Imagine</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -17058,11 +17079,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Anulat</translation>
+        <translation type="vanished">Anulat</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Descărcare oprită de utilizator.</translation>
+        <translation type="vanished">Descărcare oprită de utilizator.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -17072,7 +17093,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Renunță</translation>
+        <translation type="vanished">Renunță</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -17096,7 +17117,7 @@ Ești sigur(ă) că vrei să faci asta?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Procesul de actualizare a pachetului de texturi a fost întrerupt!</translation>
+        <translation type="vanished">Procesul de actualizare a pachetului de texturi a fost întrerupt!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -17126,7 +17147,7 @@ Ești sigur(ă) că vrei să faci asta?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Ești pe cale să ștergi metadatele pentru %1 pachete de texturi.
+        <translation type="vanished">Ești pe cale să ștergi metadatele pentru %1 pachete de texturi.
 Ești sigur(ă)?</translation>
     </message>
 </context>
@@ -17644,7 +17665,7 @@ Te rog schimbă la una dintre următoarele versiuni Java pentru această instan�
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Nu s-a putut încărca profilul instanței.</translation>
+        <translation type="vanished">Nu s-a putut încărca profilul instanței.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -17959,30 +17980,30 @@ Ești sigur(ă)?</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Personalizați acțiunile din bara de instrumente</translation>
+        <translation type="vanished">Personalizați acțiunile din bara de instrumente</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Această lume este legată simbolic de altundeva.</translation>
+        <translation type="vanished">Această lume este legată simbolic de altundeva.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Această lume are legătură întărită altundeva.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Atenție: această lume este legată simbolic de atundeva. Modificările vor avea efect și pe fișierul original.
+        <translation type="vanished">Atenție: această lume este legată simbolic de atundeva. Modificările vor avea efect și pe fișierul original.
 Locația canonică: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Avertizare: Această lume are legătură întărită altundeva. Editarea ei va schimba și originalul.</translation>
+        <translation type="vanished">Avertizare: Această lume are legătură întărită altundeva. Editarea ei va schimba și originalul.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -18019,7 +18040,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Informații</translation>
+        <translation type="vanished">Informații</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -18043,7 +18064,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Informații și avertismente despre lume.</translation>
+        <translation type="vanished">Informații și avertismente despre lume.</translation>
     </message>
 </context>
 <context>
@@ -18084,7 +18105,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -18159,26 +18180,26 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Deschide Lumea în MCEdit</translation>
+        <translation type="vanished">Deschide Lumea în MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>Nu a fost găsit MCEdit sau nu este configurat!</translation>
+        <translation type="vanished">Nu a fost găsit MCEdit sau nu este configurat!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>Nu ai configurat MCEdit sau a fost șters.
+        <translation type="vanished">Nu ai configurat MCEdit sau a fost șters.
 Poți să-l configurezi în setările globale.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit nu a putut porni!</translation>
+        <translation type="vanished">MCEdit nu a putut porni!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit nu a putut porni.
+        <translation type="vanished">MCEdit nu a putut porni.
 Ar putea fi necesar să îl reinstalați.</translation>
     </message>
     <message>

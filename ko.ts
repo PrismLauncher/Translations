@@ -1530,7 +1530,7 @@ Some versions of Minecraft may not launch.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>모든 모드 발견</translation>
+        <translation type="vanished">모든 모드 발견</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1614,11 +1614,11 @@ Some versions of Minecraft may not launch.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>망토 착용</translation>
+        <translation type="vanished">망토 착용</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>망토 착용 해제</translation>
+        <translation type="vanished">망토 착용 해제</translation>
     </message>
 </context>
 <context>
@@ -2205,7 +2205,7 @@ Some versions of Minecraft may not launch.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;실행 전 명령어는 인스턴스 시작 전에 실행되며, 종료 후 명령어는 종료 이후에 실행됩니다.&lt;/p&gt;&lt;p&gt;둘 모두 다음의 환경 변수를 사용하여 런처가 실행 중인 폴더에서 실행됩니다:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - 인스턴스 이름&lt;/li&gt;&lt;li&gt;$INST_ID - 인스턴스 ID(폴더명)&lt;/li&gt;&lt;li&gt;$INST_DIR - 인스턴스 절대 경로&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - 마인크래프트 절대 경로&lt;/li&gt;&lt;li&gt;$INST_JAVA - 실행에 사용되는 Java 바이너리&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - 실행에 사용되는 명령줄 인자&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;래퍼 명령어는 별도의 래퍼 프로그램을 이용한 실행을 가능하게 합니다(Linux에서의 &apos;optirun&apos; 등).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;실행 전 명령어는 인스턴스 시작 전에 실행되며, 종료 후 명령어는 종료 이후에 실행됩니다.&lt;/p&gt;&lt;p&gt;둘 모두 다음의 환경 변수를 사용하여 런처가 실행 중인 폴더에서 실행됩니다:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - 인스턴스 이름&lt;/li&gt;&lt;li&gt;$INST_ID - 인스턴스 ID(폴더명)&lt;/li&gt;&lt;li&gt;$INST_DIR - 인스턴스 절대 경로&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - 마인크래프트 절대 경로&lt;/li&gt;&lt;li&gt;$INST_JAVA - 실행에 사용되는 Java 바이너리&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - 실행에 사용되는 명령줄 인자&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;래퍼 명령어는 별도의 래퍼 프로그램을 이용한 실행을 가능하게 합니다(Linux에서의 &apos;optirun&apos; 등).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2344,18 +2344,18 @@ Some versions of Minecraft may not launch.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>인식되지 않음</translation>
+        <translation type="vanished">인식되지 않음</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>활성화</translation>
+        <translation type="vanished">활성화</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>이미지</translation>
+        <translation type="vanished">이미지</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2498,11 +2498,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>중단됨</translation>
+        <translation type="vanished">중단됨</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>사용자가 다운로드를 중지하였습니다.</translation>
+        <translation type="vanished">사용자가 다운로드를 중지하였습니다.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2513,7 +2513,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2537,7 +2537,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>데이터 팩 업데이터가 중단되었습니다!</translation>
+        <translation type="vanished">데이터 팩 업데이터가 중단되었습니다!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2567,7 +2567,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>데이터 팩 %1의 메타데이터를 제거하려고 합니다.
+        <translation type="vanished">데이터 팩 %1의 메타데이터를 제거하려고 합니다.
 제거하시겠습니까?</translation>
     </message>
 </context>
@@ -2861,7 +2861,7 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
 </context>
 <context>
@@ -3048,15 +3048,15 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>작업이 중단됨</translation>
+        <translation type="vanished">작업이 중단됨</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>사용자가 작업을 중단하였습니다.</translation>
+        <translation type="vanished">사용자가 작업을 중단하였습니다.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
 </context>
 <context>
@@ -3417,7 +3417,7 @@ This instance cannot be launched because some libraries are missing or have not 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>항목 %1개를 제거하려고 합니다.
+        <translation type="vanished">항목 %1개를 제거하려고 합니다.
 이는 영구적이며 폴더에서 사라질 것입니다.
 
 제거하시겠습니까?</translation>
@@ -3427,7 +3427,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>항목 %n개를 제거하려고 합니다.
 이는 영구적이며 폴더에서 사라질 것입니다.
 
@@ -3511,11 +3511,11 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 설치됨, %2 활성화됨, %3 선택됨)</translation>
+        <translation> (%1 설치됨, %2 활성화됨, %3 선택됨)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 설치됨, %2 활성화됨)</translation>
+        <translation> (%1 설치됨, %2 활성화됨)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3529,7 +3529,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 설치됨, %2 선택됨)</translation>
+        <translation type="vanished"> (%1 설치됨, %2 선택됨)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3592,7 +3592,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>MCEdit(&amp;M)</translation>
+        <translation type="vanished">MCEdit(&amp;M)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3729,21 +3729,21 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit 프로그램</translation>
+        <translation type="vanished">MCEdit 프로그램</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit 폴더</translation>
+        <translation type="vanished">MCEdit 폴더</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>MCEdit 설치 확인 중 오류 발생:
+        <translation type="vanished">MCEdit 설치 확인 중 오류 발생:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEdit 설치가 정상으로 보임</translation>
+        <translation type="vanished">MCEdit 설치가 정상으로 보임</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3769,7 +3769,7 @@ Are you sure you want to do this?</source>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>네이티브 JAR &apos;%1&apos;을(를) 대상 위치 &apos;%2&apos;(으)로 추출할 수 없음</translation>
+        <translation type="vanished">네이티브 JAR &apos;%1&apos;을(를) 대상 위치 &apos;%2&apos;(으)로 추출할 수 없음</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4691,7 +4691,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     </message>
     <message>
         <source>Search...</source>
-        <translation>검색...</translation>
+        <translation type="vanished">검색...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4759,7 +4759,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>파일 %1을(를) 읽기 모드로 열 수 없음: %2</translation>
+        <translation type="vanished">파일 %1을(를) 읽기 모드로 열 수 없음: %2</translation>
     </message>
 </context>
 <context>
@@ -4831,7 +4831,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -5069,32 +5069,32 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>새 인스턴스 생성 중 오류:
+        <translation type="vanished">새 인스턴스 생성 중 오류:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>새 인스턴스 생성 중 오류가 발생하였습니다.</translation>
+        <translation type="vanished">새 인스턴스 생성 중 오류가 발생하였습니다.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>충돌이 발생하는 기존 파일을 제거하는 중...</translation>
+        <translation type="vanished">충돌이 발생하는 기존 파일을 제거하는 중...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>충돌이 발생하는 기존 파일을 제거하지 못하였습니다.</translation>
+        <translation type="vanished">충돌이 발생하는 기존 파일을 제거하지 못하였습니다.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>건너뛰기</translation>
+        <translation type="vanished">건너뛰기</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>게임 파일을 다운로드할 수 없습니다: %1</translation>
+        <translation type="vanished">게임 파일을 다운로드할 수 없습니다: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>게임 파일을 다운로드하는 중</translation>
+        <translation type="vanished">게임 파일을 다운로드하는 중</translation>
     </message>
 </context>
 <context>
@@ -5769,7 +5769,7 @@ Please make sure that the maximum memory value is lower.</source>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>지정한 ZIP 파일을 열 수 없습니다.</translation>
+        <translation type="vanished">지정한 ZIP 파일을 열 수 없습니다.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5842,7 +5842,7 @@ Please make sure that the maximum memory value is lower.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
 </context>
 <context>
@@ -6873,7 +6873,7 @@ Do you want to play the demo?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -7142,7 +7142,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>자동 다운로드 Java 위치(&amp;A):</translation>
+        <translation type="vanished">자동 다운로드 Java 위치(&amp;A):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7156,11 +7156,11 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>모드(&amp;M):</translation>
+        <translation type="vanished">모드(&amp;M):</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>아이콘(&amp;I):</translation>
+        <translation type="vanished">아이콘(&amp;I):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -7184,7 +7184,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>재시도 제한:</translation>
+        <translation type="vanished">재시도 제한:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7867,15 +7867,15 @@ Please try again.</source>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>공개 모드 팩</translation>
+        <translation type="vanished">공개 모드 팩</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>제삼자 모드 팩</translation>
+        <translation type="vanished">제삼자 모드 팩</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>비공개 모드 팩</translation>
+        <translation type="vanished">비공개 모드 팩</translation>
     </message>
 </context>
 <context>
@@ -7989,11 +7989,11 @@ Please try again.</source>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>작업이 중단됨</translation>
+        <translation type="vanished">작업이 중단됨</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>사용자가 작업을 중단하였습니다.</translation>
+        <translation type="vanished">사용자가 작업을 중단하였습니다.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8345,11 +8345,11 @@ Reason:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>파일을 생성할 수 없음</translation>
+        <translation type="vanished">파일을 생성할 수 없음</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>추가할 수 없음:</translation>
+        <translation type="vanished">추가할 수 없음:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8357,11 +8357,11 @@ Reason:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>%1을(를) 읽고 압축할 수 없음</translation>
+        <translation type="vanished">%1을(를) 읽고 압축할 수 없음</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>ZIP 오류 발생</translation>
+        <translation type="vanished">ZIP 오류 발생</translation>
     </message>
 </context>
 <context>
@@ -8372,7 +8372,7 @@ Reason:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>압축된 파일을 열거하지 못함</translation>
+        <translation type="vanished">압축된 파일을 열거하지 못함</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8386,7 +8386,7 @@ Reason:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>%1 파일을 파싱하지 못함</translation>
+        <translation type="vanished">%1 파일을 파싱하지 못함</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8399,7 +8399,7 @@ Reason:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>%1 파일을 %2(으)로 압축 해제하지 못함</translation>
+        <translation type="vanished">%1 파일을 %2(으)로 압축 해제하지 못함</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8430,7 +8430,7 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>작업이 중단됨</translation>
+        <translation type="vanished">작업이 중단됨</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8624,7 +8624,7 @@ Reason:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>파일 탐색기에서 중앙 모드 폴더를 엽니다.</translation>
+        <translation type="vanished">파일 탐색기에서 중앙 모드 폴더를 엽니다.</translation>
     </message>
     <message>
         <source>Dele&amp;te Instance</source>
@@ -8871,7 +8871,7 @@ Reason:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>인스턴스(&amp;I)</translation>
+        <translation type="vanished">인스턴스(&amp;I)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8880,11 +8880,11 @@ Reason:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>런처 경로(&amp;R)</translation>
+        <translation type="vanished">런처 경로(&amp;R)</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>중앙 모드(&amp;C)</translation>
+        <translation type="vanished">중앙 모드(&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8898,7 +8898,7 @@ Reason:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>인스턴스 아이콘</translation>
+        <translation type="vanished">인스턴스 아이콘</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -8907,7 +8907,7 @@ Reason:
     </message>
     <message>
         <source>Logs</source>
-        <translation>로그</translation>
+        <translation type="vanished">로그</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -8978,7 +8978,7 @@ Reason:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>아이콘 테마(&amp;C)</translation>
+        <translation type="vanished">아이콘 테마(&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8987,7 +8987,7 @@ Reason:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>고양이 팩</translation>
+        <translation type="vanished">고양이 팩</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8996,7 +8996,7 @@ Reason:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9511,15 +9511,15 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>작업이 중단됨</translation>
+        <translation type="vanished">작업이 중단됨</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>사용자가 작업을 중단하였습니다.</translation>
+        <translation type="vanished">사용자가 작업을 중단하였습니다.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9806,7 +9806,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>메타데이터 캐시 지우기 실패!
+        <translation type="vanished">메타데이터 캐시 지우기 실패!
 메타데이터 캐시를 수동으로 지우려면 폴더 -&gt; 런처 루트 폴더 보기를 누르고 런처를 닫은 뒤, &quot;meta&quot;라는 이름의 폴더를 삭제하십시오.
 </translation>
     </message>
@@ -9880,7 +9880,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>인스턴스 이름 바꾸기</translation>
+        <translation type="vanished">인스턴스 이름 바꾸기</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -10047,15 +10047,15 @@ This can be updated only using a file in %1 format
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>작업이 중단됨</translation>
+        <translation type="vanished">작업이 중단됨</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>사용자가 작업을 중단하였습니다.</translation>
+        <translation type="vanished">사용자가 작업을 중단하였습니다.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -11332,7 +11332,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>폴더</translation>
+        <translation type="vanished">폴더</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -11379,11 +11379,11 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>활성화</translation>
+        <translation type="vanished">활성화</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>이미지</translation>
+        <translation type="vanished">이미지</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -11537,12 +11537,12 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>활성화 확인</translation>
+        <translation type="vanished">활성화 확인</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>활성화된 모드는 모드 %n개가 필요합니다.
 </numerusform>
         </translation>
@@ -11550,25 +11550,25 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>이들도 활성화하시겠습니까?
+        <translation type="vanished">이들도 활성화하시겠습니까?
 이를 무시하면 게임이 손상될 수 있습니다.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>선택한 항목만 활성화</translation>
+        <translation type="vanished">선택한 항목만 활성화</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>필요한 항목 활성화</translation>
+        <translation type="vanished">필요한 항목 활성화</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>비활성화 확인</translation>
+        <translation type="vanished">비활성화 확인</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>비활성화된 모드는 모드 %n개가 필요합니다.
 </numerusform>
         </translation>
@@ -11576,16 +11576,16 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>이들도 비활성화하시겠습니까?
+        <translation type="vanished">이들도 비활성화하시겠습니까?
 이를 무시하면 게임이 손상될 수 있습니다.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>선택한 항목만 비활성화</translation>
+        <translation type="vanished">선택한 항목만 비활성화</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>필요한 항목 비활성화</translation>
+        <translation type="vanished">필요한 항목 비활성화</translation>
     </message>
     <message>
         <source>Where the mod was downloaded from.</source>
@@ -11781,11 +11781,11 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>강제 종료됨</translation>
+        <translation type="vanished">강제 종료됨</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>사용자가 다운로드를 중지하였습니다.</translation>
+        <translation type="vanished">사용자가 다운로드를 중지하였습니다.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11795,7 +11795,7 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11822,7 +11822,7 @@ Are you sure you want to do this?</oldsource>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>모드 업데이터가 중단되었습니다!</translation>
+        <translation type="vanished">모드 업데이터가 중단되었습니다!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11971,7 +11971,7 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>사용자 지정 마인크래프트 JAR 파일을 생성하지 못하였습니다.</translation>
+        <translation type="vanished">사용자 지정 마인크래프트 JAR 파일을 생성하지 못하였습니다.</translation>
     </message>
 </context>
 <context>
@@ -12720,38 +12720,38 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>%1 요청 중</translation>
+        <translation type="vanished">%1 요청 중</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>알 수 없음</translation>
+        <translation type="vanished">알 수 없음</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>요청 속도 제한, %n초 동안 제한됨: %1초 후에 재시도</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>속도 제한: %n초 대기 중</numerusform>
         </translation>
     </message>
@@ -13602,24 +13602,24 @@ Error message: %3</source>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>퇴거로 인한 픽셀맵 캐시 누락이 너무 빨리 발생하여, 캐시 크기가 한계에 도달하여 아무 작업도 수행하지 못했습니다</translation>
+        <translation type="vanished">퇴거로 인한 픽셀맵 캐시 누락이 너무 빨리 발생하여, 캐시 크기가 한계에 도달하여 아무 작업도 수행하지 못했습니다</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>퇴거로 인한 픽스맵 캐시 누락이 너무 빨리 발생하여, 캐시 크기가 다음과 같이 증가했습니다</translation>
+        <translation type="vanished">퇴거로 인한 픽스맵 캐시 누락이 너무 빨리 발생하여, 캐시 크기가 다음과 같이 증가했습니다</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>실행 후 명령어 실행중: %1</translation>
+        <translation type="vanished">실행 후 명령어 실행중: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>실행 전 명령어가 코드 %1와 함께 실패하였습니다.
+        <translation type="vanished">실행 전 명령어가 코드 %1와 함께 실패하였습니다.
 
 </translation>
     </message>
@@ -13627,7 +13627,7 @@ Error message: %3</source>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>실행 후 명령어가 성공적으로 실행되었습니다.
+        <translation type="vanished">실행 후 명령어가 성공적으로 실행되었습니다.
 
 </translation>
     </message>
@@ -13636,13 +13636,13 @@ Error message: %3</source>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>실행 전 명령어 실행중: %1</translation>
+        <translation type="vanished">실행 전 명령어 실행중: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>실행 전 명령어가 코드 %1와 함께 실패하였습니다.
+        <translation type="vanished">실행 전 명령어가 코드 %1와 함께 실패하였습니다.
 
 </translation>
     </message>
@@ -13650,7 +13650,7 @@ Error message: %3</source>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>실행 전 명령어가 성공적으로 실행되었습니다.
+        <translation type="vanished">실행 전 명령어가 성공적으로 실행되었습니다.
 
 </translation>
     </message>
@@ -14546,11 +14546,11 @@ Proceed with truncation?</source>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>로그 업로드 중단됨</translation>
+        <translation type="vanished">로그 업로드 중단됨</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>사용자가 작업을 중단하였습니다.</translation>
+        <translation type="vanished">사용자가 작업을 중단하였습니다.</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -14643,11 +14643,11 @@ Error message: %1</source>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>%1을(를) 읽는 데 열 수 없음: %2</translation>
+        <translation type="vanished">%1을(를) 읽는 데 열 수 없음: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>%1을(를) JSON으로 파싱할 수 없음: %2</translation>
+        <translation type="vanished">%1을(를) JSON으로 파싱할 수 없음: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -14711,7 +14711,7 @@ Error message: %1</source>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>유효하지 않은 순서의 파일 버전, %1을(를) 예상하였음</translation>
+        <translation type="vanished">유효하지 않은 순서의 파일 버전, %1을(를) 예상하였음</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14878,7 +14878,7 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>알 수 없는 포맷 버전!</translation>
+        <translation type="vanished">알 수 없는 포맷 버전!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -14902,11 +14902,11 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>경로가 비어있습니다</translation>
+        <translation type="vanished">경로가 비어있습니다</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>경로가 MCEdit 경로인 것 같지 않습니다</translation>
+        <translation type="vanished">경로가 MCEdit 경로인 것 같지 않습니다</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -15471,11 +15471,11 @@ Do you wish to proceed?</source>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>네트워크 오류: %1</translation>
+        <translation type="vanished">네트워크 오류: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>오류: %1이(가) 예기치 않은 상태 코드 %2 %3을(를) 반환함</translation>
+        <translation type="vanished">오류: %1이(가) 예기치 않은 상태 코드 %2 %3을(를) 반환함</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -15612,7 +15612,7 @@ Error message: %3</source>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>알 수 없음</translation>
+        <translation type="vanished">알 수 없음</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -15625,7 +15625,7 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>데이터 팩</translation>
+        <translation type="vanished">데이터 팩</translation>
     </message>
 </context>
 <context>
@@ -15633,12 +15633,12 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>데이터 팩</translation>
+        <translation type="vanished">데이터 팩</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>데이터 팩</translation>
+        <translation type="vanished">데이터 팩</translation>
     </message>
 </context>
 <context>
@@ -15646,7 +15646,7 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>모드</translation>
+        <translation type="vanished">모드</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -15658,12 +15658,12 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>모드</translation>
+        <translation type="vanished">모드</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>모드</translation>
+        <translation type="vanished">모드</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -15694,7 +15694,7 @@ Error message: %3</source>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>%1개의 리소스를 선택하였습니다.
+        <translation type="vanished">%1개의 리소스를 선택하였습니다.
 이 대화 상자를 닫으시겠습니까?</translation>
     </message>
     <message>
@@ -15719,7 +15719,7 @@ Are you sure you want to close this dialog?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -15768,7 +15768,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>리소스</translation>
     </message>
     <message>
@@ -15829,7 +15828,7 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>리소스 팩</translation>
+        <translation type="vanished">리소스 팩</translation>
     </message>
 </context>
 <context>
@@ -15837,12 +15836,12 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>리소스 팩</translation>
+        <translation type="vanished">리소스 팩</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>리소스 팩</translation>
+        <translation type="vanished">리소스 팩</translation>
     </message>
 </context>
 <context>
@@ -15974,12 +15973,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>리소스</translation>
+        <translation type="vanished">리소스</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>리소스</translation>
+        <translation type="vanished">리소스</translation>
     </message>
 </context>
 <context>
@@ -15987,7 +15986,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>셰이더 팩</translation>
+        <translation type="vanished">셰이더 팩</translation>
     </message>
 </context>
 <context>
@@ -15995,12 +15994,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>셰이더 팩</translation>
+        <translation type="vanished">셰이더 팩</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>셰이더 팩</translation>
+        <translation type="vanished">셰이더 팩</translation>
     </message>
 </context>
 <context>
@@ -16008,7 +16007,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>텍스처 팩</translation>
+        <translation type="vanished">텍스처 팩</translation>
     </message>
 </context>
 <context>
@@ -16016,12 +16015,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>텍스처 팩</translation>
+        <translation type="vanished">텍스처 팩</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>텍스처 팩</translation>
+        <translation type="vanished">텍스처 팩</translation>
     </message>
 </context>
 <context>
@@ -16050,14 +16049,14 @@ The author likely blocked third-party launchers.</source>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 경고: 이 리소스는 다른 곳에서 심볼릭 링크되어 있습니다. 편집하면 원본도 변경됩니다.
 표준 경로: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 경고: 이 리소스는 다른 곳과 하드 링크되어 있습니다. 편집하면 원본도 변경됩니다.</translation>
     </message>
     <message>
@@ -16067,7 +16066,7 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>활성화</translation>
+        <translation type="vanished">활성화</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -16195,11 +16194,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     </message>
     <message>
         <source>Enable</source>
-        <translation>활성화</translation>
+        <translation type="vanished">활성화</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>이미지</translation>
+        <translation type="vanished">이미지</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -16361,11 +16360,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>중단됨</translation>
+        <translation type="vanished">중단됨</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>사용자가 다운로드를 중지하였습니다.</translation>
+        <translation type="vanished">사용자가 다운로드를 중지하였습니다.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -16375,7 +16374,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -16399,7 +16398,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>리소스 팩 업데이터가 중단되었습니다!</translation>
+        <translation type="vanished">리소스 팩 업데이터가 중단되었습니다!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -16429,7 +16428,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>리소스 팩 %1의 메타데이터를 제거하려고 합니다.
+        <translation type="vanished">리소스 팩 %1의 메타데이터를 제거하려고 합니다.
 제거하시겠습니까?</translation>
     </message>
     <message>
@@ -16509,7 +16508,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -16850,7 +16849,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>스크린샷 %n개를 삭제하려고 합니다.
 이는 영구적이며 폴더에서 사라질 것입니다.
 
@@ -16865,15 +16864,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>스크린샷 업로드 중단됨</translation>
+        <translation type="vanished">스크린샷 업로드 중단됨</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>사용자가 작업을 중단하였습니다.</translation>
+        <translation type="vanished">사용자가 작업을 중단하였습니다.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -16890,7 +16889,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>스크린샷 %1개를 삭제하려고 합니다.
+        <translation type="vanished">스크린샷 %1개를 삭제하려고 합니다.
 이는 영구적이며 폴더에서 사라질 것입니다.
 
 삭제하시겠습니까?</translation>
@@ -17235,11 +17234,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>중단됨</translation>
+        <translation type="vanished">중단됨</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>사용자가 다운로드를 중지하였습니다.</translation>
+        <translation type="vanished">사용자가 다운로드를 중지하였습니다.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -17249,7 +17248,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -17273,7 +17272,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>셰이더 팩 업데이터가 중단되었습니다!</translation>
+        <translation type="vanished">셰이더 팩 업데이터가 중단되었습니다!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -17303,7 +17302,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>셰이더 팩 %1의 메타데이터를 제거하려고 합니다.
+        <translation type="vanished">셰이더 팩 %1의 메타데이터를 제거하려고 합니다.
 제거하시겠습니까?</translation>
     </message>
     <message>
@@ -17316,7 +17315,7 @@ Are you sure?</source>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>스킨 삭제 중</translation>
+        <translation type="vanished">스킨 삭제 중</translation>
     </message>
 </context>
 <context>
@@ -17576,7 +17575,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>사용자 UUID 가져오기 응답을 파싱하지 못함</translation>
+        <translation type="vanished">사용자 UUID 가져오기 응답을 파싱하지 못함</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -17585,7 +17584,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>사용자 프로필 가져오기 응답을 파싱하지 못함</translation>
+        <translation type="vanished">사용자 프로필 가져오기 응답을 파싱하지 못함</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -17610,7 +17609,7 @@ Are you sure?</source>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>스킨 업로드 중</translation>
+        <translation type="vanished">스킨 업로드 중</translation>
     </message>
 </context>
 <context>
@@ -17772,7 +17771,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>모드 팩을 압축 해제하지 못함</translation>
+        <translation type="vanished">모드 팩을 압축 해제하지 못함</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -17838,7 +17837,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>모드 팩을 압축 해제하지 못함</translation>
+        <translation type="vanished">모드 팩을 압축 해제하지 못함</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -17855,15 +17854,15 @@ Are you sure?</source>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>&quot;bin/modpack.jar&quot; 파일을 열 수 없습니다!</translation>
+        <translation type="vanished">&quot;bin/modpack.jar&quot; 파일을 열 수 없습니다!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>&quot;fmlversion.properties&quot;를 열 수 없습니다!</translation>
+        <translation type="vanished">&quot;fmlversion.properties&quot;를 열 수 없습니다!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>&quot;version.json&quot;을 열 수 없습니다!</translation>
+        <translation type="vanished">&quot;version.json&quot;을 열 수 없습니다!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -17888,7 +17887,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>&quot;forgeversion.properties&quot;를 열 수 없음</translation>
+        <translation type="vanished">&quot;forgeversion.properties&quot;를 열 수 없음</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -17977,11 +17976,11 @@ inheritsFrom 누락됨</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>활성화</translation>
+        <translation type="vanished">활성화</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>이미지</translation>
+        <translation type="vanished">이미지</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -18125,11 +18124,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>중단됨</translation>
+        <translation type="vanished">중단됨</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>사용자가 다운로드를 중지하였습니다.</translation>
+        <translation type="vanished">사용자가 다운로드를 중지하였습니다.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -18139,7 +18138,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>중단</translation>
+        <translation type="vanished">중단</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -18163,7 +18162,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>텍스처 팩 업데이터가 중단되었습니다!</translation>
+        <translation type="vanished">텍스처 팩 업데이터가 중단되었습니다!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -18193,7 +18192,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>텍스처 팩 %1개의 메타데이터를 제거하려고 합니다.
+        <translation type="vanished">텍스처 팩 %1개의 메타데이터를 제거하려고 합니다.
 제거하시겠습니까?</translation>
     </message>
 </context>
@@ -18876,7 +18875,7 @@ Please switch to one of the following Java versions for this instance:</source>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>인스턴스 프로필을 불러올 수 없었습니다.</translation>
+        <translation type="vanished">인스턴스 프로필을 불러올 수 없었습니다.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -19245,30 +19244,30 @@ Mojang 및 마인크래프트 계정을 추가해주세요.</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>도구 모음 동작 사용자 지정</translation>
+        <translation type="vanished">도구 모음 동작 사용자 지정</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>이 세계는 다른 세계에서 심볼릭 링크되어 있습니다.</translation>
+        <translation type="vanished">이 세계는 다른 세계에서 심볼릭 링크되어 있습니다.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 이 세계는 다른 세계와 하드 링크되어 있습니다.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>경고: 이 세계는 다른 곳에서 심볼릭 링크되어 있습니다. 편집하면 원본도 변경됩니다.
+        <translation type="vanished">경고: 이 세계는 다른 곳에서 심볼릭 링크되어 있습니다. 편집하면 원본도 변경됩니다.
 표준 경로: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>경고: 이 세계는 다른 세계와 하드 링크되어 있습니다. 편집하면 원본도 변경됩니다.</translation>
+        <translation type="vanished">경고: 이 세계는 다른 세계와 하드 링크되어 있습니다. 편집하면 원본도 변경됩니다.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -19306,7 +19305,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>정보</translation>
+        <translation type="vanished">정보</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -19330,7 +19329,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>세계에 대한 정보 및 경고.</translation>
+        <translation type="vanished">세계에 대한 정보 및 경고.</translation>
     </message>
 </context>
 <context>
@@ -19371,7 +19370,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -19456,26 +19455,26 @@ Do you want to continue?</source>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>세계를 MCEdit으로 열기</translation>
+        <translation type="vanished">세계를 MCEdit으로 열기</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>MCEdit이 발견되거나 설정되어 있지 않습니다!</translation>
+        <translation type="vanished">MCEdit이 발견되거나 설정되어 있지 않습니다!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>MCEdit이 없거나 이동되었습니다.
+        <translation type="vanished">MCEdit이 없거나 이동되었습니다.
 이는 전역 설정에서 설정 가능합니다.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit을 시작하지 못하였습니다!</translation>
+        <translation type="vanished">MCEdit을 시작하지 못하였습니다!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit을 시작하지 못하였습니다.
+        <translation type="vanished">MCEdit을 시작하지 못하였습니다.
 재설치가 필요할 수도 있습니다.</translation>
     </message>
     <message>

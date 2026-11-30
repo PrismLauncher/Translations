@@ -1464,7 +1464,7 @@ Ang mga ibang bersyon ng Minecraft ay maaring di gumana.
     <name>BlockedModsDialog</name>
     <message>
         <source>All mods found</source>
-        <translation>Natagpuan ang lahat ng mga mod</translation>
+        <translation type="vanished">Natagpuan ang lahat ng mga mod</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1544,11 +1544,11 @@ Ang mga ibang bersyon ng Minecraft ay maaring di gumana.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Sinusuot ang kapa</translation>
+        <translation type="vanished">Sinusuot ang kapa</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Tinatanggal ang kapa</translation>
+        <translation type="vanished">Tinatanggal ang kapa</translation>
     </message>
 </context>
 <context>
@@ -2135,7 +2135,7 @@ Ang mga ibang bersyon ng Minecraft ay maaring di gumana.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ang pre-launch command ay mauunang gumana bago magsara ang laro at ang post-exit command naman ay gagana pagkasarado ng laro.&lt;/p&gt;&lt;p&gt;Pareho itong gagana sa launcher&apos;s working folder na may karagdagang environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Pangalan ng instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID ng instance (ang pangalan ng folder nito)&lt;/li&gt;&lt;li&gt;$INST_DIR - Absolute path ng instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Absolute path ng Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary na ginamit sa launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Command-line parameters na ginamit sa launch (babala: hindi gagana ng maayos kung may espasyo ang mga argumento)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ang Wrapper command ay nagbibigay-daan sa launch gamit ang karagdagang wrapper program (tulad ng &apos;optirun&apos; sa Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ang pre-launch command ay mauunang gumana bago magsara ang laro at ang post-exit command naman ay gagana pagkasarado ng laro.&lt;/p&gt;&lt;p&gt;Pareho itong gagana sa launcher&apos;s working folder na may karagdagang environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Pangalan ng instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID ng instance (ang pangalan ng folder nito)&lt;/li&gt;&lt;li&gt;$INST_DIR - Absolute path ng instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Absolute path ng Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary na ginamit sa launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Command-line parameters na ginamit sa launch (babala: hindi gagana ng maayos kung may espasyo ang mga argumento)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ang Wrapper command ay nagbibigay-daan sa launch gamit ang karagdagang wrapper program (tulad ng &apos;optirun&apos; sa Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2274,18 +2274,18 @@ Ang mga ibang bersyon ng Minecraft ay maaring di gumana.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation type="unfinished">Hindi kinikilala</translation>
+        <translation type="obsolete">Hindi kinikilala</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation type="unfinished">Paganahin</translation>
+        <translation type="obsolete">Paganahin</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Imahe</translation>
+        <translation type="vanished">Imahe</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2420,11 +2420,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation type="unfinished">Pinigil</translation>
+        <translation type="obsolete">Pinigil</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation type="unfinished">Ang download ay pinigil ng user.</translation>
+        <translation type="obsolete">Ang download ay pinigil ng user.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2435,7 +2435,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation type="unfinished">I-pigil</translation>
+        <translation type="obsolete">I-pigil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2459,7 +2459,7 @@ Sigurado ka bang gusto mong gawin ito?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Natigil ang data pack updater!</translation>
+        <translation type="vanished">Natigil ang data pack updater!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2489,7 +2489,7 @@ Sigurado ka bang gusto mong gawin ito?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>I-dedelete mo ang metadata para sa %1 data packs.
+        <translation type="vanished">I-dedelete mo ang metadata para sa %1 data packs.
 Sigurado ka ba?</translation>
     </message>
 </context>
@@ -2718,7 +2718,7 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
 </context>
 <context>
@@ -2841,15 +2841,15 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Pinigilan ang gawain</translation>
+        <translation type="vanished">Pinigilan ang gawain</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Ang task na ito ay pinigil ng user.</translation>
+        <translation type="vanished">Ang task na ito ay pinigil ng user.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
 </context>
 <context>
@@ -3202,10 +3202,20 @@ This instance cannot be launched because some libraries are missing or have not 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Tatanggalin mo ang %1 na bagay.
+        <translation type="vanished">Tatanggalin mo ang %1 na bagay.
 Ito ay hindi ma-babalik at ito ay mawawala sa folder.
 
 Sigurado ka ba?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to remove the folder &quot;%1&quot;.
@@ -3216,6 +3226,14 @@ Are you sure?</source>
 Ito ay hindi mababalik at maalis to sa pangunahing folder.
 
 Sigurado ka ba?</translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled, %3 selected)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="271"/>
@@ -3291,7 +3309,7 @@ Sigurado ka ba sa gagawin mo?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 ang naka-install, %2 ang selected)</translation>
+        <translation type="vanished"> (%1 ang naka-install, %2 ang selected)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3354,7 +3372,7 @@ Sigurado ka ba sa gagawin mo?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3491,21 +3509,21 @@ Sigurado ka ba sa gagawin mo?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>Application ng MCEdit</translation>
+        <translation type="vanished">Application ng MCEdit</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>Folder ng MCEdit</translation>
+        <translation type="vanished">Folder ng MCEdit</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Error habang ini-check ang MCEdit install:
+        <translation type="vanished">Error habang ini-check ang MCEdit install:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>Ang setup ng MCEdit ay tila maayos</translation>
+        <translation type="vanished">Ang setup ng MCEdit ay tila maayos</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3531,7 +3549,7 @@ Sigurado ka ba sa gagawin mo?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Hindi ma-extract ang native jar &apos;%1&apos; patungo sa destinasyon &apos;%2&apos;</translation>
+        <translation type="vanished">Hindi ma-extract ang native jar &apos;%1&apos; patungo sa destinasyon &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4301,7 +4319,7 @@ Subukan muli.</translation>
     </message>
     <message>
         <source>Search...</source>
-        <translation>Maghanap...</translation>
+        <translation type="vanished">Maghanap...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4366,13 +4384,6 @@ Subukan muli.</translation>
     </message>
 </context>
 <context>
-    <name>ImgurUpload</name>
-    <message>
-        <source>Could not open file %1 for reading: %2</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>ImportPage</name>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.ui" line="24"/>
@@ -4431,7 +4442,7 @@ Subukan muli.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4658,32 +4669,24 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>May problema sa pag-gawa ng bagong instance:
+        <translation type="vanished">May problema sa pag-gawa ng bagong instance:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>May problema sa pag-gawa ng bagong instance.</translation>
+        <translation type="vanished">May problema sa pag-gawa ng bagong instance.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Tinatanggal ang mga file na may tunggalian…</translation>
+        <translation type="vanished">Tinatanggal ang mga file na may tunggalian…</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Hindi matanggal ang mga file na may tunggalian.</translation>
+        <translation type="vanished">Hindi matanggal ang mga file na may tunggalian.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation type="unfinished">Laktawan</translation>
-    </message>
-    <message>
-        <source>Could not download game files: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Downloading game files</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Laktawan</translation>
     </message>
 </context>
 <context>
@@ -5231,7 +5234,7 @@ Suriin na mas mababa ang pinakamalaking memory value.</translation>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation type="unfinished">Hindi mabuksan ang zip file.</translation>
+        <translation type="obsolete">Hindi mabuksan ang zip file.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5304,7 +5307,7 @@ Suriin na mas mababa ang pinakamalaking memory value.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
 </context>
 <context>
@@ -6251,7 +6254,7 @@ Gusto mo ba laruin ang demo?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -6448,7 +6451,7 @@ Maaaring kailanganin mong ayusin ang iyong mga mod dahil nagla-log pa rin siya s
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mods:</translation>
+        <translation type="vanished">&amp;Mods:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="122"/>
@@ -6462,7 +6465,7 @@ Maaaring kailanganin mong ayusin ang iyong mga mod dahil nagla-log pa rin siya s
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>Mga &amp;Icon:</translation>
+        <translation type="vanished">Mga &amp;Icon:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="463"/>
@@ -6577,10 +6580,6 @@ Maaaring kailanganin mong ayusin ang iyong mga mod dahil nagla-log pa rin siya s
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="221"/>
         <source>Every </source>
         <translation>Bawat </translation>
-    </message>
-    <message>
-        <source>&amp;Auto Java Download:</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -6711,7 +6710,7 @@ Maaaring kailanganin mong ayusin ang iyong mga mod dahil nagla-log pa rin siya s
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation type="unfinished">Limitasyon ng Pag-ulit:</translation>
+        <translation type="obsolete">Limitasyon ng Pag-ulit:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7142,15 +7141,15 @@ Subukan muli.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Pampublikong Modpack</translation>
+        <translation type="vanished">Pampublikong Modpack</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Third Party na Modpack</translation>
+        <translation type="vanished">Third Party na Modpack</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Private na Modpack</translation>
+        <translation type="vanished">Private na Modpack</translation>
     </message>
 </context>
 <context>
@@ -7252,11 +7251,11 @@ Subukan muli.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Pinigilan ang gawain</translation>
+        <translation type="vanished">Pinigilan ang gawain</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Ang task na ito ay pinigil ng user.</translation>
+        <translation type="vanished">Ang task na ito ay pinigil ng user.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -7542,11 +7541,7 @@ Reason:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Hindi magawa ang file</translation>
-    </message>
-    <message>
-        <source>Could not add:</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Hindi magawa ang file</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -7554,11 +7549,11 @@ Reason:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Hindi mabasa at macompress ang %1</translation>
+        <translation type="vanished">Hindi mabasa at macompress ang %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Nagkaroon ng zip error</translation>
+        <translation type="vanished">Nagkaroon ng zip error</translation>
     </message>
 </context>
 <context>
@@ -7569,7 +7564,7 @@ Reason:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Hindi ma-enumerate ang files sa archive</translation>
+        <translation type="vanished">Hindi ma-enumerate ang files sa archive</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -7579,10 +7574,6 @@ Reason:
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="96"/>
         <source>Failed to extract file %1 to %2: %3</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Failed to parse file %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -7596,7 +7587,7 @@ Reason:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Hindi ma-extract ang file na %1 sa %2</translation>
+        <translation type="vanished">Hindi ma-extract ang file na %1 sa %2</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -7627,7 +7618,7 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Pinigilan ang gawain</translation>
+        <translation type="vanished">Pinigilan ang gawain</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -7771,7 +7762,7 @@ Reason:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Buksan ang central mods folder sa loob ng file browser.</translation>
+        <translation type="vanished">Buksan ang central mods folder sa loob ng file browser.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -7906,7 +7897,7 @@ Reason:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Mga Instance</translation>
+        <translation type="vanished">&amp;Mga Instance</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -7915,11 +7906,11 @@ Reason:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Launcher &amp;Root</translation>
+        <translation type="vanished">Launcher &amp;Root</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Central na Mods</translation>
+        <translation type="vanished">&amp;Central na Mods</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -7933,7 +7924,7 @@ Reason:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Mga Instance Icon</translation>
+        <translation type="vanished">Mga Instance Icon</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -7942,7 +7933,7 @@ Reason:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Mga Logs</translation>
+        <translation type="vanished">Mga Logs</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -7988,7 +7979,7 @@ Reason:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>Tema ng I&amp;con</translation>
+        <translation type="vanished">Tema ng I&amp;con</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -7997,7 +7988,7 @@ Reason:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Mga &quot;Cat Pack&quot;</translation>
+        <translation type="vanished">Mga &quot;Cat Pack&quot;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8006,7 +7997,7 @@ Reason:
     </message>
     <message>
         <source>Java</source>
-        <translation type="unfinished">Java</translation>
+        <translation type="obsolete">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -8389,15 +8380,15 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Pinigilan ang gawain</translation>
+        <translation type="vanished">Pinigilan ang gawain</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Ang task na ito ay pinigil ng user.</translation>
+        <translation type="vanished">Ang task na ito ay pinigil ng user.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="185"/>
@@ -8513,12 +8504,6 @@ Please check your trashbin to manually restore them.</source>
 The instance will be sent to your %3 if possible. If this fails the instance will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Metadata cache clear Failed!
-To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
-</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -8706,7 +8691,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>I-rename ang Instance</translation>
+        <translation type="vanished">I-rename ang Instance</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -8862,15 +8847,15 @@ Ma-uupdate lang ito gamit ng file sa format ng %1
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Pinigilan ang gawain</translation>
+        <translation type="vanished">Pinigilan ang gawain</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Ang task na ito ay pinigil ng user.</translation>
+        <translation type="vanished">Ang task na ito ay pinigil ng user.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -9894,10 +9879,6 @@ It is most likely you will need to change the path - please refer to the mod&apo
 <context>
     <name>ModFolderModel</name>
     <message>
-        <source>Folder</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
         <source>File</source>
         <translation>File</translation>
@@ -9938,11 +9919,11 @@ Babala: Ang resource na ito ay naka-link mula sa ibang location. Ang pag-edit ni
     </message>
     <message>
         <source>Enable</source>
-        <translation type="unfinished">Paganahin</translation>
+        <translation type="obsolete">Paganahin</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation type="unfinished">Imahe</translation>
+        <translation type="obsolete">Imahe</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -10110,54 +10091,8 @@ Ignoring them may break the game.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Confirm enable</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message numerus="yes">
-        <source>The enabled mod(s) require %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Would you like to enable them as well?
-Ignoring them may break the game.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Only Enable Selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Enable Required</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Confirm disable</source>
-        <translation type="unfinished">I-kumpirma ang pag-disable</translation>
-    </message>
-    <message numerus="yes">
-        <source>The disabled mod(s) are required by %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Would you like to disable them as well?
-Ignoring them may break the game.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Only Disable Selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Disable Required</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">I-kumpirma ang pag-disable</translation>
     </message>
 </context>
 <context>
@@ -10229,11 +10164,11 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Pinigil</translation>
+        <translation type="vanished">Pinigil</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Ang download ay pinigil ng user.</translation>
+        <translation type="vanished">Ang download ay pinigil ng user.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -10243,7 +10178,7 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -10264,10 +10199,6 @@ Are you sure you want to do this?</source>
         <oldsource>If you update mods while the game is running may cause mod duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</oldsource>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The mod updater was aborted!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10386,10 +10317,6 @@ Are you sure you want to do this?</source>
     <message>
         <location filename="src/launcher/minecraft/launch/ModMinecraftJar.cpp" line="73"/>
         <source>Failed to create the custom Minecraft jar file: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Failed to create the custom Minecraft jar file.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -10740,48 +10667,6 @@ Please update %1!</source>
         <location filename="src/launcher/tasks/MultipleOptionsTask.cpp" line="60"/>
         <source>Attempting task %1 out of %2</source>
         <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>Net::NetRequest</name>
-    <message>
-        <source>Requesting %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>%1 / %2</source>
-        <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>unknown</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>%1 /s (%2)</source>
-        <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>0 B/s</source>
-        <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message numerus="yes">
-        <source>Request Rate Limited for %n second(s): Retry After %1</source>
-        <comment>seconds</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <source>Rate Limited: Waiting %n second(s)</source>
-        <comment>seconds</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
     </message>
 </context>
 <context>
@@ -11508,24 +11393,24 @@ Mensahe ng Error: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>pixmap cache ay nag-miss dahil sa sobrang mabilis na eviction, walang gagawin dahil yung cache size ay nasa limit na</translation>
+        <translation type="vanished">pixmap cache ay nag-miss dahil sa sobrang mabilis na eviction, walang gagawin dahil yung cache size ay nasa limit na</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>pixmap cache ay nag-miss dahil sa sobrang mabilis na eviction, pinapataas ang cache size na papunta sa</translation>
+        <translation type="vanished">pixmap cache ay nag-miss dahil sa sobrang mabilis na eviction, pinapataas ang cache size na papunta sa</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>I-ginagawa ang Post-Launch command na: %1</translation>
+        <translation type="vanished">I-ginagawa ang Post-Launch command na: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Hindi magawa ang Post-Launch command at nag fail na may code na %1.
+        <translation type="vanished">Hindi magawa ang Post-Launch command at nag fail na may code na %1.
 
 </translation>
     </message>
@@ -11533,7 +11418,7 @@ Mensahe ng Error: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Nagawa ang Post-Launch command ng matagumpay.
+        <translation type="vanished">Nagawa ang Post-Launch command ng matagumpay.
 
 </translation>
     </message>
@@ -11542,13 +11427,13 @@ Mensahe ng Error: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>I-ginagawa ang Pre-Launch command na: %1</translation>
+        <translation type="vanished">I-ginagawa ang Pre-Launch command na: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Hindi magawa ang Pre-Launch command at nag fail na may code na %1.
+        <translation type="vanished">Hindi magawa ang Pre-Launch command at nag fail na may code na %1.
 
 </translation>
     </message>
@@ -11556,7 +11441,7 @@ Mensahe ng Error: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Nagawa ang Pre-Launch command ng matagumpay.
+        <translation type="vanished">Nagawa ang Pre-Launch command ng matagumpay.
 
 </translation>
     </message>
@@ -12228,20 +12113,8 @@ HTTP Status: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Unknown format version!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Path is empty</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="91"/>
         <source>Path does not exist</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Path does not seem to be a MCEdit path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -12253,10 +12126,6 @@ HTTP Status: %2</source>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="95"/>
         <source>Invalid JProfiler install</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Invalid order file version, expected %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -12332,14 +12201,6 @@ HTTP Status: %2</source>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="192"/>
         <source>Components file %1 doesn&apos;t exist. This should never happen.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t parse %1 as json: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -12459,12 +12320,8 @@ Proceed with truncation?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Logs upload aborted</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>The task has been aborted by the user.</source>
-        <translation type="unfinished">Ang task na ito ay pinigil ng user.</translation>
+        <translation type="obsolete">Ang task na ito ay pinigil ng user.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="164"/>
@@ -13110,11 +12967,11 @@ Do you wish to proceed?</source>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation type="unfinished">Network error: %1</translation>
+        <translation type="obsolete">Network error: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation type="unfinished">Error: %1 ay nag-balik ng unexpected status code na %2 %3</translation>
+        <translation type="obsolete">Error: %1 ay nag-balik ng unexpected status code na %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -13247,53 +13104,11 @@ Mensahe ng Error: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation type="unfinished">Hindi kilala</translation>
+        <translation type="obsolete">Hindi kilala</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
         <source>Not marked as compatible with the instance&apos;s game version.</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ResourceDownload::DataPackDownloadDialog</name>
-    <message>
-        <source>data packs</source>
-        <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ResourceDownload::DataPackResourcePage</name>
-    <message>
-        <source>data packs</source>
-        <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>data pack</source>
-        <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ResourceDownload::ModDownloadDialog</name>
-    <message>
-        <source>mods</source>
-        <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ResourceDownload::ModPage</name>
-    <message>
-        <source>mods</source>
-        <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>mod</source>
-        <extracomment>The singular version of &apos;mods&apos;</extracomment>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13312,11 +13127,6 @@ Mensahe ng Error: %3</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="115"/>
         <source>Confirmation Needed</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>You have %1 selected resources.
-Are you sure you want to close this dialog?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13341,7 +13151,7 @@ Are you sure you want to close this dialog?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -13390,7 +13200,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13434,27 +13243,6 @@ Are you sure you want to close this dialog?</source>
         <location filename="src/launcher/ui/pages/modplatform/ResourceModel.cpp" line="494"/>
         <source>API version too old!
 Please update %1!</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ResourceDownload::ResourcePackDownloadDialog</name>
-    <message>
-        <source>resource packs</source>
-        <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ResourceDownload::ResourcePackResourcePage</name>
-    <message>
-        <source>resource packs</source>
-        <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>resource pack</source>
-        <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13583,58 +13371,6 @@ The author likely blocked third-party launchers.</source>
         <source>The resource was not found</source>
         <translation type="unfinished"></translation>
     </message>
-    <message>
-        <source>resources</source>
-        <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>resource</source>
-        <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ResourceDownload::ShaderPackDownloadDialog</name>
-    <message>
-        <source>shader packs</source>
-        <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ResourceDownload::ShaderPackResourcePage</name>
-    <message>
-        <source>shader packs</source>
-        <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>shader pack</source>
-        <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ResourceDownload::TexturePackDownloadDialog</name>
-    <message>
-        <source>texture packs</source>
-        <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ResourceDownload::TexturePackResourcePage</name>
-    <message>
-        <source>texture packs</source>
-        <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>texture pack</source>
-        <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>ResourceDownloadTask</name>
@@ -13661,14 +13397,14 @@ The author likely blocked third-party launchers.</source>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation type="unfinished">
+        <translation type="obsolete">
 Babala: Ang resource na ito ay naka-link mula sa ibang location. Ang pag-edit nito ay mababago rin sa original.
 Totoong Path: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation type="unfinished">
+        <translation type="obsolete">
 Babala: Ang resource na ito ay naka-link mula sa ibang location. Ang pag-edit nito ay mababago rin sa original.</translation>
     </message>
     <message>
@@ -13678,7 +13414,7 @@ Babala: Ang resource na ito ay naka-link mula sa ibang location. Ang pag-edit ni
     </message>
     <message>
         <source>Enable</source>
-        <translation type="unfinished">Paganahin</translation>
+        <translation type="obsolete">Paganahin</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -13785,11 +13521,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation type="unfinished">Paganahin</translation>
+        <translation type="obsolete">Paganahin</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation type="unfinished">Imahe</translation>
+        <translation type="obsolete">Imahe</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -13928,11 +13664,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Pinigil</translation>
+        <translation type="vanished">Pinigil</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Ang download ay pinigil ng user.</translation>
+        <translation type="vanished">Ang download ay pinigil ng user.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -13942,7 +13678,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -13960,10 +13696,6 @@ Are you sure?</source>
         <source>Updating resource packs while the game is running may cause pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The resource pack updater was aborted!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13990,11 +13722,6 @@ Are you sure you want to do this?</source>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="205"/>
         <source>Confirm Removal</source>
         <translation type="unfinished">I-kumpirma ang pag-tanggal</translation>
-    </message>
-    <message>
-        <source>You are about to remove the metadata for %1 resource packs.
-Are you sure?</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.h" line="53"/>
@@ -14073,7 +13800,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation type="unfinished">I-pigil</translation>
+        <translation type="obsolete">I-pigil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -14349,15 +14076,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Pinigilan ang pag-upload ng screenshot</translation>
+        <translation type="vanished">Pinigilan ang pag-upload ng screenshot</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Ang task na ito ay pinigil ng user.</translation>
+        <translation type="vanished">Ang task na ito ay pinigil ng user.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -14369,12 +14096,15 @@ Are you sure?</source>
         <source>The &lt;a href=&quot;%1&quot;&gt;link  to the uploaded album&lt;/a&gt; has been placed in your clipboard.</source>
         <translation type="unfinished"></translation>
     </message>
-    <message>
-        <source>You are about to delete %1 screenshots.
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -14687,11 +14417,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Pinigil</translation>
+        <translation type="vanished">Pinigil</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Ang download ay pinigil ng user.</translation>
+        <translation type="vanished">Ang download ay pinigil ng user.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -14701,7 +14431,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -14719,10 +14449,6 @@ Are you sure?</source>
         <source>Updating shader packs while the game is running may pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The shader pack updater was aborted!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -14751,20 +14477,8 @@ Are you sure you want to do this?</source>
         <translation type="unfinished">I-kumpirma ang pag-tanggal</translation>
     </message>
     <message>
-        <source>You are about to remove the metadata for %1 shader packs.
-Are you sure?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.h" line="50"/>
         <source>Shader Packs</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>SkinDelete</name>
-    <message>
-        <source>Deleting skin</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -15023,16 +14737,8 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>failed to parse get user UUID response</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
         <source>user id is empty</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>failed to parse get user profile response</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15050,13 +14756,6 @@ Are you sure?</source>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="485"/>
         <source>Unable to find the skin for &apos;%1&apos;
  because: %2.</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>SkinUpload</name>
-    <message>
-        <source>Uploading skin</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -15181,10 +14880,6 @@ Are you sure?</source>
         <translation type="vanished">Hindi mabuksan ang nabigay na modpack zip file.</translation>
     </message>
     <message>
-        <source>Failed to extract modpack</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
         <source>Could not fix permissions for %1</source>
         <translation>Hindi ma-ayos ang permissions para sa %1</translation>
@@ -15227,10 +14922,6 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Failed to extract modpack</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
         <source>Could not fix permissions for %1</source>
         <translation>Hindi ma-ayos ang permissions para sa %1</translation>
@@ -15244,25 +14935,9 @@ Are you sure?</source>
 <context>
     <name>Technic::TechnicPackProcessor</name>
     <message>
-        <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Unable to open &quot;version.json&quot;!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="80"/>
         <source>Could not find &quot;version.json&quot; inside &quot;bin/modpack.jar&quot;, but Minecraft version is unknown</source>
         <oldsource>Could not find &quot;version.json&quot; inside &quot;bin/modpack.jar&quot;, but minecraft version is unknown</oldsource>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Unable to open &quot;forgeversion.properties&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15337,11 +15012,11 @@ inheritsFrom is missing</source>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation type="unfinished">Paganahin</translation>
+        <translation type="obsolete">Paganahin</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation type="unfinished">Imahe</translation>
+        <translation type="obsolete">Imahe</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -15474,11 +15149,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Pinigil</translation>
+        <translation type="vanished">Pinigil</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Ang download ay pinigil ng user.</translation>
+        <translation type="vanished">Ang download ay pinigil ng user.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -15488,7 +15163,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>I-pigil</translation>
+        <translation type="vanished">I-pigil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -15506,10 +15181,6 @@ Are you sure?</source>
         <source>Updating texture packs while the game is running may cause pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The texture pack updater was aborted!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15536,11 +15207,6 @@ Are you sure you want to do this?</source>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="206"/>
         <source>Confirm Removal</source>
         <translation type="unfinished">I-kumpirma ang pag-tanggal</translation>
-    </message>
-    <message>
-        <source>You are about to remove the metadata for %1 texture packs.
-Are you sure?</source>
-        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15973,7 +15639,7 @@ Please switch to one of the following Java versions for this instance:</source>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Hindi ma-load ang instance profile.</translation>
+        <translation type="vanished">Hindi ma-load ang instance profile.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -16269,30 +15935,30 @@ Are you sure?</source>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>I-pasadya ang mga aksyon sa toolbar</translation>
+        <translation type="vanished">I-pasadya ang mga aksyon sa toolbar</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Ang world na ito ay naka-link na simboliko sa ibang lugar.</translation>
+        <translation type="vanished">Ang world na ito ay naka-link na simboliko sa ibang lugar.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Ang world na ito ay naka-hard link sa ibang lugar.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Babala: Ang world na ito ay naka-hard link sa ibang lugar. Ang pag-edit nito ay magbabago din ng orihinal.
+        <translation type="vanished">Babala: Ang world na ito ay naka-hard link sa ibang lugar. Ang pag-edit nito ay magbabago din ng orihinal.
 Kanonikal na Path: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Babala: Ang world na ito ay naka-hard link sa ibang lugar. Ang pag-edit nito ay magbabago din ng orihinal.</translation>
+        <translation type="vanished">Babala: Ang world na ito ay naka-hard link sa ibang lugar. Ang pag-edit nito ay magbabago din ng orihinal.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -16329,7 +15995,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Pabatid</translation>
+        <translation type="vanished">Pabatid</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -16353,7 +16019,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Impormasyon at babala na tumutukoy sa world.</translation>
+        <translation type="vanished">Impormasyon at babala na tumutukoy sa world.</translation>
     </message>
 </context>
 <context>
@@ -16390,7 +16056,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -16452,26 +16118,13 @@ Canonical Path: %1</source>
         <translation type="vanished">Buksan ang World Datapacks Folder</translation>
     </message>
     <message>
-        <source>Open World in MCEdit</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>No MCEdit found or set up!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>You do not have MCEdit set up or it was moved.
-You can set it up in the global settings.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>MCEdit failed to start!</source>
-        <translation>Ang MCEdit ay hindi nakapag-bukas!</translation>
+        <translation type="vanished">Ang MCEdit ay hindi nakapag-bukas!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>Ang MCEdit ay hindi nakapag-simula.
+        <translation type="vanished">Ang MCEdit ay hindi nakapag-simula.
 Baka kailanganin na i-reinstall siya.</translation>
     </message>
     <message>

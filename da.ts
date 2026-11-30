@@ -1492,7 +1492,7 @@ Nogle versioner af Minecraft starter muligvis ikke.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Alle mods fundet</translation>
+        <translation type="vanished">Alle mods fundet</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1572,11 +1572,11 @@ Nogle versioner af Minecraft starter muligvis ikke.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Udstyrer kappe</translation>
+        <translation type="vanished">Udstyrer kappe</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Fjerner kappe</translation>
+        <translation type="vanished">Fjerner kappe</translation>
     </message>
 </context>
 <context>
@@ -2163,7 +2163,7 @@ Nogle versioner af Minecraft starter muligvis ikke.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kommando før start køres før instansen startes og kommando efter afslutning køres efter afslutning. &lt;/p&gt;&lt;p&gt;Begge vil blive kørt i launcherens arbejdsmappe med ekstra miljøvariabler:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Instansens navn&lt;/li&gt;&lt;li&gt;$INST_ID - Instansens ID (dens mappenavn)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolutte sti til instansen&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolutte sti til Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary brugt til start&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - kommandolinjeparametre brugt til start&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper-kommando gør det muligt at starte ved hjælp af et ekstra wrapper-program (som &apos;optirun&apos; på Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kommando før start køres før instansen startes og kommando efter afslutning køres efter afslutning. &lt;/p&gt;&lt;p&gt;Begge vil blive kørt i launcherens arbejdsmappe med ekstra miljøvariabler:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Instansens navn&lt;/li&gt;&lt;li&gt;$INST_ID - Instansens ID (dens mappenavn)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolutte sti til instansen&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolutte sti til Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary brugt til start&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - kommandolinjeparametre brugt til start&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper-kommando gør det muligt at starte ved hjælp af et ekstra wrapper-program (som &apos;optirun&apos; på Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2302,18 +2302,18 @@ Nogle versioner af Minecraft starter muligvis ikke.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation type="unfinished">Ikke genkendt</translation>
+        <translation type="obsolete">Ikke genkendt</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktivér</translation>
+        <translation type="vanished">Aktivér</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Billede</translation>
+        <translation type="vanished">Billede</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2452,11 +2452,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Afbrudt</translation>
+        <translation type="vanished">Afbrudt</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Download afbrudt af bruger.</translation>
+        <translation type="vanished">Download afbrudt af bruger.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2467,7 +2467,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2491,7 +2491,7 @@ Er du sikker på, at du vil dette?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Datapakkeopdateringsprogrammet var afbrudt!</translation>
+        <translation type="vanished">Datapakkeopdateringsprogrammet var afbrudt!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2521,7 +2521,7 @@ Er du sikker på, at du vil dette?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Du er ved at slette metadataet til %1 datapakker.
+        <translation type="vanished">Du er ved at slette metadataet til %1 datapakker.
 Er du sikker?</translation>
     </message>
 </context>
@@ -2779,7 +2779,7 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
 </context>
 <context>
@@ -2922,15 +2922,15 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Opgave afbrudt</translation>
+        <translation type="vanished">Opgave afbrudt</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Opgaven er blevet afbrudt af brugeren.</translation>
+        <translation type="vanished">Opgaven er blevet afbrudt af brugeren.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
 </context>
 <context>
@@ -3283,10 +3283,20 @@ This instance cannot be launched because some libraries are missing or have not 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Du er ved at fjerne %1 genstande.
+        <translation type="vanished">Du er ved at fjerne %1 genstande.
 Dette kan være permanent og de forsvinder fra mappen.
 
 Er du sikker?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to remove the folder &quot;%1&quot;.
@@ -3297,6 +3307,14 @@ Are you sure?</source>
 Dette kan være permanent, og den vil blive fjernet fra den overordnede mappe.
 
 Er du sikker?</translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled, %3 selected)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="271"/>
@@ -3372,7 +3390,7 @@ Er du sikker på at du fortsætte?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 installeret, %2 valgt)</translation>
+        <translation type="vanished"> (%1 installeret, %2 valgt)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3435,7 +3453,7 @@ Er du sikker på at du fortsætte?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3572,21 +3590,21 @@ Er du sikker på at du fortsætte?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit-program</translation>
+        <translation type="vanished">MCEdit-program</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit-mappe</translation>
+        <translation type="vanished">MCEdit-mappe</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Fejl under kontrol af MCEdit-installation:
+        <translation type="vanished">Fejl under kontrol af MCEdit-installation:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEdit-opsætning ser ud til at være okay</translation>
+        <translation type="vanished">MCEdit-opsætning ser ud til at være okay</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3612,7 +3630,7 @@ Er du sikker på at du fortsætte?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Kunne ikke pakke ud lokal jar &apos;%1&apos; på destination &apos;%2&apos;</translation>
+        <translation type="vanished">Kunne ikke pakke ud lokal jar &apos;%1&apos; på destination &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4521,7 +4539,7 @@ Obs: Sørg for at du har lavet en sikkerhedskopi af din vigtige instansdata inde
     </message>
     <message>
         <source>Search...</source>
-        <translation>Søg...</translation>
+        <translation type="vanished">Søg...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4583,13 +4601,6 @@ Obs: Sørg for at du har lavet en sikkerhedskopi af din vigtige instansdata inde
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="211"/>
         <source>Icons %1</source>
         <translation>Ikoner %1</translation>
-    </message>
-</context>
-<context>
-    <name>ImgurUpload</name>
-    <message>
-        <source>Could not open file %1 for reading: %2</source>
-        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4657,7 +4668,7 @@ Obs: Sørg for at du har lavet en sikkerhedskopi af din vigtige instansdata inde
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4893,32 +4904,24 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Fejl under oprettelse af ny instance:
+        <translation type="vanished">Fejl under oprettelse af ny instance:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Fejl under oprettelse af ny instans.</translation>
+        <translation type="vanished">Fejl under oprettelse af ny instans.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Fjerner gamle modstridende filer...</translation>
+        <translation type="vanished">Fjerner gamle modstridende filer...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Kunne ikke fjerne gamle modstridende filer.</translation>
+        <translation type="vanished">Kunne ikke fjerne gamle modstridende filer.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation type="unfinished">Spring Over</translation>
-    </message>
-    <message>
-        <source>Could not download game files: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Downloading game files</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Spring Over</translation>
     </message>
 </context>
 <context>
@@ -5533,7 +5536,7 @@ Sørg for at den maksimale hukommelsesværdi er lavere.</translation>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Kan ikke åbne den leveret zip fil.</translation>
+        <translation type="vanished">Kan ikke åbne den leveret zip fil.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5606,7 +5609,7 @@ Sørg for at den maksimale hukommelsesværdi er lavere.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
 </context>
 <context>
@@ -6606,7 +6609,7 @@ Vil du spille demoen?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -6854,10 +6857,6 @@ Du skal muligvis rette dine mods fordi spillet stadig logger til filer og sandsy
         <translation>Hver </translation>
     </message>
     <message>
-        <source>&amp;Auto Java Download:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
         <source>Folder where Prism Launcher stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
         <translation type="unfinished"></translation>
@@ -6869,11 +6868,11 @@ Du skal muligvis rette dine mods fordi spillet stadig logger til filer og sandsy
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mods:</translation>
+        <translation type="vanished">&amp;Mods:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Ikoner:</translation>
+        <translation type="vanished">&amp;Ikoner:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -6897,7 +6896,7 @@ Du skal muligvis rette dine mods fordi spillet stadig logger til filer og sandsy
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Forsøgsgrænse:</translation>
+        <translation type="vanished">Forsøgsgrænse:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7552,15 +7551,15 @@ Prøv venligst igen.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Offentlig modpack</translation>
+        <translation type="vanished">Offentlig modpack</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Tredjepartsmodpack</translation>
+        <translation type="vanished">Tredjepartsmodpack</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Privat modpack</translation>
+        <translation type="vanished">Privat modpack</translation>
     </message>
 </context>
 <context>
@@ -7670,11 +7669,11 @@ Prøv venligst igen.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Opgave afbrudt</translation>
+        <translation type="vanished">Opgave afbrudt</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Opgaven er blevet afbrudt af brugeren.</translation>
+        <translation type="vanished">Opgaven er blevet afbrudt af brugeren.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8023,11 +8022,7 @@ Reason:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Filen kunne ikke oprettes</translation>
-    </message>
-    <message>
-        <source>Could not add:</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Filen kunne ikke oprettes</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8035,11 +8030,11 @@ Reason:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Kunne ikke læse og komprimere %1</translation>
+        <translation type="vanished">Kunne ikke læse og komprimere %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Der opstod en zip fejl</translation>
+        <translation type="vanished">Der opstod en zip fejl</translation>
     </message>
 </context>
 <context>
@@ -8050,7 +8045,7 @@ Reason:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Kunne ikke opregne filer i arkivet</translation>
+        <translation type="vanished">Kunne ikke opregne filer i arkivet</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8060,10 +8055,6 @@ Reason:
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="96"/>
         <source>Failed to extract file %1 to %2: %3</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Failed to parse file %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -8077,7 +8068,7 @@ Reason:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Kunne ikke udpakke fil %1 til %2</translation>
+        <translation type="vanished">Kunne ikke udpakke fil %1 til %2</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8108,7 +8099,7 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Opgave afbrudt</translation>
+        <translation type="vanished">Opgave afbrudt</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8274,7 +8265,7 @@ Reason:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Åben mappe med centrale mods i en filbrowser.</translation>
+        <translation type="vanished">Åben mappe med centrale mods i en filbrowser.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -8487,7 +8478,7 @@ Reason:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Instances</translation>
+        <translation type="vanished">&amp;Instances</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8496,11 +8487,11 @@ Reason:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Launcher &amp;Root</translation>
+        <translation type="vanished">Launcher &amp;Root</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Centrale Mods</translation>
+        <translation type="vanished">&amp;Centrale Mods</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8514,7 +8505,7 @@ Reason:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Instance Ikoner</translation>
+        <translation type="vanished">Instance Ikoner</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -8523,7 +8514,7 @@ Reason:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Logs</translation>
+        <translation type="vanished">Logs</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -8574,7 +8565,7 @@ Reason:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>&amp;Ikon Tema</translation>
+        <translation type="vanished">&amp;Ikon Tema</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8583,7 +8574,7 @@ Reason:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Kat Pakker</translation>
+        <translation type="vanished">Kat Pakker</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8592,7 +8583,7 @@ Reason:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9050,15 +9041,15 @@ Er du sikker?</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Opgave afbrudt</translation>
+        <translation type="vanished">Opgave afbrudt</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Opgaven er blevet afbrudt af brugeren.</translation>
+        <translation type="vanished">Opgaven er blevet afbrudt af brugeren.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9316,7 +9307,7 @@ Prism Launcher currently only supports modpack links such as modrinth://modpack/
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Rydning af metadatacache mislykkedes!
+        <translation type="vanished">Rydning af metadatacache mislykkedes!
 For at rydde metadatacachen manuelt, skal du trykke på Mapper -&gt; Vis Launcherens Rodmappe og, efter at have lukket launcheren, slette &quot;meta&quot;-mappen
 </translation>
     </message>
@@ -9375,7 +9366,7 @@ Er du sikker?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Omdøb Instance</translation>
+        <translation type="vanished">Omdøb Instance</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -9527,15 +9518,15 @@ Dette kan kun opdateres med en fil i %1 format
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Opgave afbrudt</translation>
+        <translation type="vanished">Opgave afbrudt</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Opgaven er blevet afbrudt af brugeren.</translation>
+        <translation type="vanished">Opgaven er blevet afbrudt af brugeren.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -10745,7 +10736,7 @@ Du skal sandsynligvis ændre stien - se mod’ets hjemmeside for vejledning.</tr
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Mappe</translation>
+        <translation type="vanished">Mappe</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -10796,11 +10787,11 @@ Advarsel: Denne resource er hårdt forbundet andre steder. Redigering vil også 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktiver</translation>
+        <translation type="vanished">Aktiver</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Billede</translation>
+        <translation type="vanished">Billede</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -10972,54 +10963,8 @@ Ignoring them may break the game.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Confirm enable</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message numerus="yes">
-        <source>The enabled mod(s) require %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Would you like to enable them as well?
-Ignoring them may break the game.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Only Enable Selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Enable Required</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Confirm disable</source>
-        <translation type="unfinished">Bekræft deaktivering</translation>
-    </message>
-    <message numerus="yes">
-        <source>The disabled mod(s) are required by %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Would you like to disable them as well?
-Ignoring them may break the game.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Only Disable Selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Disable Required</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Bekræft deaktivering</translation>
     </message>
 </context>
 <context>
@@ -11218,11 +11163,11 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Afbrudt</translation>
+        <translation type="vanished">Afbrudt</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Overførsel afbrudt af bruger.</translation>
+        <translation type="vanished">Overførsel afbrudt af bruger.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11232,7 +11177,7 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11259,7 +11204,7 @@ Er du sikker på, at du vil gøre dette?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Modopdateringen blev afbrudt!</translation>
+        <translation type="vanished">Modopdateringen blev afbrudt!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11362,7 +11307,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Kunne ikke oprette den brugerdefinerede Minecraft jar fil.</translation>
+        <translation type="vanished">Kunne ikke oprette den brugerdefinerede Minecraft jar fil.</translation>
     </message>
 </context>
 <context>
@@ -11972,42 +11917,26 @@ OBS: Sørg for at du har lavet en sikkerhedskopi af din vigtige instansdata inde
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Anmoder %1</translation>
+        <translation type="vanished">Anmoder %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>Ukendt</translation>
+        <translation type="vanished">Ukendt</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
-    </message>
-    <message numerus="yes">
-        <source>Request Rate Limited for %n second(s): Retry After %1</source>
-        <comment>seconds</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <source>Rate Limited: Waiting %n second(s)</source>
-        <comment>seconds</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
 </context>
 <context>
@@ -12773,24 +12702,24 @@ Fejlmeddelelse: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>pixmap cache misser ved udsættelse skete for hurtigt, og de gjorde ingenting da cache størrelsen nåede sin grænse</translation>
+        <translation type="vanished">pixmap cache misser ved udsættelse skete for hurtigt, og de gjorde ingenting da cache størrelsen nåede sin grænse</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>pixmap cache misser ved udsættelse skete for hurtigt, øgede cache størrelsen til</translation>
+        <translation type="vanished">pixmap cache misser ved udsættelse skete for hurtigt, øgede cache størrelsen til</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Kører Post-Launch kommando: %1</translation>
+        <translation type="vanished">Kører Post-Launch kommando: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Post-Launch kommando mislykkedes med koden %1.
+        <translation type="vanished">Post-Launch kommando mislykkedes med koden %1.
 
 </translation>
     </message>
@@ -12798,7 +12727,7 @@ Fejlmeddelelse: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Post-Launch kommandoen kørte med succes.
+        <translation type="vanished">Post-Launch kommandoen kørte med succes.
 
 </translation>
     </message>
@@ -12807,13 +12736,13 @@ Fejlmeddelelse: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Kører Pre-Launch kommando: %1</translation>
+        <translation type="vanished">Kører Pre-Launch kommando: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Pre-Launch kommando mislykkedes med koden %1.
+        <translation type="vanished">Pre-Launch kommando mislykkedes med koden %1.
 
 </translation>
     </message>
@@ -12821,7 +12750,7 @@ Fejlmeddelelse: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Pre-Launch kommando kørte med succes.
+        <translation type="vanished">Pre-Launch kommando kørte med succes.
 
 </translation>
     </message>
@@ -13669,11 +13598,11 @@ Fortsæt med truncation?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Logupload afbrudt</translation>
+        <translation type="vanished">Logupload afbrudt</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Opgaven er blevet afbrudt af brugeren.</translation>
+        <translation type="vanished">Opgaven er blevet afbrudt af brugeren.</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -13762,11 +13691,11 @@ Fejlmeddelelse: %1</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>Kunne ikke åbne %1 til læsning: %2</translation>
+        <translation type="vanished">Kunne ikke åbne %1 til læsning: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>Kunne ikke parse %1 som json: %2</translation>
+        <translation type="vanished">Kunne ikke parse %1 som json: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -13830,7 +13759,7 @@ Fejlmeddelelse: %1</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Ugyldig ordre fil version, forventet %1</translation>
+        <translation type="vanished">Ugyldig ordre fil version, forventet %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -13961,7 +13890,7 @@ Denne meddelelse vil blive vist indtil du fjerner denne fra JVM argumenterne.</t
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Ukendt format version!</translation>
+        <translation type="vanished">Ukendt format version!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -13985,11 +13914,11 @@ Denne meddelelse vil blive vist indtil du fjerner denne fra JVM argumenterne.</t
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Stien er tom</translation>
+        <translation type="vanished">Stien er tom</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Stien ser ikke ud til at være en MCEdit sti</translation>
+        <translation type="vanished">Stien ser ikke ud til at være en MCEdit sti</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -14530,11 +14459,11 @@ Do you wish to proceed?</source>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Netværksfejl: %1</translation>
+        <translation type="vanished">Netværksfejl: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Fejl: %1 svarede med en ikke forventet status kode %2 %3</translation>
+        <translation type="vanished">Fejl: %1 svarede med en ikke forventet status kode %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -14667,7 +14596,7 @@ Fejlmeddelelse: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Ukendt</translation>
+        <translation type="vanished">Ukendt</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -14680,7 +14609,7 @@ Fejlmeddelelse: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>datapakker</translation>
+        <translation type="vanished">datapakker</translation>
     </message>
 </context>
 <context>
@@ -14688,12 +14617,12 @@ Fejlmeddelelse: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>datapakker</translation>
+        <translation type="vanished">datapakker</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>datapakke</translation>
+        <translation type="vanished">datapakke</translation>
     </message>
 </context>
 <context>
@@ -14701,7 +14630,7 @@ Fejlmeddelelse: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>mods</translation>
+        <translation type="vanished">mods</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -14713,12 +14642,12 @@ Fejlmeddelelse: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>mods</translation>
+        <translation type="vanished">mods</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
 </context>
 <context>
@@ -14741,7 +14670,7 @@ Fejlmeddelelse: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Du har %1 valgte ressourcer.
+        <translation type="vanished">Du har %1 valgte ressourcer.
 Er du sikker på at du vil lukke denne dialog?</translation>
     </message>
     <message>
@@ -14766,7 +14695,7 @@ Er du sikker på at du vil lukke denne dialog?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -14815,7 +14744,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>ressourcer</translation>
     </message>
     <message>
@@ -14868,7 +14796,7 @@ Opdatér venligst %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>ressource pakker</translation>
+        <translation type="vanished">ressource pakker</translation>
     </message>
 </context>
 <context>
@@ -14876,12 +14804,12 @@ Opdatér venligst %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>ressource pakker</translation>
+        <translation type="vanished">ressource pakker</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>ressource pakke</translation>
+        <translation type="vanished">ressource pakke</translation>
     </message>
 </context>
 <context>
@@ -15013,12 +14941,12 @@ Forfatteren har muligvis blokeret tredjepartslaunchere.</translation>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>ressourcer</translation>
+        <translation type="vanished">ressourcer</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>ressource</translation>
+        <translation type="vanished">ressource</translation>
     </message>
 </context>
 <context>
@@ -15026,7 +14954,7 @@ Forfatteren har muligvis blokeret tredjepartslaunchere.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>shader packs</translation>
+        <translation type="vanished">shader packs</translation>
     </message>
 </context>
 <context>
@@ -15034,12 +14962,12 @@ Forfatteren har muligvis blokeret tredjepartslaunchere.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>shader packs</translation>
+        <translation type="vanished">shader packs</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>shader pack</translation>
+        <translation type="vanished">shader pack</translation>
     </message>
 </context>
 <context>
@@ -15047,7 +14975,7 @@ Forfatteren har muligvis blokeret tredjepartslaunchere.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>texture packs</translation>
+        <translation type="vanished">texture packs</translation>
     </message>
 </context>
 <context>
@@ -15055,12 +14983,12 @@ Forfatteren har muligvis blokeret tredjepartslaunchere.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>texture packs</translation>
+        <translation type="vanished">texture packs</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>texture pack</translation>
+        <translation type="vanished">texture pack</translation>
     </message>
 </context>
 <context>
@@ -15089,14 +15017,14 @@ Forfatteren har muligvis blokeret tredjepartslaunchere.</translation>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Advarsel: Denne resource er symbolsk forbundet fra andre steder. Redigering vil også ændre originalen.
 Kanonisk sti: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Advarsel: Denne resource er hårdt forbundet andre steder. Redigering vil også ændre originalen.</translation>
     </message>
     <message>
@@ -15106,7 +15034,7 @@ Advarsel: Denne resource er hårdt forbundet andre steder. Redigering vil også 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktiver</translation>
+        <translation type="vanished">Aktiver</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -15218,11 +15146,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktiver</translation>
+        <translation type="vanished">Aktiver</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Billede</translation>
+        <translation type="vanished">Billede</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -15377,11 +15305,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Afbrudt</translation>
+        <translation type="vanished">Afbrudt</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Overførsel afbrudt af bruger.</translation>
+        <translation type="vanished">Overførsel afbrudt af bruger.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -15391,7 +15319,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -15415,7 +15343,7 @@ Er du sikker på at du vil gøre dette?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Resource pakke opdateringen blev afbrudt!</translation>
+        <translation type="vanished">Resource pakke opdateringen blev afbrudt!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -15445,7 +15373,7 @@ Er du sikker på at du vil gøre dette?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Du er ved at fjerne metadata for %1 resource pakker.
+        <translation type="vanished">Du er ved at fjerne metadata for %1 resource pakker.
 Er du sikker?</translation>
     </message>
     <message>
@@ -15533,7 +15461,7 @@ Er du sikker?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -15848,15 +15776,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Upload af skærmbilleder blev afbrudt</translation>
+        <translation type="vanished">Upload af skærmbilleder blev afbrudt</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Opgaven er blevet afbrudt af brugeren.</translation>
+        <translation type="vanished">Opgaven er blevet afbrudt af brugeren.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -15873,10 +15801,20 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Du er ved at slette %1 skærmbilleder.
+        <translation type="vanished">Du er ved at slette %1 skærmbilleder.
 Dette kan være permanent og de vil blive slettet fra mappen.
 
 Er du sikker?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -16192,11 +16130,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Afbrudt</translation>
+        <translation type="vanished">Afbrudt</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Overførsel afbrudt af bruger.</translation>
+        <translation type="vanished">Overførsel afbrudt af bruger.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -16206,7 +16144,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -16230,7 +16168,7 @@ Er du sikker på at du vil gøre dette?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Shader pakke updater blev afbrudt!</translation>
+        <translation type="vanished">Shader pakke updater blev afbrudt!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -16260,7 +16198,7 @@ Er du sikker på at du vil gøre dette?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Du er ved at fjerne metadata for %1 shader pakker.
+        <translation type="vanished">Du er ved at fjerne metadata for %1 shader pakker.
 Er du sikker?</translation>
     </message>
     <message>
@@ -16281,7 +16219,7 @@ Er du sikker?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Sletning af skin</translation>
+        <translation type="vanished">Sletning af skin</translation>
     </message>
 </context>
 <context>
@@ -16541,7 +16479,7 @@ Er du sikker?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>kunne ikke parse få brugerens UUID svar</translation>
+        <translation type="vanished">kunne ikke parse få brugerens UUID svar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -16550,7 +16488,7 @@ Er du sikker?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>kunne ikke parse få bruger profil svar</translation>
+        <translation type="vanished">kunne ikke parse få bruger profil svar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -16575,7 +16513,7 @@ Er du sikker?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Uploader skin</translation>
+        <translation type="vanished">Uploader skin</translation>
     </message>
 </context>
 <context>
@@ -16658,7 +16596,7 @@ Er du sikker?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Det lykkedes ikke at udpakke modpacken</translation>
+        <translation type="vanished">Det lykkedes ikke at udpakke modpacken</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -16704,7 +16642,7 @@ Er du sikker?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Det lykkedes ikke at udpakke modpacken</translation>
+        <translation type="vanished">Det lykkedes ikke at udpakke modpacken</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -16721,15 +16659,15 @@ Er du sikker?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Kan ikke åbne filen &quot;bin/modpack.jar&quot;!</translation>
+        <translation type="vanished">Kan ikke åbne filen &quot;bin/modpack.jar&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Kan ikke åbne &quot;fmlversion.properties&quot;!</translation>
+        <translation type="vanished">Kan ikke åbne &quot;fmlversion.properties&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Kan ikke åbne &quot;version.json&quot;!</translation>
+        <translation type="vanished">Kan ikke åbne &quot;version.json&quot;!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="80"/>
@@ -16739,7 +16677,7 @@ Er du sikker?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Kan ikke åbne &quot;forgeversion.properties&quot;</translation>
+        <translation type="vanished">Kan ikke åbne &quot;forgeversion.properties&quot;</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -16815,11 +16753,11 @@ inheritsFrom mangler</translation>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktiver</translation>
+        <translation type="vanished">Aktiver</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Billede</translation>
+        <translation type="vanished">Billede</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -16956,11 +16894,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Afbrudt</translation>
+        <translation type="vanished">Afbrudt</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Overførsel afbrudt af bruger.</translation>
+        <translation type="vanished">Overførsel afbrudt af bruger.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -16970,7 +16908,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Afbryd</translation>
+        <translation type="vanished">Afbryd</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -16994,7 +16932,7 @@ Er du sikker på at du vil gøre dette?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>texture pakke opdateringen blev afbrudt!</translation>
+        <translation type="vanished">texture pakke opdateringen blev afbrudt!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -17024,7 +16962,7 @@ Er du sikker på at du vil gøre dette?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Du er ved at fjerne metadata for %1 texture pakker.
+        <translation type="vanished">Du er ved at fjerne metadata for %1 texture pakker.
 Er du sikker?</translation>
     </message>
     <message>
@@ -17586,7 +17524,7 @@ Skift venligst til én af følgende Java-versioner for denne instans:</translati
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Kunne ikke indlæse instansprofilen.</translation>
+        <translation type="vanished">Kunne ikke indlæse instansprofilen.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -17905,30 +17843,30 @@ Er du sikker?</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Tilpas værktøjslinje handlinger</translation>
+        <translation type="vanished">Tilpas værktøjslinje handlinger</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Denne verden er symbolsk forbundet fra andre steder.</translation>
+        <translation type="vanished">Denne verden er symbolsk forbundet fra andre steder.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Denne verden er hårdt forbundet andre steder.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Advarsel: Denne verden er symbolsk forbundet fra andre steder. Redigering vil også ændre originalen.
+        <translation type="vanished">Advarsel: Denne verden er symbolsk forbundet fra andre steder. Redigering vil også ændre originalen.
 Canonical Sti: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Advarsel: Denne verden er hårdt forbundet andre steder. Redigering vil også ændre originalen.</translation>
+        <translation type="vanished">Advarsel: Denne verden er hårdt forbundet andre steder. Redigering vil også ændre originalen.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -17965,7 +17903,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Info</translation>
+        <translation type="vanished">Info</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -17989,7 +17927,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Information og advarsler om verden.</translation>
+        <translation type="vanished">Information og advarsler om verden.</translation>
     </message>
 </context>
 <context>
@@ -18030,7 +17968,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -18111,26 +18049,26 @@ Verden vil være væk for evigt (LANG TID).
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Åben Verden i MCEdit</translation>
+        <translation type="vanished">Åben Verden i MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>Ingen MCEdit fundet eller sat op!</translation>
+        <translation type="vanished">Ingen MCEdit fundet eller sat op!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>Du har ikke konfigureret MCEdit eller det blev flyttet.
+        <translation type="vanished">Du har ikke konfigureret MCEdit eller det blev flyttet.
 Du kan konfigurere det i de globale indstillinger.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit kunne ikke starte!</translation>
+        <translation type="vanished">MCEdit kunne ikke starte!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit kunne ikke starte.
+        <translation type="vanished">MCEdit kunne ikke starte.
 Det kan være nødvendigt at geninstallere det.</translation>
     </message>
     <message>

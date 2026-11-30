@@ -1427,7 +1427,7 @@ Neke verzije Minecraft-a se neće moći pokrenuti.
     <name>BlockedModsDialog</name>
     <message>
         <source>All mods found</source>
-        <translation>Pronađeni svi modovi</translation>
+        <translation type="vanished">Pronađeni svi modovi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1507,11 +1507,11 @@ Neke verzije Minecraft-a se neće moći pokrenuti.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Opremanje plašta</translation>
+        <translation type="vanished">Opremanje plašta</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Uklanjanje plašta</translation>
+        <translation type="vanished">Uklanjanje plašta</translation>
     </message>
 </context>
 <context>
@@ -2098,7 +2098,7 @@ Neke verzije Minecraft-a se neće moći pokrenuti.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Prije-pokretna komanda funkcionira prije paljenja programa i pokreće se naknadni-izlaz komanda nakon zatvaranja. &lt;/p&gt;&lt;p&gt;Obje će raditi u pokretačevoj mapi sa dodatnim varijablama:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST-IME - Ime programa&lt;/li&gt;&lt;li&gt;$INST_ID - ID od programa(ime foldera)&lt;/li&gt;&lt;li&gt;$INST_DIR - putanja programa&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - putanja Minecrafta&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java Binary korištena za pokretanje&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGM - parametri za pokretanje programa(upozorenje: neće raditi ispravno ako argumenti sardržavaju razmake)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper komanda omogućava paljenje programa koristeći dodatan wrapper program(kao &apos;optirun&apos; na Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Prije-pokretna komanda funkcionira prije paljenja programa i pokreće se naknadni-izlaz komanda nakon zatvaranja. &lt;/p&gt;&lt;p&gt;Obje će raditi u pokretačevoj mapi sa dodatnim varijablama:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST-IME - Ime programa&lt;/li&gt;&lt;li&gt;$INST_ID - ID od programa(ime foldera)&lt;/li&gt;&lt;li&gt;$INST_DIR - putanja programa&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - putanja Minecrafta&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java Binary korištena za pokretanje&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGM - parametri za pokretanje programa(upozorenje: neće raditi ispravno ako argumenti sardržavaju razmake)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper komanda omogućava paljenje programa koristeći dodatan wrapper program(kao &apos;optirun&apos; na Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2233,18 +2233,18 @@ Neke verzije Minecraft-a se neće moći pokrenuti.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Neprepoznato</translation>
+        <translation type="vanished">Neprepoznato</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktiviraj</translation>
+        <translation type="vanished">Aktiviraj</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Slika</translation>
+        <translation type="vanished">Slika</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2388,11 +2388,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Prekinuto</translation>
+        <translation type="vanished">Prekinuto</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Korisnik je zaustavio preuzimanje.</translation>
+        <translation type="vanished">Korisnik je zaustavio preuzimanje.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2403,7 +2403,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2427,7 +2427,7 @@ Jeste li sigurni da želite nastaviti?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Program za ažuriranje podatkovnih paketa je prekinut!</translation>
+        <translation type="vanished">Program za ažuriranje podatkovnih paketa je prekinut!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2457,7 +2457,7 @@ Jeste li sigurni da želite nastaviti?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Maknut ćete metapodatke za %1 paketa podataka.
+        <translation type="vanished">Maknut ćete metapodatke za %1 paketa podataka.
 Jeste li sigurni?</translation>
     </message>
 </context>
@@ -2722,7 +2722,7 @@ Ova instanca nemože biti pokrenuta jer neke biblioteke nedostaju ili nisu još 
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
 </context>
 <context>
@@ -2845,15 +2845,15 @@ Ova instanca nemože biti pokrenuta jer neke biblioteke nedostaju ili nisu još 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Zadatak prekinut</translation>
+        <translation type="vanished">Zadatak prekinut</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Korisnik je prekinuo zadatak.</translation>
+        <translation type="vanished">Korisnik je prekinuo zadatak.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
 </context>
 <context>
@@ -3205,7 +3205,7 @@ Ova instanca nemože biti pokrenuta jer neke biblioteke nedostaju ili nisu još 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Uklonit ćeš %1 stavke.
+        <translation type="vanished">Uklonit ćeš %1 stavke.
 Zauvijek će se izbrisati iz mape.
 
 Stvarno želiš to učiniti?</translation>
@@ -3285,13 +3285,24 @@ Jeste li sigurni da želite ovo napraviti?</translation>
         <source>%1 installed, %2 enabled</source>
         <translation type="unfinished"></translation>
     </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 instalirano, %2 omogućeno, %3 odabrano)</translation>
+        <translation> (%1 instalirano, %2 omogućeno, %3 odabrano)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 instalirano, %2 omogućeno)</translation>
+        <translation> (%1 instalirano, %2 omogućeno)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3305,7 +3316,7 @@ Jeste li sigurni da to želite napraviti?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> .(%1 instalirano, %2 označeno)</translation>
+        <translation type="vanished"> .(%1 instalirano, %2 označeno)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3368,7 +3379,7 @@ Jeste li sigurni da to želite napraviti?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3491,21 +3502,21 @@ Jeste li sigurni da to želite napraviti?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>Aplikacija MCEdit</translation>
+        <translation type="vanished">Aplikacija MCEdit</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit Mapa</translation>
+        <translation type="vanished">MCEdit Mapa</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Error provjeravanjem MCEdit install:
+        <translation type="vanished">Error provjeravanjem MCEdit install:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>Čini se da su postavke MCEdit-a u redu</translation>
+        <translation type="vanished">Čini se da su postavke MCEdit-a u redu</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="248"/>
@@ -3527,7 +3538,7 @@ Jeste li sigurni da to želite napraviti?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Nije moguće izdvojiti nativni jar &apos;%1&apos; na odredište &apos;%2&apos;</translation>
+        <translation type="vanished">Nije moguće izdvojiti nativni jar &apos;%1&apos; na odredište &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4247,7 +4258,7 @@ Jeste li sigurni da to želite napraviti?</translation>
     </message>
     <message>
         <source>Search...</source>
-        <translation>Pretraživanje...</translation>
+        <translation type="vanished">Pretraživanje...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4315,7 +4326,7 @@ Jeste li sigurni da to želite napraviti?</translation>
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Nije moguće otvoriti datoteku %1 za čitanje: %2</translation>
+        <translation type="vanished">Nije moguće otvoriti datoteku %1 za čitanje: %2</translation>
     </message>
 </context>
 <context>
@@ -4377,7 +4388,7 @@ Jeste li sigurni da to želite napraviti?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4606,32 +4617,32 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Pogreška prilikom izrade nove instance:
+        <translation type="vanished">Pogreška prilikom izrade nove instance:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Pogreška prilikom izrade nove instance.</translation>
+        <translation type="vanished">Pogreška prilikom izrade nove instance.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Uklanjanje starih sukobljenih datoteka...</translation>
+        <translation type="vanished">Uklanjanje starih sukobljenih datoteka...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Uklanjanje starih sukobljenih datoteka nije uspjelo.</translation>
+        <translation type="vanished">Uklanjanje starih sukobljenih datoteka nije uspjelo.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Preskoči</translation>
+        <translation type="vanished">Preskoči</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Nije moguće preuzeti datoteke igre: %1</translation>
+        <translation type="vanished">Nije moguće preuzeti datoteke igre: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Preuzimanje datoteka igre</translation>
+        <translation type="vanished">Preuzimanje datoteka igre</translation>
     </message>
 </context>
 <context>
@@ -4877,7 +4888,7 @@ What would you like to do with %2?</source>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Nije moguće otvoriti priloženu zip datoteku.</translation>
+        <translation type="vanished">Nije moguće otvoriti priloženu zip datoteku.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -4946,7 +4957,7 @@ What would you like to do with %2?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
 </context>
 <context>
@@ -5633,7 +5644,7 @@ Verziju Jave možete kasnije promijeniti u postavkama.
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -5801,7 +5812,7 @@ Možda ćete morati popraviti svoje modove jer se igra i dalje logira u datoteke
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Modifikacije:</translation>
+        <translation type="vanished">&amp;Modifikacije:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="122"/>
@@ -5815,7 +5826,7 @@ Možda ćete morati popraviti svoje modove jer se igra i dalje logira u datoteke
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Ikone:</translation>
+        <translation type="vanished">&amp;Ikone:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="463"/>
@@ -5913,7 +5924,7 @@ Možda ćete morati popraviti svoje modove jer se igra i dalje logira u datoteke
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Automatsko preuzimanje Jave:</translation>
+        <translation type="vanished">&amp;Automatsko preuzimanje Jave:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -6044,7 +6055,7 @@ Možda ćete morati popraviti svoje modove jer se igra i dalje logira u datoteke
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Ograničenje ponovnog pokušaja:</translation>
+        <translation type="vanished">Ograničenje ponovnog pokušaja:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -6349,15 +6360,15 @@ Molimo pokušajte ponovo.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Javni Modpack</translation>
+        <translation type="vanished">Javni Modpack</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Modpack treće strane</translation>
+        <translation type="vanished">Modpack treće strane</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Privatni Modpack</translation>
+        <translation type="vanished">Privatni Modpack</translation>
     </message>
 </context>
 <context>
@@ -6455,11 +6466,11 @@ Molimo pokušajte ponovo.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Zadatak prekinut</translation>
+        <translation type="vanished">Zadatak prekinut</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Korisnik je prekinuo zadatak.</translation>
+        <translation type="vanished">Korisnik je prekinuo zadatak.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -6722,26 +6733,26 @@ razlog:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Nije moguće stvoriti datoteku</translation>
+        <translation type="vanished">Nije moguće stvoriti datoteku</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Nije moguće dodati:</translation>
+        <translation type="vanished">Nije moguće dodati:</translation>
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Nije moguće pročitati i komprimirati %1</translation>
+        <translation type="vanished">Nije moguće pročitati i komprimirati %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Došlo je do pogreške u komprimiranju</translation>
+        <translation type="vanished">Došlo je do pogreške u komprimiranju</translation>
     </message>
 </context>
 <context>
     <name>MMCZip::ExtractZipTask</name>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Neuspješno nabrajanje datoteka u arhivi</translation>
+        <translation type="vanished">Neuspješno nabrajanje datoteka u arhivi</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -6755,7 +6766,7 @@ razlog:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Neuspješno analiziranje datoteke %1</translation>
+        <translation type="vanished">Neuspješno analiziranje datoteke %1</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="89"/>
@@ -6764,7 +6775,7 @@ razlog:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Neuspjelo izdvajanje datoteke %1 u %2</translation>
+        <translation type="vanished">Neuspjelo izdvajanje datoteke %1 u %2</translation>
     </message>
 </context>
 <context>
@@ -6787,7 +6798,7 @@ razlog:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Zadatak prekinut</translation>
+        <translation type="vanished">Zadatak prekinut</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -6907,7 +6918,7 @@ razlog:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Otvorite središnju mapu modova u pregledniku datoteka.</translation>
+        <translation type="vanished">Otvorite središnju mapu modova u pregledniku datoteka.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -7042,7 +7053,7 @@ razlog:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Primjerci</translation>
+        <translation type="vanished">&amp;Primjerci</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -7051,11 +7062,11 @@ razlog:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Pokretač &amp;Root</translation>
+        <translation type="vanished">Pokretač &amp;Root</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Centralni modovi</translation>
+        <translation type="vanished">&amp;Centralni modovi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -7069,7 +7080,7 @@ razlog:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Ikone instanci</translation>
+        <translation type="vanished">Ikone instanci</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -7078,7 +7089,7 @@ razlog:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Dnevnici</translation>
+        <translation type="vanished">Dnevnici</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -7124,7 +7135,7 @@ razlog:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>I&amp;con Tema</translation>
+        <translation type="vanished">I&amp;con Tema</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -7133,7 +7144,7 @@ razlog:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Mačji paketi</translation>
+        <translation type="vanished">Mačji paketi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -7142,7 +7153,7 @@ razlog:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -7492,15 +7503,15 @@ razlog:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Zadatak prekinut</translation>
+        <translation type="vanished">Zadatak prekinut</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Korisnik je prekinuo zadatak.</translation>
+        <translation type="vanished">Korisnik je prekinuo zadatak.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="185"/>
@@ -7630,7 +7641,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Brisanje predmemorije metapodataka nije uspjelo!
+        <translation type="vanished">Brisanje predmemorije metapodataka nije uspjelo!
 Za ručno brisanje predmemorije metapodataka pritisnite Folders -&gt; View Launcher Root Folder i nakon zatvaranja pokretača izbrišite mapu pod nazivom &quot;meta&quot;
 </translation>
     </message>
@@ -7778,7 +7789,7 @@ Jeste li sigurni?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Preimenuj instancu</translation>
+        <translation type="vanished">Preimenuj instancu</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -7926,15 +7937,15 @@ Jeste li sigurni?</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Zadatak prekinut</translation>
+        <translation type="vanished">Zadatak prekinut</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Korisnik je prekinuo zadatak.</translation>
+        <translation type="vanished">Korisnik je prekinuo zadatak.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -8869,7 +8880,7 @@ Najvjerojatnije ćete morati promijeniti putanju - pogledajte web stranicu moda.
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Mapa</translation>
+        <translation type="vanished">Mapa</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -8912,11 +8923,11 @@ Upozorenje: Ovaj resurs je jako povezan negdje drugdje. Uređenje resursa će pr
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktiviraj</translation>
+        <translation type="vanished">Aktiviraj</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Slika</translation>
+        <translation type="vanished">Slika</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -9097,57 +9108,39 @@ Njihovo ignoriranje može prekinuti igru.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Potvrdite uključivanje</translation>
-    </message>
-    <message numerus="yes">
-        <source>The enabled mod(s) require %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
+        <translation type="vanished">Potvrdite uključivanje</translation>
     </message>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Želite li i njih omogućiti?
+        <translation type="vanished">Želite li i njih omogućiti?
 Njihovo ignoriranje može prekinuti igru.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Omogući samo odabrano</translation>
+        <translation type="vanished">Omogući samo odabrano</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Omogući Obavezno</translation>
+        <translation type="vanished">Omogući Obavezno</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Potvrdi onemogućiti</translation>
-    </message>
-    <message numerus="yes">
-        <source>The disabled mod(s) are required by %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
+        <translation type="vanished">Potvrdi onemogućiti</translation>
     </message>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Želite li i njih onemogućiti?
+        <translation type="vanished">Želite li i njih onemogućiti?
 Njihovo ignoriranje može prekinuti igru.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Onemogući samo odabrano</translation>
+        <translation type="vanished">Onemogući samo odabrano</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Onemogući Obavezno</translation>
+        <translation type="vanished">Onemogući Obavezno</translation>
     </message>
 </context>
 <context>
@@ -9240,11 +9233,11 @@ Stvarno to želiš učiniti?</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Prekinuto</translation>
+        <translation type="vanished">Prekinuto</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Korisnik je zaustavio preuzimanje.</translation>
+        <translation type="vanished">Korisnik je zaustavio preuzimanje.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -9254,7 +9247,7 @@ Stvarno to želiš učiniti?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -9281,7 +9274,7 @@ Jeste li sigurni da to želite učiniti?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Aktualiziranje modova je prekinuto!</translation>
+        <translation type="vanished">Aktualiziranje modova je prekinuto!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -9427,7 +9420,7 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Nije uspjelo stvaranje prilagođene Minecraft jar datoteke.</translation>
+        <translation type="vanished">Nije uspjelo stvaranje prilagođene Minecraft jar datoteke.</translation>
     </message>
 </context>
 <context>
@@ -9844,31 +9837,31 @@ Ažurirajte %1!</translation>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Traženje %1</translation>
+        <translation type="vanished">Traženje %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>nepoznato</translation>
+        <translation type="vanished">nepoznato</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Request Rate Limited for %n second: Retry After %1</numerusform>
             <numerusform>Request Rate Limited for %n seconds: Retry After %1</numerusform>
             <numerusform></numerusform>
@@ -9877,7 +9870,7 @@ Ažurirajte %1!</translation>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Rate Limited: Waiting %n second</numerusform>
             <numerusform>Rate Limited: Waiting %n seconds</numerusform>
             <numerusform></numerusform>
@@ -10610,24 +10603,24 @@ Are you sure?</source>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>promašaji pixmap cachea zbog izbacivanja dogodili su se prebrzo, ne radi se ništa jer je veličina predmemorije dosegla svoje ograničenje</translation>
+        <translation type="vanished">promašaji pixmap cachea zbog izbacivanja dogodili su se prebrzo, ne radi se ništa jer je veličina predmemorije dosegla svoje ograničenje</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>promašaji predmemorije pixmap izbacivanjem dogodili su se prebrzo, povećavajući veličinu predmemorije na</translation>
+        <translation type="vanished">promašaji predmemorije pixmap izbacivanjem dogodili su se prebrzo, povećavajući veličinu predmemorije na</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Izvođenje naredbe nakon pokretanja: %1</translation>
+        <translation type="vanished">Izvođenje naredbe nakon pokretanja: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Naredba nakon pokretanja nije uspjela s kodom %1.
+        <translation type="vanished">Naredba nakon pokretanja nije uspjela s kodom %1.
 
 </translation>
     </message>
@@ -10635,7 +10628,7 @@ Are you sure?</source>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Post-Launch naredba je uspješno izvedena.
+        <translation type="vanished">Post-Launch naredba je uspješno izvedena.
 
 </translation>
     </message>
@@ -10644,13 +10637,13 @@ Are you sure?</source>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Pokretanje naredbe prije pokretanja: %1</translation>
+        <translation type="vanished">Pokretanje naredbe prije pokretanja: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Naredba prije pokretanja nije uspjela s kodom %1.
+        <translation type="vanished">Naredba prije pokretanja nije uspjela s kodom %1.
 
 </translation>
     </message>
@@ -10658,7 +10651,7 @@ Are you sure?</source>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Naredba prije pokretanja uspješno je izvedena.
+        <translation type="vanished">Naredba prije pokretanja uspješno je izvedena.
 
 </translation>
     </message>
@@ -11334,11 +11327,11 @@ HTTP status: %2</translation>
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Verzija nepoznatog formata!</translation>
+        <translation type="vanished">Verzija nepoznatog formata!</translation>
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Put je prazan</translation>
+        <translation type="vanished">Put je prazan</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="91"/>
@@ -11347,7 +11340,7 @@ HTTP status: %2</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Čini se da put nije MCEdit put</translation>
+        <translation type="vanished">Čini se da put nije MCEdit put</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -11362,7 +11355,7 @@ HTTP status: %2</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Nevažeća verzija datoteke narudžbe, očekivana %1</translation>
+        <translation type="vanished">Nevažeća verzija datoteke narudžbe, očekivana %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -11441,11 +11434,11 @@ HTTP status: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>Nije moguće otvoriti %1 za čitanje: %2</translation>
+        <translation type="vanished">Nije moguće otvoriti %1 za čitanje: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>Nije moguće raščlaniti %1 kao json: %2</translation>
+        <translation type="vanished">Nije moguće raščlaniti %1 kao json: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -11562,11 +11555,11 @@ Nastaviti sa skraćivanjem?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Prijenos zapisnika prekinut</translation>
+        <translation type="vanished">Prijenos zapisnika prekinut</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Korisnik je prekinuo zadatak.</translation>
+        <translation type="vanished">Korisnik je prekinuo zadatak.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="164"/>
@@ -12240,11 +12233,11 @@ Do you wish to proceed?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Mrežna pogreška: %1</translation>
+        <translation type="vanished">Mrežna pogreška: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Pogreška: %1 je vratio neočekivani statusni kod %2 %3</translation>
+        <translation type="vanished">Pogreška: %1 je vratio neočekivani statusni kod %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -12377,7 +12370,7 @@ Poruka o pogrešci: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Nepoznato</translation>
+        <translation type="vanished">Nepoznato</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -12390,7 +12383,7 @@ Poruka o pogrešci: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>paketi podataka</translation>
+        <translation type="vanished">paketi podataka</translation>
     </message>
 </context>
 <context>
@@ -12398,12 +12391,12 @@ Poruka o pogrešci: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>paketi podataka</translation>
+        <translation type="vanished">paketi podataka</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>paket podataka</translation>
+        <translation type="vanished">paket podataka</translation>
     </message>
 </context>
 <context>
@@ -12411,7 +12404,7 @@ Poruka o pogrešci: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>modovi</translation>
+        <translation type="vanished">modovi</translation>
     </message>
 </context>
 <context>
@@ -12419,12 +12412,12 @@ Poruka o pogrešci: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>modovi</translation>
+        <translation type="vanished">modovi</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
 </context>
 <context>
@@ -12447,7 +12440,7 @@ Poruka o pogrešci: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Imate %1 odabranih resursa.
+        <translation type="vanished">Imate %1 odabranih resursa.
 Jeste li sigurni da želite zatvoriti ovaj dijalog?</translation>
     </message>
     <message>
@@ -12472,7 +12465,7 @@ Jeste li sigurni da želite zatvoriti ovaj dijalog?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -12522,7 +12515,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>sredstva</translation>
     </message>
     <message>
@@ -12575,7 +12567,7 @@ Ažurirajte %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>paketi resursa</translation>
+        <translation type="vanished">paketi resursa</translation>
     </message>
 </context>
 <context>
@@ -12583,12 +12575,12 @@ Ažurirajte %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>paketi resursa</translation>
+        <translation type="vanished">paketi resursa</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>paket resursa</translation>
+        <translation type="vanished">paket resursa</translation>
     </message>
 </context>
 <context>
@@ -12720,12 +12712,12 @@ Autor je vjerojatno blokirao pokretače trećih strana.</translation>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>sredstva</translation>
+        <translation type="vanished">sredstva</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>resurs</translation>
+        <translation type="vanished">resurs</translation>
     </message>
 </context>
 <context>
@@ -12733,7 +12725,7 @@ Autor je vjerojatno blokirao pokretače trećih strana.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>shader paketi</translation>
+        <translation type="vanished">shader paketi</translation>
     </message>
 </context>
 <context>
@@ -12741,12 +12733,12 @@ Autor je vjerojatno blokirao pokretače trećih strana.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>shader paketi</translation>
+        <translation type="vanished">shader paketi</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>shader paket</translation>
+        <translation type="vanished">shader paket</translation>
     </message>
 </context>
 <context>
@@ -12754,7 +12746,7 @@ Autor je vjerojatno blokirao pokretače trećih strana.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>paketi tekstura</translation>
+        <translation type="vanished">paketi tekstura</translation>
     </message>
 </context>
 <context>
@@ -12762,12 +12754,12 @@ Autor je vjerojatno blokirao pokretače trećih strana.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>paketi tekstura</translation>
+        <translation type="vanished">paketi tekstura</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>paket tekstura</translation>
+        <translation type="vanished">paket tekstura</translation>
     </message>
 </context>
 <context>
@@ -12796,14 +12788,14 @@ Autor je vjerojatno blokirao pokretače trećih strana.</translation>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Upozorenje: Ovaj resurs je simbolično povezan negdje drugdje. Uređivanje resursa će promijeniti original.
 Kanonski Put: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Upozorenje: Ovaj resurs je jako povezan negdje drugdje. Uređenje resursa će promijeniti original.</translation>
     </message>
     <message>
@@ -12813,7 +12805,7 @@ Upozorenje: Ovaj resurs je jako povezan negdje drugdje. Uređenje resursa će pr
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktiviraj</translation>
+        <translation type="vanished">Aktiviraj</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -12929,11 +12921,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktiviraj</translation>
+        <translation type="vanished">Aktiviraj</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Slika</translation>
+        <translation type="vanished">Slika</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -13081,11 +13073,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Prekinuto</translation>
+        <translation type="vanished">Prekinuto</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Korisnik je zaustavio preuzimanje.</translation>
+        <translation type="vanished">Korisnik je zaustavio preuzimanje.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -13095,7 +13087,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -13119,7 +13111,7 @@ Jeste li sigurni da to želite učiniti?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Ažuriranje paketa resursa je prekinuto!</translation>
+        <translation type="vanished">Ažuriranje paketa resursa je prekinuto!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -13149,7 +13141,7 @@ Jeste li sigurni da to želite učiniti?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Upravo ćete ukloniti metapodatke za %1 paketa resursa.
+        <translation type="vanished">Upravo ćete ukloniti metapodatke za %1 paketa resursa.
 Jeste li sigurni?</translation>
     </message>
     <message>
@@ -13229,7 +13221,7 @@ Jeste li sigurni?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -13512,15 +13504,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Prijenos snimki ekrana prekinuto</translation>
+        <translation type="vanished">Prijenos snimki ekrana prekinuto</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Korisnik je prekinuo zadatak.</translation>
+        <translation type="vanished">Korisnik je prekinuo zadatak.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -13537,10 +13529,21 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Upravo ćete izbrisati %1 snimku zaslona.
+        <translation type="vanished">Upravo ćete izbrisati %1 snimku zaslona.
 To može biti trajno i oni će nestati iz mape.
 
 Jeste li sigurni?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -13867,11 +13870,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Prekinuto</translation>
+        <translation type="vanished">Prekinuto</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Korisnik je zaustavio preuzimanje.</translation>
+        <translation type="vanished">Korisnik je zaustavio preuzimanje.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -13881,7 +13884,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -13905,7 +13908,7 @@ Jeste li sigurni da to želite učiniti?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Ažuriranje paketa shadera je prekinuto!</translation>
+        <translation type="vanished">Ažuriranje paketa shadera je prekinuto!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -13935,7 +13938,7 @@ Jeste li sigurni da to želite učiniti?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Upravo ćete ukloniti metapodatke za %1 pakete shadera.
+        <translation type="vanished">Upravo ćete ukloniti metapodatke za %1 pakete shadera.
 Jeste li sigurni?</translation>
     </message>
     <message>
@@ -13948,7 +13951,7 @@ Jeste li sigurni?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Brisanje kože</translation>
+        <translation type="vanished">Brisanje kože</translation>
     </message>
 </context>
 <context>
@@ -14208,7 +14211,7 @@ Jeste li sigurni?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>nije uspjelo raščlaniti dohvat korisničkog UUID odgovora</translation>
+        <translation type="vanished">nije uspjelo raščlaniti dohvat korisničkog UUID odgovora</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -14217,7 +14220,7 @@ Jeste li sigurni?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>nije uspio analizirati dohvat odgovora korisničkog profila</translation>
+        <translation type="vanished">nije uspio analizirati dohvat odgovora korisničkog profila</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -14242,7 +14245,7 @@ jer: %2.</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Učitavanje kože</translation>
+        <translation type="vanished">Učitavanje kože</translation>
     </message>
 </context>
 <context>
@@ -14321,7 +14324,7 @@ jer: %2.</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Neuspješno izdvajanje modpacka</translation>
+        <translation type="vanished">Neuspješno izdvajanje modpacka</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -14367,7 +14370,7 @@ jer: %2.</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Neuspješno izdvajanje modpacka</translation>
+        <translation type="vanished">Neuspješno izdvajanje modpacka</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -14384,15 +14387,15 @@ jer: %2.</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Nije moguće otvoriti datoteku &quot;bin/modpack.jar&quot;!</translation>
+        <translation type="vanished">Nije moguće otvoriti datoteku &quot;bin/modpack.jar&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Nije moguće otvoriti &quot;fmlversion.properties&quot;!</translation>
+        <translation type="vanished">Nije moguće otvoriti &quot;fmlversion.properties&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Nije moguće otvoriti &quot;version.json&quot;!</translation>
+        <translation type="vanished">Nije moguće otvoriti &quot;version.json&quot;!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="80"/>
@@ -14402,7 +14405,7 @@ jer: %2.</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Nije moguće otvoriti &quot;forgeversion.properties&quot;</translation>
+        <translation type="vanished">Nije moguće otvoriti &quot;forgeversion.properties&quot;</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -14478,11 +14481,11 @@ nedostaje inheritsFrom</translation>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktiviraj</translation>
+        <translation type="vanished">Aktiviraj</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Slika</translation>
+        <translation type="vanished">Slika</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -14629,11 +14632,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Prekinuto</translation>
+        <translation type="vanished">Prekinuto</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Korisnik je zaustavio preuzimanje.</translation>
+        <translation type="vanished">Korisnik je zaustavio preuzimanje.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -14643,7 +14646,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Prekini</translation>
+        <translation type="vanished">Prekini</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -14667,7 +14670,7 @@ Jeste li sigurni da to želite učiniti?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Ažuriranje paketa tekstura je prekinuto!</translation>
+        <translation type="vanished">Ažuriranje paketa tekstura je prekinuto!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -14697,7 +14700,7 @@ Jeste li sigurni da to želite učiniti?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Upravo ćete ukloniti metapodatke za %1 paket tekstura.
+        <translation type="vanished">Upravo ćete ukloniti metapodatke za %1 paket tekstura.
 Jeste li sigurni?</translation>
     </message>
 </context>
@@ -15106,7 +15109,7 @@ Prijeđite na jednu od sljedećih verzija Jave za ovaj primjer:</translation>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Nije moguće učitati profil instance.</translation>
+        <translation type="vanished">Nije moguće učitati profil instance.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -15409,30 +15412,30 @@ Jeste li sigurni?</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Prilagodite radnje alatne trake</translation>
+        <translation type="vanished">Prilagodite radnje alatne trake</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Ovaj svijet je simbolički povezan od drugdje.</translation>
+        <translation type="vanished">Ovaj svijet je simbolički povezan od drugdje.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Ovaj svijet je teško povezan negdje drugdje.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Upozorenje: Ovaj svijet je simbolički povezan s drugim mjestima.Njegovo uređivanje također će promijeniti izvornik.
+        <translation type="vanished">Upozorenje: Ovaj svijet je simbolički povezan s drugim mjestima.Njegovo uređivanje također će promijeniti izvornik.
 Kanonski put: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Upozorenje: Ovaj svijet je teško povezan negdje drugdje.Njegovo uređivanje također će promijeniti izvornik.</translation>
+        <translation type="vanished">Upozorenje: Ovaj svijet je teško povezan negdje drugdje.Njegovo uređivanje također će promijeniti izvornik.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -15469,7 +15472,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Info</translation>
+        <translation type="vanished">Info</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -15493,7 +15496,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Informacije i upozorenja o svijetu.</translation>
+        <translation type="vanished">Informacije i upozorenja o svijetu.</translation>
     </message>
 </context>
 <context>
@@ -15530,7 +15533,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -15601,26 +15604,26 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Otvori svijet u uređivaču MCEdit</translation>
+        <translation type="vanished">Otvori svijet u uređivaču MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>MCEdit nije pronađen ili nije postavljen!</translation>
+        <translation type="vanished">MCEdit nije pronađen ili nije postavljen!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>MCEdit nije postavljen ili je premješten.
+        <translation type="vanished">MCEdit nije postavljen ili je premješten.
 Možeš ga postaviti u globalnim postavkama.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit se nije uspio pokrenuti!</translation>
+        <translation type="vanished">MCEdit se nije uspio pokrenuti!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit se nije uspio pokrenuti.
+        <translation type="vanished">MCEdit se nije uspio pokrenuti.
 Možda se mora ponovo instalirati.</translation>
     </message>
     <message>

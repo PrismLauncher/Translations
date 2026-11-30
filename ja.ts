@@ -1502,7 +1502,7 @@ Minecraft のバージョンによっては起動しない場合があります�
     <name>BlockedModsDialog</name>
     <message>
         <source>All mods found</source>
-        <translation>すべてのModが見つかりました</translation>
+        <translation type="vanished">すべてのModが見つかりました</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1582,11 +1582,11 @@ Minecraft のバージョンによっては起動しない場合があります�
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>マントを装備しています</translation>
+        <translation type="vanished">マントを装備しています</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>マントを外しています</translation>
+        <translation type="vanished">マントを外しています</translation>
     </message>
 </context>
 <context>
@@ -2173,7 +2173,7 @@ Minecraft のバージョンによっては起動しない場合があります�
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;起動前コマンドは起動構成の起動前に実行され、終了後コマンドは起動構成の終了後に実行されます。&lt;/p&gt;&lt;p&gt;どちらもランチャーの作業フォルダで実行され、以下の環境変数を使用できます:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - 起動構成の名前&lt;/li&gt;&lt;li&gt;$INST_ID - 起動構成の ID (フォルダ名)&lt;/li&gt;&lt;li&gt;$INST_DIR - 起動構成の絶対パス&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraft の絶対パス&lt;/li&gt;&lt;li&gt;$INST_JAVA - 起動に使用される Java バイナリ&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - 起動に使用されるコマンドライン引数 (警告: 引数にスペースが含まれる場合は正しく動作しません)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;ラッパーコマンドを使用すると、別のラッパープログラム (Linux の &apos;optirun&apos; など) を介して起動できます。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;起動前コマンドは起動構成の起動前に実行され、終了後コマンドは起動構成の終了後に実行されます。&lt;/p&gt;&lt;p&gt;どちらもランチャーの作業フォルダで実行され、以下の環境変数を使用できます:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - 起動構成の名前&lt;/li&gt;&lt;li&gt;$INST_ID - 起動構成の ID (フォルダ名)&lt;/li&gt;&lt;li&gt;$INST_DIR - 起動構成の絶対パス&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraft の絶対パス&lt;/li&gt;&lt;li&gt;$INST_JAVA - 起動に使用される Java バイナリ&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - 起動に使用されるコマンドライン引数 (警告: 引数にスペースが含まれる場合は正しく動作しません)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;ラッパーコマンドを使用すると、別のラッパープログラム (Linux の &apos;optirun&apos; など) を介して起動できます。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2312,18 +2312,18 @@ Minecraft のバージョンによっては起動しない場合があります�
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>認識不能</translation>
+        <translation type="vanished">認識不能</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>有効</translation>
+        <translation type="vanished">有効</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>画像</translation>
+        <translation type="vanished">画像</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2466,11 +2466,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>ユーザーによってダウンロードが中止されました。</translation>
+        <translation type="vanished">ユーザーによってダウンロードが中止されました。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2481,7 +2481,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2505,7 +2505,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>データパックのアップデートが中止されました！</translation>
+        <translation type="vanished">データパックのアップデートが中止されました！</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2535,7 +2535,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>%1個のデータパックのメタデータを削除しようとしています。
+        <translation type="vanished">%1個のデータパックのメタデータを削除しようとしています。
 本当に削除しますか？</translation>
     </message>
 </context>
@@ -2829,7 +2829,7 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
 </context>
 <context>
@@ -3012,15 +3012,15 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>タスクは中止されました</translation>
+        <translation type="vanished">タスクは中止されました</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>タスクはユーザーによって中止されました。</translation>
+        <translation type="vanished">タスクはユーザーによって中止されました。</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
 </context>
 <context>
@@ -3381,7 +3381,7 @@ This instance cannot be launched because some libraries are missing or have not 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>%1個の項目を削除しようとしています。
+        <translation type="vanished">%1個の項目を削除しようとしています。
 これは元に戻せない可能性があり、項目はフォルダから削除されます。
 
 本当に削除しますか？</translation>
@@ -3391,7 +3391,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>%n 個の項目を削除しようとしています。
 この操作は取り消せない場合があり、フォルダから完全に削除されます。
 
@@ -3475,11 +3475,11 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (インストール済み %1 個、有効 %2 個、選択中 %3 個)</translation>
+        <translation> (インストール済み %1 個、有効 %2 個、選択中 %3 個)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (インストール済み %1 個、有効 %2 個)</translation>
+        <translation> (インストール済み %1 個、有効 %2 個)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3493,7 +3493,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (インストール済み %1 個、選択中 %2 個)</translation>
+        <translation type="vanished"> (インストール済み %1 個、選択中 %2 個)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3556,7 +3556,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>MCEdit(&amp;M)</translation>
+        <translation type="vanished">MCEdit(&amp;M)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3693,21 +3693,21 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit アプリケーション</translation>
+        <translation type="vanished">MCEdit アプリケーション</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit フォルダ</translation>
+        <translation type="vanished">MCEdit フォルダ</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>MCEditのインストール確認中にエラーが発生しました:
+        <translation type="vanished">MCEditのインストール確認中にエラーが発生しました:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEditのセットアップが完了しました</translation>
+        <translation type="vanished">MCEditのセットアップが完了しました</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3733,7 +3733,7 @@ Are you sure you want to do this?</source>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Matoba Jar &apos;%1&apos; を &apos;%2&apos; に展開できませんでした</translation>
+        <translation type="vanished">Matoba Jar &apos;%1&apos; を &apos;%2&apos; に展開できませんでした</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4618,7 +4618,7 @@ Please try again.</source>
     </message>
     <message>
         <source>Search...</source>
-        <translation>検索...</translation>
+        <translation type="vanished">検索...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4686,7 +4686,7 @@ Please try again.</source>
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>ファイル %1 を読み取れませんでした: %2</translation>
+        <translation type="vanished">ファイル %1 を読み取れませんでした: %2</translation>
     </message>
 </context>
 <context>
@@ -4754,7 +4754,7 @@ Please try again.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4992,32 +4992,32 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>新しい起動構成の作成中にエラーが発生しました:
+        <translation type="vanished">新しい起動構成の作成中にエラーが発生しました:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>起動構成を作成中にエラーが発生しました。</translation>
+        <translation type="vanished">起動構成を作成中にエラーが発生しました。</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>古い競合ファイルを削除中…</translation>
+        <translation type="vanished">古い競合ファイルを削除中…</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>古い競合ファイルの削除に失敗しました。</translation>
+        <translation type="vanished">古い競合ファイルの削除に失敗しました。</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>スキップ</translation>
+        <translation type="vanished">スキップ</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>ゲームファイルをダウンロードできませんでした: %1</translation>
+        <translation type="vanished">ゲームファイルをダウンロードできませんでした: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>ゲームファイルをダウンロード中</translation>
+        <translation type="vanished">ゲームファイルをダウンロード中</translation>
     </message>
 </context>
 <context>
@@ -5644,7 +5644,7 @@ Please make sure that the maximum memory value is lower.</source>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>提供されたzipファイルを開けません。</translation>
+        <translation type="vanished">提供されたzipファイルを開けません。</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5717,7 +5717,7 @@ Please make sure that the maximum memory value is lower.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
 </context>
 <context>
@@ -6736,7 +6736,7 @@ Do you want to play the demo?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -7007,7 +7007,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>Javaの自動ダウンロード(&amp;A):</translation>
+        <translation type="vanished">Javaの自動ダウンロード(&amp;A):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7021,11 +7021,11 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>Mod(&amp;M):</translation>
+        <translation type="vanished">Mod(&amp;M):</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>アイコン(&amp;I):</translation>
+        <translation type="vanished">アイコン(&amp;I):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -7049,7 +7049,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>再試行の上限:</translation>
+        <translation type="vanished">再試行の上限:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7679,15 +7679,15 @@ Please try again.</source>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>公開Modパック</translation>
+        <translation type="vanished">公開Modパック</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>サードパーティModパック</translation>
+        <translation type="vanished">サードパーティModパック</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>プライベートModパック</translation>
+        <translation type="vanished">プライベートModパック</translation>
     </message>
 </context>
 <context>
@@ -7801,11 +7801,11 @@ Please try again.</source>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>タスクは中止されました</translation>
+        <translation type="vanished">タスクは中止されました</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>タスクはユーザーによって中止されました。</translation>
+        <translation type="vanished">タスクはユーザーによって中止されました。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8154,11 +8154,11 @@ Reason:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>ファイルを作成できませんでした</translation>
+        <translation type="vanished">ファイルを作成できませんでした</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>追加できませんでした:</translation>
+        <translation type="vanished">追加できませんでした:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8166,11 +8166,11 @@ Reason:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>%1 を読み取って圧縮できませんでした</translation>
+        <translation type="vanished">%1 を読み取って圧縮できませんでした</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>zipエラーが発生しました</translation>
+        <translation type="vanished">zipエラーが発生しました</translation>
     </message>
 </context>
 <context>
@@ -8181,7 +8181,7 @@ Reason:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>アーカイブ内のファイルを列挙できませんでした</translation>
+        <translation type="vanished">アーカイブ内のファイルを列挙できませんでした</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8195,7 +8195,7 @@ Reason:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>ファイル %1 を解析できませんでした</translation>
+        <translation type="vanished">ファイル %1 を解析できませんでした</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8208,7 +8208,7 @@ Reason:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>ファイル %1 を %2 に展開できませんでした</translation>
+        <translation type="vanished">ファイル %1 を %2 に展開できませんでした</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8239,7 +8239,7 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>タスクは中止されました</translation>
+        <translation type="vanished">タスクは中止されました</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8429,7 +8429,7 @@ Reason:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>ファイルブラウザでCentral Modsフォルダを開きます。</translation>
+        <translation type="vanished">ファイルブラウザでCentral Modsフォルダを開きます。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -8822,7 +8822,7 @@ Reason:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>アイコンテーマ(&amp;C)</translation>
+        <translation type="vanished">アイコンテーマ(&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8831,7 +8831,7 @@ Reason:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>猫パック</translation>
+        <translation type="vanished">猫パック</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8964,7 +8964,7 @@ Reason:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>起動構成(&amp;I)</translation>
+        <translation type="vanished">起動構成(&amp;I)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8973,11 +8973,11 @@ Reason:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>ランチャーのルート(&amp;R)</translation>
+        <translation type="vanished">ランチャーのルート(&amp;R)</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>共通Mod(&amp;M)</translation>
+        <translation type="vanished">共通Mod(&amp;M)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8991,7 +8991,7 @@ Reason:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>起動構成のアイコン</translation>
+        <translation type="vanished">起動構成のアイコン</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -9000,7 +9000,7 @@ Reason:
     </message>
     <message>
         <source>Logs</source>
-        <translation>ログ</translation>
+        <translation type="vanished">ログ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -9032,7 +9032,7 @@ Reason:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9253,15 +9253,15 @@ Are you sure?</oldsource>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>タスクは中止されました</translation>
+        <translation type="vanished">タスクは中止されました</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>タスクはユーザーによって中止されました。</translation>
+        <translation type="vanished">タスクはユーザーによって中止されました。</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9527,7 +9527,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>メタデータキャッシュのクリアに失敗しました！
+        <translation type="vanished">メタデータキャッシュのクリアに失敗しました！
 メタデータキャッシュを手動でクリアするには、「フォルダ」→「ランチャーのルートフォルダを表示」を選択し、ランチャーを閉じた後に「meta」というフォルダを削除してください。
 </translation>
     </message>
@@ -9577,7 +9577,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>起動構成の名前を編集</translation>
+        <translation type="vanished">起動構成の名前を編集</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -9729,15 +9729,15 @@ This can be updated only using a file in %1 format
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>タスクは中止されました</translation>
+        <translation type="vanished">タスクは中止されました</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>タスクはユーザーによって中止されました。</translation>
+        <translation type="vanished">タスクはユーザーによって中止されました。</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -10977,7 +10977,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>フォルダ</translation>
+        <translation type="vanished">フォルダ</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -11024,11 +11024,11 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>有効</translation>
+        <translation type="vanished">有効</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>画像</translation>
+        <translation type="vanished">画像</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -11178,12 +11178,12 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>有効化の確認</translation>
+        <translation type="vanished">有効化の確認</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>有効化されるModは %n 個のModを必要とします。
 </numerusform>
         </translation>
@@ -11191,25 +11191,25 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>それらも有効にしますか？
+        <translation type="vanished">それらも有効にしますか？
 無視するとゲームが動作しなくなる可能性があります。</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>選択Modのみ有効化</translation>
+        <translation type="vanished">選択Modのみ有効化</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>依存Modも有効化</translation>
+        <translation type="vanished">依存Modも有効化</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>無効化の確認</translation>
+        <translation type="vanished">無効化の確認</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>無効化されるModは %n 個のModに必要とされています。
 </numerusform>
         </translation>
@@ -11217,16 +11217,16 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>それらも無効にしますか？
+        <translation type="vanished">それらも無効にしますか？
 無視するとゲームが動作しなくなる可能性があります。</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>選択Modのみ無効化</translation>
+        <translation type="vanished">選択Modのみ無効化</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>依存Modも無効化</translation>
+        <translation type="vanished">依存Modも無効化</translation>
     </message>
     <message>
         <source>Where the mod was downloaded from.</source>
@@ -11415,11 +11415,11 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>ダウンロードがユーザーにより中止されました。</translation>
+        <translation type="vanished">ダウンロードがユーザーにより中止されました。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11429,7 +11429,7 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11456,7 +11456,7 @@ Are you sure you want to do this?</oldsource>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Modのアップデートが中止されました！</translation>
+        <translation type="vanished">Modのアップデートが中止されました！</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11605,7 +11605,7 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>カスタム Minecraft jar ファイルの作成に失敗しました。</translation>
+        <translation type="vanished">カスタム Minecraft jar ファイルの作成に失敗しました。</translation>
     </message>
 </context>
 <context>
@@ -12224,38 +12224,38 @@ Please update %1!</source>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>%1 を取得中</translation>
+        <translation type="vanished">%1 を取得中</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>不明</translation>
+        <translation type="vanished">不明</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/秒</translation>
+        <translation type="vanished">0 B/秒</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>%n 秒間のリクエストレート制限: %1 秒後に再試行してください</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>レート制限: %n 秒待機中</numerusform>
         </translation>
     </message>
@@ -13107,24 +13107,24 @@ Error message: %3</source>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>メモリ開放によるピクセルマップキャッシュミスの発生が速すぎてキャッシュサイズの制限に達したため、何も行われませんでした</translation>
+        <translation type="vanished">メモリ開放によるピクセルマップキャッシュミスの発生が速すぎてキャッシュサイズの制限に達したため、何も行われませんでした</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>メモリ開放によるピクセルマップキャッシュミスの発生が速すぎたため、次の大きさまでキャッシュサイズが増加しました</translation>
+        <translation type="vanished">メモリ開放によるピクセルマップキャッシュミスの発生が速すぎたため、次の大きさまでキャッシュサイズが増加しました</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>起動後コマンドを実行中: %1</translation>
+        <translation type="vanished">起動後コマンドを実行中: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>起動後コマンドは、コード %1 で失敗しました。
+        <translation type="vanished">起動後コマンドは、コード %1 で失敗しました。
 
 </translation>
     </message>
@@ -13132,7 +13132,7 @@ Error message: %3</source>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>起動後コマンドが正常に実行されました。
+        <translation type="vanished">起動後コマンドが正常に実行されました。
 
 </translation>
     </message>
@@ -13141,13 +13141,13 @@ Error message: %3</source>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>起動前コマンドを実行中: %1</translation>
+        <translation type="vanished">起動前コマンドを実行中: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>起動前コマンドは、コード %1 で失敗しました。
+        <translation type="vanished">起動前コマンドは、コード %1 で失敗しました。
 
 </translation>
     </message>
@@ -13155,7 +13155,7 @@ Error message: %3</source>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>起動前コマンドは正常に実行されました。
+        <translation type="vanished">起動前コマンドは正常に実行されました。
 
 </translation>
     </message>
@@ -14032,11 +14032,11 @@ Proceed with truncation?</source>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>ログのアップロードが中止されました</translation>
+        <translation type="vanished">ログのアップロードが中止されました</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>タスクはユーザーによって中止されました。</translation>
+        <translation type="vanished">タスクはユーザーによって中止されました。</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -14129,11 +14129,11 @@ Error message: %1</source>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>%1 を読み取れませんでした: %2</translation>
+        <translation type="vanished">%1 を読み取れませんでした: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>%1 をjsonとして解析できませんでした: %2</translation>
+        <translation type="vanished">%1 をjsonとして解析できませんでした: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -14197,7 +14197,7 @@ Error message: %1</source>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>無効なオーダーファイルのバージョンです。%1が必要です</translation>
+        <translation type="vanished">無効なオーダーファイルのバージョンです。%1が必要です</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14344,7 +14344,7 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>不明なフォーマットのバージョンです！</translation>
+        <translation type="vanished">不明なフォーマットのバージョンです！</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -14368,11 +14368,11 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>パスは空です</translation>
+        <translation type="vanished">パスは空です</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>パスはMCEditのパスではないようです</translation>
+        <translation type="vanished">パスはMCEditのパスではないようです</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -14933,11 +14933,11 @@ Do you wish to proceed?</source>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>ネットワークエラー: %1</translation>
+        <translation type="vanished">ネットワークエラー: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>エラー: %1 が予期しないステータスコード %2 %3 を返しました</translation>
+        <translation type="vanished">エラー: %1 が予期しないステータスコード %2 %3 を返しました</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -15070,7 +15070,7 @@ Error message: %3</source>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>不明</translation>
+        <translation type="vanished">不明</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -15083,7 +15083,7 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>データパック</translation>
+        <translation type="vanished">データパック</translation>
     </message>
 </context>
 <context>
@@ -15091,12 +15091,12 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>データパック</translation>
+        <translation type="vanished">データパック</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>データパック</translation>
+        <translation type="vanished">データパック</translation>
     </message>
 </context>
 <context>
@@ -15104,7 +15104,7 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>Mod</translation>
+        <translation type="vanished">Mod</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -15116,12 +15116,12 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>Mod</translation>
+        <translation type="vanished">Mod</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>Mod</translation>
+        <translation type="vanished">Mod</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -15152,7 +15152,7 @@ Error message: %3</source>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>%1個のリソースが選択されています。
+        <translation type="vanished">%1個のリソースが選択されています。
 本当にこのダイアログを閉じますか？</translation>
     </message>
     <message>
@@ -15177,7 +15177,7 @@ Are you sure you want to close this dialog?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -15226,7 +15226,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>リソース</translation>
     </message>
     <message>
@@ -15283,7 +15282,7 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>リソースパック</translation>
+        <translation type="vanished">リソースパック</translation>
     </message>
 </context>
 <context>
@@ -15291,12 +15290,12 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>リソースパック</translation>
+        <translation type="vanished">リソースパック</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>リソースパック</translation>
+        <translation type="vanished">リソースパック</translation>
     </message>
 </context>
 <context>
@@ -15428,12 +15427,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>リソース</translation>
+        <translation type="vanished">リソース</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>リソース</translation>
+        <translation type="vanished">リソース</translation>
     </message>
 </context>
 <context>
@@ -15441,7 +15440,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>シェーダーパック</translation>
+        <translation type="vanished">シェーダーパック</translation>
     </message>
 </context>
 <context>
@@ -15449,12 +15448,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>シェーダーパック</translation>
+        <translation type="vanished">シェーダーパック</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>シェーダーパック</translation>
+        <translation type="vanished">シェーダーパック</translation>
     </message>
 </context>
 <context>
@@ -15462,7 +15461,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>テクスチャパック</translation>
+        <translation type="vanished">テクスチャパック</translation>
     </message>
 </context>
 <context>
@@ -15470,12 +15469,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>テクスチャパック</translation>
+        <translation type="vanished">テクスチャパック</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>テクスチャパック</translation>
+        <translation type="vanished">テクスチャパック</translation>
     </message>
 </context>
 <context>
@@ -15504,14 +15503,14 @@ The author likely blocked third-party launchers.</source>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 警告: このリソースは他の場所からシンボリックリンクされています。編集すると元のファイルも変更されます。
 正規パス: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 警告: このリソースは他の場所とハードリンクされています。編集すると元のファイルも変更されます。</translation>
     </message>
     <message>
@@ -15521,7 +15520,7 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>有効</translation>
+        <translation type="vanished">有効</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -15645,11 +15644,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     </message>
     <message>
         <source>Enable</source>
-        <translation>有効</translation>
+        <translation type="vanished">有効</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>画像</translation>
+        <translation type="vanished">画像</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -15807,11 +15806,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>ダウンロードがユーザーによって中止されました。</translation>
+        <translation type="vanished">ダウンロードがユーザーによって中止されました。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -15821,7 +15820,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -15845,7 +15844,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>リソースパックのアップデートが中止されました！</translation>
+        <translation type="vanished">リソースパックのアップデートが中止されました！</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -15875,7 +15874,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>%1個のリソースパックのメタデータを削除しようとしています。
+        <translation type="vanished">%1個のリソースパックのメタデータを削除しようとしています。
 本当に削除しますか？</translation>
     </message>
     <message>
@@ -15955,7 +15954,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -16284,7 +16283,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>%n 枚のスクリーンショットを削除しようとしています。
 この操作は取り消せない場合があり、フォルダから完全に削除されます。
 
@@ -16299,15 +16298,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>スクリーンショットのアップロードを中止しました</translation>
+        <translation type="vanished">スクリーンショットのアップロードを中止しました</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>タスクはユーザーによって中止されました。</translation>
+        <translation type="vanished">タスクはユーザーによって中止されました。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -16324,7 +16323,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>%1枚のスクリーンショットを削除しようとしています。
+        <translation type="vanished">%1枚のスクリーンショットを削除しようとしています。
 これは元に戻せない可能性があり、スクリーンショットはフォルダから削除されます。
 
 本当に削除しますか？</translation>
@@ -16669,11 +16668,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>ダウンロードがユーザーにより中止されました。</translation>
+        <translation type="vanished">ダウンロードがユーザーにより中止されました。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -16683,7 +16682,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -16707,7 +16706,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>シェーダーパックのアップデートが中止されました！</translation>
+        <translation type="vanished">シェーダーパックのアップデートが中止されました！</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -16737,7 +16736,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>%1個のシェーダーパックのメタデータを削除しようとしています。
+        <translation type="vanished">%1個のシェーダーパックのメタデータを削除しようとしています。
 本当に削除しますか？</translation>
     </message>
     <message>
@@ -16750,7 +16749,7 @@ Are you sure?</source>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>スキンを削除中</translation>
+        <translation type="vanished">スキンを削除中</translation>
     </message>
 </context>
 <context>
@@ -17010,7 +17009,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>取得したユーザーUUIDのレスポンスの解析に失敗しました</translation>
+        <translation type="vanished">取得したユーザーUUIDのレスポンスの解析に失敗しました</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -17019,7 +17018,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>取得したユーザープロファイルのレスポンスの解析に失敗しました</translation>
+        <translation type="vanished">取得したユーザープロファイルのレスポンスの解析に失敗しました</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -17044,7 +17043,7 @@ Are you sure?</source>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>スキンをアップロード中</translation>
+        <translation type="vanished">スキンをアップロード中</translation>
     </message>
 </context>
 <context>
@@ -17206,7 +17205,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Modパックの展開に失敗しました</translation>
+        <translation type="vanished">Modパックの展開に失敗しました</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -17272,7 +17271,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Modパックの展開に失敗しました</translation>
+        <translation type="vanished">Modパックの展開に失敗しました</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -17289,15 +17288,15 @@ Are you sure?</source>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>&quot;bin/modpack.jar&quot; ファイルを開けません！</translation>
+        <translation type="vanished">&quot;bin/modpack.jar&quot; ファイルを開けません！</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>&quot;fmlversion.properties&quot; を開けません！</translation>
+        <translation type="vanished">&quot;fmlversion.properties&quot; を開けません！</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>&quot;version.json&quot; を開けません！</translation>
+        <translation type="vanished">&quot;version.json&quot; を開けません！</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -17322,7 +17321,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>&quot;forgeversion.properties&quot; を開けませんでした</translation>
+        <translation type="vanished">&quot;forgeversion.properties&quot; を開けませんでした</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -17411,11 +17410,11 @@ inheritsFromがありません</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>有効</translation>
+        <translation type="vanished">有効</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>画像</translation>
+        <translation type="vanished">画像</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -17555,11 +17554,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>ダウンロードがユーザーにより中止されました。</translation>
+        <translation type="vanished">ダウンロードがユーザーにより中止されました。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -17569,7 +17568,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation type="vanished">中止</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -17593,7 +17592,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>テクスチャーパックのアップデートが中止されました！</translation>
+        <translation type="vanished">テクスチャーパックのアップデートが中止されました！</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -17623,7 +17622,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>%1個のテクスチャーパックのメタデータを削除しようとしています。
+        <translation type="vanished">%1個のテクスチャーパックのメタデータを削除しようとしています。
 本当に削除しますか？</translation>
     </message>
 </context>
@@ -18302,7 +18301,7 @@ Please switch to one of the following Java versions for this instance:</source>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>起動構成のプロファイルを読み込めませんでした.</translation>
+        <translation type="vanished">起動構成のプロファイルを読み込めませんでした.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -18673,30 +18672,30 @@ Please add your Mojang or Minecraft account.</oldsource>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>ツールバーのアクションをカスタマイズする</translation>
+        <translation type="vanished">ツールバーのアクションをカスタマイズする</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>このワールドは他の場所からシンボリックリンクされています。</translation>
+        <translation type="vanished">このワールドは他の場所からシンボリックリンクされています。</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 このワールドは他の場所とハードリンクされています。</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>警告: このワールドは他の場所からシンボリックリンクされています。編集すると元のファイルも変更されます。
+        <translation type="vanished">警告: このワールドは他の場所からシンボリックリンクされています。編集すると元のファイルも変更されます。
 正規パス: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>警告: このワールドは他の場所とハードリンクされています。編集すると元のファイルも変更されます。</translation>
+        <translation type="vanished">警告: このワールドは他の場所とハードリンクされています。編集すると元のファイルも変更されます。</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -18734,7 +18733,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>情報</translation>
+        <translation type="vanished">情報</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -18758,7 +18757,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>ワールドに関する情報と警告。</translation>
+        <translation type="vanished">ワールドに関する情報と警告。</translation>
     </message>
 </context>
 <context>
@@ -18799,7 +18798,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -18884,26 +18883,26 @@ Do you want to continue?</source>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>MCEditでワールドを開く</translation>
+        <translation type="vanished">MCEditでワールドを開く</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>MCEditが見つからないか未設定です！</translation>
+        <translation type="vanished">MCEditが見つからないか未設定です！</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>MCEditが設定されていないか、移動されたようです。
+        <translation type="vanished">MCEditが設定されていないか、移動されたようです。
 グローバル設定で設定してください。</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEditの起動に失敗しました！</translation>
+        <translation type="vanished">MCEditの起動に失敗しました！</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEditの起動に失敗しました。
+        <translation type="vanished">MCEditの起動に失敗しました。
 MCEditの再インストールが必要なようです。</translation>
     </message>
     <message>

@@ -1517,7 +1517,7 @@ Vissa versioner av Minecraft kanske inte startar.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Alla moddar hittade</translation>
+        <translation type="vanished">Alla moddar hittade</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1597,11 +1597,11 @@ Vissa versioner av Minecraft kanske inte startar.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Sätter på manteln</translation>
+        <translation type="vanished">Sätter på manteln</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Tar av manteln</translation>
+        <translation type="vanished">Tar av manteln</translation>
     </message>
 </context>
 <context>
@@ -2188,7 +2188,7 @@ Vissa versioner av Minecraft kanske inte startar.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kommandot före start körs innan instansen startar, och kommandot efter avslut körs när den har stängts.&lt;/p&gt;&lt;p&gt;Båda kommandona körs i startprogrammets arbetsmapp med följande extra miljövariabler:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME – instansens namn&lt;/li&gt;&lt;li&gt;$INST_ID – instansens ID (mappnamnet)&lt;/li&gt;&lt;li&gt;$INST_DIR – fullständig sökväg till instansen&lt;/li&gt;&lt;li&gt;$INST_MC_DIR – fullständig sökväg till Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA – Java-programmet som används vid start&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS – kommandoradsargument vid start (fungerar inte korrekt om argumenten innehåller mellanslag)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Med ett wrapperkommando kan du starta spelet via ett extra program, till exempel ”optirun” i Linux.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kommandot före start körs innan instansen startar, och kommandot efter avslut körs när den har stängts.&lt;/p&gt;&lt;p&gt;Båda kommandona körs i startprogrammets arbetsmapp med följande extra miljövariabler:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME – instansens namn&lt;/li&gt;&lt;li&gt;$INST_ID – instansens ID (mappnamnet)&lt;/li&gt;&lt;li&gt;$INST_DIR – fullständig sökväg till instansen&lt;/li&gt;&lt;li&gt;$INST_MC_DIR – fullständig sökväg till Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA – Java-programmet som används vid start&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS – kommandoradsargument vid start (fungerar inte korrekt om argumenten innehåller mellanslag)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Med ett wrapperkommando kan du starta spelet via ett extra program, till exempel ”optirun” i Linux.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2327,18 +2327,18 @@ Vissa versioner av Minecraft kanske inte startar.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Okänt</translation>
+        <translation type="vanished">Okänt</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktivera</translation>
+        <translation type="vanished">Aktivera</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Bild</translation>
+        <translation type="vanished">Bild</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2469,11 +2469,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Avbruten</translation>
+        <translation type="vanished">Avbruten</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Du avbröt nedladdningen.</translation>
+        <translation type="vanished">Du avbröt nedladdningen.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2484,7 +2484,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2508,7 +2508,7 @@ De gamla filerna kanske inte kan tas bort eftersom de används.
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Uppdateringen av datapaket avbröts!</translation>
+        <translation type="vanished">Uppdateringen av datapaket avbröts!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2538,7 +2538,7 @@ De gamla filerna kanske inte kan tas bort eftersom de används.
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Du håller på att ta bort metadata för %1 datapaket.
+        <translation type="vanished">Du håller på att ta bort metadata för %1 datapaket.
 Vill du fortsätta?</translation>
     </message>
 </context>
@@ -2832,7 +2832,7 @@ Instansen kan inte starta eftersom vissa bibliotek saknas eller inte har laddats
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
 </context>
 <context>
@@ -3019,15 +3019,15 @@ Instansen kan inte starta eftersom vissa bibliotek saknas eller inte har laddats
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Arbetet avbrutet</translation>
+        <translation type="vanished">Arbetet avbrutet</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Arbetet har avbrutits av användaren.</translation>
+        <translation type="vanished">Arbetet har avbrutits av användaren.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
 </context>
 <context>
@@ -3388,7 +3388,7 @@ Instansen kan inte starta eftersom vissa bibliotek saknas eller inte har laddats
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Du håller på att ta bort %1 objekt.
+        <translation type="vanished">Du håller på att ta bort %1 objekt.
 Detta kan vara permanent och de kommer att försvinna från mappen.
 
 Är du säker?</translation>
@@ -3398,7 +3398,7 @@ Detta kan vara permanent och de kommer att försvinna från mappen.
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>Du håller på att ta bort %n objekt.
 Detta kan vara permanent och objektet försvinner från mappen.
 
@@ -3492,11 +3492,11 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 installerade, %2 aktiverade, %3 valda)</translation>
+        <translation> (%1 installerade, %2 aktiverade, %3 valda)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 installerade, %2 aktiverade)</translation>
+        <translation> (%1 installerade, %2 aktiverade)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3510,7 +3510,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 installerad(e), %2 vald(a))</translation>
+        <translation type="vanished"> (%1 installerad(e), %2 vald(a))</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3573,7 +3573,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3710,21 +3710,21 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit-applikationen</translation>
+        <translation type="vanished">MCEdit-applikationen</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit-mapp</translation>
+        <translation type="vanished">MCEdit-mapp</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Fel vid kontroll av MCEdit-installationen:
+        <translation type="vanished">Fel vid kontroll av MCEdit-installationen:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEdit-inställningarna verkar vara okej</translation>
+        <translation type="vanished">MCEdit-inställningarna verkar vara okej</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3750,7 +3750,7 @@ Are you sure you want to do this?</source>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Kunde inte packa upp lokal JAR &apos;%1&apos; till destinationen &apos;%2&apos;</translation>
+        <translation type="vanished">Kunde inte packa upp lokal JAR &apos;%1&apos; till destinationen &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4672,7 +4672,7 @@ Obs: Se till att du har gjort en säkerhetskopia av din viktiga instansdata inna
     </message>
     <message>
         <source>Search...</source>
-        <translation>Sök...</translation>
+        <translation type="vanished">Sök...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4740,7 +4740,7 @@ Obs: Se till att du har gjort en säkerhetskopia av din viktiga instansdata inna
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Kunde inte öppna filen %1 för läsning: %2</translation>
+        <translation type="vanished">Kunde inte öppna filen %1 för läsning: %2</translation>
     </message>
 </context>
 <context>
@@ -4808,7 +4808,7 @@ Obs: Se till att du har gjort en säkerhetskopia av din viktiga instansdata inna
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -5057,32 +5057,32 @@ Vad vill du göra med %2?</translation>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Fel vid skapande av ny instans:
+        <translation type="vanished">Fel vid skapande av ny instans:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Fel vid skapande av ny instans.</translation>
+        <translation type="vanished">Fel vid skapande av ny instans.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Tar bort gamla motstridiga filer...</translation>
+        <translation type="vanished">Tar bort gamla motstridiga filer...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Det gick inte att ta bort gamla motstridiga filer.</translation>
+        <translation type="vanished">Det gick inte att ta bort gamla motstridiga filer.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Hoppa över</translation>
+        <translation type="vanished">Hoppa över</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Kunde inte ladda ned spelfiler: %1</translation>
+        <translation type="vanished">Kunde inte ladda ned spelfiler: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Laddar ned spelfiler</translation>
+        <translation type="vanished">Laddar ned spelfiler</translation>
     </message>
 </context>
 <context>
@@ -5753,7 +5753,7 @@ Se till att det maximala minnesvärdet är lägre.</translation>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Det gick inte att öppna den medföljande zip-filen.</translation>
+        <translation type="vanished">Det gick inte att öppna den medföljande zip-filen.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5826,7 +5826,7 @@ Se till att det maximala minnesvärdet är lägre.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
 </context>
 <context>
@@ -6853,7 +6853,7 @@ Vill du spela i demoläget?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -7116,7 +7116,7 @@ Du kan behöva se över dina moddar – spelet fortsätter att skriva till loggf
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Automatisk Java-nedladdning:</translation>
+        <translation type="vanished">&amp;Automatisk Java-nedladdning:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7130,11 +7130,11 @@ Du kan behöva se över dina moddar – spelet fortsätter att skriva till loggf
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Moddar:</translation>
+        <translation type="vanished">&amp;Moddar:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Ikoner:</translation>
+        <translation type="vanished">&amp;Ikoner:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -7158,7 +7158,7 @@ Du kan behöva se över dina moddar – spelet fortsätter att skriva till loggf
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Max antal försök:</translation>
+        <translation type="vanished">Max antal försök:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7865,15 +7865,15 @@ Försök igen.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Offentligt modpaket</translation>
+        <translation type="vanished">Offentligt modpaket</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Tredjepartsmodpaket</translation>
+        <translation type="vanished">Tredjepartsmodpaket</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Privat modpaket</translation>
+        <translation type="vanished">Privat modpaket</translation>
     </message>
 </context>
 <context>
@@ -7983,11 +7983,11 @@ Försök igen.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Arbetet avbrutet</translation>
+        <translation type="vanished">Arbetet avbrutet</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Arbetet har avbrutits av användaren.</translation>
+        <translation type="vanished">Arbetet har avbrutits av användaren.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8336,11 +8336,11 @@ Orsak:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Kunde inte skapa fil</translation>
+        <translation type="vanished">Kunde inte skapa fil</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Kunde inte lägga till:</translation>
+        <translation type="vanished">Kunde inte lägga till:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8348,11 +8348,11 @@ Orsak:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Kunde inte läsa och komprimera %1</translation>
+        <translation type="vanished">Kunde inte läsa och komprimera %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Ett zip-fel har uppstått</translation>
+        <translation type="vanished">Ett zip-fel har uppstått</translation>
     </message>
 </context>
 <context>
@@ -8363,7 +8363,7 @@ Orsak:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Det gick inte att räkna upp filer i arkivet</translation>
+        <translation type="vanished">Det gick inte att räkna upp filer i arkivet</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8377,7 +8377,7 @@ Orsak:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Det gick inte att tolka filen %1</translation>
+        <translation type="vanished">Det gick inte att tolka filen %1</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8390,7 +8390,7 @@ Orsak:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Det gick inte att packa upp filen %1 till %2</translation>
+        <translation type="vanished">Det gick inte att packa upp filen %1 till %2</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8421,7 +8421,7 @@ Orsak:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Uppgift avbrutet</translation>
+        <translation type="vanished">Uppgift avbrutet</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8615,7 +8615,7 @@ Orsak:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Öppna den centrala modmappen i en filhanterare.</translation>
+        <translation type="vanished">Öppna den centrala modmappen i en filhanterare.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -9012,7 +9012,7 @@ Orsak:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>I&amp;kon tema</translation>
+        <translation type="vanished">I&amp;kon tema</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -9021,7 +9021,7 @@ Orsak:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Katt paket</translation>
+        <translation type="vanished">Katt paket</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -9158,7 +9158,7 @@ Orsak:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Instanser</translation>
+        <translation type="vanished">&amp;Instanser</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -9167,11 +9167,11 @@ Orsak:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Startprogrammets &amp;rotmapp</translation>
+        <translation type="vanished">Startprogrammets &amp;rotmapp</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Centrala moddar</translation>
+        <translation type="vanished">&amp;Centrala moddar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -9185,7 +9185,7 @@ Orsak:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Instansikoner</translation>
+        <translation type="vanished">Instansikoner</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -9194,7 +9194,7 @@ Orsak:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Loggar</translation>
+        <translation type="vanished">Loggar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -9226,7 +9226,7 @@ Orsak:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9471,15 +9471,15 @@ Detta kan vara permanent och kommer att helt radera instansen.
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Uppgiften avbröts</translation>
+        <translation type="vanished">Uppgiften avbröts</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Du avbröt uppgiften.</translation>
+        <translation type="vanished">Du avbröt uppgiften.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9744,7 +9744,7 @@ Instansen kommer att skickas till din %3 om det är möjligt. Om detta misslycka
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Det gick inte att rensa metadatacachen!
+        <translation type="vanished">Det gick inte att rensa metadatacachen!
 Om du vill göra det själv väljer du Mappar → Visa startprogrammets rotmapp. Stäng sedan startprogrammet och ta bort mappen ”meta”.
 </translation>
     </message>
@@ -9827,7 +9827,7 @@ Vill du fortsätta?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Byt namn på instans</translation>
+        <translation type="vanished">Byt namn på instans</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -9979,15 +9979,15 @@ Detta kan endast uppdateras med en fil i formatet %1
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Arbetet avbrutet</translation>
+        <translation type="vanished">Arbetet avbrutet</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Arbetet har avbrutits av användaren.</translation>
+        <translation type="vanished">Arbetet har avbrutits av användaren.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -11252,7 +11252,7 @@ Det är sannolikt att du måste ändra sökvägen - var snäll och vänd dig til
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Mapp</translation>
+        <translation type="vanished">Mapp</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -11299,11 +11299,11 @@ Varning: Denna resurs är hårt länkad till en annan plats. Ändringar till den
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktivera</translation>
+        <translation type="vanished">Aktivera</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Bild</translation>
+        <translation type="vanished">Bild</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -11431,12 +11431,12 @@ Om de ignoreras kan de förstöra spelet.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Bekräfta</translation>
+        <translation type="vanished">Bekräfta</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>De aktiverade moddarna kräver %n annan modd.
 </numerusform>
             <numerusform>De aktiverade moddarna kräver %n andra moddar.
@@ -11446,25 +11446,25 @@ Om de ignoreras kan de förstöra spelet.</translation>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Vill du aktivera dem också?
+        <translation type="vanished">Vill du aktivera dem också?
 Ignorerande kan förstöra spelet.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Aktivera Endast Valda</translation>
+        <translation type="vanished">Aktivera Endast Valda</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Aktivera obligatoriska</translation>
+        <translation type="vanished">Aktivera obligatoriska</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Bekräfta inaktivering</translation>
+        <translation type="vanished">Bekräfta inaktivering</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>De inaktiverade moddarna behövs av %n annan modd.
 </numerusform>
             <numerusform>De inaktiverade moddarna behövs av %n andra moddar.
@@ -11474,16 +11474,16 @@ Ignorerande kan förstöra spelet.</translation>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Vill du inaktivera dem också?
+        <translation type="vanished">Vill du inaktivera dem också?
 Ignorerande kan förstöra spelet.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Inaktivera Endast Valda</translation>
+        <translation type="vanished">Inaktivera Endast Valda</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Inaktivera obligatoriska</translation>
+        <translation type="vanished">Inaktivera obligatoriska</translation>
     </message>
     <message>
         <source>Miecraft Versions</source>
@@ -11706,11 +11706,11 @@ Ignorerande kan förstöra spelet.</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Avbruten</translation>
+        <translation type="vanished">Avbruten</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Du avbröt nedladdningen.</translation>
+        <translation type="vanished">Du avbröt nedladdningen.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11720,7 +11720,7 @@ Ignorerande kan förstöra spelet.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11747,7 +11747,7 @@ De gamla filerna kanske inte tas bort eftersom de används.
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Modd-uppdateringen avbröts!</translation>
+        <translation type="vanished">Modd-uppdateringen avbröts!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11896,7 +11896,7 @@ Vill du inaktivera dem?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Det gick inte att skapa den anpassade Minecraft JAR-filen.</translation>
+        <translation type="vanished">Det gick inte att skapa den anpassade Minecraft JAR-filen.</translation>
     </message>
 </context>
 <context>
@@ -12633,31 +12633,31 @@ Obs: Se till att du har gjort en säkerhetskopia av din viktiga instansdata inna
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Begär %1</translation>
+        <translation type="vanished">Begär %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>okänd</translation>
+        <translation type="vanished">okänd</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>För många förfrågningar. Vänta %n sekund och försök igen efter %1.</numerusform>
             <numerusform>För många förfrågningar. Vänta %n sekunder och försök igen efter %1.</numerusform>
         </translation>
@@ -12665,7 +12665,7 @@ Obs: Se till att du har gjort en säkerhetskopia av din viktiga instansdata inna
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>För många förfrågningar – väntar %n sekund</numerusform>
             <numerusform>För många förfrågningar – väntar %n sekunder</numerusform>
         </translation>
@@ -13520,24 +13520,24 @@ Felmeddelande: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>pixmap-cachemissar genom uthysning skedde för snabbt, gjorde ingenting eftersom cache-storleken nådde sin gräns</translation>
+        <translation type="vanished">pixmap-cachemissar genom uthysning skedde för snabbt, gjorde ingenting eftersom cache-storleken nådde sin gräns</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>pixmap-cachemissar genom uthysning skedde för snabbt, ökar cache-storleken till</translation>
+        <translation type="vanished">pixmap-cachemissar genom uthysning skedde för snabbt, ökar cache-storleken till</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Kör kommando efter uppstart: %1</translation>
+        <translation type="vanished">Kör kommando efter uppstart: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Kommando efter uppstart misslyckades med koden %1.
+        <translation type="vanished">Kommando efter uppstart misslyckades med koden %1.
 
 </translation>
     </message>
@@ -13545,7 +13545,7 @@ Felmeddelande: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Kommando efter uppstart kördes felfritt.
+        <translation type="vanished">Kommando efter uppstart kördes felfritt.
 
 </translation>
     </message>
@@ -13554,13 +13554,13 @@ Felmeddelande: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Kör &quot;Kommando innan uppstart&quot;: %1</translation>
+        <translation type="vanished">Kör &quot;Kommando innan uppstart&quot;: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>&quot;Kommando innan uppstart&quot; misslyckades med koden %1.
+        <translation type="vanished">&quot;Kommando innan uppstart&quot; misslyckades med koden %1.
 
 </translation>
     </message>
@@ -13568,7 +13568,7 @@ Felmeddelande: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>&quot;Kommando innan uppstart&quot; kördes felfritt.
+        <translation type="vanished">&quot;Kommando innan uppstart&quot; kördes felfritt.
 
 </translation>
     </message>
@@ -14449,11 +14449,11 @@ Fortsätta med trunkering?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Logg uppladdning avbryten</translation>
+        <translation type="vanished">Logg uppladdning avbryten</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Arbetet har avbrutits av användaren.</translation>
+        <translation type="vanished">Arbetet har avbrutits av användaren.</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -14546,11 +14546,11 @@ Felmeddelande: %1</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>Kunde inte öppna %1 för läsning: %2</translation>
+        <translation type="vanished">Kunde inte öppna %1 för läsning: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>Kunde inte analysera %1 som json: %2</translation>
+        <translation type="vanished">Kunde inte analysera %1 som json: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -14614,7 +14614,7 @@ Felmeddelande: %1</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Ogiltig version på ordningsfilen, förväntade %1</translation>
+        <translation type="vanished">Ogiltig version på ordningsfilen, förväntade %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14781,7 +14781,7 @@ Detta meddelande kommer visas tills du tar bort detta från JVM-argumenten.</tra
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Okänd formatversion!</translation>
+        <translation type="vanished">Okänd formatversion!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -14805,11 +14805,11 @@ Detta meddelande kommer visas tills du tar bort detta från JVM-argumenten.</tra
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Sökvägen är tom</translation>
+        <translation type="vanished">Sökvägen är tom</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Ingen giltig installation av MCEdit hittades på sökvägen</translation>
+        <translation type="vanished">Ingen giltig installation av MCEdit hittades på sökvägen</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -15377,11 +15377,11 @@ Vill du fortsätta?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Nätverksfel: %1</translation>
+        <translation type="vanished">Nätverksfel: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Fel: %1 returnerade oväntad statuskod %2 %3</translation>
+        <translation type="vanished">Fel: %1 returnerade oväntad statuskod %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -15514,7 +15514,7 @@ Felmeddelande: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Okänd</translation>
+        <translation type="vanished">Okänd</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -15527,7 +15527,7 @@ Felmeddelande: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>datapaket</translation>
+        <translation type="vanished">datapaket</translation>
     </message>
 </context>
 <context>
@@ -15535,12 +15535,12 @@ Felmeddelande: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>datapaket</translation>
+        <translation type="vanished">datapaket</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>datapaket</translation>
+        <translation type="vanished">datapaket</translation>
     </message>
 </context>
 <context>
@@ -15548,7 +15548,7 @@ Felmeddelande: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>moddar</translation>
+        <translation type="vanished">moddar</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -15560,12 +15560,12 @@ Felmeddelande: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>moddar</translation>
+        <translation type="vanished">moddar</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>modd</translation>
+        <translation type="vanished">modd</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -15596,7 +15596,7 @@ Felmeddelande: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Du har %1 valda resurser.
+        <translation type="vanished">Du har %1 valda resurser.
 Är du säker på att du vill stänga den här dialogrutan?</translation>
     </message>
     <message>
@@ -15621,7 +15621,7 @@ Are you sure you want to close this dialog?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -15672,7 +15672,6 @@ Vill du verkligen stänga den här dialogrutan?</numerusform>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>resurser</translation>
     </message>
     <message>
@@ -15733,7 +15732,7 @@ Uppdatera %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>resurspaket</translation>
+        <translation type="vanished">resurspaket</translation>
     </message>
 </context>
 <context>
@@ -15741,12 +15740,12 @@ Uppdatera %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>resurspaket</translation>
+        <translation type="vanished">resurspaket</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>resurspaket</translation>
+        <translation type="vanished">resurspaket</translation>
     </message>
 </context>
 <context>
@@ -15878,12 +15877,12 @@ Upphovspersonen har troligen blockerat startprogram från tredje part.</translat
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>resurser</translation>
+        <translation type="vanished">resurser</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>resurs</translation>
+        <translation type="vanished">resurs</translation>
     </message>
 </context>
 <context>
@@ -15891,7 +15890,7 @@ Upphovspersonen har troligen blockerat startprogram från tredje part.</translat
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>shaderpaket</translation>
+        <translation type="vanished">shaderpaket</translation>
     </message>
 </context>
 <context>
@@ -15899,12 +15898,12 @@ Upphovspersonen har troligen blockerat startprogram från tredje part.</translat
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>shaderpaket</translation>
+        <translation type="vanished">shaderpaket</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>shaderpaket</translation>
+        <translation type="vanished">shaderpaket</translation>
     </message>
 </context>
 <context>
@@ -15912,7 +15911,7 @@ Upphovspersonen har troligen blockerat startprogram från tredje part.</translat
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>texturpaket</translation>
+        <translation type="vanished">texturpaket</translation>
     </message>
 </context>
 <context>
@@ -15920,12 +15919,12 @@ Upphovspersonen har troligen blockerat startprogram från tredje part.</translat
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>texturpaket</translation>
+        <translation type="vanished">texturpaket</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>texturpaket</translation>
+        <translation type="vanished">texturpaket</translation>
     </message>
 </context>
 <context>
@@ -15954,14 +15953,14 @@ Upphovspersonen har troligen blockerat startprogram från tredje part.</translat
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Varning: Denna resurs är symboliskt länkad från en annan plats. Ändringar till den kommer också ändra originalet.
 Ursprunglig sökväg: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Varning: Denna resurs är hårt länkad till en annan plats. Ändringar till den kommer också ändra originalet.</translation>
     </message>
     <message>
@@ -15971,7 +15970,7 @@ Varning: Denna resurs är hårt länkad till en annan plats. Ändringar till den
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktivera</translation>
+        <translation type="vanished">Aktivera</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -16099,11 +16098,11 @@ Den här resursen är hårdlänkad från en annan plats. Om du redigerar den än
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktivera</translation>
+        <translation type="vanished">Aktivera</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Bild</translation>
+        <translation type="vanished">Bild</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -16267,11 +16266,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Avbruten</translation>
+        <translation type="vanished">Avbruten</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Du avbröt nedladdningen.</translation>
+        <translation type="vanished">Du avbröt nedladdningen.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -16281,7 +16280,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -16305,7 +16304,7 @@ De gamla filerna kanske inte kan tas bort eftersom de används.
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Uppdateraren för resurspaket avbröts!</translation>
+        <translation type="vanished">Uppdateraren för resurspaket avbröts!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -16335,7 +16334,7 @@ De gamla filerna kanske inte kan tas bort eftersom de används.
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Du håller på att ta bort metadata för %1 resurspaket.
+        <translation type="vanished">Du håller på att ta bort metadata för %1 resurspaket.
 Är du säker?</translation>
     </message>
     <message>
@@ -16415,7 +16414,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -16760,7 +16759,7 @@ Denna skärmdump kommer att skickas till din %2 om det är möjligt – i annat 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>Du håller på att ta bort %n skärmbild.
 Detta kan vara permanent och bilden försvinner från mappen.
 
@@ -16779,15 +16778,15 @@ Detta kan vara permanent och bilderna försvinner från mappen.
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Skärmbildsuppladdning avbruten</translation>
+        <translation type="vanished">Skärmbildsuppladdning avbruten</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Uppgiften har avbrutits av användaren.</translation>
+        <translation type="vanished">Uppgiften har avbrutits av användaren.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -16804,7 +16803,7 @@ Detta kan vara permanent och bilderna försvinner från mappen.
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Du håller på att radera %1 skärmbilder.
+        <translation type="vanished">Du håller på att radera %1 skärmbilder.
 Detta kan vara permanent och de kommer att försvinna från mappen.
 
 Är du säker?</translation>
@@ -17155,11 +17154,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Avbruten</translation>
+        <translation type="vanished">Avbruten</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Du avbröt nedladdningen.</translation>
+        <translation type="vanished">Du avbröt nedladdningen.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -17169,7 +17168,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -17193,7 +17192,7 @@ De gamla filerna kanske inte kan tas bort eftersom de används.
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Uppdateraren för shaderpaket avbröts!</translation>
+        <translation type="vanished">Uppdateraren för shaderpaket avbröts!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -17223,7 +17222,7 @@ De gamla filerna kanske inte kan tas bort eftersom de används.
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Du håller på att ta bort metadata för %1 shaderpaket.
+        <translation type="vanished">Du håller på att ta bort metadata för %1 shaderpaket.
 Är du säker?</translation>
     </message>
     <message>
@@ -17236,7 +17235,7 @@ Are you sure?</source>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Raderar utseende</translation>
+        <translation type="vanished">Raderar utseende</translation>
     </message>
 </context>
 <context>
@@ -17496,7 +17495,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>gick inte att tolka användarens UUID-svar</translation>
+        <translation type="vanished">gick inte att tolka användarens UUID-svar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -17505,7 +17504,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>gick inte att tolka användarens profilsvar</translation>
+        <translation type="vanished">gick inte att tolka användarens profilsvar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -17530,7 +17529,7 @@ Are you sure?</source>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Laddar upp utseende</translation>
+        <translation type="vanished">Laddar upp utseende</translation>
     </message>
 </context>
 <context>
@@ -17692,7 +17691,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Det gick inte att packa upp modpaketet</translation>
+        <translation type="vanished">Det gick inte att packa upp modpaketet</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -17758,7 +17757,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Det gick inte att packa upp modpaketet</translation>
+        <translation type="vanished">Det gick inte att packa upp modpaketet</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -17775,15 +17774,15 @@ Are you sure?</source>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Kunde inte öppna &quot;bin/modpack.jar&quot;-filen!</translation>
+        <translation type="vanished">Kunde inte öppna &quot;bin/modpack.jar&quot;-filen!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Kunde inte öppna &quot;fmlversion.properties&quot;!</translation>
+        <translation type="vanished">Kunde inte öppna &quot;fmlversion.properties&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Kunde inte öppna &quot;version.json&quot;!</translation>
+        <translation type="vanished">Kunde inte öppna &quot;version.json&quot;!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -17808,7 +17807,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Kunde inte öppna &quot;forgeversion.properties&quot;</translation>
+        <translation type="vanished">Kunde inte öppna &quot;forgeversion.properties&quot;</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -17897,11 +17896,11 @@ inheritsFrom saknas</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktivera</translation>
+        <translation type="vanished">Aktivera</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Bild</translation>
+        <translation type="vanished">Bild</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -18047,11 +18046,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Avbruten</translation>
+        <translation type="vanished">Avbruten</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Du avbröt nedladdningen.</translation>
+        <translation type="vanished">Du avbröt nedladdningen.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -18061,7 +18060,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Avbryt</translation>
+        <translation type="vanished">Avbryt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -18085,7 +18084,7 @@ De gamla filerna kanske inte kan tas bort eftersom de används.
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Uppdateraren för texturpaket avbröts!</translation>
+        <translation type="vanished">Uppdateraren för texturpaket avbröts!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -18115,7 +18114,7 @@ De gamla filerna kanske inte kan tas bort eftersom de används.
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Du håller på att ta bort metadata för %1 texturpaket.
+        <translation type="vanished">Du håller på att ta bort metadata för %1 texturpaket.
 Är du säker?</translation>
     </message>
 </context>
@@ -18794,7 +18793,7 @@ Byt till någon av följande Java-versioner för den här instansen:</translatio
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Kunde inte ladda instansens profilinformation.</translation>
+        <translation type="vanished">Kunde inte ladda instansens profilinformation.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -19165,30 +19164,30 @@ Var god och lägg till ditt Mojang- eller Minecraft konto.</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Anpassa alternativ i verktygsfältet</translation>
+        <translation type="vanished">Anpassa alternativ i verktygsfältet</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Denna värld är symboliskt länkad från en annan plats.</translation>
+        <translation type="vanished">Denna värld är symboliskt länkad från en annan plats.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Denna värld är hårt länkad till en annan plats.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Varning: Denna värld är symboliskt länkad från en annan plats. Ändringar till den kommer också ändra originalet.
+        <translation type="vanished">Varning: Denna värld är symboliskt länkad från en annan plats. Ändringar till den kommer också ändra originalet.
 Ursprunglig sökväg: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Varning: Denna värld är hårt länkad till en annan plats. Ändringar till den kommer också ändra originalet.</translation>
+        <translation type="vanished">Varning: Denna värld är hårt länkad till en annan plats. Ändringar till den kommer också ändra originalet.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -19226,7 +19225,7 @@ Kanonisk sökväg: %1</translation>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Information</translation>
+        <translation type="vanished">Information</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -19250,7 +19249,7 @@ Kanonisk sökväg: %1</translation>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Information och varningar om världen.</translation>
+        <translation type="vanished">Information och varningar om världen.</translation>
     </message>
 </context>
 <context>
@@ -19291,7 +19290,7 @@ Kanonisk sökväg: %1</translation>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -19376,26 +19375,26 @@ Vill du fortsätta?</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Öppna världen i MCEdit</translation>
+        <translation type="vanished">Öppna världen i MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>MCEdit hittades inte eller är inte konfigurerat!</translation>
+        <translation type="vanished">MCEdit hittades inte eller är inte konfigurerat!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>Du har inte konfigurerat MCEdit, eller så har det flyttats.
+        <translation type="vanished">Du har inte konfigurerat MCEdit, eller så har det flyttats.
 Du kan konfigurera det i de globala inställningarna.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit kunde inte startas!</translation>
+        <translation type="vanished">MCEdit kunde inte startas!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit kunde inte startas.
+        <translation type="vanished">MCEdit kunde inte startas.
 Du kan behöva installera om det.</translation>
     </message>
     <message>

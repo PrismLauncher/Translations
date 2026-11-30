@@ -1461,7 +1461,7 @@ Voit ratkaista tämän ongelman uudelleenliittämällä /tmp:n &apos;exec&apos; 
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Kaikki modit löytyivät</translation>
+        <translation type="vanished">Kaikki modit löytyivät</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1541,11 +1541,11 @@ Voit ratkaista tämän ongelman uudelleenliittämällä /tmp:n &apos;exec&apos; 
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Otetaan viittaa käyttöön</translation>
+        <translation type="vanished">Otetaan viittaa käyttöön</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Poistetaan viittaa</translation>
+        <translation type="vanished">Poistetaan viittaa</translation>
     </message>
 </context>
 <context>
@@ -2132,7 +2132,7 @@ Voit ratkaista tämän ongelman uudelleenliittämällä /tmp:n &apos;exec&apos; 
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Käynnistystä edeltävä komento ajetaan ennen peliversion käynnistämistä ja sulkemista seuraava komento ajetaan peliversion sulkeuduttua.&lt;/p&gt;&lt;p&gt;Molemmat ajetaan Prism Launcher:in työhakemistossa erityisillä ympäristömuuttujilla:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Pelipaketin nimi&lt;/li&gt;&lt;li&gt;$INST_ID - Pelipaketin tunniste (kansion nimi)&lt;/li&gt;&lt;li&gt;$INST_DIR - Pelipaketin kokonainen hakemistopolku&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraftin kokonainen hakemistopolku&lt;/li&gt;&lt;li&gt;$INST_JAVA - Käynnistyksessä käytettävä Java-asennus&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Käynnistyksessä käytettävät komentoriviargumentit (varoitus: ei toimi oikein jos argumentit sisältävät välejä)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Paketoijakomento mahdollistaa käynnistämisen käyttäen erityistä paketoijaohjelmaa (kuten &apos;optirun&apos; Linuxilla)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Käynnistystä edeltävä komento ajetaan ennen peliversion käynnistämistä ja sulkemista seuraava komento ajetaan peliversion sulkeuduttua.&lt;/p&gt;&lt;p&gt;Molemmat ajetaan Prism Launcher:in työhakemistossa erityisillä ympäristömuuttujilla:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Pelipaketin nimi&lt;/li&gt;&lt;li&gt;$INST_ID - Pelipaketin tunniste (kansion nimi)&lt;/li&gt;&lt;li&gt;$INST_DIR - Pelipaketin kokonainen hakemistopolku&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraftin kokonainen hakemistopolku&lt;/li&gt;&lt;li&gt;$INST_JAVA - Käynnistyksessä käytettävä Java-asennus&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Käynnistyksessä käytettävät komentoriviargumentit (varoitus: ei toimi oikein jos argumentit sisältävät välejä)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Paketoijakomento mahdollistaa käynnistämisen käyttäen erityistä paketoijaohjelmaa (kuten &apos;optirun&apos; Linuxilla)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2271,18 +2271,18 @@ Voit ratkaista tämän ongelman uudelleenliittämällä /tmp:n &apos;exec&apos; 
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Tunnistamaton</translation>
+        <translation type="vanished">Tunnistamaton</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Ota käyttöön</translation>
+        <translation type="vanished">Ota käyttöön</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Kuva</translation>
+        <translation type="vanished">Kuva</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2427,11 +2427,11 @@ Oletko varma?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Keskeytetty</translation>
+        <translation type="vanished">Keskeytetty</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Lataus pysäytetty käyttäjän toimesta.</translation>
+        <translation type="vanished">Lataus pysäytetty käyttäjän toimesta.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2442,7 +2442,7 @@ Oletko varma?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2466,7 +2466,7 @@ Oletko varma, että haluat tehdä näin?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Datapakettien päivittäjä keskeytettiin!</translation>
+        <translation type="vanished">Datapakettien päivittäjä keskeytettiin!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2496,7 +2496,7 @@ Oletko varma, että haluat tehdä näin?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Olet poistamassa metatietoja %1:lle datapaketeille.
+        <translation type="vanished">Olet poistamassa metatietoja %1:lle datapaketeille.
 Oletko varma?</translation>
     </message>
 </context>
@@ -2790,7 +2790,7 @@ Pelipakettia ei voitu käynnistää koska jotkin kirjastot puuttuvat tai niitä 
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
 </context>
 <context>
@@ -2933,15 +2933,15 @@ Pelipakettia ei voitu käynnistää koska jotkin kirjastot puuttuvat tai niitä 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tehtävä peruttu</translation>
+        <translation type="vanished">Tehtävä peruttu</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Käyttäjä perui tehtävän.</translation>
+        <translation type="vanished">Käyttäjä perui tehtävän.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
 </context>
 <context>
@@ -3294,7 +3294,7 @@ Pelipakettia ei voitu käynnistää koska jotkin kirjastot puuttuvat tai niitä 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Olet poistamassa %1 kohdetta.
+        <translation type="vanished">Olet poistamassa %1 kohdetta.
 Se poistetaan lopullisesti kansiosta.
 
 Oletko varma?</translation>
@@ -3304,7 +3304,7 @@ Oletko varma?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>Olet poistamassa %n kohdetta.
 Tämä saattaa olla pysyvää ja ne katoavat kansiosta.
 
@@ -3389,11 +3389,11 @@ Oletko varma, että haluat tehdä näin?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 asennettu, %2 käytössä, %3 valittu)</translation>
+        <translation> (%1 asennettu, %2 käytössä, %3 valittu)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 asennettu, %2 käytössä)</translation>
+        <translation> (%1 asennettu, %2 käytössä)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3407,7 +3407,7 @@ Oletko varma että haluat tehdä näin?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 asennettu, %2 valittu)</translation>
+        <translation type="vanished"> (%1 asennettu, %2 valittu)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3470,7 +3470,7 @@ Oletko varma että haluat tehdä näin?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3607,21 +3607,21 @@ Oletko varma että haluat tehdä näin?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit-sovellus</translation>
+        <translation type="vanished">MCEdit-sovellus</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit-kansio</translation>
+        <translation type="vanished">MCEdit-kansio</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Virhe tarkistaessa MCEdit-asennusta:
+        <translation type="vanished">Virhe tarkistaessa MCEdit-asennusta:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEdit-asennus näyttää olevan kunnossa</translation>
+        <translation type="vanished">MCEdit-asennus näyttää olevan kunnossa</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3647,7 +3647,7 @@ Oletko varma että haluat tehdä näin?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Ei voitu purkaa natiivia jar-tiedostoa &apos;%1&apos; kohteeseen &apos;%2&apos;</translation>
+        <translation type="vanished">Ei voitu purkaa natiivia jar-tiedostoa &apos;%1&apos; kohteeseen &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4533,7 +4533,7 @@ Yritä uudelleen.</translation>
     </message>
     <message>
         <source>Search...</source>
-        <translation>Etsi...</translation>
+        <translation type="vanished">Etsi...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4601,7 +4601,7 @@ Yritä uudelleen.</translation>
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Tiedoston %1 avaaminen ei onnistunut %2 lukemiseksi</translation>
+        <translation type="vanished">Tiedoston %1 avaaminen ei onnistunut %2 lukemiseksi</translation>
     </message>
 </context>
 <context>
@@ -4669,7 +4669,7 @@ Yritä uudelleen.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4907,32 +4907,32 @@ Mitä haluat tehdä kohteelle %2?</translation>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Virhe luodessa uutta pelipakettia:
+        <translation type="vanished">Virhe luodessa uutta pelipakettia:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Virhe luodessa uutta pelipakettia.</translation>
+        <translation type="vanished">Virhe luodessa uutta pelipakettia.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Poistetaan vanhoja ristiriitaisia tiedostoja...</translation>
+        <translation type="vanished">Poistetaan vanhoja ristiriitaisia tiedostoja...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Vanhojen ristiriitaisten tiedostojen poisto epäonnistui.</translation>
+        <translation type="vanished">Vanhojen ristiriitaisten tiedostojen poisto epäonnistui.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Ohita</translation>
+        <translation type="vanished">Ohita</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Pelitiedostoja ei voitu ladata: %1</translation>
+        <translation type="vanished">Pelitiedostoja ei voitu ladata: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Ladataan pelitiedostoja</translation>
+        <translation type="vanished">Ladataan pelitiedostoja</translation>
     </message>
 </context>
 <context>
@@ -5547,7 +5547,7 @@ Vahvista että enimmäismuistivaraus on alempi.</translation>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Ei voitu avata annettua zip-arkistoa.</translation>
+        <translation type="vanished">Ei voitu avata annettua zip-arkistoa.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5620,7 +5620,7 @@ Vahvista että enimmäismuistivaraus on alempi.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
 </context>
 <context>
@@ -6639,7 +6639,7 @@ Haluatko pelata demoa?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -6867,11 +6867,11 @@ Sinun tarvitsee ehkä korjata modisi, koska peli jatkaa silti lokin kirjoittamis
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Modit:</translation>
+        <translation type="vanished">&amp;Modit:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Kuvakkeet:</translation>
+        <translation type="vanished">&amp;Kuvakkeet:</translation>
     </message>
     <message>
         <source>Move the data to new location (will restart the launcher)</source>
@@ -7121,7 +7121,7 @@ Sinun tarvitsee ehkä korjata modisi, koska peli jatkaa silti lokin kirjoittamis
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Automaattinen Java Lataus:</translation>
+        <translation type="vanished">&amp;Automaattinen Java Lataus:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7282,7 +7282,7 @@ Sinun tarvitsee ehkä korjata modisi, koska peli jatkaa silti lokin kirjoittamis
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Yritysten määrä:</translation>
+        <translation type="vanished">Yritysten määrä:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7563,15 +7563,15 @@ Yritä uudelleen.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Julkinen modipaketti</translation>
+        <translation type="vanished">Julkinen modipaketti</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Kolmannen osapuolen modipaketti</translation>
+        <translation type="vanished">Kolmannen osapuolen modipaketti</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Yksityinen modipaketti</translation>
+        <translation type="vanished">Yksityinen modipaketti</translation>
     </message>
 </context>
 <context>
@@ -7681,11 +7681,11 @@ Yritä uudelleen.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tehtävä peruttu</translation>
+        <translation type="vanished">Tehtävä peruttu</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Käyttäjä perui tehtävän.</translation>
+        <translation type="vanished">Käyttäjä perui tehtävän.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8034,11 +8034,11 @@ Syy:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Tiedoston luominen epäonnistui</translation>
+        <translation type="vanished">Tiedoston luominen epäonnistui</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Ei voitu lisätä:</translation>
+        <translation type="vanished">Ei voitu lisätä:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8046,11 +8046,11 @@ Syy:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Ei voitu lukea ja kompressoida tiedostoa %1</translation>
+        <translation type="vanished">Ei voitu lukea ja kompressoida tiedostoa %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Tapahtui virhe zip-pakkauksessa</translation>
+        <translation type="vanished">Tapahtui virhe zip-pakkauksessa</translation>
     </message>
 </context>
 <context>
@@ -8061,7 +8061,7 @@ Syy:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Ei voitu luetella tiedostoja arkistossa</translation>
+        <translation type="vanished">Ei voitu luetella tiedostoja arkistossa</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8075,7 +8075,7 @@ Syy:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Tiedoston %1 jäsentäminen epäonnistui</translation>
+        <translation type="vanished">Tiedoston %1 jäsentäminen epäonnistui</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8088,7 +8088,7 @@ Syy:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Ei voitu purkaa tiedostoa %1 kohteeseen %2</translation>
+        <translation type="vanished">Ei voitu purkaa tiedostoa %1 kohteeseen %2</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8119,7 +8119,7 @@ Syy:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tehtävä peruttu</translation>
+        <translation type="vanished">Tehtävä peruttu</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8293,7 +8293,7 @@ Syy:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Avaa keskusmodikansio tiedostoselaimessa.</translation>
+        <translation type="vanished">Avaa keskusmodikansio tiedostoselaimessa.</translation>
     </message>
     <message>
         <source>Dele&amp;te Instance</source>
@@ -8510,7 +8510,7 @@ Syy:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Pelipaketit</translation>
+        <translation type="vanished">&amp;Pelipaketit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8519,11 +8519,11 @@ Syy:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Käynnistimen &amp;juuri</translation>
+        <translation type="vanished">Käynnistimen &amp;juuri</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Keskusmodit</translation>
+        <translation type="vanished">&amp;Keskusmodit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8537,7 +8537,7 @@ Syy:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Pelipakettien kuvakkeet</translation>
+        <translation type="vanished">Pelipakettien kuvakkeet</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -8546,7 +8546,7 @@ Syy:
     </message>
     <message>
         <source>Logs</source>
-        <translation>&amp;Lokit</translation>
+        <translation type="vanished">&amp;Lokit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -8597,7 +8597,7 @@ Syy:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>K&amp;uvaketeemat</translation>
+        <translation type="vanished">K&amp;uvaketeemat</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8606,7 +8606,7 @@ Syy:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Kissapaketit</translation>
+        <translation type="vanished">Kissapaketit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8615,7 +8615,7 @@ Syy:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9070,15 +9070,15 @@ Oletko varma?</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tehtävä peruttu</translation>
+        <translation type="vanished">Tehtävä peruttu</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Käyttäjä perui tehtävän.</translation>
+        <translation type="vanished">Käyttäjä perui tehtävän.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="185"/>
@@ -9208,7 +9208,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Metadata-välimuistin tyhjentäminen epäonnistui!
+        <translation type="vanished">Metadata-välimuistin tyhjentäminen epäonnistui!
 Tyhjentääksesi metadata-välimuistin manuaalisesti, valitse Kansiot -&gt; Näytä Launcher pääkansio, ja launcherin sulkemisen jälkeen poista kansio nimeltä &quot;meta&quot;
 </translation>
     </message>
@@ -9383,7 +9383,7 @@ Oletko varma?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Nimeä pelipaketti uudelleen</translation>
+        <translation type="vanished">Nimeä pelipaketti uudelleen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -9546,15 +9546,15 @@ Paketin voi päivittää vain käyttäen tiedostoa, joka on %1 muodossa
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tehtävä peruttu</translation>
+        <translation type="vanished">Tehtävä peruttu</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Käyttäjä perui tehtävän.</translation>
+        <translation type="vanished">Käyttäjä perui tehtävän.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -10775,7 +10775,7 @@ Sinun on myös todennäköisesti vaihdettava polkua - saat lisätietoja modin ne
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Kansio</translation>
+        <translation type="vanished">Kansio</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -10822,11 +10822,11 @@ Varoitus: Tämä resurssi on kovalinkitetty muualta. Sen muokkaaminen vaikuttaa 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Ota käyttöön</translation>
+        <translation type="vanished">Ota käyttöön</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Kuva</translation>
+        <translation type="vanished">Kuva</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -10984,12 +10984,12 @@ Niiden ohittaminen voi rikkoa pelin.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Vahvista käyttöönotto</translation>
+        <translation type="vanished">Vahvista käyttöönotto</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Käyttöön otettu modi vaatii %n:n modin.
 </numerusform>
             <numerusform>Käyttöön otettu modi vaatii %n modia.
@@ -10999,25 +10999,25 @@ Niiden ohittaminen voi rikkoa pelin.</translation>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Haluatko ottaa myös nämä käyttöön?
+        <translation type="vanished">Haluatko ottaa myös nämä käyttöön?
 Niiden ohittaminen voi rikkoa pelin.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Ota vain valitut käyttöön</translation>
+        <translation type="vanished">Ota vain valitut käyttöön</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Ota käyttöön vaaditut</translation>
+        <translation type="vanished">Ota käyttöön vaaditut</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Vahvista poistaminen käytöstä</translation>
+        <translation type="vanished">Vahvista poistaminen käytöstä</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Käytöstä poistettua modia tarvitsee %n modi.
 </numerusform>
             <numerusform>Käytöstä poistettua modia tarvitsevat %n modia.
@@ -11027,16 +11027,16 @@ Niiden ohittaminen voi rikkoa pelin.</translation>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Haluatko poistaa myös nämä kaytöstä?
+        <translation type="vanished">Haluatko poistaa myös nämä kaytöstä?
 Niiden ohittaminen voi rikkoa pelin.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Poista käytöstä vain valitut</translation>
+        <translation type="vanished">Poista käytöstä vain valitut</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Poista käytöstä vaativat</translation>
+        <translation type="vanished">Poista käytöstä vaativat</translation>
     </message>
     <message>
         <source>Where the mod was downloaded from.</source>
@@ -11233,11 +11233,11 @@ Oletko varma, että haluat tehdä näin?</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Keskeytetty</translation>
+        <translation type="vanished">Keskeytetty</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Lataus pysäytetty käyttäjän toimesta.</translation>
+        <translation type="vanished">Lataus pysäytetty käyttäjän toimesta.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11247,7 +11247,7 @@ Oletko varma, että haluat tehdä näin?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11274,7 +11274,7 @@ Oletko varma, että haluat tehdä näin?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Modien päivittäjä keskeytettiin!</translation>
+        <translation type="vanished">Modien päivittäjä keskeytettiin!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11411,7 +11411,7 @@ Haluatko poistaa ne käytöstä?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Mukautetun Minecraft jar-tiedoston luonti epäonnistui.</translation>
+        <translation type="vanished">Mukautetun Minecraft jar-tiedoston luonti epäonnistui.</translation>
     </message>
 </context>
 <context>
@@ -11966,31 +11966,31 @@ Päivitä %1!</translation>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Pyydetään %1</translation>
+        <translation type="vanished">Pyydetään %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>tuntematon</translation>
+        <translation type="vanished">tuntematon</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 t/s</translation>
+        <translation type="vanished">0 t/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Pyynnöt rajoitettu %n sekunniksi: Yritä uudelleen %1:n jälkeen</numerusform>
             <numerusform>Pyynnöt rajoitettu %n sekunniksi: Yritä uudelleen %1:n jälkeen</numerusform>
         </translation>
@@ -11998,7 +11998,7 @@ Päivitä %1!</translation>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Tahti rajoitettu: Odotetaan %n sekunti</numerusform>
             <numerusform>Tahti rajoitettu: Odotetaan %n sekuntia</numerusform>
         </translation>
@@ -12832,24 +12832,24 @@ Virheviesti: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>pixmap-välimuistin väistöt häätöihin verrattuna tapahtuivat liian nopeasti, ei tehdä mitään, sillä välimuistin koko on rajoilla</translation>
+        <translation type="vanished">pixmap-välimuistin väistöt häätöihin verrattuna tapahtuivat liian nopeasti, ei tehdä mitään, sillä välimuistin koko on rajoilla</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>pixmap-välimuistin ohitukset häätöihin tapahtuivat liian nopeasti, kasvatetaan välimuistin kokoa</translation>
+        <translation type="vanished">pixmap-välimuistin ohitukset häätöihin tapahtuivat liian nopeasti, kasvatetaan välimuistin kokoa</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Ajetaan käynnistystä seuraava komento: %1</translation>
+        <translation type="vanished">Ajetaan käynnistystä seuraava komento: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Käynnistystä seuraava komento epäonnistui koodilla %1.
+        <translation type="vanished">Käynnistystä seuraava komento epäonnistui koodilla %1.
 
 </translation>
     </message>
@@ -12857,7 +12857,7 @@ Virheviesti: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Käynnistystä seuraava komento ajettu onnistuneesti.
+        <translation type="vanished">Käynnistystä seuraava komento ajettu onnistuneesti.
 
 </translation>
     </message>
@@ -12866,13 +12866,13 @@ Virheviesti: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Ajetaan käynnistystä edeltävä komento: %1</translation>
+        <translation type="vanished">Ajetaan käynnistystä edeltävä komento: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Käynnistystä edeltävä komento epäonnistui koodilla %1.
+        <translation type="vanished">Käynnistystä edeltävä komento epäonnistui koodilla %1.
 
 </translation>
     </message>
@@ -12880,7 +12880,7 @@ Virheviesti: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Käynnistystä edeltävä komento ajettu onnistuneesti.
+        <translation type="vanished">Käynnistystä edeltävä komento ajettu onnistuneesti.
 
 </translation>
     </message>
@@ -13749,11 +13749,11 @@ Jatketaanko lyhennyksellä?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Lokin lataaminen keskeytetty</translation>
+        <translation type="vanished">Lokin lataaminen keskeytetty</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Käyttäjä keskeytti tehtävän.</translation>
+        <translation type="vanished">Käyttäjä keskeytti tehtävän.</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -13846,11 +13846,11 @@ Virhe viesti: %1</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>Ei voitu avata %1 luettavaksi: %2</translation>
+        <translation type="vanished">Ei voitu avata %1 luettavaksi: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>Ei voitu jäsentää %1 json:ina: %2</translation>
+        <translation type="vanished">Ei voitu jäsentää %1 json:ina: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -13914,7 +13914,7 @@ Virhe viesti: %1</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Virheellinen järjestystiedostoversio, odotettiin versiota %1</translation>
+        <translation type="vanished">Virheellinen järjestystiedostoversio, odotettiin versiota %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14061,7 +14061,7 @@ Tämä viesti näytetään kunnes poistat tämän JVM-argumenteista.</translatio
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Tuntematon formaattiversio!</translation>
+        <translation type="vanished">Tuntematon formaattiversio!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -14085,11 +14085,11 @@ Tämä viesti näytetään kunnes poistat tämän JVM-argumenteista.</translatio
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Polku on tyhjä</translation>
+        <translation type="vanished">Polku on tyhjä</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Polku ei vaikuta MCEdit-polulta</translation>
+        <translation type="vanished">Polku ei vaikuta MCEdit-polulta</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -14613,11 +14613,11 @@ Haluatko jatkaa?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Verkkovirhe: %1</translation>
+        <translation type="vanished">Verkkovirhe: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Virhe: %1 palautti odottamattoman tilakoodin %2 %3</translation>
+        <translation type="vanished">Virhe: %1 palautti odottamattoman tilakoodin %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -14750,7 +14750,7 @@ Virheilmoitus: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Tuntematon</translation>
+        <translation type="vanished">Tuntematon</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -14763,7 +14763,7 @@ Virheilmoitus: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>datapaketit</translation>
+        <translation type="vanished">datapaketit</translation>
     </message>
 </context>
 <context>
@@ -14771,12 +14771,12 @@ Virheilmoitus: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>datapaketteja</translation>
+        <translation type="vanished">datapaketteja</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>datapaketti</translation>
+        <translation type="vanished">datapaketti</translation>
     </message>
 </context>
 <context>
@@ -14784,7 +14784,7 @@ Virheilmoitus: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>modit</translation>
+        <translation type="vanished">modit</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -14796,12 +14796,12 @@ Virheilmoitus: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>modeja</translation>
+        <translation type="vanished">modeja</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>modi</translation>
+        <translation type="vanished">modi</translation>
     </message>
 </context>
 <context>
@@ -14824,7 +14824,7 @@ Virheilmoitus: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Sinulla on %1 valittua resurssia.
+        <translation type="vanished">Sinulla on %1 valittua resurssia.
 Oletko varma että haluat sulkea tämän dialogin?</translation>
     </message>
     <message>
@@ -14849,7 +14849,7 @@ Oletko varma että haluat sulkea tämän dialogin?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -14900,7 +14900,6 @@ Oletko varma, että haluat sulkea tämän ikkunan?</numerusform>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>resurssit</translation>
     </message>
     <message>
@@ -14953,7 +14952,7 @@ Päivitä %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>resurssipaketit</translation>
+        <translation type="vanished">resurssipaketit</translation>
     </message>
 </context>
 <context>
@@ -14961,12 +14960,12 @@ Päivitä %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>resurssipaketteja</translation>
+        <translation type="vanished">resurssipaketteja</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>resurssipaketti</translation>
+        <translation type="vanished">resurssipaketti</translation>
     </message>
 </context>
 <context>
@@ -15098,12 +15097,12 @@ Tekijä on todennäköisesti estänyt kolmansien osapuolten käynnistysohjelmat.
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>resurssit</translation>
+        <translation type="vanished">resurssit</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>resurssi</translation>
+        <translation type="vanished">resurssi</translation>
     </message>
 </context>
 <context>
@@ -15111,7 +15110,7 @@ Tekijä on todennäköisesti estänyt kolmansien osapuolten käynnistysohjelmat.
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>shader-paketit</translation>
+        <translation type="vanished">shader-paketit</translation>
     </message>
 </context>
 <context>
@@ -15119,12 +15118,12 @@ Tekijä on todennäköisesti estänyt kolmansien osapuolten käynnistysohjelmat.
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>shader-paketteja</translation>
+        <translation type="vanished">shader-paketteja</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>shader-paketti</translation>
+        <translation type="vanished">shader-paketti</translation>
     </message>
 </context>
 <context>
@@ -15132,7 +15131,7 @@ Tekijä on todennäköisesti estänyt kolmansien osapuolten käynnistysohjelmat.
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>tekstuuripaketit</translation>
+        <translation type="vanished">tekstuuripaketit</translation>
     </message>
 </context>
 <context>
@@ -15140,12 +15139,12 @@ Tekijä on todennäköisesti estänyt kolmansien osapuolten käynnistysohjelmat.
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>tekstuuripaketit</translation>
+        <translation type="vanished">tekstuuripaketit</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>tekstuuripaketti</translation>
+        <translation type="vanished">tekstuuripaketti</translation>
     </message>
 </context>
 <context>
@@ -15174,14 +15173,14 @@ Tekijä on todennäköisesti estänyt kolmansien osapuolten käynnistysohjelmat.
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Varoitus: Tämä resurssi on symbolisesti linkitetty muualta. Sen muokkaaminen vaikuttaa myös alkuperäiseen.
 Kanoninen polku: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Varoitus: Tämä resurssi on kovalinkitetty muualta. Sen muokkaaminen vaikuttaa myös alkuperäiseen.</translation>
     </message>
     <message>
@@ -15191,7 +15190,7 @@ Varoitus: Tämä resurssi on kovalinkitetty muualta. Sen muokkaaminen vaikuttaa 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Ota käyttöön</translation>
+        <translation type="vanished">Ota käyttöön</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -15315,11 +15314,11 @@ Tämä resurssi on kiinteästi linkitetty muualle. Sen muokkaaminen muuttaa myö
     </message>
     <message>
         <source>Enable</source>
-        <translation>Ota käyttöön</translation>
+        <translation type="vanished">Ota käyttöön</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Kuva</translation>
+        <translation type="vanished">Kuva</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -15483,11 +15482,11 @@ Oletko varma?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Keskeytetty</translation>
+        <translation type="vanished">Keskeytetty</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Lataus pysäytetty käyttäjän toimesta.</translation>
+        <translation type="vanished">Lataus pysäytetty käyttäjän toimesta.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -15497,7 +15496,7 @@ Oletko varma?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -15521,7 +15520,7 @@ Oletko varma, että haluat tehdä näin?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Resurssipakettipäivittäjä keskeytettiin!</translation>
+        <translation type="vanished">Resurssipakettipäivittäjä keskeytettiin!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -15551,7 +15550,7 @@ Oletko varma, että haluat tehdä näin?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Olet poistamassa metatietoja %1:lle resurssipaketille.
+        <translation type="vanished">Olet poistamassa metatietoja %1:lle resurssipaketille.
 Oletko varma?</translation>
     </message>
     <message>
@@ -15631,7 +15630,7 @@ Oletko varma?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -15943,7 +15942,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>Olet poistamassa %n kuvakaappauksen.
 Tämä saattaa olla pysyvää ja se katoaa kansiosta.
 
@@ -15962,15 +15961,15 @@ Oletko varma?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Näyttökuvien lähetys keskeytettiin</translation>
+        <translation type="vanished">Näyttökuvien lähetys keskeytettiin</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Käyttäjä perui tehtävän.</translation>
+        <translation type="vanished">Käyttäjä perui tehtävän.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -15987,7 +15986,7 @@ Oletko varma?</numerusform>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Olet poistamassa %1 näyttökuvan.
+        <translation type="vanished">Olet poistamassa %1 näyttökuvan.
 Ne poistetaan lopullisesti.
 
 Oletko varma?</translation>
@@ -16334,11 +16333,11 @@ Oletko varma?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Keskeytetty</translation>
+        <translation type="vanished">Keskeytetty</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Lataus pysäytetty käyttäjän toimesta.</translation>
+        <translation type="vanished">Lataus pysäytetty käyttäjän toimesta.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -16348,7 +16347,7 @@ Oletko varma?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -16372,7 +16371,7 @@ Oletko varma, että haluat tehdä näin?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Shader-pakettipäivittäjä keskeytettiin!</translation>
+        <translation type="vanished">Shader-pakettipäivittäjä keskeytettiin!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -16402,7 +16401,7 @@ Oletko varma, että haluat tehdä näin?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Olet poistamassa metatietoja %1:lle shader-paketille.
+        <translation type="vanished">Olet poistamassa metatietoja %1:lle shader-paketille.
 Oletko varma?</translation>
     </message>
     <message>
@@ -16415,7 +16414,7 @@ Oletko varma?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Poistetaan skiniä</translation>
+        <translation type="vanished">Poistetaan skiniä</translation>
     </message>
 </context>
 <context>
@@ -16675,7 +16674,7 @@ Oletko varma?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>käyttäjän UUID-vastauksen jäsentäminen epäonnistui</translation>
+        <translation type="vanished">käyttäjän UUID-vastauksen jäsentäminen epäonnistui</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -16684,7 +16683,7 @@ Oletko varma?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>käyttäjän profiilipyynnön vastauksen jäsentäminen epäonnistui</translation>
+        <translation type="vanished">käyttäjän profiilipyynnön vastauksen jäsentäminen epäonnistui</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -16709,7 +16708,7 @@ Oletko varma?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Lähetetään skiniä</translation>
+        <translation type="vanished">Lähetetään skiniä</translation>
     </message>
 </context>
 <context>
@@ -16848,7 +16847,7 @@ Oletko varma?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Modipaketin purku epäonnistui</translation>
+        <translation type="vanished">Modipaketin purku epäonnistui</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -16914,7 +16913,7 @@ Oletko varma?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Modipaketin purku epäonnistui</translation>
+        <translation type="vanished">Modipaketin purku epäonnistui</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -16931,15 +16930,15 @@ Oletko varma?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Kohdetta &quot;bin/modpack.jar&quot; ei voitu avata!</translation>
+        <translation type="vanished">Kohdetta &quot;bin/modpack.jar&quot; ei voitu avata!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Kohdetta &quot;fmlversion.properties&quot; ei voitu avata!</translation>
+        <translation type="vanished">Kohdetta &quot;fmlversion.properties&quot; ei voitu avata!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Kohdetta &quot;version.json&quot; ei voitu avata!</translation>
+        <translation type="vanished">Kohdetta &quot;version.json&quot; ei voitu avata!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -16964,7 +16963,7 @@ Oletko varma?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Kohdetta &quot;forgeversion.properties&quot; ei voitu avata</translation>
+        <translation type="vanished">Kohdetta &quot;forgeversion.properties&quot; ei voitu avata</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -17053,11 +17052,11 @@ inheritsFrom puuttuu</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Ota käyttöön</translation>
+        <translation type="vanished">Ota käyttöön</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Kuva</translation>
+        <translation type="vanished">Kuva</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -17188,11 +17187,11 @@ Oletko varma?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Keskeytetty</translation>
+        <translation type="vanished">Keskeytetty</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Lataus pysäytetty käyttäjän toimesta.</translation>
+        <translation type="vanished">Lataus pysäytetty käyttäjän toimesta.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -17202,7 +17201,7 @@ Oletko varma?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Keskeytä</translation>
+        <translation type="vanished">Keskeytä</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -17226,7 +17225,7 @@ Oletko varma, että haluat tehdä näin?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Tekstuuripakettipäivittäjä keskeytettiin!</translation>
+        <translation type="vanished">Tekstuuripakettipäivittäjä keskeytettiin!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -17256,7 +17255,7 @@ Oletko varma, että haluat tehdä näin?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Olet poistamassa metatietoja %1:lle tekstuuripaketille.
+        <translation type="vanished">Olet poistamassa metatietoja %1:lle tekstuuripaketille.
 Oletko varma?</translation>
     </message>
 </context>
@@ -17915,7 +17914,7 @@ Vaihda Java-versio tälle pelipaketille johonkin seuraavista:</translation>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Ei voitu ladata pelipaketin profiilia.</translation>
+        <translation type="vanished">Ei voitu ladata pelipaketin profiilia.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -18274,30 +18273,30 @@ Lisääthän Mojang- tai Minecraft-tilisi.</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Mukauta työkalupalkin toimintoja</translation>
+        <translation type="vanished">Mukauta työkalupalkin toimintoja</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Tämä maailma on symbolisesti linkitetty muualta.</translation>
+        <translation type="vanished">Tämä maailma on symbolisesti linkitetty muualta.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Tämä maailma on kovalinkitetty muualta.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Varoitus: Tämä maailma on symbolisesti linkitetty muualta. Sen muokkaaminen vaikuttaa myös alkuperäiseen.
+        <translation type="vanished">Varoitus: Tämä maailma on symbolisesti linkitetty muualta. Sen muokkaaminen vaikuttaa myös alkuperäiseen.
 Kanoninen polku: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Varoitus: Tämä maailma on kovalinkitetty muualta. Sen muokkaaminen vaikuttaa myös alkuperäiseen.</translation>
+        <translation type="vanished">Varoitus: Tämä maailma on kovalinkitetty muualta. Sen muokkaaminen vaikuttaa myös alkuperäiseen.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -18335,7 +18334,7 @@ Kanoninen polku: %1</translation>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Tiedot</translation>
+        <translation type="vanished">Tiedot</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -18359,7 +18358,7 @@ Kanoninen polku: %1</translation>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Tiedotteita ja varoituksia maailmasta.</translation>
+        <translation type="vanished">Tiedotteita ja varoituksia maailmasta.</translation>
     </message>
 </context>
 <context>
@@ -18400,7 +18399,7 @@ Kanoninen polku: %1</translation>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -18485,26 +18484,26 @@ Haluatko jatkaa?</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Avaa maailma MCEditissä</translation>
+        <translation type="vanished">Avaa maailma MCEditissä</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>MCEditiä ei löytynyt tai sitä ei ole asennettu!</translation>
+        <translation type="vanished">MCEditiä ei löytynyt tai sitä ei ole asennettu!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>MCEditiä ei ole asennettu tai se on siirretty.
+        <translation type="vanished">MCEditiä ei ole asennettu tai se on siirretty.
 Voit asentaa sen yleisasetuksissa.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEditin käynnistys epäonnistui!</translation>
+        <translation type="vanished">MCEditin käynnistys epäonnistui!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEditin käynnistys epäonnistui.
+        <translation type="vanished">MCEditin käynnistys epäonnistui.
 Se saattaa vaatia uudelleenasennusta.</translation>
     </message>
     <message>

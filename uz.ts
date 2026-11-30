@@ -1294,7 +1294,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <name>BlockedModsDialog</name>
     <message>
         <source>All mods found</source>
-        <translation>Barça modlar topildi</translation>
+        <translation type="vanished">Barça modlar topildi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1366,11 +1366,11 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Yopinçiqni taqiş</translation>
+        <translation type="vanished">Yopinçiqni taqiş</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Yopinçiqni olib taşlaş</translation>
+        <translation type="vanished">Yopinçiqni olib taşlaş</translation>
     </message>
 </context>
 <context>
@@ -1929,7 +1929,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Işga tuşirişdan oldingi buyruq nusxa işga tuşirilgunga qadar işlaydi va u çiqqandan keyin çiqişdan keyingi buyruq işlaydi.&lt;/p&gt;&lt;p&gt;Ikkisi ham qöşimça muhit özgaruvçilari bilan işga tuşirgiçning işçi jildida işga tuşadi:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Nusxa nomi&lt;/li&gt;&lt;li&gt;$INST_ID - jildning identifikatori -$li&gt;$INST_ID&lt;/i&gt;ST_ID -$liD&gt; nusxaning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraftʼning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_JAVA - işga tuşiriş uçun işlatiladigan Java ikkilik fayli&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - işga tuşiriş uçun işlatiladigan buyruq qatori parametrlari (ogohlantiriş: agar argumentlarda böş joy bölsa, töğri işlamaydi)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wpper qöşimça buyruq yordamida işga tuşirişga imkon beradi. Linuxʼda &quot;optirun&quot;)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="obsolete">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Işga tuşirişdan oldingi buyruq nusxa işga tuşirilgunga qadar işlaydi va u çiqqandan keyin çiqişdan keyingi buyruq işlaydi.&lt;/p&gt;&lt;p&gt;Ikkisi ham qöşimça muhit özgaruvçilari bilan işga tuşirgiçning işçi jildida işga tuşadi:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Nusxa nomi&lt;/li&gt;&lt;li&gt;$INST_ID - jildning identifikatori -$li&gt;$INST_ID&lt;/i&gt;ST_ID -$liD&gt; nusxaning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraftʼning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_JAVA - işga tuşiriş uçun işlatiladigan Java ikkilik fayli&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - işga tuşiriş uçun işlatiladigan buyruq qatori parametrlari (ogohlantiriş: agar argumentlarda böş joy bölsa, töğri işlamaydi)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wpper qöşimça buyruq yordamida işga tuşirişga imkon beradi. Linuxʼda &quot;optirun&quot;)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2057,18 +2057,18 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Tanilmagan</translation>
+        <translation type="vanished">Tanilmagan</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Yoqiş</translation>
+        <translation type="vanished">Yoqiş</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Rasm</translation>
+        <translation type="vanished">Rasm</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2193,11 +2193,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Töxtatildi</translation>
+        <translation type="vanished">Töxtatildi</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Yuklab oliş foydalanuvçi tomonidan töxtatildi.</translation>
+        <translation type="vanished">Yuklab oliş foydalanuvçi tomonidan töxtatildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2208,7 +2208,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Bekor qiliş</translation>
+        <translation type="vanished">Bekor qiliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2232,7 +2232,7 @@ Haqiqatan ham buni qilmoqçimisiz?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Maʼlumotlar töplamini yangilaş töxtatildi!</translation>
+        <translation type="vanished">Maʼlumotlar töplamini yangilaş töxtatildi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2262,7 +2262,7 @@ Haqiqatan ham buni qilmoqçimisiz?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Siz %1 maʼlumotlar töplami uçun metamaʼlumotlarni öçirib taşlamoqçisiz.
+        <translation type="vanished">Siz %1 maʼlumotlar töplami uçun metamaʼlumotlarni öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</translation>
     </message>
 </context>
@@ -2496,7 +2496,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     </message>
     <message>
         <source>Abort</source>
-        <translation>Bekor qiliş</translation>
+        <translation type="vanished">Bekor qiliş</translation>
     </message>
 </context>
 <context>
@@ -2599,15 +2599,15 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Topşiriq töxtatildi</translation>
+        <translation type="vanished">Topşiriq töxtatildi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
+        <translation type="vanished">Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
 </context>
 <context>
@@ -2911,7 +2911,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Siz %1 elementni olib taşlamoqçisiz.
+        <translation type="vanished">Siz %1 elementni olib taşlamoqçisiz.
 Bu doimiy bölişi mumkin va ular jilddan öçib ketadi.
 
 Işonçingiz komilmi?</translation>
@@ -2988,17 +2988,27 @@ Haqiqatan ham buni qilmoqçimisiz?</translation>
         <source>%1 installed, %2 enabled</source>
         <translation>%1 örnatilgan, %2 yoqilgan</translation>
     </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 örnatilgan, %2 yoqilgan, %3 tanlangan)</translation>
+        <translation> (%1 örnatilgan, %2 yoqilgan, %3 tanlangan)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 örnatilgan, %2 yoqilgan)</translation>
+        <translation> (%1 örnatilgan, %2 yoqilgan)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 örnatilgan, %2 tanlangan)</translation>
+        <translation type="vanished"> (%1 örnatilgan, %2 tanlangan)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3061,7 +3071,7 @@ Haqiqatan ham buni qilmoqçimisiz?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MTaxrirlaş</translation>
+        <translation type="vanished">&amp;MTaxrirlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3171,21 +3181,21 @@ Haqiqatan ham buni qilmoqçimisiz?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEdit ilovasi</translation>
+        <translation type="vanished">MCEdit ilovasi</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEdit jildi</translation>
+        <translation type="vanished">MCEdit jildi</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>MCEdit örnatilişini tekşirişda xatolik yuz berdi:
+        <translation type="vanished">MCEdit örnatilişini tekşirişda xatolik yuz berdi:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEdit sozlamalari yaxşi körinadi</translation>
+        <translation type="vanished">MCEdit sozlamalari yaxşi körinadi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="248"/>
@@ -3207,7 +3217,7 @@ Haqiqatan ham buni qilmoqçimisiz?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>“%1” lokal jarni “%2” manziliga çiqarib bölmadi</translation>
+        <translation type="vanished">“%1” lokal jarni “%2” manziliga çiqarib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -3888,7 +3898,7 @@ Haqiqatan ham buni qilmoqçimisiz?</translation>
     </message>
     <message>
         <source>Search...</source>
-        <translation>Qidiruv...</translation>
+        <translation type="vanished">Qidiruv...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -3956,7 +3966,7 @@ Haqiqatan ham buni qilmoqçimisiz?</translation>
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>%1 faylni öqiş uçun oçib bölmadi: %2</translation>
+        <translation type="vanished">%1 faylni öqiş uçun oçib bölmadi: %2</translation>
     </message>
 </context>
 <context>
@@ -4018,7 +4028,7 @@ Haqiqatan ham buni qilmoqçimisiz?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4236,32 +4246,32 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Yangi nusxa yaratişda xatolik yuz berdi:
+        <translation type="vanished">Yangi nusxa yaratişda xatolik yuz berdi:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Yangi nusxa yaratişda xatolik yuz berdi.</translation>
+        <translation type="vanished">Yangi nusxa yaratişda xatolik yuz berdi.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Eski ziddiyatli fayllar olib taşlanmoqda...</translation>
+        <translation type="vanished">Eski ziddiyatli fayllar olib taşlanmoqda...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Eski ziddiyatli fayllarni olib taşlab bölmadi.</translation>
+        <translation type="vanished">Eski ziddiyatli fayllarni olib taşlab bölmadi.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Ötkazib yuboriş</translation>
+        <translation type="vanished">Ötkazib yuboriş</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Öyin fayllarini yuklab olib bölmadi: %1</translation>
+        <translation type="vanished">Öyin fayllarini yuklab olib bölmadi: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Öyin fayllarni yuklab oliş</translation>
+        <translation type="vanished">Öyin fayllarni yuklab oliş</translation>
     </message>
 </context>
 <context>
@@ -4491,7 +4501,7 @@ What would you like to do with %2?</source>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Taqdim etilgan zip faylni oçib bölmadi.</translation>
+        <translation type="vanished">Taqdim etilgan zip faylni oçib bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -4560,7 +4570,7 @@ What would you like to do with %2?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
 </context>
 <context>
@@ -5244,7 +5254,7 @@ Java versiyasini keyinroq sozlamalarda özgartirişingiz mumkin.
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -5388,7 +5398,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Modlar:</translation>
+        <translation type="vanished">&amp;Modlar:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="122"/>
@@ -5402,7 +5412,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Ikonkalar:</translation>
+        <translation type="vanished">&amp;Ikonkalar:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="463"/>
@@ -5488,7 +5498,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Java avtomatik yuklab oliş:</translation>
+        <translation type="vanished">&amp;Java avtomatik yuklab oliş:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -5619,7 +5629,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Qayta urinişlar limiti:</translation>
+        <translation type="vanished">Qayta urinişlar limiti:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -5924,15 +5934,15 @@ Iltimos, qayta urinib köring.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Ommaviy modlar töplami</translation>
+        <translation type="vanished">Ommaviy modlar töplami</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Uçinçi tomon modlar töplami</translation>
+        <translation type="vanished">Uçinçi tomon modlar töplami</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Şaxsiy modlar töplami</translation>
+        <translation type="vanished">Şaxsiy modlar töplami</translation>
     </message>
 </context>
 <context>
@@ -6026,11 +6036,11 @@ Iltimos, qayta urinib köring.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Topşiriq töxtatildi</translation>
+        <translation type="vanished">Topşiriq töxtatildi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
+        <translation type="vanished">Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -6289,26 +6299,26 @@ Sabab:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Faylni yaratib bölmadi</translation>
+        <translation type="vanished">Faylni yaratib bölmadi</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Qöşib bölmadi:</translation>
+        <translation type="vanished">Qöşib bölmadi:</translation>
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation type="unfinished">%1 öqilib siqilmadi</translation>
+        <translation type="obsolete">%1 öqilib siqilmadi</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Zip xatoligi yuz berdi</translation>
+        <translation type="vanished">Zip xatoligi yuz berdi</translation>
     </message>
 </context>
 <context>
     <name>MMCZip::ExtractZipTask</name>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation type="unfinished">Arxivdagi fayllarni sanab çiqib bölmadi</translation>
+        <translation type="obsolete">Arxivdagi fayllarni sanab çiqib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -6322,7 +6332,7 @@ Sabab:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>%1 faylini tahlil qilib bölmadi</translation>
+        <translation type="vanished">%1 faylini tahlil qilib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="89"/>
@@ -6331,7 +6341,7 @@ Sabab:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>%1 faylini %2 ga ajratib çiqarib bölmadi</translation>
+        <translation type="vanished">%1 faylini %2 ga ajratib çiqarib bölmadi</translation>
     </message>
 </context>
 <context>
@@ -6354,7 +6364,7 @@ Sabab:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Topşiriq töxtatildi</translation>
+        <translation type="vanished">Topşiriq töxtatildi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -6474,7 +6484,7 @@ Sabab:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Markaziy modlar jildini fayl brauzerida oçing.</translation>
+        <translation type="vanished">Markaziy modlar jildini fayl brauzerida oçing.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -6609,7 +6619,7 @@ Sabab:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Nusxalar</translation>
+        <translation type="vanished">&amp;Nusxalar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -6618,11 +6628,11 @@ Sabab:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Launçer &amp;ildizi</translation>
+        <translation type="vanished">Launçer &amp;ildizi</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;markaziy modlar</translation>
+        <translation type="vanished">&amp;markaziy modlar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -6636,7 +6646,7 @@ Sabab:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Nusxa ikonkalari</translation>
+        <translation type="vanished">Nusxa ikonkalari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -6645,7 +6655,7 @@ Sabab:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Jurnallar</translation>
+        <translation type="vanished">Jurnallar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -6691,7 +6701,7 @@ Sabab:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>Ikonka temasi</translation>
+        <translation type="vanished">Ikonka temasi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -6700,7 +6710,7 @@ Sabab:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Muşuk temasi</translation>
+        <translation type="vanished">Muşuk temasi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -6709,7 +6719,7 @@ Sabab:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -7059,15 +7069,15 @@ Sabab:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Topşiriq töxtatildi</translation>
+        <translation type="vanished">Topşiriq töxtatildi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
+        <translation type="vanished">Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="956"/>
@@ -7180,7 +7190,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation type="unfinished">Metadata keşi tozalaş muvaffaqiyatsiz!
+        <translation type="obsolete">Metadata keşi tozalaş muvaffaqiyatsiz!
 Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini köriş ni bosing, söng launçerni yopgandan keyin &quot;meta&quot; nomli jildni yöq qiling
 </translation>
     </message>
@@ -7298,7 +7308,7 @@ Işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation type="unfinished">Nusxani nomini özgartiriş</translation>
+        <translation type="obsolete">Nusxani nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -7430,15 +7440,15 @@ Işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Topşiriq töxtatildi</translation>
+        <translation type="vanished">Topşiriq töxtatildi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
+        <translation type="vanished">Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -8346,7 +8356,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Jild</translation>
+        <translation type="vanished">Jild</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -8375,11 +8385,11 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     </message>
     <message>
         <source>Enable</source>
-        <translation>Yoqiş</translation>
+        <translation type="vanished">Yoqiş</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Rasm</translation>
+        <translation type="vanished">Rasm</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -8562,12 +8572,12 @@ Ularni eʼtiborsiz qoldiriş öyinni buzişi mumkin.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Yoqişni tasdiqlaş</translation>
+        <translation type="vanished">Yoqişni tasdiqlaş</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Yoqilgan mod uchun %nx ta mod kerak.
 </numerusform>
             <numerusform>Yoqilgan modlar %nx ta modni talab qiladi.
@@ -8577,25 +8587,25 @@ Ularni eʼtiborsiz qoldiriş öyinni buzişi mumkin.</translation>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Ularni ham yoqişni xohlaysizmi?
+        <translation type="vanished">Ularni ham yoqişni xohlaysizmi?
 Ularni eʼtiborsiz qoldiriş öyinni buzişi mumkin.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Faqat tanlanganlarni yoqiş</translation>
+        <translation type="vanished">Faqat tanlanganlarni yoqiş</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Talab qilinganlarni yoqiş</translation>
+        <translation type="vanished">Talab qilinganlarni yoqiş</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Öçirişni tasdiqlaş</translation>
+        <translation type="vanished">Öçirişni tasdiqlaş</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>O‘chirilgan mod %nx ta mod tomonidan talab qilinadi.
 </numerusform>
             <numerusform>O‘chirilgan modlar %nx ta mod tomonidan talab qilinadi.
@@ -8605,16 +8615,16 @@ Ularni eʼtiborsiz qoldiriş öyinni buzişi mumkin.</translation>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Ularni ham öçirişni xohlaysizmi?
+        <translation type="vanished">Ularni ham öçirişni xohlaysizmi?
 Ularni eʼtiborsiz qoldiriş öyinni buzişi mumkin.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Faqat tanlanganlarni öçiriş</translation>
+        <translation type="vanished">Faqat tanlanganlarni öçiriş</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Talab qilinganlarni öçiriş</translation>
+        <translation type="vanished">Talab qilinganlarni öçiriş</translation>
     </message>
 </context>
 <context>
@@ -8691,11 +8701,11 @@ Ularni öçirib qöymoqçimisiz?</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Töxtatildi</translation>
+        <translation type="vanished">Töxtatildi</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Yuklab oliş foydalanuvçi tomonidan töxtatildi.</translation>
+        <translation type="vanished">Yuklab oliş foydalanuvçi tomonidan töxtatildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -8705,7 +8715,7 @@ Ularni öçirib qöymoqçimisiz?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -8732,7 +8742,7 @@ Buni qilişni xohlaysizmi?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Mod yangilagiç bekor qilindi!</translation>
+        <translation type="vanished">Mod yangilagiç bekor qilindi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -8842,7 +8852,7 @@ Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Maxsus Minecraft jar faylini yaratib bölmadi.</translation>
+        <translation type="vanished">Maxsus Minecraft jar faylini yaratib bölmadi.</translation>
     </message>
 </context>
 <context>
@@ -9162,31 +9172,31 @@ Iltimos, %1 ni yangilang!</translation>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>%1 söralmoqda</translation>
+        <translation type="vanished">%1 söralmoqda</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>nomaʼlum</translation>
+        <translation type="vanished">nomaʼlum</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation type="unfinished">
+        <translation type="obsolete">
             <numerusform>%n soniya uçun sörov tezligi cheklangan: %1 dan keyin qayta urinib köring</numerusform>
             <numerusform>%n soniya uçun sörov tezligi cheklangan: %1 dan keyin qayta urinib köring</numerusform>
         </translation>
@@ -9194,7 +9204,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Tezlik cheklovi: %n soniya kutilyapti</numerusform>
             <numerusform>Tezlik cheklovi: %n soniya kutilyapti</numerusform>
         </translation>
@@ -9900,24 +9910,20 @@ Are you sure?</source>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>pixmap keşida eviction sababli misslar juda tez sodir böldi, keş hajmi çegarasiga yetgani uçun heç narsa qilinmayapti</translation>
-    </message>
-    <message>
-        <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">pixmap keşida eviction sababli misslar juda tez sodir böldi, keş hajmi çegarasiga yetgani uçun heç narsa qilinmayapti</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Işga tuşirişdan keyingi buyruq işga tuşirilmoqda: %1</translation>
+        <translation type="vanished">Işga tuşirişdan keyingi buyruq işga tuşirilmoqda: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Işga tuşirişdan keyingi buyruq %1 kodi bilan muvaffaqiyatsiz yakunlandi.
+        <translation type="vanished">Işga tuşirişdan keyingi buyruq %1 kodi bilan muvaffaqiyatsiz yakunlandi.
 
 </translation>
     </message>
@@ -9925,7 +9931,7 @@ Are you sure?</source>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Işga tuşirişdan keyingi buyruq muvaffaqiyatli bajarildi.
+        <translation type="vanished">Işga tuşirişdan keyingi buyruq muvaffaqiyatli bajarildi.
 
 </translation>
     </message>
@@ -9934,13 +9940,13 @@ Are you sure?</source>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Işga tuşirişdan oldingi buyruq işga tuşirilmoqda: %1</translation>
+        <translation type="vanished">Işga tuşirişdan oldingi buyruq işga tuşirilmoqda: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Işga tuşirişdan oldingi buyruq %1 kodi bilan muvaffaqiyatsiz yakunlandi.
+        <translation type="vanished">Işga tuşirişdan oldingi buyruq %1 kodi bilan muvaffaqiyatsiz yakunlandi.
 
 </translation>
     </message>
@@ -9948,7 +9954,7 @@ Are you sure?</source>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Işga tuşirişdan oldingi buyruq muvaffaqiyatli bajarildi.
+        <translation type="vanished">Işga tuşirişdan oldingi buyruq muvaffaqiyatli bajarildi.
 
 </translation>
     </message>
@@ -10615,11 +10621,11 @@ HTTP holati: %2</translation>
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Nomaʼlum format versiyasi!</translation>
+        <translation type="vanished">Nomaʼlum format versiyasi!</translation>
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Yöl böş</translation>
+        <translation type="vanished">Yöl böş</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="91"/>
@@ -10628,7 +10634,7 @@ HTTP holati: %2</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation type="unfinished">Yöl MCEdit yöliga öxşamaydi</translation>
+        <translation type="obsolete">Yöl MCEdit yöliga öxşamaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -10643,7 +10649,7 @@ HTTP holati: %2</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Tartib fayli versiyasi yaroqsiz, %1 kutilgandi</translation>
+        <translation type="vanished">Tartib fayli versiyasi yaroqsiz, %1 kutilgandi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -10722,11 +10728,11 @@ HTTP holati: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation type="unfinished">%2 ni öqiş uçun %1 f ni oçib bölmadi</translation>
+        <translation type="obsolete">%2 ni öqiş uçun %1 f ni oçib bölmadi</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation type="unfinished">%1 ni json sifatida tahlil qilib bölmadi: %2</translation>
+        <translation type="obsolete">%1 ni json sifatida tahlil qilib bölmadi: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -10847,11 +10853,11 @@ Qisqartiriş bilan davom etilsinmi?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Loglarni yuklab qöyiş bekor qilindi</translation>
+        <translation type="vanished">Loglarni yuklab qöyiş bekor qilindi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
+        <translation type="vanished">Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="164"/>
@@ -11519,11 +11525,11 @@ Davom etişni xohlaysizmi?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Tarmoq xatoligi: %1</translation>
+        <translation type="vanished">Tarmoq xatoligi: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Xatolik: %1 kutilmagan status kodini qaytardi: %2 %3</translation>
+        <translation type="vanished">Xatolik: %1 kutilmagan status kodini qaytardi: %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -11656,7 +11662,7 @@ Xatolik xabari: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Nomaʼlum</translation>
+        <translation type="vanished">Nomaʼlum</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -11669,7 +11675,7 @@ Xatolik xabari: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>maʼlumot töplamlari</translation>
+        <translation type="vanished">maʼlumot töplamlari</translation>
     </message>
 </context>
 <context>
@@ -11677,12 +11683,12 @@ Xatolik xabari: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>maʼlumot töplamlari</translation>
+        <translation type="vanished">maʼlumot töplamlari</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>maʼlumot töplami</translation>
+        <translation type="vanished">maʼlumot töplami</translation>
     </message>
 </context>
 <context>
@@ -11690,7 +11696,7 @@ Xatolik xabari: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>modlar</translation>
+        <translation type="vanished">modlar</translation>
     </message>
 </context>
 <context>
@@ -11698,12 +11704,12 @@ Xatolik xabari: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>modlar</translation>
+        <translation type="vanished">modlar</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
 </context>
 <context>
@@ -11726,7 +11732,7 @@ Xatolik xabari: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Siz %1 s ta tanlangan resursga egasiz.
+        <translation type="vanished">Siz %1 s ta tanlangan resursga egasiz.
 Uşbu dialogni yopişni xohlaysizmi?</translation>
     </message>
     <message>
@@ -11751,7 +11757,7 @@ Uşbu dialogni yopişni xohlaysizmi?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -11800,7 +11806,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>resurslar</translation>
     </message>
     <message>
@@ -11853,7 +11858,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>resurs töplamlari</translation>
+        <translation type="vanished">resurs töplamlari</translation>
     </message>
 </context>
 <context>
@@ -11861,12 +11866,12 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>resurs töplamlari</translation>
+        <translation type="vanished">resurs töplamlari</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>resurs töplami</translation>
+        <translation type="vanished">resurs töplami</translation>
     </message>
 </context>
 <context>
@@ -11998,12 +12003,12 @@ Muallif uçinçi tomon launçerlarini ehtimol bloklagan.</translation>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>resurslar</translation>
+        <translation type="vanished">resurslar</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>resurs</translation>
+        <translation type="vanished">resurs</translation>
     </message>
 </context>
 <context>
@@ -12011,7 +12016,7 @@ Muallif uçinçi tomon launçerlarini ehtimol bloklagan.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>şeyder töplamlari</translation>
+        <translation type="vanished">şeyder töplamlari</translation>
     </message>
 </context>
 <context>
@@ -12019,12 +12024,12 @@ Muallif uçinçi tomon launçerlarini ehtimol bloklagan.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>şeyder töplamlari</translation>
+        <translation type="vanished">şeyder töplamlari</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>şeyder töplami</translation>
+        <translation type="vanished">şeyder töplami</translation>
     </message>
 </context>
 <context>
@@ -12032,7 +12037,7 @@ Muallif uçinçi tomon launçerlarini ehtimol bloklagan.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>tekstura töplamlari</translation>
+        <translation type="vanished">tekstura töplamlari</translation>
     </message>
 </context>
 <context>
@@ -12040,12 +12045,12 @@ Muallif uçinçi tomon launçerlarini ehtimol bloklagan.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>tekstura töplamlari</translation>
+        <translation type="vanished">tekstura töplamlari</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>tekstura töplami</translation>
+        <translation type="vanished">tekstura töplami</translation>
     </message>
 </context>
 <context>
@@ -12074,14 +12079,14 @@ Muallif uçinçi tomon launçerlarini ehtimol bloklagan.</translation>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Ogohlantiriş: bu resurs boşqa joydan simvolik havola orqali boğlangan. Uni tahrirlasangiz asl nusxani ham özgaradi.
 Kanonik yöl: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Ogohlantiriş: bu resurs boşqa joyda qattiq boğlangan. Uni tahrirlaş asl nusxani ham özgartiradi.</translation>
     </message>
     <message>
@@ -12091,7 +12096,7 @@ Ogohlantiriş: bu resurs boşqa joyda qattiq boğlangan. Uni tahrirlaş asl nusx
     </message>
     <message>
         <source>Enable</source>
-        <translation>Yoqiş</translation>
+        <translation type="vanished">Yoqiş</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -12207,11 +12212,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Yoqiş</translation>
+        <translation type="vanished">Yoqiş</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Rasm</translation>
+        <translation type="vanished">Rasm</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -12340,11 +12345,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Töxtatildi</translation>
+        <translation type="vanished">Töxtatildi</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Yuklab oliş foydalanuvçi tomonidan töxtatildi.</translation>
+        <translation type="vanished">Yuklab oliş foydalanuvçi tomonidan töxtatildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -12354,7 +12359,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -12378,7 +12383,7 @@ Buni qilişni xohlaysizmi?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation type="unfinished">Resurs töplami yangilagiçi bekor qilindi!</translation>
+        <translation type="obsolete">Resurs töplami yangilagiçi bekor qilindi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -12408,7 +12413,7 @@ Buni qilişni xohlaysizmi?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation type="unfinished">Siz %1x ta resurs töplami uçun metadatani yöq qilmoqçisiz.
+        <translation type="obsolete">Siz %1x ta resurs töplami uçun metadatani yöq qilmoqçisiz.
 Işonçingiz komilmi?</translation>
     </message>
     <message>
@@ -12484,7 +12489,7 @@ Işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -12766,15 +12771,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Skrinşotlarni yuklab qöyiş bekor qilindi</translation>
+        <translation type="vanished">Skrinşotlarni yuklab qöyiş bekor qilindi</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
+        <translation type="vanished">Topşiriq foydalanuvçi tomonidan töxtatildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -12791,10 +12796,20 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="unfinished">Siz %1 s ta skrinşotni yöq qilmoqçisiz.
+        <translation type="obsolete">Siz %1 s ta skrinşotni yöq qilmoqçisiz.
 Bu qaytarib bölmas bölişi mumkin va ular jilddan yöqoladi.
 
 Işonçingiz komilmi?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -13123,11 +13138,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Töxtatildi</translation>
+        <translation type="vanished">Töxtatildi</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Yuklab oliş foydalanuvçi tomonidan töxtatildi.</translation>
+        <translation type="vanished">Yuklab oliş foydalanuvçi tomonidan töxtatildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -13137,7 +13152,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -13161,7 +13176,7 @@ Buni qilişni xohlaysizmi?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation type="unfinished">Şeyder töplami yangilagiçi bekor qilindi!</translation>
+        <translation type="obsolete">Şeyder töplami yangilagiçi bekor qilindi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -13191,7 +13206,7 @@ Buni qilişni xohlaysizmi?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation type="unfinished">Siz %1 şeyder töplami uçun metamaʼlumotlarni yöq qiliş arafasidasiz.
+        <translation type="obsolete">Siz %1 şeyder töplami uçun metamaʼlumotlarni yöq qiliş arafasidasiz.
 Işonçingiz komilmi?</translation>
     </message>
     <message>
@@ -13204,7 +13219,7 @@ Işonçingiz komilmi?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Skin yöq qilinmoqda</translation>
+        <translation type="vanished">Skin yöq qilinmoqda</translation>
     </message>
 </context>
 <context>
@@ -13464,7 +13479,7 @@ Işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>foydalanuvçi UUID javobini olişni tahlil qilib bölmadi</translation>
+        <translation type="vanished">foydalanuvçi UUID javobini olişni tahlil qilib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -13473,7 +13488,7 @@ Işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>foydalanuvçi profili javobini olişni tahlil qilib bölmadi</translation>
+        <translation type="vanished">foydalanuvçi profili javobini olişni tahlil qilib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -13498,7 +13513,7 @@ Işonçingiz komilmi?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Skin yuklab qöyilmoqda</translation>
+        <translation type="vanished">Skin yuklab qöyilmoqda</translation>
     </message>
 </context>
 <context>
@@ -13570,7 +13585,7 @@ Işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Modlar töplamini çiqarib bölmadi</translation>
+        <translation type="vanished">Modlar töplamini çiqarib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -13616,7 +13631,7 @@ Işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Modlar töplamini çiqarib bölmadi</translation>
+        <translation type="vanished">Modlar töplamini çiqarib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -13633,15 +13648,15 @@ Işonçingiz komilmi?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>&quot;bin/modpack.jar&quot; faylini oçib bölmadi!</translation>
+        <translation type="vanished">&quot;bin/modpack.jar&quot; faylini oçib bölmadi!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>&quot;fmlversion.properties&quot;ni oçib bölmadi!</translation>
+        <translation type="vanished">&quot;fmlversion.properties&quot;ni oçib bölmadi!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>&quot;version.json&quot;ni oçib bölmadi!</translation>
+        <translation type="vanished">&quot;version.json&quot;ni oçib bölmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="80"/>
@@ -13651,7 +13666,7 @@ Işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>&quot;forgeversion.properties&quot;ni oçib bölmadi</translation>
+        <translation type="vanished">&quot;forgeversion.properties&quot;ni oçib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -13723,11 +13738,11 @@ inheritsFrom yöq</translation>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Yoqiş</translation>
+        <translation type="vanished">Yoqiş</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Rasm</translation>
+        <translation type="vanished">Rasm</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -13854,11 +13869,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Töxtatildi</translation>
+        <translation type="vanished">Töxtatildi</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Yuklab oliş foydalanuvçi tomonidan töxtatildi.</translation>
+        <translation type="vanished">Yuklab oliş foydalanuvçi tomonidan töxtatildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -13868,7 +13883,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Töxtatiş</translation>
+        <translation type="vanished">Töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -13892,7 +13907,7 @@ Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation type="unfinished">Tekstura töplami yangilagiçi bekor qilindi!</translation>
+        <translation type="obsolete">Tekstura töplami yangilagiçi bekor qilindi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -13922,7 +13937,7 @@ Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation type="unfinished">Siz %1 x ta tekstura töplami uçun metadatani yöq qilmoqçisiz.
+        <translation type="obsolete">Siz %1 x ta tekstura töplami uçun metadatani yöq qilmoqçisiz.
 Işonçingiz komilmi?</translation>
     </message>
 </context>
@@ -14305,7 +14320,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Nusxa profilini yuklab bölmadi.</translation>
+        <translation type="vanished">Nusxa profilini yuklab bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -14608,30 +14623,30 @@ Işonçingiz komilmi?</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Asboblar paneli amallarini moslaştiriş</translation>
+        <translation type="vanished">Asboblar paneli amallarini moslaştiriş</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Bu olam boşqa joydan simvolik havola qilingan.</translation>
+        <translation type="vanished">Bu olam boşqa joydan simvolik havola qilingan.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Bu olam boşqa joyga qattiq havola qilingan.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Ogohlantiriş: bu olam boşqa joydan simvolik havola qilingan. Uni tahrirlasangiz asl nusxani ham özgaradi.
+        <translation type="vanished">Ogohlantiriş: bu olam boşqa joydan simvolik havola qilingan. Uni tahrirlasangiz asl nusxani ham özgaradi.
 Kanonik yöl: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Ogohlantiriş: bu olam boşqa joyga qattiq havola qilingan. Uni tahrirlasangiz asl nusxani ham özgaradi.</translation>
+        <translation type="vanished">Ogohlantiriş: bu olam boşqa joyga qattiq havola qilingan. Uni tahrirlasangiz asl nusxani ham özgaradi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -14669,7 +14684,7 @@ Kanonik yöl: %1</translation>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Maʼlumot</translation>
+        <translation type="vanished">Maʼlumot</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -14693,7 +14708,7 @@ Kanonik yöl: %1</translation>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Olam haqidagi maʼlumot va ogohlantirişlar.</translation>
+        <translation type="vanished">Olam haqidagi maʼlumot va ogohlantirişlar.</translation>
     </message>
 </context>
 <context>
@@ -14730,7 +14745,7 @@ Kanonik yöl: %1</translation>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -14789,26 +14804,26 @@ Kanonik yöl: %1</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Olamni MCEditʼda oçiş</translation>
+        <translation type="vanished">Olamni MCEditʼda oçiş</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>MCEdit topilmadi yoki sozlanmagan!</translation>
+        <translation type="vanished">MCEdit topilmadi yoki sozlanmagan!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation type="unfinished">Sizda MCEdit sozlanmagan yoki u köçirilgan.
+        <translation type="obsolete">Sizda MCEdit sozlanmagan yoki u köçirilgan.
 Uni global sozlamalarda sozlaşingiz mumkin.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit işga tuşmadi!</translation>
+        <translation type="vanished">MCEdit işga tuşmadi!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation type="unfinished">MCEdit işga tuşmadi.
+        <translation type="obsolete">MCEdit işga tuşmadi.
 Uni qayta örnatiş kerak bölişi mumkin.</translation>
     </message>
     <message>

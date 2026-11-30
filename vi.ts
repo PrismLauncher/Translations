@@ -1522,7 +1522,7 @@ Một số phiên bản Minecraft có thể không khởi động.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Tất cả các mod được tìm thấy</translation>
+        <translation type="vanished">Tất cả các mod được tìm thấy</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1602,11 +1602,11 @@ Một số phiên bản Minecraft có thể không khởi động.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Sử dụng áo choàng</translation>
+        <translation type="vanished">Sử dụng áo choàng</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Gỡ áo choàng</translation>
+        <translation type="vanished">Gỡ áo choàng</translation>
     </message>
 </context>
 <context>
@@ -2193,7 +2193,7 @@ Một số phiên bản Minecraft có thể không khởi động.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lệnh &quot;Pre-launch&quot; chạy trước khi khởi tạo phiên bản và lệnh &quot;Post-exit&quot; chạy sau khi phiên bản thoát.&lt;/p&gt;&lt;p&gt;Cả hai lệnh này sẽ được chạy trong thư mục làm việc của trình khởi chạy với các biến môi trường bổ sung:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Tên của phiên bản&lt;/li&gt;&lt;li&gt;$INST_ID - ID của phiên bản (tên thư mục của nó)&lt;/li&gt;&lt;li&gt;$INST_DIR - đường dẫn tuyệt đối của phiên bản&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - đường dẫn tuyệt đối của Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - tệp nhị phân Java được sử dụng để khởi chạy&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - tham số dòng lệnh được sử dụng để khởi chạy (cảnh báo: sẽ không hoạt động chính xác nếu tham số chứa khoảng trắng)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Lệnh &quot;Wrapper&quot; cho phép khởi chạy bằng cách sử dụng một chương trình bao bọc bổ sung (như &apos;optirun&apos; trên Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lệnh &quot;Pre-launch&quot; chạy trước khi khởi tạo phiên bản và lệnh &quot;Post-exit&quot; chạy sau khi phiên bản thoát.&lt;/p&gt;&lt;p&gt;Cả hai lệnh này sẽ được chạy trong thư mục làm việc của trình khởi chạy với các biến môi trường bổ sung:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Tên của phiên bản&lt;/li&gt;&lt;li&gt;$INST_ID - ID của phiên bản (tên thư mục của nó)&lt;/li&gt;&lt;li&gt;$INST_DIR - đường dẫn tuyệt đối của phiên bản&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - đường dẫn tuyệt đối của Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - tệp nhị phân Java được sử dụng để khởi chạy&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - tham số dòng lệnh được sử dụng để khởi chạy (cảnh báo: sẽ không hoạt động chính xác nếu tham số chứa khoảng trắng)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Lệnh &quot;Wrapper&quot; cho phép khởi chạy bằng cách sử dụng một chương trình bao bọc bổ sung (như &apos;optirun&apos; trên Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2332,18 +2332,18 @@ Một số phiên bản Minecraft có thể không khởi động.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Không thể nhận dạng</translation>
+        <translation type="vanished">Không thể nhận dạng</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Bật</translation>
+        <translation type="vanished">Bật</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Hình ảnh</translation>
+        <translation type="vanished">Hình ảnh</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2486,11 +2486,11 @@ Are you sure?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Bị hủy bỏ</translation>
+        <translation type="vanished">Bị hủy bỏ</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Quá trình tải đã bị dừng bởi người dùng.</translation>
+        <translation type="vanished">Quá trình tải đã bị dừng bởi người dùng.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2501,7 +2501,7 @@ Are you sure?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2525,7 +2525,7 @@ Bạn có chắc muốn tiếp tục?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Trình cập nhật gói dữ liệu đã bị hủy!</translation>
+        <translation type="vanished">Trình cập nhật gói dữ liệu đã bị hủy!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2555,7 +2555,7 @@ Bạn có chắc muốn tiếp tục?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Bạn sắp sửa gỡ bỏ metadata cho gói dữ liệu %1
+        <translation type="vanished">Bạn sắp sửa gỡ bỏ metadata cho gói dữ liệu %1
 Bạn có chắc không?</translation>
     </message>
 </context>
@@ -2849,7 +2849,7 @@ Không thể khởi chạy phiên bản này do một vài thư viện đang b�
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
 </context>
 <context>
@@ -2992,15 +2992,15 @@ Không thể khởi chạy phiên bản này do một vài thư viện đang b�
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tác vụ đã bị hủy bỏ</translation>
+        <translation type="vanished">Tác vụ đã bị hủy bỏ</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tác vụ bị hủy bởi người dùng.</translation>
+        <translation type="vanished">Tác vụ bị hủy bởi người dùng.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
 </context>
 <context>
@@ -3353,7 +3353,7 @@ Không thể khởi chạy phiên bản này do một vài thư viện đang b�
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Bạn sắp sửa loại bỏ %1 mục.
+        <translation type="vanished">Bạn sắp sửa loại bỏ %1 mục.
 Nó sẽ bị xóa vĩnh viễn và biến mất khỏi thư mục này.
 
 Bạn có chắc không?</translation>
@@ -3433,13 +3433,22 @@ Bạn có chắc bạn muốn làm điều này?</translation>
         <source>%1 installed, %2 enabled</source>
         <translation>%1 đã cài đặt, %2 đã bật</translation>
     </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
+    </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 đã cài đặt, %2 đã bật, %3 đã chọn)</translation>
+        <translation> (%1 đã cài đặt, %2 đã bật, %3 đã chọn)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 đã cài đặt, %2 đã bật)</translation>
+        <translation> (%1 đã cài đặt, %2 đã bật)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3453,7 +3462,7 @@ Bạn có chắc bạn muốn làm điều này?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 đã tải, %2 đã chọn)</translation>
+        <translation type="vanished"> (%1 đã tải, %2 đã chọn)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3516,7 +3525,7 @@ Bạn có chắc bạn muốn làm điều này?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3653,21 +3662,21 @@ Bạn có chắc bạn muốn làm điều này?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>Ứng Dụng MCEdit</translation>
+        <translation type="vanished">Ứng Dụng MCEdit</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>Thư mục MCEdit</translation>
+        <translation type="vanished">Thư mục MCEdit</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Có lỗi khi đang kiểm tra MCEdit:
+        <translation type="vanished">Có lỗi khi đang kiểm tra MCEdit:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEdit có vẻ đã hoạt động ổn định</translation>
+        <translation type="vanished">MCEdit có vẻ đã hoạt động ổn định</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3693,7 +3702,7 @@ Bạn có chắc bạn muốn làm điều này?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Không thể trích xuất jar gốc &apos;%1&apos; đến &apos;%2&apos;</translation>
+        <translation type="vanished">Không thể trích xuất jar gốc &apos;%1&apos; đến &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4603,7 +4612,7 @@ GHI CHÚ: Hãy chắc chắn rằng bạn đã tạo một bản sao lưu dữ l
     </message>
     <message>
         <source>Search...</source>
-        <translation>Tìm kiếm...</translation>
+        <translation type="vanished">Tìm kiếm...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4671,7 +4680,7 @@ GHI CHÚ: Hãy chắc chắn rằng bạn đã tạo một bản sao lưu dữ l
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Không thể mở tệp %1 để đọc %2</translation>
+        <translation type="vanished">Không thể mở tệp %1 để đọc %2</translation>
     </message>
 </context>
 <context>
@@ -4739,7 +4748,7 @@ GHI CHÚ: Hãy chắc chắn rằng bạn đã tạo một bản sao lưu dữ l
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4977,32 +4986,32 @@ Bạn muốn làm gì với %2?</translation>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Đã có lỗi xảy ra trong lúc tạo phiên bản mới:
+        <translation type="vanished">Đã có lỗi xảy ra trong lúc tạo phiên bản mới:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Đã có lỗi xảy ra trong lúc tạo phiên bản mới.</translation>
+        <translation type="vanished">Đã có lỗi xảy ra trong lúc tạo phiên bản mới.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Đang xoá những tệp tin xung đột cũ...</translation>
+        <translation type="vanished">Đang xoá những tệp tin xung đột cũ...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Không thể loại bỏ các tệp tin cũ gây xung đột.</translation>
+        <translation type="vanished">Không thể loại bỏ các tệp tin cũ gây xung đột.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Bỏ qua</translation>
+        <translation type="vanished">Bỏ qua</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Không thể tải xuống tệp trò chơi: %1</translation>
+        <translation type="vanished">Không thể tải xuống tệp trò chơi: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Đang tải xuống các tập tin game</translation>
+        <translation type="vanished">Đang tải xuống các tập tin game</translation>
     </message>
 </context>
 <context>
@@ -5661,7 +5670,7 @@ Hãy chắc rằng bộ nhớ tối đa bạn đặt là nhỏ hơn.</translatio
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Không thể mở được tệp zip.</translation>
+        <translation type="vanished">Không thể mở được tệp zip.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5734,7 +5743,7 @@ Hãy chắc rằng bộ nhớ tối đa bạn đặt là nhỏ hơn.</translatio
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
 </context>
 <context>
@@ -6751,7 +6760,7 @@ Bạn có muốn chơi bản demo không?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -7012,7 +7021,7 @@ Bạn nên cần sửa lại các mod vì game vẫn đang thực hiện việc 
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>Tải xuống Java tự động:</translation>
+        <translation type="vanished">Tải xuống Java tự động:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7026,11 +7035,11 @@ Bạn nên cần sửa lại các mod vì game vẫn đang thực hiện việc 
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mods:</translation>
+        <translation type="vanished">&amp;Mods:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Biểu tượng:</translation>
+        <translation type="vanished">&amp;Biểu tượng:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -7054,7 +7063,7 @@ Bạn nên cần sửa lại các mod vì game vẫn đang thực hiện việc 
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Giới hạn thử lại:</translation>
+        <translation type="vanished">Giới hạn thử lại:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7701,15 +7710,15 @@ Vui lòng thử lại.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Modpack Công Khai</translation>
+        <translation type="vanished">Modpack Công Khai</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Modpack Bên Thứ Ba</translation>
+        <translation type="vanished">Modpack Bên Thứ Ba</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Modpack Riêng Tư</translation>
+        <translation type="vanished">Modpack Riêng Tư</translation>
     </message>
 </context>
 <context>
@@ -7823,11 +7832,11 @@ Vui lòng thử lại.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tác vụ bị gián đoạn</translation>
+        <translation type="vanished">Tác vụ bị gián đoạn</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tác vụ đã bị gián đoạn bởi người dùng.</translation>
+        <translation type="vanished">Tác vụ đã bị gián đoạn bởi người dùng.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8179,11 +8188,11 @@ Lý do:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Không tạo được thư mục</translation>
+        <translation type="vanished">Không tạo được thư mục</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Không thể thêm:</translation>
+        <translation type="vanished">Không thể thêm:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8191,11 +8200,11 @@ Lý do:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Không thể đọc và nén %1</translation>
+        <translation type="vanished">Không thể đọc và nén %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Đã xảy ra một lỗi nén</translation>
+        <translation type="vanished">Đã xảy ra một lỗi nén</translation>
     </message>
 </context>
 <context>
@@ -8206,7 +8215,7 @@ Lý do:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Thất bại khi liệt kê các tệp trong kho lưu trữ</translation>
+        <translation type="vanished">Thất bại khi liệt kê các tệp trong kho lưu trữ</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8220,7 +8229,7 @@ Lý do:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Không phân tính được tệp%1</translation>
+        <translation type="vanished">Không phân tính được tệp%1</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8233,7 +8242,7 @@ Lý do:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Đã thất bại khi trích xuất tệp %1 qua %2</translation>
+        <translation type="vanished">Đã thất bại khi trích xuất tệp %1 qua %2</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8264,7 +8273,7 @@ Lý do:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tác vụ bị gián đoạn</translation>
+        <translation type="vanished">Tác vụ bị gián đoạn</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8458,7 +8467,7 @@ Lý do:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Mở thư mục mods trong tệp trình duyệt.</translation>
+        <translation type="vanished">Mở thư mục mods trong tệp trình duyệt.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -8862,7 +8871,7 @@ Lý do:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>Biểu Tượng Sắ(&amp;c) Thái</translation>
+        <translation type="vanished">Biểu Tượng Sắ(&amp;c) Thái</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8871,7 +8880,7 @@ Lý do:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Gói Mèo</translation>
+        <translation type="vanished">Gói Mèo</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8880,7 +8889,7 @@ Lý do:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -8982,7 +8991,7 @@ Lý do:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Phiên Bản</translation>
+        <translation type="vanished">&amp;Phiên Bản</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8991,15 +9000,15 @@ Lý do:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Gốc của Khởi Trình(&amp;R)</translation>
+        <translation type="vanished">Gốc của Khởi Trình(&amp;R)</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Các mod trung tâm</translation>
+        <translation type="vanished">&amp;Các mod trung tâm</translation>
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Biểu Tượng Phiên Bản</translation>
+        <translation type="vanished">Biểu Tượng Phiên Bản</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -9008,7 +9017,7 @@ Lý do:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Nhật ký</translation>
+        <translation type="vanished">Nhật ký</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -9223,15 +9232,15 @@ Bạn có chắc không?</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tác vụ bị gián đoạn</translation>
+        <translation type="vanished">Tác vụ bị gián đoạn</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tác vụ bị hủy bỏ bởi người dùng.</translation>
+        <translation type="vanished">Tác vụ bị hủy bỏ bởi người dùng.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9360,7 +9369,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Xoá dữ liệu cơ sở thật bại!
+        <translation type="vanished">Xoá dữ liệu cơ sở thật bại!
 Để xoá bộ nhớ đệm của dự liệu cơ sở một cách thủ công, bấm &quot;Thư mục&quot; -&gt; Xem thư mục gốc của trình chạy, và xoá thự mục tên là &quot;meta&quot; sau khi đã đóng trình chạy (Đóng launcher trước rồi xoá thư mục meta)
 </translation>
     </message>
@@ -9538,7 +9547,7 @@ Bạn có chắc chắn không ?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Đổi tên phiên bản</translation>
+        <translation type="vanished">Đổi tên phiên bản</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -9694,15 +9703,15 @@ Chỉ có thể cập nhật bằng cách sử dụng file có định dạng %1
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tác vụ bị gián đoạn</translation>
+        <translation type="vanished">Tác vụ bị gián đoạn</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tác vụ bị gián đoạn bởi người dùng.</translation>
+        <translation type="vanished">Tác vụ bị gián đoạn bởi người dùng.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -10918,7 +10927,7 @@ Bạn có thể sẽ phải thay đổi đường dẫn - vui lòng tham khảo 
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Thư mục</translation>
+        <translation type="vanished">Thư mục</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -10965,11 +10974,11 @@ Cảnh báo: Tài nguyên này đã được liên kết chắc chắn ở đâu
     </message>
     <message>
         <source>Enable</source>
-        <translation>Bật</translation>
+        <translation type="vanished">Bật</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Hình ảnh</translation>
+        <translation type="vanished">Hình ảnh</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -11119,12 +11128,12 @@ Không chú ý đến chúng có thể sẽ gây ra lỗi trong trò chơi.</tra
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Xác nhận kích hoạt</translation>
+        <translation type="vanished">Xác nhận kích hoạt</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Những bản mod được kích hoạt cần có %n mod.
 </numerusform>
         </translation>
@@ -11132,25 +11141,25 @@ Không chú ý đến chúng có thể sẽ gây ra lỗi trong trò chơi.</tra
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Bạn có muốn kích hoạt chúng không?
+        <translation type="vanished">Bạn có muốn kích hoạt chúng không?
 Không chú ý đến có thể làm lỗi trò chơi.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Chỉ chọn vùng được kích hoạt</translation>
+        <translation type="vanished">Chỉ chọn vùng được kích hoạt</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Cần phải kích hoạt</translation>
+        <translation type="vanished">Cần phải kích hoạt</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Xác nhận vô hiệu hoá</translation>
+        <translation type="vanished">Xác nhận vô hiệu hoá</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Những bản mod bị vô hiệu hoá cần bởi %n mod.
 </numerusform>
         </translation>
@@ -11158,16 +11167,16 @@ Không chú ý đến có thể làm lỗi trò chơi.</translation>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Bạn có muốn vô hiệu hoá chúng không?
+        <translation type="vanished">Bạn có muốn vô hiệu hoá chúng không?
 Không chú ý đến có thể sẽ làm lỗi game.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Chỉ vô hiệu hoá vùng được chọn</translation>
+        <translation type="vanished">Chỉ vô hiệu hoá vùng được chọn</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Vô hiệu hoá cần có</translation>
+        <translation type="vanished">Vô hiệu hoá cần có</translation>
     </message>
     <message>
         <source>Where the mod was downloaded from.</source>
@@ -11363,11 +11372,11 @@ Bạn có chắc muốn tiếp tục?</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Bị hủy bỏ</translation>
+        <translation type="vanished">Bị hủy bỏ</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Quá trình tải đã bị người dùng hủy bỏ.</translation>
+        <translation type="vanished">Quá trình tải đã bị người dùng hủy bỏ.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11377,7 +11386,7 @@ Bạn có chắc muốn tiếp tục?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11404,7 +11413,7 @@ Bạn có chắc muốn làm điều này?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Việc cập nhật mod đã bị hủy bỏ!</translation>
+        <translation type="vanished">Việc cập nhật mod đã bị hủy bỏ!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11539,7 +11548,7 @@ Bạn có muốn vô hiệu hoá chúng không?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Không thể tạo tập tin tuỳ chỉnh Minecraft jar.</translation>
+        <translation type="vanished">Không thể tạo tập tin tuỳ chỉnh Minecraft jar.</translation>
     </message>
 </context>
 <context>
@@ -12155,38 +12164,38 @@ GHI CHÚ: Hãy chắc chắn rằng bạn đã tạo một bản sao lưu dữ l
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Yêu cầu %1</translation>
+        <translation type="vanished">Yêu cầu %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>Không rõ</translation>
+        <translation type="vanished">Không rõ</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Tỷ lệ yêu cầu bị giới hạn trong %n giây: Thử lại sau %1</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Tỷ lệ bị giới hạn: Chờ %n giây</numerusform>
         </translation>
     </message>
@@ -13023,24 +13032,24 @@ Tin nhắn báo lỗi: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>dữ liệu pixmap bị thiếu do việc bị hủy bỏ quá nhanh, không làm gì cả vì kích thước đệm đạt giới hạn</translation>
+        <translation type="vanished">dữ liệu pixmap bị thiếu do việc bị hủy bỏ quá nhanh, không làm gì cả vì kích thước đệm đạt giới hạn</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>bộ nhớ đệm pixmap bị thiếu do việc huỷ bỏ xảy ra quá nhanh, tăng kích thước bộ nhớ đệm lên</translation>
+        <translation type="vanished">bộ nhớ đệm pixmap bị thiếu do việc huỷ bỏ xảy ra quá nhanh, tăng kích thước bộ nhớ đệm lên</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Đang chạy lệnh sau khi thoát: %1</translation>
+        <translation type="vanished">Đang chạy lệnh sau khi thoát: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Lệnh sau thoát không thành công với mã %1.
+        <translation type="vanished">Lệnh sau thoát không thành công với mã %1.
 
 </translation>
     </message>
@@ -13048,7 +13057,7 @@ Tin nhắn báo lỗi: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Lệnh thoát đã chạy thành công.
+        <translation type="vanished">Lệnh thoát đã chạy thành công.
 
 </translation>
     </message>
@@ -13057,13 +13066,13 @@ Tin nhắn báo lỗi: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Đang chạy lệnh khởi động: %1</translation>
+        <translation type="vanished">Đang chạy lệnh khởi động: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Lệnh khởi động không thành công với mã %1.
+        <translation type="vanished">Lệnh khởi động không thành công với mã %1.
 
 </translation>
     </message>
@@ -13071,7 +13080,7 @@ Tin nhắn báo lỗi: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Lệnh trước khởi động đã chạy thành công.
+        <translation type="vanished">Lệnh trước khởi động đã chạy thành công.
 
 </translation>
     </message>
@@ -13953,11 +13962,11 @@ Xác nhận cắt bớt?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Việc tải bản ghi lên đã bị dừng</translation>
+        <translation type="vanished">Việc tải bản ghi lên đã bị dừng</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tác vụ đã bị huỷ bỏ bởi người dùng.</translation>
+        <translation type="vanished">Tác vụ đã bị huỷ bỏ bởi người dùng.</translation>
     </message>
     <message>
         <source>Upload failed</source>
@@ -14040,11 +14049,11 @@ Xác nhận cắt bớt?</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>Không thể mở %1 để đọc: %2</translation>
+        <translation type="vanished">Không thể mở %1 để đọc: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>Không thể phân tích %1 như json: %2</translation>
+        <translation type="vanished">Không thể phân tích %1 như json: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -14108,7 +14117,7 @@ Xác nhận cắt bớt?</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Phiên bản tệp sắp xếp không hợp lệ, dự kiến %1</translation>
+        <translation type="vanished">Phiên bản tệp sắp xếp không hợp lệ, dự kiến %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14275,7 +14284,7 @@ Thông báo này sẽ tiếp tục hiển thị cho đến khi bạn gỡ bỏ n
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Phiên bản định dạng không xác định!</translation>
+        <translation type="vanished">Phiên bản định dạng không xác định!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -14299,11 +14308,11 @@ Thông báo này sẽ tiếp tục hiển thị cho đến khi bạn gỡ bỏ n
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Đường dẫn trống</translation>
+        <translation type="vanished">Đường dẫn trống</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Đường dẫn dường như không phải là đường dẫn đến MCEdit</translation>
+        <translation type="vanished">Đường dẫn dường như không phải là đường dẫn đến MCEdit</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -14840,11 +14849,11 @@ Bạn có muốn tiếp tục không?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Lỗi mạng: %1</translation>
+        <translation type="vanished">Lỗi mạng: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Lỗi: %1 trả về mã lỗi %2 %3</translation>
+        <translation type="vanished">Lỗi: %1 trả về mã lỗi %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -14981,7 +14990,7 @@ Tin nhắn báo lỗi: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Không xác định</translation>
+        <translation type="vanished">Không xác định</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -14994,7 +15003,7 @@ Tin nhắn báo lỗi: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>Các dữ liệu</translation>
+        <translation type="vanished">Các dữ liệu</translation>
     </message>
 </context>
 <context>
@@ -15002,12 +15011,12 @@ Tin nhắn báo lỗi: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>Các gói dữ liệu</translation>
+        <translation type="vanished">Các gói dữ liệu</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>gói dữ liệu</translation>
+        <translation type="vanished">gói dữ liệu</translation>
     </message>
 </context>
 <context>
@@ -15015,7 +15024,7 @@ Tin nhắn báo lỗi: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>mods</translation>
+        <translation type="vanished">mods</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -15027,12 +15036,12 @@ Tin nhắn báo lỗi: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>mods</translation>
+        <translation type="vanished">mods</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -15063,7 +15072,7 @@ Tin nhắn báo lỗi: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Bạn có %1 tài nguyên được chọn.
+        <translation type="vanished">Bạn có %1 tài nguyên được chọn.
 Bạn có chắc là muốn đóng cửa sổ này không?</translation>
     </message>
     <message>
@@ -15088,7 +15097,7 @@ Bạn có chắc là muốn đóng cửa sổ này không?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -15136,7 +15145,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>tài nguyên</translation>
     </message>
     <message>
@@ -15189,7 +15197,7 @@ Vui lòng cập nhật %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>gói tài nguyên</translation>
+        <translation type="vanished">gói tài nguyên</translation>
     </message>
 </context>
 <context>
@@ -15197,12 +15205,12 @@ Vui lòng cập nhật %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>gói tài nguyên</translation>
+        <translation type="vanished">gói tài nguyên</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>gói tài nguyên</translation>
+        <translation type="vanished">gói tài nguyên</translation>
     </message>
 </context>
 <context>
@@ -15334,12 +15342,12 @@ Có thể tác giả đã chặn các trình khởi chạy của bên thứ ba (
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>tài nguyên</translation>
+        <translation type="vanished">tài nguyên</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>tài nguyên</translation>
+        <translation type="vanished">tài nguyên</translation>
     </message>
 </context>
 <context>
@@ -15347,7 +15355,7 @@ Có thể tác giả đã chặn các trình khởi chạy của bên thứ ba (
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>gói shader</translation>
+        <translation type="vanished">gói shader</translation>
     </message>
 </context>
 <context>
@@ -15355,12 +15363,12 @@ Có thể tác giả đã chặn các trình khởi chạy của bên thứ ba (
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>các gói shader</translation>
+        <translation type="vanished">các gói shader</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>gói shader</translation>
+        <translation type="vanished">gói shader</translation>
     </message>
 </context>
 <context>
@@ -15368,7 +15376,7 @@ Có thể tác giả đã chặn các trình khởi chạy của bên thứ ba (
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>gói hình ảnh</translation>
+        <translation type="vanished">gói hình ảnh</translation>
     </message>
 </context>
 <context>
@@ -15376,12 +15384,12 @@ Có thể tác giả đã chặn các trình khởi chạy của bên thứ ba (
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>gói hình ảnh</translation>
+        <translation type="vanished">gói hình ảnh</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>gói kết cấu</translation>
+        <translation type="vanished">gói kết cấu</translation>
     </message>
 </context>
 <context>
@@ -15410,14 +15418,14 @@ Có thể tác giả đã chặn các trình khởi chạy của bên thứ ba (
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Cảnh báo: Tài nguyên này đã được liên kết từ đâu đó. Chỉnh sửa tài nguyên này cũng sẽ thay đổi bản gốc.
 Đường dẫn gốc: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Cảnh báo: Tài nguyên này đã được liên kết chắc chắn ở đâu đó. Chỉnh sửa tài nguyên này cũng sẽ thay đổi bản gốc.</translation>
     </message>
     <message>
@@ -15427,7 +15435,7 @@ Cảnh báo: Tài nguyên này đã được liên kết chắc chắn ở đâu
     </message>
     <message>
         <source>Enable</source>
-        <translation>Bật</translation>
+        <translation type="vanished">Bật</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -15544,11 +15552,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     </message>
     <message>
         <source>Enable</source>
-        <translation>Bật</translation>
+        <translation type="vanished">Bật</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Hình ảnh</translation>
+        <translation type="vanished">Hình ảnh</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -15705,11 +15713,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Bị hủy bỏ</translation>
+        <translation type="vanished">Bị hủy bỏ</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Tải xuống đã bị dừng bởi người dùng.</translation>
+        <translation type="vanished">Tải xuống đã bị dừng bởi người dùng.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -15719,7 +15727,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -15743,7 +15751,7 @@ Bạn có muốn tiếp tục?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Cập nhật gói tài nguyên đã bị hủy bỏ!</translation>
+        <translation type="vanished">Cập nhật gói tài nguyên đã bị hủy bỏ!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -15773,7 +15781,7 @@ Bạn có muốn tiếp tục?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Bạn đang xóa metadata của %1 gói tài nguyên.
+        <translation type="vanished">Bạn đang xóa metadata của %1 gói tài nguyên.
 Bạn có chắc?</translation>
     </message>
     <message>
@@ -15853,7 +15861,7 @@ Bạn có chắc?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -16163,15 +16171,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Đã hủy tải lên ảnh chụp màn hình</translation>
+        <translation type="vanished">Đã hủy tải lên ảnh chụp màn hình</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tác vụ đã bị huỷ bởi người dùng.</translation>
+        <translation type="vanished">Tác vụ đã bị huỷ bởi người dùng.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -16188,10 +16196,19 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Bạn đang chuẩn bị xóa %1 ảnh chụp màn hình.
+        <translation type="vanished">Bạn đang chuẩn bị xóa %1 ảnh chụp màn hình.
 Nó chắc chắn sẽ biến mất vĩnh viễn.
 
 Bạn chắc chứ?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -16517,11 +16534,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Bị hủy bỏ</translation>
+        <translation type="vanished">Bị hủy bỏ</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Tải xuống đã bị dừng bởi người dùng.</translation>
+        <translation type="vanished">Tải xuống đã bị dừng bởi người dùng.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -16531,7 +16548,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -16555,7 +16572,7 @@ Bạn có muốn tiếp tục?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Trình cập nhật gói shader đã bị hủy bỏ!</translation>
+        <translation type="vanished">Trình cập nhật gói shader đã bị hủy bỏ!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -16585,7 +16602,7 @@ Bạn có muốn tiếp tục?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Bạn đang xóa metadata cho %1 gói shader.
+        <translation type="vanished">Bạn đang xóa metadata cho %1 gói shader.
 Bạn có chắc?</translation>
     </message>
     <message>
@@ -16598,7 +16615,7 @@ Bạn có chắc?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Đang xoá skin</translation>
+        <translation type="vanished">Đang xoá skin</translation>
     </message>
 </context>
 <context>
@@ -16858,7 +16875,7 @@ Bạn có chắc?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>Xử lý phản hồi lấy UUID người dùng thất bại</translation>
+        <translation type="vanished">Xử lý phản hồi lấy UUID người dùng thất bại</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -16867,7 +16884,7 @@ Bạn có chắc?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>Xử lý phản hồi lấy profile người dùng thất bại</translation>
+        <translation type="vanished">Xử lý phản hồi lấy profile người dùng thất bại</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -16892,7 +16909,7 @@ Bạn có chắc?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Đang tải lên skin</translation>
+        <translation type="vanished">Đang tải lên skin</translation>
     </message>
 </context>
 <context>
@@ -17031,7 +17048,7 @@ Bạn có chắc?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Giải nén modpack thất bại</translation>
+        <translation type="vanished">Giải nén modpack thất bại</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -17097,7 +17114,7 @@ Bạn có chắc?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Giải nén modpack thất bại</translation>
+        <translation type="vanished">Giải nén modpack thất bại</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -17114,15 +17131,15 @@ Bạn có chắc?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Không thể mở tệp &quot;bin/modpack.jar&quot;!</translation>
+        <translation type="vanished">Không thể mở tệp &quot;bin/modpack.jar&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Không thể mở &quot;fmlversion.properties&quot;!</translation>
+        <translation type="vanished">Không thể mở &quot;fmlversion.properties&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Không thể mở &quot;version.json&quot;!</translation>
+        <translation type="vanished">Không thể mở &quot;version.json&quot;!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -17147,7 +17164,7 @@ Bạn có chắc?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Không thể mở &quot;forgeversion.properties&quot;</translation>
+        <translation type="vanished">Không thể mở &quot;forgeversion.properties&quot;</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -17236,11 +17253,11 @@ Thiếu inheritFrom</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Bật</translation>
+        <translation type="vanished">Bật</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Hình ảnh</translation>
+        <translation type="vanished">Hình ảnh</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -17379,11 +17396,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Bị hủy bỏ</translation>
+        <translation type="vanished">Bị hủy bỏ</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Tải xuống đã bị dừng bởi người dùng.</translation>
+        <translation type="vanished">Tải xuống đã bị dừng bởi người dùng.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -17393,7 +17410,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hủy bỏ</translation>
+        <translation type="vanished">Hủy bỏ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -17417,7 +17434,7 @@ Bạn có muốn tiếp tục?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Trình cập nhật gói hình ảnh đã bị hủy bỏ!</translation>
+        <translation type="vanished">Trình cập nhật gói hình ảnh đã bị hủy bỏ!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -17447,7 +17464,7 @@ Bạn có muốn tiếp tục?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Bạn đang xóa metadata của %1 gói hình ảnh.
+        <translation type="vanished">Bạn đang xóa metadata của %1 gói hình ảnh.
 Bạn có chắc?</translation>
     </message>
 </context>
@@ -18090,7 +18107,7 @@ Hãy thay đổi phiên bản Java cho bản cài đặt này với các phiên 
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Không thể tải lên hồ sơ phiên bản.</translation>
+        <translation type="vanished">Không thể tải lên hồ sơ phiên bản.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -18443,30 +18460,30 @@ Vui lòng thêm tài khoản Mojang hoặc Minecraft của bạn.</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Tùy chỉnh hành động thanh công cụ</translation>
+        <translation type="vanished">Tùy chỉnh hành động thanh công cụ</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Thế giới này được liên kết tượng trưng từ đâu đó.</translation>
+        <translation type="vanished">Thế giới này được liên kết tượng trưng từ đâu đó.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Thế giới này được liên kết cứng ở đâu đó.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Cảnh báo: Thế giới này được liên kết tượng trưng từ đâu đó. Chỉnh sửa nó cũng sẽ chỉnh sửa bản gốc.
+        <translation type="vanished">Cảnh báo: Thế giới này được liên kết tượng trưng từ đâu đó. Chỉnh sửa nó cũng sẽ chỉnh sửa bản gốc.
 Đường dẫn gốc: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Cảnh báo: Thế giới này được liên kết cứng ở đâu đó. Chỉnh sửa nó cũng sẽ chỉnh sửa bản gốc.</translation>
+        <translation type="vanished">Cảnh báo: Thế giới này được liên kết cứng ở đâu đó. Chỉnh sửa nó cũng sẽ chỉnh sửa bản gốc.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -18503,7 +18520,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Thông tin</translation>
+        <translation type="vanished">Thông tin</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -18527,7 +18544,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Thông tin và cảnh báo về thế giới.</translation>
+        <translation type="vanished">Thông tin và cảnh báo về thế giới.</translation>
     </message>
 </context>
 <context>
@@ -18568,7 +18585,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -18653,26 +18670,26 @@ Bạn chắc chắn muốn tiếp tục chứ?</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Mở thế giới trong MCEdit</translation>
+        <translation type="vanished">Mở thế giới trong MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>Không tìm thấy MCEdit được thiết lập!</translation>
+        <translation type="vanished">Không tìm thấy MCEdit được thiết lập!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>Bạn chưa thiết lập MCEdit hoặc nó đã bị di chuyển.
+        <translation type="vanished">Bạn chưa thiết lập MCEdit hoặc nó đã bị di chuyển.
 Bạn có thể thiết lập nó trong cài đặt chung.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit không khởi động được!</translation>
+        <translation type="vanished">MCEdit không khởi động được!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit không khởi động được.
+        <translation type="vanished">MCEdit không khởi động được.
 Có thể cần phải cài đặt lại nó.</translation>
     </message>
     <message>

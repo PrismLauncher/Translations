@@ -1517,7 +1517,7 @@ Některé verze Minecraftu se nemusí spustit.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Nalezeny všechny mody</translation>
+        <translation type="vanished">Nalezeny všechny mody</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1605,11 +1605,11 @@ Některé verze Minecraftu se nemusí spustit.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Přidávání cape</translation>
+        <translation type="vanished">Přidávání cape</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Odstraňování cape</translation>
+        <translation type="vanished">Odstraňování cape</translation>
     </message>
 </context>
 <context>
@@ -2196,7 +2196,7 @@ Některé verze Minecraftu se nemusí spustit.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Přikaz před spuštěním běží před spuštěním instance a příkaz po ukončení po jejím ukončení.&lt;/p&gt;&lt;p&gt;Oba příkazy poběží v pracovním adresáři launcheru s extra proměnnými prostředí:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Název instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID instance (název její složky)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolutní cesta instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolutní cesta Minecraftu&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary použité při spuštění&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parametry použité pro spuštění (varování: nebude fungovat správně, pokud argumenty obsahují mezery)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Příkaz wrapperu umožnuje spuštění s použitím wrapper programu (např. &apos;optirun&apos; v Linuxu)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Přikaz před spuštěním běží před spuštěním instance a příkaz po ukončení po jejím ukončení.&lt;/p&gt;&lt;p&gt;Oba příkazy poběží v pracovním adresáři launcheru s extra proměnnými prostředí:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Název instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID instance (název její složky)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolutní cesta instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolutní cesta Minecraftu&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary použité při spuštění&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parametry použité pro spuštění (varování: nebude fungovat správně, pokud argumenty obsahují mezery)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Příkaz wrapperu umožnuje spuštění s použitím wrapper programu (např. &apos;optirun&apos; v Linuxu)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2335,18 +2335,18 @@ Některé verze Minecraftu se nemusí spustit.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Nerozpoznaný</translation>
+        <translation type="vanished">Nerozpoznaný</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Povolit</translation>
+        <translation type="vanished">Povolit</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Obrázek</translation>
+        <translation type="vanished">Obrázek</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2493,11 +2493,11 @@ Jste si jisti?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Přerušeno</translation>
+        <translation type="vanished">Přerušeno</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Stahování bylo přerušeno uživatelem.</translation>
+        <translation type="vanished">Stahování bylo přerušeno uživatelem.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2508,7 +2508,7 @@ Jste si jisti?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2532,7 +2532,7 @@ Opravdu chcete provést tuto akci?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Aktualizace datových balíčků byla přerušena!</translation>
+        <translation type="vanished">Aktualizace datových balíčků byla přerušena!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2562,7 +2562,7 @@ Opravdu chcete provést tuto akci?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Chystáte se odstranit metadata u %1 datových balíčků.
+        <translation type="vanished">Chystáte se odstranit metadata u %1 datových balíčků.
 Jste si jisti?</translation>
     </message>
 </context>
@@ -2856,7 +2856,7 @@ Tuto instanci nelze spustit, protože některé knihovny chybí nebo ještě neb
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
 </context>
 <context>
@@ -3043,15 +3043,15 @@ Tuto instanci nelze spustit, protože některé knihovny chybí nebo ještě neb
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Úloha přerušena</translation>
+        <translation type="vanished">Úloha přerušena</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Úloha byla přerušena uživatelem.</translation>
+        <translation type="vanished">Úloha byla přerušena uživatelem.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
 </context>
 <context>
@@ -3412,7 +3412,7 @@ Tuto instanci nelze spustit, protože některé knihovny chybí nebo ještě neb
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Chystáte se odstranit %1 položek.
+        <translation type="vanished">Chystáte se odstranit %1 položek.
 Tato akce může být trvalá a tyto položky ze složky zmizí.
 
 Jste si jisti?</translation>
@@ -3422,7 +3422,7 @@ Jste si jisti?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>Chystáte se odstranit %n položku.
 Tato akce může být trvalá a tato položka ze složky zmizí.
 
@@ -3526,11 +3526,11 @@ Opravdu to chcete udělat?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 nainstalováno, %2 povoleno, %3 vybráno)</translation>
+        <translation> (%1 nainstalováno, %2 povoleno, %3 vybráno)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 nainstalováno, %2 povoleno)</translation>
+        <translation> (%1 nainstalováno, %2 povoleno)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3544,7 +3544,7 @@ Jste si jisti, že to chcete udělat?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 nainstalováno, %2 vybráno)</translation>
+        <translation type="vanished"> (%1 nainstalováno, %2 vybráno)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3607,7 +3607,7 @@ Jste si jisti, že to chcete udělat?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3744,21 +3744,21 @@ Jste si jisti, že to chcete udělat?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>Aplikace MCEdit</translation>
+        <translation type="vanished">Aplikace MCEdit</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>Složka MCEdit</translation>
+        <translation type="vanished">Složka MCEdit</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Chyba při kontrole instalace MCEdit:↵
+        <translation type="vanished">Chyba při kontrole instalace MCEdit:↵
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>Instalace MCEdit se zdá v pořádku</translation>
+        <translation type="vanished">Instalace MCEdit se zdá v pořádku</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3784,7 +3784,7 @@ Jste si jisti, že to chcete udělat?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Nelze rozbalit „%1“ do „%2“</translation>
+        <translation type="vanished">Nelze rozbalit „%1“ do „%2“</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4709,7 +4709,7 @@ POZNÁMKA: Před aktualizací se ujistěte, že jste si vytvořili zálohu důle
     </message>
     <message>
         <source>Search...</source>
-        <translation>Hledat...</translation>
+        <translation type="vanished">Hledat...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4777,7 +4777,7 @@ POZNÁMKA: Před aktualizací se ujistěte, že jste si vytvořili zálohu důle
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Nemůžu otevřít soubor %1 pro čtení: %2</translation>
+        <translation type="vanished">Nemůžu otevřít soubor %1 pro čtení: %2</translation>
     </message>
 </context>
 <context>
@@ -4849,7 +4849,7 @@ POZNÁMKA: Před aktualizací se ujistěte, že jste si vytvořili zálohu důle
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -5098,32 +5098,32 @@ Co chcete provést se zavaděčem %2?</translation>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Chyba při vytváření nové instance:
+        <translation type="vanished">Chyba při vytváření nové instance:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Chyba při vytváření nové instance.</translation>
+        <translation type="vanished">Chyba při vytváření nové instance.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Odstraňování starých konfliktních souborů...</translation>
+        <translation type="vanished">Odstraňování starých konfliktních souborů...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Nepodařilo se odstranit staré konfliktní soubory.</translation>
+        <translation type="vanished">Nepodařilo se odstranit staré konfliktní soubory.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Přeskočit</translation>
+        <translation type="vanished">Přeskočit</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Nepodařilo se stáhnout herní soubory: %1</translation>
+        <translation type="vanished">Nepodařilo se stáhnout herní soubory: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Stahování herních souborů</translation>
+        <translation type="vanished">Stahování herních souborů</translation>
     </message>
 </context>
 <context>
@@ -5812,7 +5812,7 @@ Ujistěte se prosím, že maximální hodnota paměti je nižší.</translation>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Nepodařilo se otevřít poskytnutý soubor zip.</translation>
+        <translation type="vanished">Nepodařilo se otevřít poskytnutý soubor zip.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5885,7 +5885,7 @@ Ujistěte se prosím, že maximální hodnota paměti je nižší.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
 </context>
 <context>
@@ -6916,7 +6916,7 @@ Chcete si zahrát demo?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -7185,7 +7185,7 @@ Možná budete muset opravit své mody, protože hra se stále zapisuje do soubo
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Automatické stažení Javy:</translation>
+        <translation type="vanished">&amp;Automatické stažení Javy:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7199,11 +7199,11 @@ Možná budete muset opravit své mody, protože hra se stále zapisuje do soubo
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mody:</translation>
+        <translation type="vanished">&amp;Mody:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Ikony:</translation>
+        <translation type="vanished">&amp;Ikony:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -7227,7 +7227,7 @@ Možná budete muset opravit své mody, protože hra se stále zapisuje do soubo
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Limit opakovaných pokusů:</translation>
+        <translation type="vanished">Limit opakovaných pokusů:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7934,15 +7934,15 @@ Zkuste to prosím znovu.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Veřejný Modpack</translation>
+        <translation type="vanished">Veřejný Modpack</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Modpack třetích stran</translation>
+        <translation type="vanished">Modpack třetích stran</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Soukromý Modpack</translation>
+        <translation type="vanished">Soukromý Modpack</translation>
     </message>
 </context>
 <context>
@@ -8056,11 +8056,11 @@ Zkuste to prosím znovu.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Úloha přerušena</translation>
+        <translation type="vanished">Úloha přerušena</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Úloha byla přerušena uživatelem.</translation>
+        <translation type="vanished">Úloha byla přerušena uživatelem.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8408,11 +8408,11 @@ Důvod:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Nepodařilo se vytvořit soubor</translation>
+        <translation type="vanished">Nepodařilo se vytvořit soubor</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Nepodařilo se přidat:</translation>
+        <translation type="vanished">Nepodařilo se přidat:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8420,11 +8420,11 @@ Důvod:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Nepodařilo se přečíst a zkomprimovat %1</translation>
+        <translation type="vanished">Nepodařilo se přečíst a zkomprimovat %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Vyskytla se chyba souboru zip</translation>
+        <translation type="vanished">Vyskytla se chyba souboru zip</translation>
     </message>
 </context>
 <context>
@@ -8435,7 +8435,7 @@ Důvod:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Nepodařilo se spočítat soubory v archivu</translation>
+        <translation type="vanished">Nepodařilo se spočítat soubory v archivu</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8449,7 +8449,7 @@ Důvod:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Nepodařilo se analyzovat soubor %1</translation>
+        <translation type="vanished">Nepodařilo se analyzovat soubor %1</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8462,7 +8462,7 @@ Důvod:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Nepodařilo se rozbalit soubor %1 do %2</translation>
+        <translation type="vanished">Nepodařilo se rozbalit soubor %1 do %2</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8493,7 +8493,7 @@ Důvod:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Úloha přerušena</translation>
+        <translation type="vanished">Úloha přerušena</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8687,7 +8687,7 @@ Důvod:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Otevře centrální složku s mody v souborovém prohlížeči.</translation>
+        <translation type="vanished">Otevře centrální složku s mody v souborovém prohlížeči.</translation>
     </message>
     <message>
         <source>Dele&amp;te Instance</source>
@@ -8938,7 +8938,7 @@ Důvod:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Instance</translation>
+        <translation type="vanished">&amp;Instance</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8947,11 +8947,11 @@ Důvod:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>&amp;Kořenová složka launcheru</translation>
+        <translation type="vanished">&amp;Kořenová složka launcheru</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Centrální mody</translation>
+        <translation type="vanished">&amp;Centrální mody</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8965,7 +8965,7 @@ Důvod:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Ikony instancí</translation>
+        <translation type="vanished">Ikony instancí</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -8974,7 +8974,7 @@ Důvod:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Protokoly</translation>
+        <translation type="vanished">Protokoly</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -9045,7 +9045,7 @@ Důvod:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>Motiv ik&amp;on</translation>
+        <translation type="vanished">Motiv ik&amp;on</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -9054,7 +9054,7 @@ Důvod:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Balíčky koček</translation>
+        <translation type="vanished">Balíčky koček</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -9063,7 +9063,7 @@ Důvod:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9554,15 +9554,15 @@ Důvod:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Úloha přerušena</translation>
+        <translation type="vanished">Úloha přerušena</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Úloha byla přerušena uživatelem.</translation>
+        <translation type="vanished">Úloha byla přerušena uživatelem.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9871,7 +9871,7 @@ Jste si jisti?</translation>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Nepodařilo se vymazat mezipaměť metadat!
+        <translation type="vanished">Nepodařilo se vymazat mezipaměť metadat!
 Pro ruční vymazání mezipaměti klikněte na Složky -&gt; Otevřít kořenovou složku launcheru a po zavření launcheru odstraňte složku s názvem „meta“
 </translation>
     </message>
@@ -9935,7 +9935,7 @@ Opravdu?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Přejmenovat Instanci</translation>
+        <translation type="vanished">Přejmenovat Instanci</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -10098,15 +10098,15 @@ Lze jej aktualizovat pouze pomocí souboru ve formátu %1
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Úloha přerušena</translation>
+        <translation type="vanished">Úloha přerušena</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Úloha byla přerušena uživatelem.</translation>
+        <translation type="vanished">Úloha byla přerušena uživatelem.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -11395,7 +11395,7 @@ Nejspíše budete muset změnit cestu – pro více informací viz web modifikac
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Složka</translation>
+        <translation type="vanished">Složka</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -11442,11 +11442,11 @@ Varování: Tento zdroj je pevně propojen odjinud. Jeho úpravou se změní i o
     </message>
     <message>
         <source>Enable</source>
-        <translation>Povolit</translation>
+        <translation type="vanished">Povolit</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Obrázek</translation>
+        <translation type="vanished">Obrázek</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -11578,12 +11578,12 @@ Jejich ignorování může rozbít hru.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Potvrdit povolení</translation>
+        <translation type="vanished">Potvrdit povolení</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Povolený mod vyžaduje %n mod.
 </numerusform>
             <numerusform>Povolené mody vyžadují %n mody.
@@ -11595,25 +11595,25 @@ Jejich ignorování může rozbít hru.</translation>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Chcete je také povolit?
+        <translation type="vanished">Chcete je také povolit?
 Jejich ignorování může rozbít hru.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Povolit pouze vybrané</translation>
+        <translation type="vanished">Povolit pouze vybrané</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Povolit vyžadované</translation>
+        <translation type="vanished">Povolit vyžadované</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Potvrdit zakázání</translation>
+        <translation type="vanished">Potvrdit zakázání</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Zakázaný mod je vyžadován %n modem.
 </numerusform>
             <numerusform>Zakázané mody jsou vyžadovány %n mody.
@@ -11625,16 +11625,16 @@ Jejich ignorování může rozbít hru.</translation>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Chcete je také zakázat?
+        <translation type="vanished">Chcete je také zakázat?
 Jejich ignorování může rozbít hru.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Zakázat pouze vybrané</translation>
+        <translation type="vanished">Zakázat pouze vybrané</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Zakázat vyžadované</translation>
+        <translation type="vanished">Zakázat vyžadované</translation>
     </message>
     <message>
         <source>Miecraft Versions</source>
@@ -11864,11 +11864,11 @@ Jejich ignorování může rozbít hru.</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Přerušeno</translation>
+        <translation type="vanished">Přerušeno</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Stahování bylo přerušeno uživatelem.</translation>
+        <translation type="vanished">Stahování bylo přerušeno uživatelem.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11878,7 +11878,7 @@ Jejich ignorování může rozbít hru.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11905,7 +11905,7 @@ Opravdu to chcete udělat?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Aktualizace modů byla přerušena!</translation>
+        <translation type="vanished">Aktualizace modů byla přerušena!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -12058,7 +12058,7 @@ Chcete je zakázat?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Nepodařilo se vytvořit vlastní soubor Minecraft jar.</translation>
+        <translation type="vanished">Nepodařilo se vytvořit vlastní soubor Minecraft jar.</translation>
     </message>
 </context>
 <context>
@@ -12830,31 +12830,31 @@ POZNÁMKA: Před aktualizací se ujistěte, že jste si vytvořili zálohu důle
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Žádám o %1</translation>
+        <translation type="vanished">Žádám o %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>neznámý</translation>
+        <translation type="vanished">neznámý</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Počet požadavků omezen na %n sekundu: Zkuste to znovu po %1</numerusform>
             <numerusform>Počet požadavků omezen na %n sekundy: Zkuste to znovu po %1</numerusform>
             <numerusform>Počet požadavků omezen na %n sekund: Zkuste to znovu po %1</numerusform>
@@ -12863,7 +12863,7 @@ POZNÁMKA: Před aktualizací se ujistěte, že jste si vytvořili zálohu důle
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Počet požadavků omezen: Čekám %n sekundu</numerusform>
             <numerusform>Počet požadavků omezen: Čekám %n sekundy</numerusform>
             <numerusform>Počet požadavků omezen: Čekám %n sekund</numerusform>
@@ -13720,24 +13720,24 @@ Chybová hláška: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>minutí mezipaměti pixmap způsobené vyhazováním byla příliš rychlá, neprovádím nic protože velikost mezipaměti dosáhla limitu</translation>
+        <translation type="vanished">minutí mezipaměti pixmap způsobené vyhazováním byla příliš rychlá, neprovádím nic protože velikost mezipaměti dosáhla limitu</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>minutí mezipaměti pixmap způsobené vyhazováním byla příliš rychlá, zvyšuji velikost mezipaměti na</translation>
+        <translation type="vanished">minutí mezipaměti pixmap způsobené vyhazováním byla příliš rychlá, zvyšuji velikost mezipaměti na</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Vykonávání příkazu po spuštění: %1</translation>
+        <translation type="vanished">Vykonávání příkazu po spuštění: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Příkaz po spuštění selhal s kódem %1.
+        <translation type="vanished">Příkaz po spuštění selhal s kódem %1.
 
 </translation>
     </message>
@@ -13745,7 +13745,7 @@ Chybová hláška: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Příkaz po spuštění byl proveden úspěšně.
+        <translation type="vanished">Příkaz po spuštění byl proveden úspěšně.
 
 </translation>
     </message>
@@ -13754,13 +13754,13 @@ Chybová hláška: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Vykonávání příkazu před spuštěním: %1</translation>
+        <translation type="vanished">Vykonávání příkazu před spuštěním: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Příkaz spuštěný před zapnutím selhal s kódem %1.
+        <translation type="vanished">Příkaz spuštěný před zapnutím selhal s kódem %1.
 
 </translation>
     </message>
@@ -13768,7 +13768,7 @@ Chybová hláška: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Příkaz před spuštěním byl proveden úspěšně.
+        <translation type="vanished">Příkaz před spuštěním byl proveden úspěšně.
 
 </translation>
     </message>
@@ -14664,11 +14664,11 @@ Pokračovat se zkrácením?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Nahrávání protokolů přerušeno</translation>
+        <translation type="vanished">Nahrávání protokolů přerušeno</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Úloha byla přerušena uživatelem.</translation>
+        <translation type="vanished">Úloha byla přerušena uživatelem.</translation>
     </message>
     <message>
         <source>Upload failed</source>
@@ -14751,11 +14751,11 @@ Pokračovat se zkrácením?</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>Nepodařilo se otevřít %1 ke čtení: %2</translation>
+        <translation type="vanished">Nepodařilo se otevřít %1 ke čtení: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>Nepodařilo se zpracovat %1 jako JSON: %2</translation>
+        <translation type="vanished">Nepodařilo se zpracovat %1 jako JSON: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -14819,7 +14819,7 @@ Pokračovat se zkrácením?</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Neplatná verze pořadí souboru, očekávaný %1</translation>
+        <translation type="vanished">Neplatná verze pořadí souboru, očekávaný %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14986,7 +14986,7 @@ Tato zpráva se bude zobrazovat, dokud ji z argumentů JVM neodstraníte.</trans
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Neznámá chyba!</translation>
+        <translation type="vanished">Neznámá chyba!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -15010,11 +15010,11 @@ Tato zpráva se bude zobrazovat, dokud ji z argumentů JVM neodstraníte.</trans
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Cesta je prázná</translation>
+        <translation type="vanished">Cesta je prázná</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Cesta se nezdá být cesta MCEdit</translation>
+        <translation type="vanished">Cesta se nezdá být cesta MCEdit</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -15589,11 +15589,11 @@ Přejete si pokračovat?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Chyba sítě: %1</translation>
+        <translation type="vanished">Chyba sítě: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Chyba: %1 vrátil neočekávaný kód stavu %2 %3</translation>
+        <translation type="vanished">Chyba: %1 vrátil neočekávaný kód stavu %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -15726,7 +15726,7 @@ Chybová hláška: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Neznámý</translation>
+        <translation type="vanished">Neznámý</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -15739,7 +15739,7 @@ Chybová hláška: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>datové balíčky</translation>
+        <translation type="vanished">datové balíčky</translation>
     </message>
 </context>
 <context>
@@ -15747,12 +15747,12 @@ Chybová hláška: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>datové balíčky</translation>
+        <translation type="vanished">datové balíčky</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>datový balíček</translation>
+        <translation type="vanished">datový balíček</translation>
     </message>
 </context>
 <context>
@@ -15760,7 +15760,7 @@ Chybová hláška: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>mody</translation>
+        <translation type="vanished">mody</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -15772,12 +15772,12 @@ Chybová hláška: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>mody</translation>
+        <translation type="vanished">mody</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -15808,7 +15808,7 @@ Chybová hláška: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Vybrali jste %1 zdrojů
+        <translation type="vanished">Vybrali jste %1 zdrojů
 Opravdu chcete zavřít tuto nabídku?</translation>
     </message>
     <message>
@@ -15833,7 +15833,7 @@ Opravdu chcete zavřít tuto nabídku?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -15886,7 +15886,6 @@ Opravdu chcete zavřít tento dialog?</numerusform>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>zdroje</translation>
     </message>
     <message>
@@ -15947,7 +15946,7 @@ Aktualizujte prosím %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>balíčky modifikací</translation>
+        <translation type="vanished">balíčky modifikací</translation>
     </message>
 </context>
 <context>
@@ -15955,12 +15954,12 @@ Aktualizujte prosím %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>balíčky modifikací</translation>
+        <translation type="vanished">balíčky modifikací</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>balíček modifikací</translation>
+        <translation type="vanished">balíček modifikací</translation>
     </message>
 </context>
 <context>
@@ -16092,12 +16091,12 @@ Autor nejspíš zablokoval launchery třetích stran.</translation>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>zdroje</translation>
+        <translation type="vanished">zdroje</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>zdroj</translation>
+        <translation type="vanished">zdroj</translation>
     </message>
 </context>
 <context>
@@ -16105,7 +16104,7 @@ Autor nejspíš zablokoval launchery třetích stran.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>balíčky shaderů</translation>
+        <translation type="vanished">balíčky shaderů</translation>
     </message>
 </context>
 <context>
@@ -16113,12 +16112,12 @@ Autor nejspíš zablokoval launchery třetích stran.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>balíčky shaderů</translation>
+        <translation type="vanished">balíčky shaderů</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>balíček shaderů</translation>
+        <translation type="vanished">balíček shaderů</translation>
     </message>
 </context>
 <context>
@@ -16126,7 +16125,7 @@ Autor nejspíš zablokoval launchery třetích stran.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>balíčky textur</translation>
+        <translation type="vanished">balíčky textur</translation>
     </message>
 </context>
 <context>
@@ -16134,12 +16133,12 @@ Autor nejspíš zablokoval launchery třetích stran.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>balíčky textur</translation>
+        <translation type="vanished">balíčky textur</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>balíček textur</translation>
+        <translation type="vanished">balíček textur</translation>
     </message>
 </context>
 <context>
@@ -16168,14 +16167,14 @@ Autor nejspíš zablokoval launchery třetích stran.</translation>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Varování: Tento zdroj je symbolicky propojen odjinud. Jeho úpravou se změní i originál.
 Opravdová cesta: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Varování: Tento zdroj je pevně propojen odjinud. Jeho úpravou se změní i originál.</translation>
     </message>
     <message>
@@ -16185,7 +16184,7 @@ Varování: Tento zdroj je pevně propojen odjinud. Jeho úpravou se změní i o
     </message>
     <message>
         <source>Enable</source>
-        <translation>Povolit</translation>
+        <translation type="vanished">Povolit</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -16313,11 +16312,11 @@ Tento zdroj je pevně odkazován odjinud. Jeho úpravou také změníte původn�
     </message>
     <message>
         <source>Enable</source>
-        <translation>Povolit</translation>
+        <translation type="vanished">Povolit</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Obrázek</translation>
+        <translation type="vanished">Obrázek</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -16483,11 +16482,11 @@ Jste si jisti?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Přerušeno</translation>
+        <translation type="vanished">Přerušeno</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Stahování bylo přerušeno uživatelem.</translation>
+        <translation type="vanished">Stahování bylo přerušeno uživatelem.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -16497,7 +16496,7 @@ Jste si jisti?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -16521,7 +16520,7 @@ Jste si jisti, že to chcete udělat?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Aktualizace balíčku modifikací byla přerušena!</translation>
+        <translation type="vanished">Aktualizace balíčku modifikací byla přerušena!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -16551,7 +16550,7 @@ Jste si jisti, že to chcete udělat?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Chystáte se odstranit metadata %1 balíčků modifikací.
+        <translation type="vanished">Chystáte se odstranit metadata %1 balíčků modifikací.
 Jste si jisti?</translation>
     </message>
     <message>
@@ -16631,7 +16630,7 @@ Jste si jisti?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -16983,15 +16982,15 @@ Jste si jisti?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Nahrání snímku zrušeno</translation>
+        <translation type="vanished">Nahrání snímku zrušeno</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Úloha byla přerušena uživatelem.</translation>
+        <translation type="vanished">Úloha byla přerušena uživatelem.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -17008,10 +17007,21 @@ Jste si jisti?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Chystáte se odstranit %1 snímků obrazovky.
+        <translation type="vanished">Chystáte se odstranit %1 snímků obrazovky.
 Tato akce může být trvalá a snímky ze složky zmizí.
 
 Jste si jisti?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -17365,11 +17375,11 @@ Jste si jisti?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Přerušeno</translation>
+        <translation type="vanished">Přerušeno</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Stahování bylo přerušeno uživatelem.</translation>
+        <translation type="vanished">Stahování bylo přerušeno uživatelem.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -17379,7 +17389,7 @@ Jste si jisti?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -17403,7 +17413,7 @@ Jste si jisti, že to chcete udělat?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Aktualizace balíčku shaderů byla přerušena!</translation>
+        <translation type="vanished">Aktualizace balíčku shaderů byla přerušena!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -17433,7 +17443,7 @@ Jste si jisti, že to chcete udělat?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Chystáte se odstranit metadata %1 balíčků shaderů.
+        <translation type="vanished">Chystáte se odstranit metadata %1 balíčků shaderů.
 Jste si jisti?</translation>
     </message>
     <message>
@@ -17446,7 +17456,7 @@ Jste si jisti?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Mazání skinu</translation>
+        <translation type="vanished">Mazání skinu</translation>
     </message>
 </context>
 <context>
@@ -17706,7 +17716,7 @@ Jste si jisti?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>nepodařilo se zpracovat odpověď s uživatelovým UUID</translation>
+        <translation type="vanished">nepodařilo se zpracovat odpověď s uživatelovým UUID</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -17715,7 +17725,7 @@ Jste si jisti?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>nepodařilo se zpracovat odpověď s uživatelovým profilem</translation>
+        <translation type="vanished">nepodařilo se zpracovat odpověď s uživatelovým profilem</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -17740,7 +17750,7 @@ Jste si jisti?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Nahrávání skinu</translation>
+        <translation type="vanished">Nahrávání skinu</translation>
     </message>
 </context>
 <context>
@@ -17902,7 +17912,7 @@ Jste si jisti?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Extrahování modpacku selhalo</translation>
+        <translation type="vanished">Extrahování modpacku selhalo</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -17968,7 +17978,7 @@ Jste si jisti?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Extrahování modpacku selhalo</translation>
+        <translation type="vanished">Extrahování modpacku selhalo</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -17985,15 +17995,15 @@ Jste si jisti?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Nelze otevřít soubor &quot;bin/modpack.jar&quot;!</translation>
+        <translation type="vanished">Nelze otevřít soubor &quot;bin/modpack.jar&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Nelze otevřít &quot;fmlversion.properties&quot;!</translation>
+        <translation type="vanished">Nelze otevřít &quot;fmlversion.properties&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Nelze otevřít &quot;version.json&quot;!</translation>
+        <translation type="vanished">Nelze otevřít &quot;version.json&quot;!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -18018,7 +18028,7 @@ Jste si jisti?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Nelze otevřít &quot;forgeversion.properties&quot;</translation>
+        <translation type="vanished">Nelze otevřít &quot;forgeversion.properties&quot;</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -18107,11 +18117,11 @@ chybí inheritsFrom</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Povolit</translation>
+        <translation type="vanished">Povolit</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Obrázek</translation>
+        <translation type="vanished">Obrázek</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -18259,11 +18269,11 @@ Jste si jisti?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Přerušeno</translation>
+        <translation type="vanished">Přerušeno</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Stahování bylo přerušeno uživatelem.</translation>
+        <translation type="vanished">Stahování bylo přerušeno uživatelem.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -18273,7 +18283,7 @@ Jste si jisti?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Přerušit</translation>
+        <translation type="vanished">Přerušit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -18297,7 +18307,7 @@ Jste si jisti, že to chcete udělat?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Aktualizace balíčků textur byla přerušena!</translation>
+        <translation type="vanished">Aktualizace balíčků textur byla přerušena!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -18327,7 +18337,7 @@ Jste si jisti, že to chcete udělat?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Chystáte se odstranit metadata %1 balíčků textur.
+        <translation type="vanished">Chystáte se odstranit metadata %1 balíčků textur.
 Jste si jisti?</translation>
     </message>
 </context>
@@ -19006,7 +19016,7 @@ Prosím vyberte jednu z následujících verzí Javy pro tuto instanci:</transla
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Nemohl se načíst profil instance.</translation>
+        <translation type="vanished">Nemohl se načíst profil instance.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -19375,30 +19385,30 @@ Prosím, přidejte svůj Mojang nebo Minecraft účet.</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Přizpůsobit akce lišty nástrojů</translation>
+        <translation type="vanished">Přizpůsobit akce lišty nástrojů</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Tento svět je symbolicky propojen odjinud.</translation>
+        <translation type="vanished">Tento svět je symbolicky propojen odjinud.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Tento svět je pevně propojen odjinud.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Varování: Tento svět je symbolicky propojen odjinud. Jeho úpravou se změní i originál.
+        <translation type="vanished">Varování: Tento svět je symbolicky propojen odjinud. Jeho úpravou se změní i originál.
 Opravdová cesta: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Varování: Tento svět je pevně propojen odjinud. Jeho úpravou se změní i originál.</translation>
+        <translation type="vanished">Varování: Tento svět je pevně propojen odjinud. Jeho úpravou se změní i originál.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -19436,7 +19446,7 @@ Kanonická cesta: %1</translation>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Informace</translation>
+        <translation type="vanished">Informace</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -19460,7 +19470,7 @@ Kanonická cesta: %1</translation>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Informace a varování o světě.</translation>
+        <translation type="vanished">Informace a varování o světě.</translation>
     </message>
 </context>
 <context>
@@ -19501,7 +19511,7 @@ Kanonická cesta: %1</translation>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -19586,26 +19596,26 @@ Přejete si pokračovat?</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Otevřít svět v programu MCEdit</translation>
+        <translation type="vanished">Otevřít svět v programu MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>MCEdit nebyl nalezen nebo nastaven!</translation>
+        <translation type="vanished">MCEdit nebyl nalezen nebo nastaven!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>Nemáte nastavený MCEdit nebo byl přesunut.
+        <translation type="vanished">Nemáte nastavený MCEdit nebo byl přesunut.
 Mužete ho nastavit v globálním nastavení.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>Příkaz se nepodařilo spustit!</translation>
+        <translation type="vanished">Příkaz se nepodařilo spustit!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>Nepodařílo se spustit MCEdit.
+        <translation type="vanished">Nepodařílo se spustit MCEdit.
 Možná je nutné ho přeinstalovat.</translation>
     </message>
     <message>

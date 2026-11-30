@@ -1409,7 +1409,7 @@ You may solve this issue by remounting /tmp as &apos;exec&apos; or setting the j
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Сите модови се пронајдени</translation>
+        <translation type="vanished">Сите модови се пронајдени</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1489,11 +1489,11 @@ You may solve this issue by remounting /tmp as &apos;exec&apos; or setting the j
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Опремување наметка</translation>
+        <translation type="vanished">Опремување наметка</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Отстранување наметка</translation>
+        <translation type="vanished">Отстранување наметка</translation>
     </message>
 </context>
 <context>
@@ -2076,7 +2076,7 @@ You may solve this issue by remounting /tmp as &apos;exec&apos; or setting the j
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Командата пред стартување се извршува пред да се стартува примерот, а командата по излегувањето ќе се извршува откако ќе излезе.&lt;/p&gt;&lt;p&gt;Двете ќе бидат извршени во работната папка на фрлачот со дополнителни средства. променливи на околината:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Име на примерокот&lt;/li&gt;&lt;li&gt;$INST_ID - ID на примерокот (името на неговата папка)&lt;/li&gt;&lt;li&gt;$INST_DIR - апсолутно патека на примерот&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - апсолутна патека на Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Јава бинарна користена за стартување&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - параметри на командната линија што се користат за стартување (предупредување: нема да работи правилно ако аргументите содржат празни места)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Командата Wrapper дозволува стартување со помош на дополнителна програма за обвивка (како „optirun“ на Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Командата пред стартување се извршува пред да се стартува примерот, а командата по излегувањето ќе се извршува откако ќе излезе.&lt;/p&gt;&lt;p&gt;Двете ќе бидат извршени во работната папка на фрлачот со дополнителни средства. променливи на околината:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Име на примерокот&lt;/li&gt;&lt;li&gt;$INST_ID - ID на примерокот (името на неговата папка)&lt;/li&gt;&lt;li&gt;$INST_DIR - апсолутно патека на примерот&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - апсолутна патека на Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Јава бинарна користена за стартување&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - параметри на командната линија што се користат за стартување (предупредување: нема да работи правилно ако аргументите содржат празни места)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Командата Wrapper дозволува стартување со помош на дополнителна програма за обвивка (како „optirun“ на Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2211,18 +2211,18 @@ You may solve this issue by remounting /tmp as &apos;exec&apos; or setting the j
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Непрепознаено</translation>
+        <translation type="vanished">Непрепознаено</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Овозможи</translation>
+        <translation type="vanished">Овозможи</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Слика</translation>
+        <translation type="vanished">Слика</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2343,11 +2343,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Прекинато</translation>
+        <translation type="vanished">Прекинато</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Корисникот го запре преземањето.</translation>
+        <translation type="vanished">Корисникот го запре преземањето.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2358,7 +2358,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2382,7 +2382,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Ажурирањето на пакетите со податоци е прекинато!</translation>
+        <translation type="vanished">Ажурирањето на пакетите со податоци е прекинато!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2412,7 +2412,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Ќе ги отстраните метаподатоците за %1 пакети со податоци.
+        <translation type="vanished">Ќе ги отстраните метаподатоците за %1 пакети со податоци.
 Дали сте сигурни?</translation>
     </message>
 </context>
@@ -2669,7 +2669,7 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
 </context>
 <context>
@@ -2800,15 +2800,15 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Задачата е прекината</translation>
+        <translation type="vanished">Задачата е прекината</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Корисникот ја прекина задачата.</translation>
+        <translation type="vanished">Корисникот ја прекина задачата.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
 </context>
 <context>
@@ -3112,10 +3112,21 @@ This instance cannot be launched because some libraries are missing or have not 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Ќе отстраните %1 ставки.
+        <translation type="vanished">Ќе отстраните %1 ставки.
 Ова може да е трајно и тие ќе исчезнат од папката.
 
 Дали сте сигурни?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to remove the folder &quot;%1&quot;.
@@ -3126,6 +3137,14 @@ Are you sure?</source>
 Ова може да е трајно и таа ќе исчезне од надредената папка.
 
 Дали сте сигурни?</translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled, %3 selected)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="271"/>
@@ -3206,7 +3225,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (инсталирани %1, избрани %2)</translation>
+        <translation type="vanished"> (инсталирани %1, избрани %2)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3269,7 +3288,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3392,21 +3411,21 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>Апликација MCEdit</translation>
+        <translation type="vanished">Апликација MCEdit</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>Папка на MCEdit</translation>
+        <translation type="vanished">Папка на MCEdit</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Грешка при проверка на инсталацијата на MCEdit:
+        <translation type="vanished">Грешка при проверка на инсталацијата на MCEdit:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>Се чини дека MCEdit е правилно поставен</translation>
+        <translation type="vanished">Се чини дека MCEdit е правилно поставен</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="248"/>
@@ -3428,7 +3447,7 @@ Are you sure you want to do this?</source>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Не може да се распакува нативниот jar „%1“ во „%2“</translation>
+        <translation type="vanished">Не може да се распакува нативниот jar „%1“ во „%2“</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4135,7 +4154,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Search...</source>
-        <translation>Пребарај...</translation>
+        <translation type="vanished">Пребарај...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4203,7 +4222,7 @@ Are you sure you want to do this?</source>
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Датотеката %1 не може да се отвори за читање: %2</translation>
+        <translation type="vanished">Датотеката %1 не може да се отвори за читање: %2</translation>
     </message>
 </context>
 <context>
@@ -4271,7 +4290,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4486,32 +4505,32 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Грешка при создавање нова инстанца:
+        <translation type="vanished">Грешка при создавање нова инстанца:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Грешка при создавање нова инстанца.</translation>
+        <translation type="vanished">Грешка при создавање нова инстанца.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Се отстрануваат старите датотеки што се во конфликт...</translation>
+        <translation type="vanished">Се отстрануваат старите датотеки што се во конфликт...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Не успеа отстранувањето на старите датотеки што се во конфликт.</translation>
+        <translation type="vanished">Не успеа отстранувањето на старите датотеки што се во конфликт.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Прескокни</translation>
+        <translation type="vanished">Прескокни</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Не може да се преземат датотеките на играта: %1</translation>
+        <translation type="vanished">Не може да се преземат датотеките на играта: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Се преземаат датотеките на играта</translation>
+        <translation type="vanished">Се преземаат датотеките на играта</translation>
     </message>
 </context>
 <context>
@@ -4759,7 +4778,7 @@ What would you like to do with %2?</source>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Дадената zip-датотека не може да се отвори.</translation>
+        <translation type="vanished">Дадената zip-датотека не може да се отвори.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -4828,7 +4847,7 @@ What would you like to do with %2?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
 </context>
 <context>
@@ -5515,7 +5534,7 @@ You can change the Java version in the settings later.
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -5674,11 +5693,11 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Модови:</translation>
+        <translation type="vanished">&amp;Модови:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Икони:</translation>
+        <translation type="vanished">&amp;Икони:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="352"/>
@@ -5732,7 +5751,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Автоматско преземање Java:</translation>
+        <translation type="vanished">&amp;Автоматско преземање Java:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -5791,7 +5810,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Граница на обиди:</translation>
+        <translation type="vanished">Граница на обиди:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -6199,15 +6218,15 @@ Please try again.</source>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Јавен модпак</translation>
+        <translation type="vanished">Јавен модпак</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Модпак од трета страна</translation>
+        <translation type="vanished">Модпак од трета страна</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Приватен модпак</translation>
+        <translation type="vanished">Приватен модпак</translation>
     </message>
 </context>
 <context>
@@ -6301,11 +6320,11 @@ Please try again.</source>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Задачата е прекината</translation>
+        <translation type="vanished">Задачата е прекината</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Корисникот ја прекина задачата.</translation>
+        <translation type="vanished">Корисникот ја прекина задачата.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -6576,26 +6595,26 @@ Reason:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Датотеката не може да се создаде</translation>
+        <translation type="vanished">Датотеката не може да се создаде</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Не може да се додаде:</translation>
+        <translation type="vanished">Не може да се додаде:</translation>
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>%1 не може да се прочита и компресира</translation>
+        <translation type="vanished">%1 не може да се прочита и компресира</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Се појави грешка со zip</translation>
+        <translation type="vanished">Се појави грешка со zip</translation>
     </message>
 </context>
 <context>
     <name>MMCZip::ExtractZipTask</name>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Не успеа набројувањето на датотеките во архивата</translation>
+        <translation type="vanished">Не успеа набројувањето на датотеките во архивата</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -6609,7 +6628,7 @@ Reason:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Не успеа парсирањето на датотеката %1</translation>
+        <translation type="vanished">Не успеа парсирањето на датотеката %1</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="89"/>
@@ -6618,7 +6637,7 @@ Reason:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Не успеа распакувањето на датотеката %1 во %2</translation>
+        <translation type="vanished">Не успеа распакувањето на датотеката %1 во %2</translation>
     </message>
 </context>
 <context>
@@ -6641,7 +6660,7 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Задачата е прекината</translation>
+        <translation type="vanished">Задачата е прекината</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -6801,7 +6820,7 @@ Reason:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Отвори ја централната папка со модови во управувачот со датотеки.</translation>
+        <translation type="vanished">Отвори ја централната папка со модови во управувачот со датотеки.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="607"/>
@@ -6855,7 +6874,7 @@ Reason:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Инстанци</translation>
+        <translation type="vanished">&amp;Инстанци</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -6864,11 +6883,11 @@ Reason:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>&amp;Основна папка на стартерот</translation>
+        <translation type="vanished">&amp;Основна папка на стартерот</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp;Централни модови</translation>
+        <translation type="vanished">&amp;Централни модови</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -6882,7 +6901,7 @@ Reason:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Икони на инстанци</translation>
+        <translation type="vanished">Икони на инстанци</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -6891,7 +6910,7 @@ Reason:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Дневници</translation>
+        <translation type="vanished">Дневници</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -6977,7 +6996,7 @@ Reason:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>&amp;Тема на икони</translation>
+        <translation type="vanished">&amp;Тема на икони</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -6986,7 +7005,7 @@ Reason:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Пакети со мачки</translation>
+        <translation type="vanished">Пакети со мачки</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -6995,7 +7014,7 @@ Reason:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -7365,15 +7384,15 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Задачата е прекината</translation>
+        <translation type="vanished">Задачата е прекината</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Корисникот ја прекина задачата.</translation>
+        <translation type="vanished">Корисникот ја прекина задачата.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="956"/>
@@ -7489,7 +7508,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Чистењето на кешот на метаподатоци не успеа!
+        <translation type="vanished">Чистењето на кешот на метаподатоци не успеа!
 За рачно да го исчистите кешот, притиснете Папки -&gt; Основна папка на стартерот, па откако ќе го затворите стартерот, избришете ја папката со име „meta“
 </translation>
     </message>
@@ -7605,7 +7624,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Преименувај инстанца</translation>
+        <translation type="vanished">Преименувај инстанца</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -7731,15 +7750,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Задачата е прекината</translation>
+        <translation type="vanished">Задачата е прекината</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Корисникот ја прекина задачата.</translation>
+        <translation type="vanished">Корисникот ја прекина задачата.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -8654,7 +8673,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Папка</translation>
+        <translation type="vanished">Папка</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -8678,11 +8697,11 @@ It is most likely you will need to change the path - please refer to the mod&apo
     </message>
     <message>
         <source>Enable</source>
-        <translation>Овозможи</translation>
+        <translation type="vanished">Овозможи</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Слика</translation>
+        <translation type="vanished">Слика</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -8861,12 +8880,12 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Потврди овозможување</translation>
+        <translation type="vanished">Потврди овозможување</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Овозможените модови бараат %n мод.
 </numerusform>
             <numerusform>Овозможените модови бараат %n модови.
@@ -8878,25 +8897,25 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Дали сакате да ги овозможите и нив?
+        <translation type="vanished">Дали сакате да ги овозможите и нив?
 Ако ги игнорирате, играта може да се расипе.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Овозможи само избраните</translation>
+        <translation type="vanished">Овозможи само избраните</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Овозможи ги и потребните</translation>
+        <translation type="vanished">Овозможи ги и потребните</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Потврди оневозможување</translation>
+        <translation type="vanished">Потврди оневозможување</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Оневозможените модови ги бара %n мод.
 </numerusform>
             <numerusform>Оневозможените модови ги бараат %n модови.
@@ -8908,16 +8927,16 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Дали сакате да ги оневозможите и нив?
+        <translation type="vanished">Дали сакате да ги оневозможите и нив?
 Ако ги игнорирате, играта може да се расипе.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Оневозможи само избраните</translation>
+        <translation type="vanished">Оневозможи само избраните</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Оневозможи ги и потребните</translation>
+        <translation type="vanished">Оневозможи ги и потребните</translation>
     </message>
 </context>
 <context>
@@ -9003,11 +9022,11 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Прекинато</translation>
+        <translation type="vanished">Прекинато</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Корисникот го запре преземањето.</translation>
+        <translation type="vanished">Корисникот го запре преземањето.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -9017,7 +9036,7 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -9044,7 +9063,7 @@ Are you sure you want to do this?</oldsource>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Ажурирањето на модовите е прекинато!</translation>
+        <translation type="vanished">Ажурирањето на модовите е прекинато!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -9149,7 +9168,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Не успеа создавањето на прилагодената jar-датотека на Minecraft.</translation>
+        <translation type="vanished">Не успеа создавањето на прилагодената jar-датотека на Minecraft.</translation>
     </message>
 </context>
 <context>
@@ -9521,31 +9540,31 @@ Please update %1!</source>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Се бара %1</translation>
+        <translation type="vanished">Се бара %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>непознато</translation>
+        <translation type="vanished">непознато</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1/с (%2)</translation>
+        <translation type="vanished">%1/с (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Ограничување на барањата за %n секунда: обидете се повторно по %1</numerusform>
             <numerusform>Ограничување на барањата за %n секунди: обидете се повторно по %1</numerusform>
             <numerusform>Ограничување на барањата за %n секунди: обидете се повторно по %1</numerusform>
@@ -9554,7 +9573,7 @@ Please update %1!</source>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Ограничување на барањата: се чека %n секунда</numerusform>
             <numerusform>Ограничување на барањата: се чекаат %n секунди</numerusform>
             <numerusform>Ограничување на барањата: се чекаат %n секунди</numerusform>
@@ -10269,24 +10288,24 @@ Are you sure?</source>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>промашувањата во кешот на pixmap поради исфрлање се случија пребрзо, ништо не се прави бидејќи кешот ја достигна својата граница</translation>
+        <translation type="vanished">промашувањата во кешот на pixmap поради исфрлање се случија пребрзо, ништо не се прави бидејќи кешот ја достигна својата граница</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>промашувањата во кешот на pixmap поради исфрлање се случија пребрзо, големината на кешот се зголемува на</translation>
+        <translation type="vanished">промашувањата во кешот на pixmap поради исфрлање се случија пребрзо, големината на кешот се зголемува на</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Се извршува командата по стартувањето: %1</translation>
+        <translation type="vanished">Се извршува командата по стартувањето: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Командата по стартувањето не успеа со код %1.
+        <translation type="vanished">Командата по стартувањето не успеа со код %1.
 
 </translation>
     </message>
@@ -10294,7 +10313,7 @@ Are you sure?</source>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Командата по стартувањето се изврши успешно.
+        <translation type="vanished">Командата по стартувањето се изврши успешно.
 
 </translation>
     </message>
@@ -10303,13 +10322,13 @@ Are you sure?</source>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Се извршува командата пред стартувањето: %1</translation>
+        <translation type="vanished">Се извршува командата пред стартувањето: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Командата пред стартувањето не успеа со код %1.
+        <translation type="vanished">Командата пред стартувањето не успеа со код %1.
 
 </translation>
     </message>
@@ -10317,7 +10336,7 @@ Are you sure?</source>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Командата пред стартувањето се изврши успешно.
+        <translation type="vanished">Командата пред стартувањето се изврши успешно.
 
 </translation>
     </message>
@@ -11096,11 +11115,11 @@ Proceed with truncation?</source>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Прикачувањето на дневниците е прекинато</translation>
+        <translation type="vanished">Прикачувањето на дневниците е прекинато</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Корисникот ја прекина задачата.</translation>
+        <translation type="vanished">Корисникот ја прекина задачата.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="164"/>
@@ -11175,11 +11194,11 @@ Proceed with truncation?</source>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>%1 не може да се отвори за читање: %2</translation>
+        <translation type="vanished">%1 не може да се отвори за читање: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>%1 не може да се парсира како json: %2</translation>
+        <translation type="vanished">%1 не може да се парсира како json: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -11243,7 +11262,7 @@ Proceed with truncation?</source>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Неважечка верзија на датотеката за редослед, се очекува %1</translation>
+        <translation type="vanished">Неважечка верзија на датотеката за редослед, се очекува %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -11357,7 +11376,7 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Непозната верзија на форматот!</translation>
+        <translation type="vanished">Непозната верзија на форматот!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -11377,11 +11396,11 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Патеката е празна</translation>
+        <translation type="vanished">Патеката е празна</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Патеката не изгледа како патека на MCEdit</translation>
+        <translation type="vanished">Патеката не изгледа како патека на MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="17"/>
@@ -11896,11 +11915,11 @@ Do you wish to proceed?</source>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Мрежна грешка: %1</translation>
+        <translation type="vanished">Мрежна грешка: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Грешка: %1 врати неочекуван статусен код %2 %3</translation>
+        <translation type="vanished">Грешка: %1 врати неочекуван статусен код %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -12033,7 +12052,7 @@ Error message: %3</source>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Непознато</translation>
+        <translation type="vanished">Непознато</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -12046,7 +12065,7 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>пакети со податоци</translation>
+        <translation type="vanished">пакети со податоци</translation>
     </message>
 </context>
 <context>
@@ -12054,12 +12073,12 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>пакети со податоци</translation>
+        <translation type="vanished">пакети со податоци</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>пакет со податоци</translation>
+        <translation type="vanished">пакет со податоци</translation>
     </message>
 </context>
 <context>
@@ -12067,7 +12086,7 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>модови</translation>
+        <translation type="vanished">модови</translation>
     </message>
 </context>
 <context>
@@ -12075,12 +12094,12 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>модови</translation>
+        <translation type="vanished">модови</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>мод</translation>
+        <translation type="vanished">мод</translation>
     </message>
 </context>
 <context>
@@ -12103,7 +12122,7 @@ Error message: %3</source>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Имате %1 избрани ресурси.
+        <translation type="vanished">Имате %1 избрани ресурси.
 Дали сте сигурни дека сакате да го затворите овој прозорец?</translation>
     </message>
     <message>
@@ -12128,7 +12147,7 @@ Are you sure you want to close this dialog?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -12181,7 +12200,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>ресурси</translation>
     </message>
     <message>
@@ -12234,7 +12252,7 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>ресурсни пакети</translation>
+        <translation type="vanished">ресурсни пакети</translation>
     </message>
 </context>
 <context>
@@ -12242,12 +12260,12 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>ресурсни пакети</translation>
+        <translation type="vanished">ресурсни пакети</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>ресурсен пакет</translation>
+        <translation type="vanished">ресурсен пакет</translation>
     </message>
 </context>
 <context>
@@ -12379,12 +12397,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>ресурси</translation>
+        <translation type="vanished">ресурси</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>ресурс</translation>
+        <translation type="vanished">ресурс</translation>
     </message>
 </context>
 <context>
@@ -12392,7 +12410,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>шејдер пакети</translation>
+        <translation type="vanished">шејдер пакети</translation>
     </message>
 </context>
 <context>
@@ -12400,12 +12418,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>шејдер пакети</translation>
+        <translation type="vanished">шејдер пакети</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>шејдер пакет</translation>
+        <translation type="vanished">шејдер пакет</translation>
     </message>
 </context>
 <context>
@@ -12413,7 +12431,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>текстурни пакети</translation>
+        <translation type="vanished">текстурни пакети</translation>
     </message>
 </context>
 <context>
@@ -12421,12 +12439,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>текстурни пакети</translation>
+        <translation type="vanished">текстурни пакети</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>текстурен пакет</translation>
+        <translation type="vanished">текстурен пакет</translation>
     </message>
 </context>
 <context>
@@ -12455,14 +12473,14 @@ The author likely blocked third-party launchers.</source>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Предупредување: овој ресурс е симболична врска од друго место. Ако го уредите, ќе се промени и оригиналот.
 Канонска патека: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Предупредување: овој ресурс има тврда врска на друго место. Ако го уредите, ќе се промени и оригиналот.</translation>
     </message>
     <message>
@@ -12472,7 +12490,7 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>Овозможи</translation>
+        <translation type="vanished">Овозможи</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -12583,11 +12601,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Овозможи</translation>
+        <translation type="vanished">Овозможи</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Слика</translation>
+        <translation type="vanished">Слика</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -12712,11 +12730,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Прекинато</translation>
+        <translation type="vanished">Прекинато</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Корисникот го запре преземањето.</translation>
+        <translation type="vanished">Корисникот го запре преземањето.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -12726,7 +12744,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -12750,7 +12768,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Ажурирањето на ресурсните пакети е прекинато!</translation>
+        <translation type="vanished">Ажурирањето на ресурсните пакети е прекинато!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -12780,7 +12798,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Ќе ги отстраните метаподатоците за %1 ресурсни пакети.
+        <translation type="vanished">Ќе ги отстраните метаподатоците за %1 ресурсни пакети.
 Дали сте сигурни?</translation>
     </message>
     <message>
@@ -12856,7 +12874,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -13168,15 +13186,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Прикачувањето на сликите од екранот е прекинато</translation>
+        <translation type="vanished">Прикачувањето на сликите од екранот е прекинато</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Корисникот ја прекина задачата.</translation>
+        <translation type="vanished">Корисникот ја прекина задачата.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -13193,10 +13211,21 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Ќе избришете %1 слики од екранот.
+        <translation type="vanished">Ќе избришете %1 слики од екранот.
 Ова може да е трајно и тие ќе исчезнат од папката.
 
 Дали сте сигурни?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -13514,11 +13543,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Прекинато</translation>
+        <translation type="vanished">Прекинато</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Корисникот го запре преземањето.</translation>
+        <translation type="vanished">Корисникот го запре преземањето.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -13528,7 +13557,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -13552,7 +13581,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Ажурирањето на шејдер пакетите е прекинато!</translation>
+        <translation type="vanished">Ажурирањето на шејдер пакетите е прекинато!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -13582,7 +13611,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Ќе ги отстраните метаподатоците за %1 шејдер пакети.
+        <translation type="vanished">Ќе ги отстраните метаподатоците за %1 шејдер пакети.
 Дали сте сигурни?</translation>
     </message>
     <message>
@@ -13595,7 +13624,7 @@ Are you sure?</source>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Се брише скинот</translation>
+        <translation type="vanished">Се брише скинот</translation>
     </message>
 </context>
 <context>
@@ -13855,7 +13884,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>не успеа парсирањето на одговорот со UUID на корисникот</translation>
+        <translation type="vanished">не успеа парсирањето на одговорот со UUID на корисникот</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -13864,7 +13893,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>не успеа парсирањето на одговорот со профилот на корисникот</translation>
+        <translation type="vanished">не успеа парсирањето на одговорот со профилот на корисникот</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -13889,7 +13918,7 @@ Are you sure?</source>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Се прикачува скинот</translation>
+        <translation type="vanished">Се прикачува скинот</translation>
     </message>
 </context>
 <context>
@@ -13968,7 +13997,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Не успеа распакувањето на модпакот</translation>
+        <translation type="vanished">Не успеа распакувањето на модпакот</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -14014,7 +14043,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Не успеа распакувањето на модпакот</translation>
+        <translation type="vanished">Не успеа распакувањето на модпакот</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -14031,15 +14060,15 @@ Are you sure?</source>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Датотеката „bin/modpack.jar“ не може да се отвори!</translation>
+        <translation type="vanished">Датотеката „bin/modpack.jar“ не може да се отвори!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>„fmlversion.properties“ не може да се отвори!</translation>
+        <translation type="vanished">„fmlversion.properties“ не може да се отвори!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>„version.json“ не може да се отвори!</translation>
+        <translation type="vanished">„version.json“ не може да се отвори!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="80"/>
@@ -14049,7 +14078,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>„forgeversion.properties“ не може да се отвори</translation>
+        <translation type="vanished">„forgeversion.properties“ не може да се отвори</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -14121,11 +14150,11 @@ inheritsFrom is missing</source>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Овозможи</translation>
+        <translation type="vanished">Овозможи</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Слика</translation>
+        <translation type="vanished">Слика</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -14248,11 +14277,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Прекинато</translation>
+        <translation type="vanished">Прекинато</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Корисникот го запре преземањето.</translation>
+        <translation type="vanished">Корисникот го запре преземањето.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -14262,7 +14291,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Прекини</translation>
+        <translation type="vanished">Прекини</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -14286,7 +14315,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Ажурирањето на текстурните пакети е прекинато!</translation>
+        <translation type="vanished">Ажурирањето на текстурните пакети е прекинато!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -14316,7 +14345,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Ќе ги отстраните метаподатоците за %1 текстурни пакети.
+        <translation type="vanished">Ќе ги отстраните метаподатоците за %1 текстурни пакети.
 Дали сте сигурни?</translation>
     </message>
 </context>
@@ -14716,7 +14745,7 @@ Please switch to one of the following Java versions for this instance:</source>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Не може да се вчита профилот на инстанцата.</translation>
+        <translation type="vanished">Не може да се вчита профилот на инстанцата.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -15015,30 +15044,30 @@ Are you sure?</source>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Прилагоди ги дејствата на лентата со алатки</translation>
+        <translation type="vanished">Прилагоди ги дејствата на лентата со алатки</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Овој свет е симболична врска од друго место.</translation>
+        <translation type="vanished">Овој свет е симболична врска од друго место.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Овој свет има тврда врска на друго место.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Предупредување: овој свет е симболична врска од друго место. Ако го уредите, ќе се промени и оригиналот.
+        <translation type="vanished">Предупредување: овој свет е симболична врска од друго место. Ако го уредите, ќе се промени и оригиналот.
 Канонска патека: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Предупредување: овој свет има тврда врска на друго место. Ако го уредите, ќе се промени и оригиналот.</translation>
+        <translation type="vanished">Предупредување: овој свет има тврда врска на друго место. Ако го уредите, ќе се промени и оригиналот.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -15076,7 +15105,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Инфо</translation>
+        <translation type="vanished">Инфо</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -15100,7 +15129,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Информации и предупредувања за светот.</translation>
+        <translation type="vanished">Информации и предупредувања за светот.</translation>
     </message>
 </context>
 <context>
@@ -15141,7 +15170,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -15200,26 +15229,26 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Отвори го светот во MCEdit</translation>
+        <translation type="vanished">Отвори го светот во MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>MCEdit не е пронајден или поставен!</translation>
+        <translation type="vanished">MCEdit не е пронајден или поставен!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>MCEdit не е поставен или е преместен.
+        <translation type="vanished">MCEdit не е поставен или е преместен.
 Можете да го поставите во глобалните поставки.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit не успеа да се стартува!</translation>
+        <translation type="vanished">MCEdit не успеа да се стартува!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit не успеа да се стартува.
+        <translation type="vanished">MCEdit не успеа да се стартува.
 Можеби ќе треба повторно да го инсталирате.</translation>
     </message>
     <message>

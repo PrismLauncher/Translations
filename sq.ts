@@ -1257,7 +1257,7 @@ Ju mund ta zgjidhni këtë problem duke e rimontuar /tmp si &apos;exec&apos; ose
     <name>BlockedModsDialog</name>
     <message>
         <source>All mods found</source>
-        <translation>Të gjitha modet u gjetën</translation>
+        <translation type="vanished">Të gjitha modet u gjetën</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1329,11 +1329,11 @@ Ju mund ta zgjidhni këtë problem duke e rimontuar /tmp si &apos;exec&apos; ose
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Duke veshur mantelin</translation>
+        <translation type="vanished">Duke veshur mantelin</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Duke hequr mantelin</translation>
+        <translation type="vanished">Duke hequr mantelin</translation>
     </message>
 </context>
 <context>
@@ -1892,7 +1892,7 @@ Ju mund ta zgjidhni këtë problem duke e rimontuar /tmp si &apos;exec&apos; ose
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Komanda para nisjes ekzekutohet para se instanca të niset dhe komanda pas daljes ekzekutohet pasi të dalë.&lt;/p&gt;&lt;p&gt;Të dyja do të ekzekutohen në dosjen e punës së lëshuesit me variabla mjedisi shtesë:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Emri i instancës&lt;/li&gt;&lt;li&gt;$INST_ID - ID e instancës (emri i dosjes së saj)&lt;/li&gt;&lt;li&gt;$INST_DIR - shtegu absolut i instancës&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - shtegu absolut i Minecraft-it&lt;/li&gt;&lt;li&gt;$INST_JAVA - binari Java i përdorur për nisje&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - parametrat e linjës së komandave për nisje (paralajmërim: nuk do të funksionojë siç duhet nëse argumentet përmbajnë hapësira)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Komanda wrapper lejon nisjen duke përdorur një program shtesë wrapper (si &apos;optirun&apos; në Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Komanda para nisjes ekzekutohet para se instanca të niset dhe komanda pas daljes ekzekutohet pasi të dalë.&lt;/p&gt;&lt;p&gt;Të dyja do të ekzekutohen në dosjen e punës së lëshuesit me variabla mjedisi shtesë:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Emri i instancës&lt;/li&gt;&lt;li&gt;$INST_ID - ID e instancës (emri i dosjes së saj)&lt;/li&gt;&lt;li&gt;$INST_DIR - shtegu absolut i instancës&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - shtegu absolut i Minecraft-it&lt;/li&gt;&lt;li&gt;$INST_JAVA - binari Java i përdorur për nisje&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - parametrat e linjës së komandave për nisje (paralajmërim: nuk do të funksionojë siç duhet nëse argumentet përmbajnë hapësira)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Komanda wrapper lejon nisjen duke përdorur një program shtesë wrapper (si &apos;optirun&apos; në Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2016,18 +2016,18 @@ Ju mund ta zgjidhni këtë problem duke e rimontuar /tmp si &apos;exec&apos; ose
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>I panjohur</translation>
+        <translation type="vanished">I panjohur</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktivizo</translation>
+        <translation type="vanished">Aktivizo</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Imazh</translation>
+        <translation type="vanished">Imazh</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2144,11 +2144,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Ndërprerë</translation>
+        <translation type="vanished">Ndërprerë</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Shkarkimi u ndal nga përdoruesi.</translation>
+        <translation type="vanished">Shkarkimi u ndal nga përdoruesi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2159,7 +2159,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Ndërprit</translation>
+        <translation type="vanished">Ndërprit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2183,7 +2183,7 @@ Je i sigurt që dëshiron ta bësh këtë?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Përditësuesi i paketës së të dhënave u ndërpre!</translation>
+        <translation type="vanished">Përditësuesi i paketës së të dhënave u ndërpre!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2213,7 +2213,7 @@ Je i sigurt që dëshiron ta bësh këtë?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Je gati të heqësh metadatat për %1 paketa të dhënash.
+        <translation type="vanished">Je gati të heqësh metadatat për %1 paketa të dhënash.
 Je i sigurt?</translation>
     </message>
 </context>
@@ -2440,7 +2440,7 @@ Kjo instancë nuk mund të niset sepse disa biblioteka mungojnë ose nuk janë s
     </message>
     <message>
         <source>Abort</source>
-        <translation>Ndërprit</translation>
+        <translation type="vanished">Ndërprit</translation>
     </message>
 </context>
 <context>
@@ -2543,15 +2543,15 @@ Kjo instancë nuk mund të niset sepse disa biblioteka mungojnë ose nuk janë s
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Detyra u ndërpre</translation>
+        <translation type="vanished">Detyra u ndërpre</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Detyra u ndërpre nga përdoruesi.</translation>
+        <translation type="vanished">Detyra u ndërpre nga përdoruesi.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Ndërprit</translation>
+        <translation type="vanished">Ndërprit</translation>
     </message>
 </context>
 <context>
@@ -2855,10 +2855,20 @@ Kjo instancë nuk mund të niset sepse disa biblioteka mungojnë ose nuk janë s
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Je gati të heqësh %1 artikuj.
+        <translation type="vanished">Je gati të heqësh %1 artikuj.
 Kjo mund të jetë e përhershme dhe do të fshihen nga dosja.
 
 Je i sigurt?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to remove the folder &quot;%1&quot;.
@@ -2869,6 +2879,14 @@ Are you sure?</source>
 Kjo mund të jetë e përhershme dhe do të fshihet nga dosja prindërore.
 
 Je i sigurt?</translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled, %3 selected)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="271"/>
@@ -2934,7 +2952,7 @@ Je i sigurt që dëshiron ta bësh këtë?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 installed, %2 selected)</translation>
+        <translation type="vanished"> (%1 installed, %2 selected)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -2997,7 +3015,7 @@ Je i sigurt që dëshiron ta bësh këtë?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3107,21 +3125,21 @@ Je i sigurt që dëshiron ta bësh këtë?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>Aplikacioni MCEdit</translation>
+        <translation type="vanished">Aplikacioni MCEdit</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>Dosja MCEdit</translation>
+        <translation type="vanished">Dosja MCEdit</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Gabim gjatë kontrollit të instalimit të MCEdit:
+        <translation type="vanished">Gabim gjatë kontrollit të instalimit të MCEdit:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>Konfigurimi i MCEdit duket të jetë në rregull</translation>
+        <translation type="vanished">Konfigurimi i MCEdit duket të jetë në rregull</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="248"/>
@@ -3143,7 +3161,7 @@ Je i sigurt që dëshiron ta bësh këtë?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Nuk u mund të nxirrej jar-i vendas &apos;%1&apos; te destinacioni &apos;%2&apos;</translation>
+        <translation type="vanished">Nuk u mund të nxirrej jar-i vendas &apos;%1&apos; te destinacioni &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -3817,7 +3835,7 @@ Je i sigurt që dëshiron ta bësh këtë?</translation>
     </message>
     <message>
         <source>Search...</source>
-        <translation>Kërko...</translation>
+        <translation type="vanished">Kërko...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -3885,7 +3903,7 @@ Je i sigurt që dëshiron ta bësh këtë?</translation>
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Nuk u mund të hapej skedari %1 për lexim: %2</translation>
+        <translation type="vanished">Nuk u mund të hapej skedari %1 për lexim: %2</translation>
     </message>
 </context>
 <context>
@@ -3947,7 +3965,7 @@ Je i sigurt që dëshiron ta bësh këtë?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Ndërprit</translation>
+        <translation type="vanished">Ndërprit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4163,32 +4181,32 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Gabim gjatë krijimit të instancës së re:
+        <translation type="vanished">Gabim gjatë krijimit të instancës së re:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Gabim gjatë krijimit të instancës së re.</translation>
+        <translation type="vanished">Gabim gjatë krijimit të instancës së re.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Duke hequr skedarët e vjetër konfliktualë...</translation>
+        <translation type="vanished">Duke hequr skedarët e vjetër konfliktualë...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Dështoi heqja e skedarëve të vjetër konfliktualë.</translation>
+        <translation type="vanished">Dështoi heqja e skedarëve të vjetër konfliktualë.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Kalo</translation>
+        <translation type="vanished">Kalo</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Nuk u mund të shkarkoheshin skedarët e lojës: %1</translation>
+        <translation type="vanished">Nuk u mund të shkarkoheshin skedarët e lojës: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Duke shkarkuar skedarët e lojës</translation>
+        <translation type="vanished">Duke shkarkuar skedarët e lojës</translation>
     </message>
 </context>
 <context>
@@ -4418,7 +4436,7 @@ What would you like to do with %2?</source>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Nuk u mund të hapej skedari zip i dhënë.</translation>
+        <translation type="vanished">Nuk u mund të hapej skedari zip i dhënë.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -4487,7 +4505,7 @@ What would you like to do with %2?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Ndërprit</translation>
+        <translation type="vanished">Ndërprit</translation>
     </message>
 </context>
 <context>
@@ -5171,7 +5189,7 @@ Mund të ndryshosh versionin e Java-s në cilësime ma vonë.
     </message>
     <message>
         <source>Abort</source>
-        <translation>Ndërprit</translation>
+        <translation type="vanished">Ndërprit</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -5318,7 +5336,7 @@ Mund të të duhet të rregullosh modet e tua sepse loja vazhdon të shkruajë n
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Modet:</translation>
+        <translation type="vanished">&amp;Modet:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="122"/>
@@ -5332,7 +5350,7 @@ Mund të të duhet të rregullosh modet e tua sepse loja vazhdon të shkruajë n
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Ikonat:</translation>
+        <translation type="vanished">&amp;Ikonat:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="463"/>
@@ -5418,7 +5436,7 @@ Mund të të duhet të rregullosh modet e tua sepse loja vazhdon të shkruajë n
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Shkarkimi Automatik i Java-s:</translation>
+        <translation type="vanished">&amp;Shkarkimi Automatik i Java-s:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -5543,7 +5561,7 @@ Mund të të duhet të rregullosh modet e tua sepse loja vazhdon të shkruajë n
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Kufiri i Riprovave:</translation>
+        <translation type="vanished">Kufiri i Riprovave:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -5860,15 +5878,15 @@ Ju lutem provoni sërish.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Paketë Modesh Publike</translation>
+        <translation type="vanished">Paketë Modesh Publike</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Paketë Modesh e Palëve të Treta</translation>
+        <translation type="vanished">Paketë Modesh e Palëve të Treta</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Paketë Modesh Private</translation>
+        <translation type="vanished">Paketë Modesh Private</translation>
     </message>
 </context>
 <context>
@@ -5962,11 +5980,11 @@ Ju lutem provoni sërish.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Detyra u ndërpre</translation>
+        <translation type="vanished">Detyra u ndërpre</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Detyra u ndërpre nga përdoruesi.</translation>
+        <translation type="vanished">Detyra u ndërpre nga përdoruesi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -6225,26 +6243,26 @@ Arsyeja:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Nuk u mund të krijohej skedari</translation>
+        <translation type="vanished">Nuk u mund të krijohej skedari</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Nuk u mund të shtohej:</translation>
+        <translation type="vanished">Nuk u mund të shtohej:</translation>
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Nuk u mund të lexohej dhe kompresohej %1</translation>
+        <translation type="vanished">Nuk u mund të lexohej dhe kompresohej %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Ndodhi një gabim zip</translation>
+        <translation type="vanished">Ndodhi një gabim zip</translation>
     </message>
 </context>
 <context>
     <name>MMCZip::ExtractZipTask</name>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Dështoi numërimi i skedarëve në arkiv</translation>
+        <translation type="vanished">Dështoi numërimi i skedarëve në arkiv</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -6258,7 +6276,7 @@ Arsyeja:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Dështoi analizimi i skedarit %1</translation>
+        <translation type="vanished">Dështoi analizimi i skedarit %1</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="89"/>
@@ -6267,7 +6285,7 @@ Arsyeja:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Dështoi nxjerrja e skedarit %1 te %2</translation>
+        <translation type="vanished">Dështoi nxjerrja e skedarit %1 te %2</translation>
     </message>
 </context>
 <context>
@@ -6294,7 +6312,7 @@ Arsyeja:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Detyra u ndërpre</translation>
+        <translation type="vanished">Detyra u ndërpre</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -6414,7 +6432,7 @@ Arsyeja:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Hap dosjen qendrore të modeve në një shfletues skedarësh.</translation>
+        <translation type="vanished">Hap dosjen qendrore të modeve në një shfletues skedarësh.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -6549,7 +6567,7 @@ Arsyeja:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Instancat</translation>
+        <translation type="vanished">&amp;Instancat</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -6558,11 +6576,11 @@ Arsyeja:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>Rrënja e &amp;Lëshuesit</translation>
+        <translation type="vanished">Rrënja e &amp;Lëshuesit</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>Modet &amp;Qendrore</translation>
+        <translation type="vanished">Modet &amp;Qendrore</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -6576,7 +6594,7 @@ Arsyeja:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Ikonat e Instancave</translation>
+        <translation type="vanished">Ikonat e Instancave</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -6585,7 +6603,7 @@ Arsyeja:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Regjistrat</translation>
+        <translation type="vanished">Regjistrat</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -6631,7 +6649,7 @@ Arsyeja:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>Tema e &amp;Ikonave</translation>
+        <translation type="vanished">Tema e &amp;Ikonave</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -6640,7 +6658,7 @@ Arsyeja:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Paketat Cat</translation>
+        <translation type="vanished">Paketat Cat</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -6649,7 +6667,7 @@ Arsyeja:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -6999,15 +7017,15 @@ Arsyeja:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Detyra u ndërpre</translation>
+        <translation type="vanished">Detyra u ndërpre</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Detyra u ndërpre nga përdoruesi.</translation>
+        <translation type="vanished">Detyra u ndërpre nga përdoruesi.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Ndërprit</translation>
+        <translation type="vanished">Ndërprit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="956"/>
@@ -7118,7 +7136,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Pastrimi i cache-it të metadatave Dështoi!
+        <translation type="vanished">Pastrimi i cache-it të metadatave Dështoi!
 Për të pastruar manualisht cache-in e metadatave, shtyp Dosjet -&gt; Shiko Dosjen Rrënjë të Lëshuesit, dhe pasi të mbyllësh lëshuesin fshi dosjen me emrin &quot;meta&quot;
 </translation>
     </message>
@@ -7236,7 +7254,7 @@ Je i sigurt?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Riemërto Instancën</translation>
+        <translation type="vanished">Riemërto Instancën</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -7368,15 +7386,15 @@ Je i sigurt?</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Detyra u ndërpre</translation>
+        <translation type="vanished">Detyra u ndërpre</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Detyra u ndërpre nga përdoruesi.</translation>
+        <translation type="vanished">Detyra u ndërpre nga përdoruesi.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Ndërprit</translation>
+        <translation type="vanished">Ndërprit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -8269,7 +8287,7 @@ Më shumë gjasa do të të duhet të ndryshosh shtegun - ju lutem referojuni fa
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Dosja</translation>
+        <translation type="vanished">Dosja</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -8298,11 +8316,11 @@ Më shumë gjasa do të të duhet të ndryshosh shtegun - ju lutem referojuni fa
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktivizo</translation>
+        <translation type="vanished">Aktivizo</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Imazh</translation>
+        <translation type="vanished">Imazh</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -8477,12 +8495,12 @@ Injonorimi i tyre mund të prishë lojën.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Konfirmo aktivizimin</translation>
+        <translation type="vanished">Konfirmo aktivizimin</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Modi i aktivizuar kërkon %n mod.
 </numerusform>
             <numerusform>Modet e aktivizuara kërkojnë %n mode.
@@ -8492,25 +8510,25 @@ Injonorimi i tyre mund të prishë lojën.</translation>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Dëshiron t&apos;i aktivizosh gjithashtu?
+        <translation type="vanished">Dëshiron t&apos;i aktivizosh gjithashtu?
 Injonorimi i tyre mund të prishë lojën.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Aktivizo Vetëm të Zgjedhurat</translation>
+        <translation type="vanished">Aktivizo Vetëm të Zgjedhurat</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Aktivizo të Nevojshmet</translation>
+        <translation type="vanished">Aktivizo të Nevojshmet</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Konfirmo çaktivizimin</translation>
+        <translation type="vanished">Konfirmo çaktivizimin</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Modi i çaktivizuar kërkohet nga %n mod.
 </numerusform>
             <numerusform>Modet e çaktivizuara kërkohen nga %n mode.
@@ -8520,16 +8538,16 @@ Injonorimi i tyre mund të prishë lojën.</translation>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Dëshiron t&apos;i çaktivizosh gjithashtu?
+        <translation type="vanished">Dëshiron t&apos;i çaktivizosh gjithashtu?
 Injonorimi i tyre mund të prishë lojën.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Çaktivizo Vetëm të Zgjedhurat</translation>
+        <translation type="vanished">Çaktivizo Vetëm të Zgjedhurat</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Çaktivizo të Nevojshmet</translation>
+        <translation type="vanished">Çaktivizo të Nevojshmet</translation>
     </message>
 </context>
 <context>
@@ -8606,11 +8624,11 @@ Dëshiron t&apos;i çaktivizosh?</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Ndërprerë</translation>
+        <translation type="vanished">Ndërprerë</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Shkarkimi u ndal nga përdoruesi.</translation>
+        <translation type="vanished">Shkarkimi u ndal nga përdoruesi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -8620,7 +8638,7 @@ Dëshiron t&apos;i çaktivizosh?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Ndërprit</translation>
+        <translation type="vanished">Ndërprit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -8647,7 +8665,7 @@ Je i sigurt që dëshiron ta bësh këtë?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Përditësuesi i modeve u ndërpre!</translation>
+        <translation type="vanished">Përditësuesi i modeve u ndërpre!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -8755,7 +8773,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Dështoi krijimi i skedarit të personalizuar Minecraft jar.</translation>
+        <translation type="vanished">Dështoi krijimi i skedarit të personalizuar Minecraft jar.</translation>
     </message>
 </context>
 <context>
@@ -9075,31 +9093,31 @@ Ju lutem përditësoni %1!</translation>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Duke kërkuar %1</translation>
+        <translation type="vanished">Duke kërkuar %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>i panjohur</translation>
+        <translation type="vanished">i panjohur</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Shkalla e Kërkesave Kufizuar për %n sekondë: Riprovo Pas %1</numerusform>
             <numerusform>Shkalla e Kërkesave Kufizuar për %n sekonda: Riprovo Pas %1</numerusform>
         </translation>
@@ -9107,7 +9125,7 @@ Ju lutem përditësoni %1!</translation>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Shkalla e Kufizuar: Duke Pritur %n sekondë</numerusform>
             <numerusform>Shkalla e Kufizuar: Duke Pritur %n sekonda</numerusform>
         </translation>
@@ -9805,24 +9823,24 @@ Are you sure?</source>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>Humbjet e cache-it të pikselave nga dëbimi ndodhen shumë shpejt, s&apos;bëhet asgjë pasi madhësia e cache-it arriti kufirin</translation>
+        <translation type="vanished">Humbjet e cache-it të pikselave nga dëbimi ndodhen shumë shpejt, s&apos;bëhet asgjë pasi madhësia e cache-it arriti kufirin</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>Humbjet e cache-it të pikselave nga dëbimi ndodhen shumë shpejt, duke rritë madhësinë e cache-it në</translation>
+        <translation type="vanished">Humbjet e cache-it të pikselave nga dëbimi ndodhen shumë shpejt, duke rritë madhësinë e cache-it në</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Duke ekzekutuem komandën pas nisjes: %1</translation>
+        <translation type="vanished">Duke ekzekutuem komandën pas nisjes: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Komanda pas nisjes dështoi me kodin %1.
+        <translation type="vanished">Komanda pas nisjes dështoi me kodin %1.
 
 </translation>
     </message>
@@ -9830,7 +9848,7 @@ Are you sure?</source>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Komanda pas nisjes u ekzekutua me sukses.
+        <translation type="vanished">Komanda pas nisjes u ekzekutua me sukses.
 
 </translation>
     </message>
@@ -9839,13 +9857,13 @@ Are you sure?</source>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Duke ekzekutuem komandën para nisjes: %1</translation>
+        <translation type="vanished">Duke ekzekutuem komandën para nisjes: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Komanda para nisjes dështoi me kodin %1.
+        <translation type="vanished">Komanda para nisjes dështoi me kodin %1.
 
 </translation>
     </message>
@@ -9853,7 +9871,7 @@ Are you sure?</source>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Komanda para nisjes u ekzekutua me sukses.
+        <translation type="vanished">Komanda para nisjes u ekzekutua me sukses.
 
 </translation>
     </message>
@@ -10521,11 +10539,11 @@ Statusi HTTP: %2</translation>
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Version formati i panjohun!</translation>
+        <translation type="vanished">Version formati i panjohun!</translation>
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Rruga është zbrazët</translation>
+        <translation type="vanished">Rruga është zbrazët</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="91"/>
@@ -10534,7 +10552,7 @@ Statusi HTTP: %2</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Rruga s&apos;duket të jetë rrugë MCEdit</translation>
+        <translation type="vanished">Rruga s&apos;duket të jetë rrugë MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -10549,7 +10567,7 @@ Statusi HTTP: %2</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Version i pavlefshëm i skadarit të renditjes, u priste %1</translation>
+        <translation type="vanished">Version i pavlefshëm i skadarit të renditjes, u priste %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -10628,11 +10646,11 @@ Statusi HTTP: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>S&apos;mundi me hapë %1 për lexim: %2</translation>
+        <translation type="vanished">S&apos;mundi me hapë %1 për lexim: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>S&apos;mundi me parsojë %1 si json: %2</translation>
+        <translation type="vanished">S&apos;mundi me parsojë %1 si json: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -10749,11 +10767,11 @@ Vazhdo me shkurtim?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Ngarkimi i regjistrave u ndërpre</translation>
+        <translation type="vanished">Ngarkimi i regjistrave u ndërpre</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Detyra u ndërpre nga përdoruesi.</translation>
+        <translation type="vanished">Detyra u ndërpre nga përdoruesi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="164"/>
@@ -11421,11 +11439,11 @@ Dëshironi të vazhdoni?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Gabim rrjeti: %1</translation>
+        <translation type="vanished">Gabim rrjeti: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Gabim: %1 ktheu kodin e papritur të statusit %2 %3</translation>
+        <translation type="vanished">Gabim: %1 ktheu kodin e papritur të statusit %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -11558,7 +11576,7 @@ Mesazhi i gabimit: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>E panjohur</translation>
+        <translation type="vanished">E panjohur</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -11571,7 +11589,7 @@ Mesazhi i gabimit: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>paketa të dhënash</translation>
+        <translation type="vanished">paketa të dhënash</translation>
     </message>
 </context>
 <context>
@@ -11579,12 +11597,12 @@ Mesazhi i gabimit: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>paketa të dhënash</translation>
+        <translation type="vanished">paketa të dhënash</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>paketë të dhënash</translation>
+        <translation type="vanished">paketë të dhënash</translation>
     </message>
 </context>
 <context>
@@ -11592,7 +11610,7 @@ Mesazhi i gabimit: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>mode</translation>
+        <translation type="vanished">mode</translation>
     </message>
 </context>
 <context>
@@ -11600,12 +11618,12 @@ Mesazhi i gabimit: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>mode</translation>
+        <translation type="vanished">mode</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
 </context>
 <context>
@@ -11628,7 +11646,7 @@ Mesazhi i gabimit: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Keni %1 burime të zgjedhura.
+        <translation type="vanished">Keni %1 burime të zgjedhura.
 Jeni i sigurt që doni ta mbyllni këtë dialog?</translation>
     </message>
     <message>
@@ -11653,7 +11671,7 @@ Jeni i sigurt që doni ta mbyllni këtë dialog?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Anulo</translation>
+        <translation type="vanished">Anulo</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -11702,7 +11720,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>burime</translation>
     </message>
     <message>
@@ -11755,7 +11772,7 @@ Ju lutemi përditësoni %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>paketa burimesh</translation>
+        <translation type="vanished">paketa burimesh</translation>
     </message>
 </context>
 <context>
@@ -11763,12 +11780,12 @@ Ju lutemi përditësoni %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>paketa burimesh</translation>
+        <translation type="vanished">paketa burimesh</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>paketë burimesh</translation>
+        <translation type="vanished">paketë burimesh</translation>
     </message>
 </context>
 <context>
@@ -11900,12 +11917,12 @@ Ka mundësi që autori t&apos;i ketë bllokuar lëshuesit e palëve të treta.</
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>burime</translation>
+        <translation type="vanished">burime</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>burim</translation>
+        <translation type="vanished">burim</translation>
     </message>
 </context>
 <context>
@@ -11913,7 +11930,7 @@ Ka mundësi që autori t&apos;i ketë bllokuar lëshuesit e palëve të treta.</
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>paketa shader-ësh</translation>
+        <translation type="vanished">paketa shader-ësh</translation>
     </message>
 </context>
 <context>
@@ -11921,12 +11938,12 @@ Ka mundësi që autori t&apos;i ketë bllokuar lëshuesit e palëve të treta.</
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>paketa shader-ësh</translation>
+        <translation type="vanished">paketa shader-ësh</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>paketë shader-ësh</translation>
+        <translation type="vanished">paketë shader-ësh</translation>
     </message>
 </context>
 <context>
@@ -11934,7 +11951,7 @@ Ka mundësi që autori t&apos;i ketë bllokuar lëshuesit e palëve të treta.</
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>paketa teksturash</translation>
+        <translation type="vanished">paketa teksturash</translation>
     </message>
 </context>
 <context>
@@ -11942,12 +11959,12 @@ Ka mundësi që autori t&apos;i ketë bllokuar lëshuesit e palëve të treta.</
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>paketa teksturash</translation>
+        <translation type="vanished">paketa teksturash</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>paketë teksturash</translation>
+        <translation type="vanished">paketë teksturash</translation>
     </message>
 </context>
 <context>
@@ -11976,14 +11993,14 @@ Ka mundësi që autori t&apos;i ketë bllokuar lëshuesit e palëve të treta.</
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Paralajmërim: Ky burim është i lidhur simbolikisht nga diku tjetër. Ndryshimi i tij do të ndryshojë edhe origjinalin.
 Shtegu kanonik: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Paralajmërim: Ky burim është i lidhur ngurtësisht diku tjetër. Ndryshimi i tij do të ndryshojë edhe origjinalin.</translation>
     </message>
     <message>
@@ -11993,7 +12010,7 @@ Paralajmërim: Ky burim është i lidhur ngurtësisht diku tjetër. Ndryshimi i 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktivizo</translation>
+        <translation type="vanished">Aktivizo</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -12101,11 +12118,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktivizo</translation>
+        <translation type="vanished">Aktivizo</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Imazhi</translation>
+        <translation type="vanished">Imazhi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -12226,11 +12243,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>U anulua</translation>
+        <translation type="vanished">U anulua</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Shkarkimi u ndalua nga përdoruesi.</translation>
+        <translation type="vanished">Shkarkimi u ndalua nga përdoruesi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -12240,7 +12257,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Anulo</translation>
+        <translation type="vanished">Anulo</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -12264,7 +12281,7 @@ Jeni i sigurt që doni ta bëni këtë?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Përditësuesi i paketave të burimeve u anulua!</translation>
+        <translation type="vanished">Përditësuesi i paketave të burimeve u anulua!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -12294,7 +12311,7 @@ Jeni i sigurt që doni ta bëni këtë?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Jeni gati të hiqni metadhënat për %1 paketa burimesh.
+        <translation type="vanished">Jeni gati të hiqni metadhënat për %1 paketa burimesh.
 Jeni i sigurt?</translation>
     </message>
     <message>
@@ -12370,7 +12387,7 @@ Jeni i sigurt?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Anulo</translation>
+        <translation type="vanished">Anulo</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -12652,15 +12669,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Anulo</translation>
+        <translation type="vanished">Anulo</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Ngarkimi i pamjeve të ekranit u anulua</translation>
+        <translation type="vanished">Ngarkimi i pamjeve të ekranit u anulua</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Detyra u anulua nga përdoruesi.</translation>
+        <translation type="vanished">Detyra u anulua nga përdoruesi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -12677,10 +12694,20 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Jeni gati të fshini %1 pamje ekrani.
+        <translation type="vanished">Jeni gati të fshini %1 pamje ekrani.
 Kjo mund të jetë e përhershme dhe ato do të zhduken nga dosja.
 
 Jeni i sigurt?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -13001,11 +13028,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>U anulua</translation>
+        <translation type="vanished">U anulua</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Shkarkimi u ndalua nga përdoruesi.</translation>
+        <translation type="vanished">Shkarkimi u ndalua nga përdoruesi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -13015,7 +13042,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Anulo</translation>
+        <translation type="vanished">Anulo</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -13039,7 +13066,7 @@ Jeni i sigurt që doni ta bëni këtë?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Përditësuesi i paketave shader u anulua!</translation>
+        <translation type="vanished">Përditësuesi i paketave shader u anulua!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -13069,7 +13096,7 @@ Jeni i sigurt që doni ta bëni këtë?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Jeni gati të hiqni metadhënat për %1 paketa shader.
+        <translation type="vanished">Jeni gati të hiqni metadhënat për %1 paketa shader.
 Jeni i sigurt?</translation>
     </message>
     <message>
@@ -13082,7 +13109,7 @@ Jeni i sigurt?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Po fshihet skin-i</translation>
+        <translation type="vanished">Po fshihet skin-i</translation>
     </message>
 </context>
 <context>
@@ -13342,7 +13369,7 @@ Jeni i sigurt?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>përpunimi i përgjigjes së marrjes së UUID-së së përdoruesit dështoi</translation>
+        <translation type="vanished">përpunimi i përgjigjes së marrjes së UUID-së së përdoruesit dështoi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -13351,7 +13378,7 @@ Jeni i sigurt?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>përpunimi i përgjigjes së marrjes së profilit të përdoruesit dështoi</translation>
+        <translation type="vanished">përpunimi i përgjigjes së marrjes së profilit të përdoruesit dështoi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -13376,7 +13403,7 @@ Jeni i sigurt?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Po ngarkohet skin-i</translation>
+        <translation type="vanished">Po ngarkohet skin-i</translation>
     </message>
 </context>
 <context>
@@ -13448,7 +13475,7 @@ Jeni i sigurt?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Nxjerrja e modpack-ut dështoi</translation>
+        <translation type="vanished">Nxjerrja e modpack-ut dështoi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -13494,7 +13521,7 @@ Jeni i sigurt?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Nxjerrja e modpack-ut dështoi</translation>
+        <translation type="vanished">Nxjerrja e modpack-ut dështoi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -13511,15 +13538,15 @@ Jeni i sigurt?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Skedari &quot;bin/modpack.jar&quot; nuk mund të hapej!</translation>
+        <translation type="vanished">Skedari &quot;bin/modpack.jar&quot; nuk mund të hapej!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>&quot;fmlversion.properties&quot; nuk mund të hapej!</translation>
+        <translation type="vanished">&quot;fmlversion.properties&quot; nuk mund të hapej!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>&quot;version.json&quot; nuk mund të hapej!</translation>
+        <translation type="vanished">&quot;version.json&quot; nuk mund të hapej!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="80"/>
@@ -13529,7 +13556,7 @@ Jeni i sigurt?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>&quot;forgeversion.properties&quot; nuk mund të hapej</translation>
+        <translation type="vanished">&quot;forgeversion.properties&quot; nuk mund të hapej</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -13601,11 +13628,11 @@ mungon inheritsFrom</translation>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktivizo</translation>
+        <translation type="vanished">Aktivizo</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Imazhi</translation>
+        <translation type="vanished">Imazhi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -13724,11 +13751,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>U anulua</translation>
+        <translation type="vanished">U anulua</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Shkarkimi u ndalua nga përdoruesi.</translation>
+        <translation type="vanished">Shkarkimi u ndalua nga përdoruesi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -13738,7 +13765,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Anulo</translation>
+        <translation type="vanished">Anulo</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -13762,7 +13789,7 @@ Jeni i sigurt që doni ta bëni këtë?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Përditësuesi i paketave të teksturave u anulua!</translation>
+        <translation type="vanished">Përditësuesi i paketave të teksturave u anulua!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -13792,7 +13819,7 @@ Jeni i sigurt që doni ta bëni këtë?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Jeni gati të hiqni metadhënat për %1 paketa teksturash.
+        <translation type="vanished">Jeni gati të hiqni metadhënat për %1 paketa teksturash.
 Jeni i sigurt?</translation>
     </message>
 </context>
@@ -14193,7 +14220,7 @@ Ju lutemi kaloni në një nga versionet e mëposhtme të Java-s për këtë inst
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Profili i instancës nuk u ngarkua dot.</translation>
+        <translation type="vanished">Profili i instancës nuk u ngarkua dot.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -14496,30 +14523,30 @@ Jeni i sigurt?</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Përshtat veprimet e shiritit të mjeteve</translation>
+        <translation type="vanished">Përshtat veprimet e shiritit të mjeteve</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Kjo botë është e lidhur simbolikisht nga diku tjetër.</translation>
+        <translation type="vanished">Kjo botë është e lidhur simbolikisht nga diku tjetër.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Kjo botë është e lidhur ngurtësisht diku tjetër.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Paralajmërim: Kjo botë është e lidhur simbolikisht nga diku tjetër. Ndryshimi i saj do të ndryshojë edhe origjinalin.
+        <translation type="vanished">Paralajmërim: Kjo botë është e lidhur simbolikisht nga diku tjetër. Ndryshimi i saj do të ndryshojë edhe origjinalin.
 Shtegu kanonik: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Paralajmërim: Kjo botë është e lidhur ngurtësisht diku tjetër. Ndryshimi i saj do të ndryshojë edhe origjinalin.</translation>
+        <translation type="vanished">Paralajmërim: Kjo botë është e lidhur ngurtësisht diku tjetër. Ndryshimi i saj do të ndryshojë edhe origjinalin.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -14556,7 +14583,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Info</translation>
+        <translation type="vanished">Info</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -14580,7 +14607,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Informacione dhe paralajmërime rreth botës.</translation>
+        <translation type="vanished">Informacione dhe paralajmërime rreth botës.</translation>
     </message>
 </context>
 <context>
@@ -14617,7 +14644,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -14676,26 +14703,26 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Hap botën në MCEdit</translation>
+        <translation type="vanished">Hap botën në MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>Nuk u gjet ose nuk u konfigurua MCEdit!</translation>
+        <translation type="vanished">Nuk u gjet ose nuk u konfigurua MCEdit!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>Nuk e keni konfiguruar MCEdit-in ose ai është zhvendosur.
+        <translation type="vanished">Nuk e keni konfiguruar MCEdit-in ose ai është zhvendosur.
 Mund ta konfiguroni te cilësimet globale.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit dështoi të niset!</translation>
+        <translation type="vanished">MCEdit dështoi të niset!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit dështoi të niset.
+        <translation type="vanished">MCEdit dështoi të niset.
 Mund të jetë e nevojshme ta riinstaloni.</translation>
     </message>
     <message>

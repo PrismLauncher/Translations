@@ -1449,7 +1449,7 @@ Some versions of Minecraft may not launch.
     <name>BlockedModsDialog</name>
     <message>
         <source>All mods found</source>
-        <translation>تم العثور على جميع المودات</translation>
+        <translation type="vanished">تم العثور على جميع المودات</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1529,11 +1529,11 @@ Some versions of Minecraft may not launch.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>جارٍ ارتداء الرداء</translation>
+        <translation type="vanished">جارٍ ارتداء الرداء</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>جارٍ إزالة الرداء</translation>
+        <translation type="vanished">جارٍ إزالة الرداء</translation>
     </message>
 </context>
 <context>
@@ -2120,7 +2120,7 @@ Some versions of Minecraft may not launch.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;يعمل أمر ما قبل التشغيل قبل تشغيل النسخة، ويعمل أمر ما بعد الخروج بعد إغلاقها.&lt;/p&gt;&lt;p&gt;يعمل كلاهما في مجلد العمل الخاص بالمشغّل مع متغيرات بيئة إضافية:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - اسم النسخة&lt;/li&gt;&lt;li&gt;$INST_ID - معرّف النسخة (اسم مجلدها)&lt;/li&gt;&lt;li&gt;$INST_DIR - المسار المطلق للنسخة&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - المسار المطلق لـ ماين كرافت&lt;/li&gt;&lt;li&gt;$INST_JAVA - ملف جافا التنفيذي المستخدم في التشغيل&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - معاملات سطر الأوامر المستخدمة في التشغيل (تحذير: لن تعمل بشكل صحيح إذا كانت المعاملات تحتوي على مسافات)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;يتيح أمر الغلاف (Wrapper) التشغيل عبر برنامج غلاف إضافي (مثل &apos;optirun&apos; على Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;يعمل أمر ما قبل التشغيل قبل تشغيل النسخة، ويعمل أمر ما بعد الخروج بعد إغلاقها.&lt;/p&gt;&lt;p&gt;يعمل كلاهما في مجلد العمل الخاص بالمشغّل مع متغيرات بيئة إضافية:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - اسم النسخة&lt;/li&gt;&lt;li&gt;$INST_ID - معرّف النسخة (اسم مجلدها)&lt;/li&gt;&lt;li&gt;$INST_DIR - المسار المطلق للنسخة&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - المسار المطلق لـ ماين كرافت&lt;/li&gt;&lt;li&gt;$INST_JAVA - ملف جافا التنفيذي المستخدم في التشغيل&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - معاملات سطر الأوامر المستخدمة في التشغيل (تحذير: لن تعمل بشكل صحيح إذا كانت المعاملات تحتوي على مسافات)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;يتيح أمر الغلاف (Wrapper) التشغيل عبر برنامج غلاف إضافي (مثل &apos;optirun&apos; على Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2259,18 +2259,18 @@ Some versions of Minecraft may not launch.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>غير معرَّف</translation>
+        <translation type="vanished">غير معرَّف</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>تفعيل</translation>
+        <translation type="vanished">تفعيل</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>الصورة</translation>
+        <translation type="vanished">الصورة</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2419,11 +2419,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>أُلغيت</translation>
+        <translation type="vanished">أُلغيت</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>أوقف المستخدم التنزيل.</translation>
+        <translation type="vanished">أوقف المستخدم التنزيل.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2434,7 +2434,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2458,7 +2458,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>أُلغي مُحدِّث الداتاباك!</translation>
+        <translation type="vanished">أُلغي مُحدِّث الداتاباك!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2488,7 +2488,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>أنت على وشك إزالة البيانات الوصفية لـ %1 من الداتاباكات.
+        <translation type="vanished">أنت على وشك إزالة البيانات الوصفية لـ %1 من الداتاباكات.
 هل أنت متأكد؟</translation>
     </message>
 </context>
@@ -2782,7 +2782,7 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
 </context>
 <context>
@@ -2925,15 +2925,15 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>أُلغيت المهمة</translation>
+        <translation type="vanished">أُلغيت المهمة</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ألغى المستخدم المهمة.</translation>
+        <translation type="vanished">ألغى المستخدم المهمة.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
 </context>
 <context>
@@ -3285,7 +3285,7 @@ This instance cannot be launched because some libraries are missing or have not 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>أنت على وشك إزالة %1 من العناصر.
+        <translation type="vanished">أنت على وشك إزالة %1 من العناصر.
 قد يكون هذا دائمًا وستختفي من المجلد.
 
 هل أنت متأكد؟</translation>
@@ -3295,7 +3295,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>أنت على وشك إزالة %n عنصر.
 قد يكون هذا دائمًا وستختفي من المجلد.
 
@@ -3408,11 +3408,11 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (1% مثبت، 2% مفعل، 3% محدد)</translation>
+        <translation> (1% مثبت، 2% مفعل، 3% محدد)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (1% مثبت، 2% مفعل)</translation>
+        <translation> (1% مثبت، 2% مفعل)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3426,7 +3426,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 مثبَّت، %2 محدَّد)</translation>
+        <translation type="vanished"> (%1 مثبَّت، %2 محدَّد)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3489,7 +3489,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3626,21 +3626,21 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>تطبيق MCEdit</translation>
+        <translation type="vanished">تطبيق MCEdit</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>مجلد MCEdit</translation>
+        <translation type="vanished">مجلد MCEdit</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>حدث خطأ أثناء التحقق من تثبيت MCEdit:
+        <translation type="vanished">حدث خطأ أثناء التحقق من تثبيت MCEdit:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>يبدو أن إعداد MCEdit سليم</translation>
+        <translation type="vanished">يبدو أن إعداد MCEdit سليم</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3666,7 +3666,7 @@ Are you sure you want to do this?</source>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>تعذّر استخراج ملف jar الأصلي &apos;%1&apos; إلى الوجهة &apos;%2&apos;</translation>
+        <translation type="vanished">تعذّر استخراج ملف jar الأصلي &apos;%1&apos; إلى الوجهة &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4522,7 +4522,7 @@ Please try again.</source>
     </message>
     <message>
         <source>Search...</source>
-        <translation>بحث...</translation>
+        <translation type="vanished">بحث...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4590,7 +4590,7 @@ Please try again.</source>
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>تعذّر فتح الملف %1 للقراءة: %2</translation>
+        <translation type="vanished">تعذّر فتح الملف %1 للقراءة: %2</translation>
     </message>
 </context>
 <context>
@@ -4658,7 +4658,7 @@ Please try again.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4896,32 +4896,32 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>حدث خطأ أثناء إنشاء نسخة جديدة:
+        <translation type="vanished">حدث خطأ أثناء إنشاء نسخة جديدة:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>حدث خطأ أثناء إنشاء نسخة جديدة.</translation>
+        <translation type="vanished">حدث خطأ أثناء إنشاء نسخة جديدة.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>جارٍ إزالة الملفات القديمة المتعارضة...</translation>
+        <translation type="vanished">جارٍ إزالة الملفات القديمة المتعارضة...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>تعذّرت إزالة الملفات القديمة المتعارضة.</translation>
+        <translation type="vanished">تعذّرت إزالة الملفات القديمة المتعارضة.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>تخطّي</translation>
+        <translation type="vanished">تخطّي</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>تعذّر تنزيل ملفات اللعبة: %1</translation>
+        <translation type="vanished">تعذّر تنزيل ملفات اللعبة: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>جارٍ تنزيل ملفات اللعبة</translation>
+        <translation type="vanished">جارٍ تنزيل ملفات اللعبة</translation>
     </message>
 </context>
 <context>
@@ -5532,7 +5532,7 @@ Please make sure that the maximum memory value is lower.</source>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>تعذّر فتح ملف ZIP المحدد.</translation>
+        <translation type="vanished">تعذّر فتح ملف ZIP المحدد.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5605,7 +5605,7 @@ Please make sure that the maximum memory value is lower.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
 </context>
 <context>
@@ -6594,7 +6594,7 @@ Do you want to play the demo?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -6853,7 +6853,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;التنزيل التلقائي لجافا:</translation>
+        <translation type="vanished">&amp;التنزيل التلقائي لجافا:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -6867,11 +6867,11 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;المودات:</translation>
+        <translation type="vanished">&amp;المودات:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;الأيقونات:</translation>
+        <translation type="vanished">&amp;الأيقونات:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -6895,7 +6895,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>حد إعادة المحاولة:</translation>
+        <translation type="vanished">حد إعادة المحاولة:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7485,15 +7485,15 @@ Please try again.</source>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>مودباك عام</translation>
+        <translation type="vanished">مودباك عام</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>مودباك تابع لجهة خارجية</translation>
+        <translation type="vanished">مودباك تابع لجهة خارجية</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>مودباك خاص</translation>
+        <translation type="vanished">مودباك خاص</translation>
     </message>
 </context>
 <context>
@@ -7603,11 +7603,11 @@ Please try again.</source>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>أُلغيت المهمة</translation>
+        <translation type="vanished">أُلغيت المهمة</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ألغى المستخدم المهمة.</translation>
+        <translation type="vanished">ألغى المستخدم المهمة.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -7956,11 +7956,11 @@ Reason:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>تعذّر إنشاء الملف</translation>
+        <translation type="vanished">تعذّر إنشاء الملف</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>تعذّرت الإضافة:</translation>
+        <translation type="vanished">تعذّرت الإضافة:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -7968,11 +7968,11 @@ Reason:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>تعذّرت قراءة %1 وضغطه</translation>
+        <translation type="vanished">تعذّرت قراءة %1 وضغطه</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>حدث خطأ في ملف ZIP</translation>
+        <translation type="vanished">حدث خطأ في ملف ZIP</translation>
     </message>
 </context>
 <context>
@@ -7983,7 +7983,7 @@ Reason:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>تعذّر تعداد الملفات في الأرشيف</translation>
+        <translation type="vanished">تعذّر تعداد الملفات في الأرشيف</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -7997,7 +7997,7 @@ Reason:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>تعذّر تحليل الملف %1</translation>
+        <translation type="vanished">تعذّر تحليل الملف %1</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="89"/>
@@ -8006,7 +8006,7 @@ Reason:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>تعذّر استخراج الملف %1 إلى %2</translation>
+        <translation type="vanished">تعذّر استخراج الملف %1 إلى %2</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8037,7 +8037,7 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>أُلغيت المهمة</translation>
+        <translation type="vanished">أُلغيت المهمة</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8195,7 +8195,7 @@ Reason:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>فتح مجلد المودات المركزي في متصفح الملفات.</translation>
+        <translation type="vanished">فتح مجلد المودات المركزي في متصفح الملفات.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -8400,7 +8400,7 @@ Reason:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;النسخ</translation>
+        <translation type="vanished">&amp;النسخ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8409,11 +8409,11 @@ Reason:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>جذر ال&amp;مشغّل</translation>
+        <translation type="vanished">جذر ال&amp;مشغّل</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>ال&amp;مودات المركزية</translation>
+        <translation type="vanished">ال&amp;مودات المركزية</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8427,7 +8427,7 @@ Reason:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>أيقونات النسخ</translation>
+        <translation type="vanished">أيقونات النسخ</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -8436,7 +8436,7 @@ Reason:
     </message>
     <message>
         <source>Logs</source>
-        <translation>السجلات</translation>
+        <translation type="vanished">السجلات</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -8487,7 +8487,7 @@ Reason:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>سمات الأ&amp;يقونات</translation>
+        <translation type="vanished">سمات الأ&amp;يقونات</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8496,7 +8496,7 @@ Reason:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>حزم القطط</translation>
+        <translation type="vanished">حزم القطط</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8505,7 +8505,7 @@ Reason:
     </message>
     <message>
         <source>Java</source>
-        <translation>جافا</translation>
+        <translation type="vanished">جافا</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -8913,15 +8913,15 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>أُلغيت المهمة</translation>
+        <translation type="vanished">أُلغيت المهمة</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ألغى المستخدم المهمة.</translation>
+        <translation type="vanished">ألغى المستخدم المهمة.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="956"/>
@@ -9034,7 +9034,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>تعذّر مسح ذاكرة البيانات الوصفية المؤقتة!
+        <translation type="vanished">تعذّر مسح ذاكرة البيانات الوصفية المؤقتة!
 لمسح ذاكرة البيانات الوصفية المؤقتة يدويًا، اضغط على المجلدات -&gt; عرض المجلد الجذر للمشغّل، وبعد إغلاق المشغّل احذف المجلد المسمى &quot;meta&quot;
 </translation>
     </message>
@@ -9153,7 +9153,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>إعادة تسمية النسخة</translation>
+        <translation type="vanished">إعادة تسمية النسخة</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -9293,15 +9293,15 @@ This can be updated only using a file in %1 format
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>أُلغيت المهمة</translation>
+        <translation type="vanished">أُلغيت المهمة</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ألغى المستخدم المهمة.</translation>
+        <translation type="vanished">ألغى المستخدم المهمة.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -10406,7 +10406,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>المجلد</translation>
+        <translation type="vanished">المجلد</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -10457,11 +10457,11 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>تفعيل</translation>
+        <translation type="vanished">تفعيل</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>الصورة</translation>
+        <translation type="vanished">الصورة</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -10656,12 +10656,12 @@ Ignoring them may break the game.</source>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>تأكيد التفعيل</translation>
+        <translation type="vanished">تأكيد التفعيل</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>المود المفعَّل يتطلب %n من المودات.
 </numerusform>
             <numerusform>المود المفعَّل يتطلب مودًا واحدًا.
@@ -10679,25 +10679,25 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>هل تريد تفعيلها أيضًا؟
+        <translation type="vanished">هل تريد تفعيلها أيضًا؟
 تجاهلها قد يؤدي إلى تعطّل اللعبة.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>تفعيل المحدد فقط</translation>
+        <translation type="vanished">تفعيل المحدد فقط</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>تفعيل المطلوب</translation>
+        <translation type="vanished">تفعيل المطلوب</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>تأكيد التعطيل</translation>
+        <translation type="vanished">تأكيد التعطيل</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>المود المعطَّل مطلوب من قِبل %n من المودات.
 </numerusform>
             <numerusform>المود المعطَّل مطلوب من قِبل مود واحد.
@@ -10715,16 +10715,16 @@ Ignoring them may break the game.</source>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>هل تريد تعطيلها أيضًا؟
+        <translation type="vanished">هل تريد تعطيلها أيضًا؟
 تجاهلها قد يؤدي إلى تعطّل اللعبة.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>تعطيل المحدد فقط</translation>
+        <translation type="vanished">تعطيل المحدد فقط</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>تعطيل المطلوب</translation>
+        <translation type="vanished">تعطيل المطلوب</translation>
     </message>
 </context>
 <context>
@@ -10868,11 +10868,11 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>أُلغيت</translation>
+        <translation type="vanished">أُلغيت</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>أوقف المستخدم التنزيل.</translation>
+        <translation type="vanished">أوقف المستخدم التنزيل.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -10882,7 +10882,7 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -10909,7 +10909,7 @@ Are you sure you want to do this?</oldsource>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>أُلغي مُحدِّث المودات!</translation>
+        <translation type="vanished">أُلغي مُحدِّث المودات!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11070,7 +11070,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>تعذّر إنشاء ملف jar مخصص لماين كرافت.</translation>
+        <translation type="vanished">تعذّر إنشاء ملف jar مخصص لماين كرافت.</translation>
     </message>
 </context>
 <context>
@@ -11583,31 +11583,31 @@ Please update %1!</source>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>جارٍ طلب %1</translation>
+        <translation type="vanished">جارٍ طلب %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>غير معروف</translation>
+        <translation type="vanished">غير معروف</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /ث (%2)</translation>
+        <translation type="vanished">%1 /ث (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 بايت/ث</translation>
+        <translation type="vanished">0 بايت/ث</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>تم تقييد معدل الطلبات لمدة %n ثانية: أعد المحاولة بعد %1</numerusform>
             <numerusform>تم تقييد معدل الطلبات لمدة ثانية واحدة: أعد المحاولة بعد %1</numerusform>
             <numerusform>تم تقييد معدل الطلبات لمدة ثانيتين: أعد المحاولة بعد %1</numerusform>
@@ -11619,7 +11619,7 @@ Please update %1!</source>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>تم تقييد المعدل: الانتظار %n ثانية</numerusform>
             <numerusform>تم تقييد المعدل: الانتظار ثانية واحدة</numerusform>
             <numerusform>تم تقييد المعدل: الانتظار ثانيتين</numerusform>
@@ -12461,24 +12461,24 @@ Error message: %3</source>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>حدثت إخفاقات في ذاكرة التخزين المؤقت للصور (pixmap) بسبب الإخلاء بسرعة كبيرة؛ لن يتم فعل شيء لأن حجم الذاكرة المؤقتة بلغ حدّه</translation>
+        <translation type="vanished">حدثت إخفاقات في ذاكرة التخزين المؤقت للصور (pixmap) بسبب الإخلاء بسرعة كبيرة؛ لن يتم فعل شيء لأن حجم الذاكرة المؤقتة بلغ حدّه</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>حدثت إخفاقات في ذاكرة التخزين المؤقت للصور (pixmap) بسبب الإخلاء بسرعة كبيرة؛ جارٍ زيادة حجم الذاكرة المؤقتة إلى</translation>
+        <translation type="vanished">حدثت إخفاقات في ذاكرة التخزين المؤقت للصور (pixmap) بسبب الإخلاء بسرعة كبيرة؛ جارٍ زيادة حجم الذاكرة المؤقتة إلى</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>جارٍ تشغيل أمر ما بعد التشغيل: %1</translation>
+        <translation type="vanished">جارٍ تشغيل أمر ما بعد التشغيل: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>فشل أمر ما بعد التشغيل برمز %1.
+        <translation type="vanished">فشل أمر ما بعد التشغيل برمز %1.
 
 </translation>
     </message>
@@ -12486,7 +12486,7 @@ Error message: %3</source>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>نجح تشغيل أمر ما بعد التشغيل.
+        <translation type="vanished">نجح تشغيل أمر ما بعد التشغيل.
 
 </translation>
     </message>
@@ -12495,13 +12495,13 @@ Error message: %3</source>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>جارٍ تشغيل أمر ما قبل التشغيل: %1</translation>
+        <translation type="vanished">جارٍ تشغيل أمر ما قبل التشغيل: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>فشل أمر ما قبل التشغيل برمز %1.
+        <translation type="vanished">فشل أمر ما قبل التشغيل برمز %1.
 
 </translation>
     </message>
@@ -12509,7 +12509,7 @@ Error message: %3</source>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>نجح تشغيل أمر ما قبل التشغيل.
+        <translation type="vanished">نجح تشغيل أمر ما قبل التشغيل.
 
 </translation>
     </message>
@@ -13335,11 +13335,11 @@ Proceed with truncation?</source>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>أُلغي رفع السجلات</translation>
+        <translation type="vanished">أُلغي رفع السجلات</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ألغى المستخدم المهمة.</translation>
+        <translation type="vanished">ألغى المستخدم المهمة.</translation>
     </message>
     <message>
         <source>Upload failed</source>
@@ -13422,11 +13422,11 @@ Proceed with truncation?</source>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>تعذّر فتح %1 للقراءة: %2</translation>
+        <translation type="vanished">تعذّر فتح %1 للقراءة: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>تعذّر تحليل %1 بصيغة json: %2</translation>
+        <translation type="vanished">تعذّر تحليل %1 بصيغة json: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -13490,7 +13490,7 @@ Proceed with truncation?</source>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>إصدار ملف الترتيب غير صالح، المتوقع %1</translation>
+        <translation type="vanished">إصدار ملف الترتيب غير صالح، المتوقع %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -13637,7 +13637,7 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>إصدار الصيغة غير معروف!</translation>
+        <translation type="vanished">إصدار الصيغة غير معروف!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -13661,11 +13661,11 @@ This message will be displayed until you remove this from the JVM arguments.</so
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>المسار فارغ</translation>
+        <translation type="vanished">المسار فارغ</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>لا يبدو أن المسار مسار MCEdit</translation>
+        <translation type="vanished">لا يبدو أن المسار مسار MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="17"/>
@@ -14213,11 +14213,11 @@ Do you wish to proceed?</source>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>خطأ في الشبكة: %1</translation>
+        <translation type="vanished">خطأ في الشبكة: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>خطأ: أعاد %1 رمز حالة غير متوقع %2 %3</translation>
+        <translation type="vanished">خطأ: أعاد %1 رمز حالة غير متوقع %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -14350,7 +14350,7 @@ Error message: %3</source>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>غير معروف</translation>
+        <translation type="vanished">غير معروف</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -14363,7 +14363,7 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>الداتاباكات</translation>
+        <translation type="vanished">الداتاباكات</translation>
     </message>
 </context>
 <context>
@@ -14371,12 +14371,12 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>الداتاباكات</translation>
+        <translation type="vanished">الداتاباكات</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>داتاباك</translation>
+        <translation type="vanished">داتاباك</translation>
     </message>
 </context>
 <context>
@@ -14384,7 +14384,7 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>المودات</translation>
+        <translation type="vanished">المودات</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -14396,12 +14396,12 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>المودات</translation>
+        <translation type="vanished">المودات</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>مود</translation>
+        <translation type="vanished">مود</translation>
     </message>
 </context>
 <context>
@@ -14424,7 +14424,7 @@ Error message: %3</source>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>لقد حددت %1 من الموارد.
+        <translation type="vanished">لقد حددت %1 من الموارد.
 هل أنت متأكد أنك تريد إغلاق هذه النافذة؟</translation>
     </message>
     <message>
@@ -14449,7 +14449,7 @@ Are you sure you want to close this dialog?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -14508,7 +14508,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>الموارد</translation>
     </message>
     <message>
@@ -14561,7 +14560,7 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>حزم الموارد</translation>
+        <translation type="vanished">حزم الموارد</translation>
     </message>
 </context>
 <context>
@@ -14569,12 +14568,12 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>حزم الموارد</translation>
+        <translation type="vanished">حزم الموارد</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>حزمة موارد</translation>
+        <translation type="vanished">حزمة موارد</translation>
     </message>
 </context>
 <context>
@@ -14706,12 +14705,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>الموارد</translation>
+        <translation type="vanished">الموارد</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>مورد</translation>
+        <translation type="vanished">مورد</translation>
     </message>
 </context>
 <context>
@@ -14719,7 +14718,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>حزم الشادر</translation>
+        <translation type="vanished">حزم الشادر</translation>
     </message>
 </context>
 <context>
@@ -14727,12 +14726,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>حزم الشادر</translation>
+        <translation type="vanished">حزم الشادر</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>حزمة شادر</translation>
+        <translation type="vanished">حزمة شادر</translation>
     </message>
 </context>
 <context>
@@ -14740,7 +14739,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>حزم الخامات</translation>
+        <translation type="vanished">حزم الخامات</translation>
     </message>
 </context>
 <context>
@@ -14748,12 +14747,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>حزم الخامات</translation>
+        <translation type="vanished">حزم الخامات</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>حزمة خامات</translation>
+        <translation type="vanished">حزمة خامات</translation>
     </message>
 </context>
 <context>
@@ -14782,14 +14781,14 @@ The author likely blocked third-party launchers.</source>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 تحذير: هذا المورد مرتبط رمزيًا من مكان آخر. تعديله سيغيّر الأصل أيضًا.
 المسار القانوني: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 تحذير: هذا المورد مرتبط ارتباطًا صلبًا بمكان آخر. تعديله سيغيّر الأصل أيضًا.</translation>
     </message>
     <message>
@@ -14799,7 +14798,7 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>تفعيل</translation>
+        <translation type="vanished">تفعيل</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -14914,11 +14913,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>تفعيل</translation>
+        <translation type="vanished">تفعيل</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>الصورة</translation>
+        <translation type="vanished">الصورة</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -15079,11 +15078,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>أُلغيت</translation>
+        <translation type="vanished">أُلغيت</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>أوقف المستخدم التنزيل.</translation>
+        <translation type="vanished">أوقف المستخدم التنزيل.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -15093,7 +15092,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -15117,7 +15116,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>أُلغي مُحدِّث حزم الموارد!</translation>
+        <translation type="vanished">أُلغي مُحدِّث حزم الموارد!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -15147,7 +15146,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>أنت على وشك إزالة البيانات الوصفية لـ %1 من حزم الموارد.
+        <translation type="vanished">أنت على وشك إزالة البيانات الوصفية لـ %1 من حزم الموارد.
 هل أنت متأكد؟</translation>
     </message>
     <message>
@@ -15227,7 +15226,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -15527,7 +15526,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>أنت على وشك حذف %n لقطة شاشة.
 قد يكون هذا دائمًا وستختفي من المجلد.
 
@@ -15562,15 +15561,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>أُلغي رفع لقطات الشاشة</translation>
+        <translation type="vanished">أُلغي رفع لقطات الشاشة</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>ألغى المستخدم المهمة.</translation>
+        <translation type="vanished">ألغى المستخدم المهمة.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -15587,7 +15586,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>أنت على وشك حذف %1 من لقطات الشاشة.
+        <translation type="vanished">أنت على وشك حذف %1 من لقطات الشاشة.
 قد يكون هذا دائمًا وستختفي من المجلد.
 
 هل أنت متأكد؟</translation>
@@ -15938,11 +15937,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>أُلغيت</translation>
+        <translation type="vanished">أُلغيت</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>أوقف المستخدم التنزيل.</translation>
+        <translation type="vanished">أوقف المستخدم التنزيل.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -15952,7 +15951,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -15976,7 +15975,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>أُلغي مُحدِّث حزم الشادر!</translation>
+        <translation type="vanished">أُلغي مُحدِّث حزم الشادر!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -16006,7 +16005,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>أنت على وشك إزالة البيانات الوصفية لـ %1 من حزم الشادر.
+        <translation type="vanished">أنت على وشك إزالة البيانات الوصفية لـ %1 من حزم الشادر.
 هل أنت متأكد؟</translation>
     </message>
     <message>
@@ -16019,7 +16018,7 @@ Are you sure?</source>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>جارٍ حذف الشخصية</translation>
+        <translation type="vanished">جارٍ حذف الشخصية</translation>
     </message>
 </context>
 <context>
@@ -16279,7 +16278,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>فشل تحليل استجابة جلب UUID للمستخدم</translation>
+        <translation type="vanished">فشل تحليل استجابة جلب UUID للمستخدم</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -16288,7 +16287,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>فشل تحليل استجابة جلب ملف تعريف المستخدم</translation>
+        <translation type="vanished">فشل تحليل استجابة جلب ملف تعريف المستخدم</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -16313,7 +16312,7 @@ Are you sure?</source>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>جارٍ رفع الشخصية</translation>
+        <translation type="vanished">جارٍ رفع الشخصية</translation>
     </message>
 </context>
 <context>
@@ -16440,7 +16439,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>تعذّر استخراج المودباك</translation>
+        <translation type="vanished">تعذّر استخراج المودباك</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -16506,7 +16505,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>تعذّر استخراج المودباك</translation>
+        <translation type="vanished">تعذّر استخراج المودباك</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -16523,15 +16522,15 @@ Are you sure?</source>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>تعذّر فتح الملف &quot;bin/modpack.jar&quot;!</translation>
+        <translation type="vanished">تعذّر فتح الملف &quot;bin/modpack.jar&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>تعذّر فتح &quot;fmlversion.properties&quot;!</translation>
+        <translation type="vanished">تعذّر فتح &quot;fmlversion.properties&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>تعذّر فتح &quot;version.json&quot;!</translation>
+        <translation type="vanished">تعذّر فتح &quot;version.json&quot;!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -16556,7 +16555,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>تعذّر فتح &quot;forgeversion.properties&quot;</translation>
+        <translation type="vanished">تعذّر فتح &quot;forgeversion.properties&quot;</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -16625,11 +16624,11 @@ inheritsFrom is missing</source>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>تفعيل</translation>
+        <translation type="vanished">تفعيل</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>الصورة</translation>
+        <translation type="vanished">الصورة</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -16776,11 +16775,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>أُلغيت</translation>
+        <translation type="vanished">أُلغيت</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>أوقف المستخدم التنزيل.</translation>
+        <translation type="vanished">أوقف المستخدم التنزيل.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -16790,7 +16789,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>إيقاف</translation>
+        <translation type="vanished">إيقاف</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -16814,7 +16813,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>أُلغي مُحدِّث حزم الخامات!</translation>
+        <translation type="vanished">أُلغي مُحدِّث حزم الخامات!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -16844,7 +16843,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>أنت على وشك إزالة البيانات الوصفية لـ %1 من حزم الخامات.
+        <translation type="vanished">أنت على وشك إزالة البيانات الوصفية لـ %1 من حزم الخامات.
 هل أنت متأكد؟</translation>
     </message>
 </context>
@@ -17427,7 +17426,7 @@ Please switch to one of the following Java versions for this instance:</source>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>تعذّر تحميل ملف تعريف النسخة.</translation>
+        <translation type="vanished">تعذّر تحميل ملف تعريف النسخة.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -17782,30 +17781,30 @@ Please add your Mojang or Minecraft account.</oldsource>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>تخصيص إجراءات شريط الأدوات</translation>
+        <translation type="vanished">تخصيص إجراءات شريط الأدوات</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>هذا العالم مرتبط رمزيًا من مكان آخر.</translation>
+        <translation type="vanished">هذا العالم مرتبط رمزيًا من مكان آخر.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 هذا العالم مرتبط ارتباطًا صلبًا بمكان آخر.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>تحذير: هذا العالم مرتبط رمزيًا من مكان آخر. تعديله سيغيّر الأصل أيضًا.
+        <translation type="vanished">تحذير: هذا العالم مرتبط رمزيًا من مكان آخر. تعديله سيغيّر الأصل أيضًا.
 المسار القانوني: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>تحذير: هذا العالم مرتبط ارتباطًا صلبًا بمكان آخر. تعديله سيغيّر الأصل أيضًا.</translation>
+        <translation type="vanished">تحذير: هذا العالم مرتبط ارتباطًا صلبًا بمكان آخر. تعديله سيغيّر الأصل أيضًا.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -17843,7 +17842,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>معلومات</translation>
+        <translation type="vanished">معلومات</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -17867,7 +17866,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>معلومات وتحذيرات عن العالم.</translation>
+        <translation type="vanished">معلومات وتحذيرات عن العالم.</translation>
     </message>
 </context>
 <context>
@@ -17908,7 +17907,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -17993,26 +17992,26 @@ Do you want to continue?</source>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>فتح العالم في MCEdit</translation>
+        <translation type="vanished">فتح العالم في MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>لم يُعثر على MCEdit أو لم يُضبط!</translation>
+        <translation type="vanished">لم يُعثر على MCEdit أو لم يُضبط!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>لم تضبط MCEdit أو تم نقله.
+        <translation type="vanished">لم تضبط MCEdit أو تم نقله.
 يمكنك ضبطه من الإعدادات العامة.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>فشل تشغيل MCEdit!</translation>
+        <translation type="vanished">فشل تشغيل MCEdit!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>فشل تشغيل MCEdit.
+        <translation type="vanished">فشل تشغيل MCEdit.
 قد يلزم إعادة تثبيته.</translation>
     </message>
     <message>

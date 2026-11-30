@@ -1258,7 +1258,7 @@ You may solve this issue by remounting /tmp as &apos;exec&apos; or setting the j
     <name>BlockedModsDialog</name>
     <message>
         <source>All mods found</source>
-        <translation>அனைத்து மோட்சும் காணப்பட்டன</translation>
+        <translation type="vanished">அனைத்து மோட்சும் காணப்பட்டன</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1338,11 +1338,11 @@ You may solve this issue by remounting /tmp as &apos;exec&apos; or setting the j
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>கேப் சித்தப்படுத்துதல்</translation>
+        <translation type="vanished">கேப் சித்தப்படுத்துதல்</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>கேப்பை நீக்குதல்</translation>
+        <translation type="vanished">கேப்பை நீக்குதல்</translation>
     </message>
 </context>
 <context>
@@ -1929,7 +1929,7 @@ You may solve this issue by remounting /tmp as &apos;exec&apos; or setting the j
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt; &lt;head/&gt; &lt;body&gt; &lt;p&gt; நிகழ்வு தொடங்குவதற்கு முன்பே இயங்கும் முன் கட்டளை இயங்கும் மற்றும் அதற்குப் பிறகு வெளியேற்றப்பட்ட பிறகு வெளியேற்றும் கட்டளை இயங்கும். சுற்றுச்சூழல் மாறிகள்: &lt;/p&gt; &lt;ul&gt; &lt;li&gt; $ inst_name - உதாரணத்தின் பெயர் &lt;/li&gt; &lt;li&gt; $ inst_id - உதாரணத்தின் ஐடி (அதன் கோப்புறை பெயர்) &lt;/li&gt; &lt;li&gt; $ inst_dir - முழுமையானது உதாரணத்தின் பாதை &lt;/li&gt; &lt;li&gt; $ inst_mc_dir - Minecraft இன் முழுமையான பாதை &lt;/li&gt; &lt;li&gt; $ inst_java - துவக்கத்திற்குப் பயன்படுத்தப்படும் சாவா பைனரி &lt;/li&gt; &lt;li&gt; $ inst_java_args - துவக்கத்திற்கு பயன்படுத்தப்படும் கட்டளை -வரி அளவுருக்கள் . html&gt;</translation>
+        <translation type="vanished">&lt;html&gt; &lt;head/&gt; &lt;body&gt; &lt;p&gt; நிகழ்வு தொடங்குவதற்கு முன்பே இயங்கும் முன் கட்டளை இயங்கும் மற்றும் அதற்குப் பிறகு வெளியேற்றப்பட்ட பிறகு வெளியேற்றும் கட்டளை இயங்கும். சுற்றுச்சூழல் மாறிகள்: &lt;/p&gt; &lt;ul&gt; &lt;li&gt; $ inst_name - உதாரணத்தின் பெயர் &lt;/li&gt; &lt;li&gt; $ inst_id - உதாரணத்தின் ஐடி (அதன் கோப்புறை பெயர்) &lt;/li&gt; &lt;li&gt; $ inst_dir - முழுமையானது உதாரணத்தின் பாதை &lt;/li&gt; &lt;li&gt; $ inst_mc_dir - Minecraft இன் முழுமையான பாதை &lt;/li&gt; &lt;li&gt; $ inst_java - துவக்கத்திற்குப் பயன்படுத்தப்படும் சாவா பைனரி &lt;/li&gt; &lt;li&gt; $ inst_java_args - துவக்கத்திற்கு பயன்படுத்தப்படும் கட்டளை -வரி அளவுருக்கள் . html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2064,18 +2064,18 @@ You may solve this issue by remounting /tmp as &apos;exec&apos; or setting the j
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation type="unfinished">அங்கீகரிக்கப்படாத</translation>
+        <translation type="obsolete">அங்கீகரிக்கப்படாத</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>இயக்கு</translation>
+        <translation type="vanished">இயக்கு</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>படம்</translation>
+        <translation type="vanished">படம்</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2210,11 +2210,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>பதிவிறக்கம் பயனரால் நிறுத்தப்பட்டது.</translation>
+        <translation type="vanished">பதிவிறக்கம் பயனரால் நிறுத்தப்பட்டது.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2225,7 +2225,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2249,7 +2249,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>டேட்டா பேக் அப்டேட்டர் நிறுத்தப்பட்டது!</translation>
+        <translation type="vanished">டேட்டா பேக் அப்டேட்டர் நிறுத்தப்பட்டது!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2279,7 +2279,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>%1 தரவுப் பொதிகளுக்கான மெட்டாடேட்டாவை நீங்கள் அகற்ற உள்ளீர்கள். 
+        <translation type="vanished">%1 தரவுப் பொதிகளுக்கான மெட்டாடேட்டாவை நீங்கள் அகற்ற உள்ளீர்கள். 
 நீங்கள் உறுதியாக இருக்கிறீர்களா?</translation>
     </message>
 </context>
@@ -2512,7 +2512,7 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
 </context>
 <context>
@@ -2628,15 +2628,15 @@ This instance cannot be launched because some libraries are missing or have not 
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>பணி கைவிடப்பட்டது</translation>
+        <translation type="vanished">பணி கைவிடப்பட்டது</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
+        <translation type="vanished">பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
 </context>
 <context>
@@ -2944,10 +2944,20 @@ This instance cannot be launched because some libraries are missing or have not 
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>நீங்கள் %1 உருப்படிகளை அகற்ற உள்ளீர்கள்.
+        <translation type="vanished">நீங்கள் %1 உருப்படிகளை அகற்ற உள்ளீர்கள்.
  இது நிரந்தரமாக இருக்கலாம், அவை கோப்புறையிலிருந்து போய்விடும்.
 
  நீங்கள் உறுதியாக இருக்கிறீர்களா?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to remove %n items.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to remove the folder &quot;%1&quot;.
@@ -2958,6 +2968,14 @@ Are you sure?</source>
  இது நிரந்தரமாக இருக்கலாம், அது பெற்றோர் கோப்புறையிலிருந்து போய்விடும்.
 
  நீங்கள் உறுதியாக இருக்கிறீர்களா?</translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled, %3 selected)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (%1 installed, %2 enabled)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="271"/>
@@ -3033,7 +3051,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> ( %1 நிறுவப்பட்டது, %2 தேர்ந்தெடுக்கப்பட்டது)</translation>
+        <translation type="vanished"> ( %1 நிறுவப்பட்டது, %2 தேர்ந்தெடுக்கப்பட்டது)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3140,7 +3158,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp; Mcedit</translation>
+        <translation type="vanished">&amp; Mcedit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3277,21 +3295,21 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>MCEDIT விண்ணப்பம்</translation>
+        <translation type="vanished">MCEDIT விண்ணப்பம்</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>MCEDIT கோப்புறை</translation>
+        <translation type="vanished">MCEDIT கோப்புறை</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>MCEDIT நிறுவலைச் சரிபார்க்கும்போது பிழை:
+        <translation type="vanished">MCEDIT நிறுவலைச் சரிபார்க்கும்போது பிழை:
  %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEDIT அமைப்பு சரியாக இருப்பதாக தெரிகிறது</translation>
+        <translation type="vanished">MCEDIT அமைப்பு சரியாக இருப்பதாக தெரிகிறது</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3317,7 +3335,7 @@ Are you sure you want to do this?</source>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>இலக்கு &apos;%2&apos; க்கு சொந்த சாடியை &apos;%1&apos; பிரித்தெடுக்க முடியவில்லை</translation>
+        <translation type="vanished">இலக்கு &apos;%2&apos; க்கு சொந்த சாடியை &apos;%1&apos; பிரித்தெடுக்க முடியவில்லை</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4062,7 +4080,7 @@ Please try again.</source>
     </message>
     <message>
         <source>Search...</source>
-        <translation>தேடுங்கள் ...</translation>
+        <translation type="vanished">தேடுங்கள் ...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4127,13 +4145,6 @@ Please try again.</source>
     </message>
 </context>
 <context>
-    <name>ImgurUpload</name>
-    <message>
-        <source>Could not open file %1 for reading: %2</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>ImportPage</name>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.ui" line="24"/>
@@ -4192,7 +4203,7 @@ Please try again.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4419,32 +4430,24 @@ What would you like to do with %2?</source>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>புதிய நிகழ்வை உருவாக்கும் போது பிழை:
+        <translation type="vanished">புதிய நிகழ்வை உருவாக்கும் போது பிழை:
  %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>புதிய நிகழ்வை உருவாக்கும் போது பிழை.</translation>
+        <translation type="vanished">புதிய நிகழ்வை உருவாக்கும் போது பிழை.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>பழைய முரண்பட்ட கோப்புகளை அகற்றுதல் ...</translation>
+        <translation type="vanished">பழைய முரண்பட்ட கோப்புகளை அகற்றுதல் ...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>பழைய முரண்பட்ட கோப்புகளை அகற்றுவதில் தோல்வி.</translation>
+        <translation type="vanished">பழைய முரண்பட்ட கோப்புகளை அகற்றுவதில் தோல்வி.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation type="unfinished">தவிர்</translation>
-    </message>
-    <message>
-        <source>Could not download game files: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Downloading game files</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">தவிர்</translation>
     </message>
 </context>
 <context>
@@ -4976,7 +4979,7 @@ Please make sure that the maximum memory value is lower.</source>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>வழங்கப்பட்ட சிப் கோப்பைத் திறக்க முடியவில்லை.</translation>
+        <translation type="vanished">வழங்கப்பட்ட சிப் கோப்பைத் திறக்க முடியவில்லை.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5049,7 +5052,7 @@ Please make sure that the maximum memory value is lower.</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
 </context>
 <context>
@@ -5980,7 +5983,7 @@ Do you want to play the demo?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -6177,7 +6180,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp; மோட்ச்:</translation>
+        <translation type="vanished">&amp; மோட்ச்:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="122"/>
@@ -6191,7 +6194,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp; சின்னங்கள்:</translation>
+        <translation type="vanished">&amp; சின்னங்கள்:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="463"/>
@@ -6314,10 +6317,6 @@ You may have to fix your mods because the game is still logging to files and lik
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="221"/>
         <source>Every </source>
         <translation>ஒவ்வொன்றும் </translation>
-    </message>
-    <message>
-        <source>&amp;Auto Java Download:</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -6448,7 +6447,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>வரம்பை மீண்டும் முயற்சிக்கவும்:</translation>
+        <translation type="vanished">வரம்பை மீண்டும் முயற்சிக்கவும்:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -6883,15 +6882,15 @@ Please try again.</source>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>பொது மோட்பேக்</translation>
+        <translation type="vanished">பொது மோட்பேக்</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>மூன்றாம் தரப்பு மோட்பேக்</translation>
+        <translation type="vanished">மூன்றாம் தரப்பு மோட்பேக்</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>தனியார் மோட்பேக்</translation>
+        <translation type="vanished">தனியார் மோட்பேக்</translation>
     </message>
 </context>
 <context>
@@ -6989,11 +6988,11 @@ Please try again.</source>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>பணி கைவிடப்பட்டது</translation>
+        <translation type="vanished">பணி கைவிடப்பட்டது</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
+        <translation type="vanished">பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -7273,11 +7272,7 @@ Reason:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>கோப்பை உருவாக்க முடியவில்லை</translation>
-    </message>
-    <message>
-        <source>Could not add:</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">கோப்பை உருவாக்க முடியவில்லை</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -7285,11 +7280,11 @@ Reason:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>%1 ஐப் படித்து சுருக்க முடியவில்லை</translation>
+        <translation type="vanished">%1 ஐப் படித்து சுருக்க முடியவில்லை</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>ஒரு சிப் பிழை ஏற்பட்டது</translation>
+        <translation type="vanished">ஒரு சிப் பிழை ஏற்பட்டது</translation>
     </message>
 </context>
 <context>
@@ -7300,7 +7295,7 @@ Reason:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>காப்பகத்தில் கோப்புகளை கணக்கிடுவதில் தோல்வி</translation>
+        <translation type="vanished">காப்பகத்தில் கோப்புகளை கணக்கிடுவதில் தோல்வி</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -7310,10 +7305,6 @@ Reason:
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="96"/>
         <source>Failed to extract file %1 to %2: %3</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Failed to parse file %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -7327,7 +7318,7 @@ Reason:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>கோப்பை %1 முதல் %2 வரை பிரித்தெடுப்பதில் தோல்வி</translation>
+        <translation type="vanished">கோப்பை %1 முதல் %2 வரை பிரித்தெடுப்பதில் தோல்வி</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -7358,7 +7349,7 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>பணி கைவிடப்பட்டது</translation>
+        <translation type="vanished">பணி கைவிடப்பட்டது</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -7494,7 +7485,7 @@ Reason:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>கோப்பு உலாவியில் சென்ட்ரல் மோட்ச் கோப்புறையைத் திறக்கவும்.</translation>
+        <translation type="vanished">கோப்பு உலாவியில் சென்ட்ரல் மோட்ச் கோப்புறையைத் திறக்கவும்.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -7629,7 +7620,7 @@ Reason:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp; நிகழ்வுகள்</translation>
+        <translation type="vanished">&amp; நிகழ்வுகள்</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -7638,11 +7629,11 @@ Reason:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>துவக்கி &amp; ரூட்</translation>
+        <translation type="vanished">துவக்கி &amp; ரூட்</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>&amp; நடு மோட்ச்</translation>
+        <translation type="vanished">&amp; நடு மோட்ச்</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -7656,7 +7647,7 @@ Reason:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>நிகழ்வு சின்னங்கள்</translation>
+        <translation type="vanished">நிகழ்வு சின்னங்கள்</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -7665,7 +7656,7 @@ Reason:
     </message>
     <message>
         <source>Logs</source>
-        <translation>பதிவுகள்</translation>
+        <translation type="vanished">பதிவுகள்</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -7711,7 +7702,7 @@ Reason:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>நான் &amp; கான் கருப்பொருள்</translation>
+        <translation type="vanished">நான் &amp; கான் கருப்பொருள்</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -7720,7 +7711,7 @@ Reason:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>பூனை பொதிகள்</translation>
+        <translation type="vanished">பூனை பொதிகள்</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -7729,7 +7720,7 @@ Reason:
     </message>
     <message>
         <source>Java</source>
-        <translation>சாவா</translation>
+        <translation type="vanished">சாவா</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -8088,15 +8079,15 @@ Reason:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>பணி கைவிடப்பட்டது</translation>
+        <translation type="vanished">பணி கைவிடப்பட்டது</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
+        <translation type="vanished">பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="185"/>
@@ -8220,7 +8211,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>மேனிலை தரவு கேச் க்ளியர் தோல்வியுற்றது! 
+        <translation type="vanished">மேனிலை தரவு கேச் க்ளியர் தோல்வியுற்றது! 
 மேனிலை தரவு கேச் கைமுறையாக அழிக்க, கோப்புறைகளை அழுத்தவும் -&gt; லாஞ்சர் ரூட் கோப்புறையைக் காண்க, மற்றும் துவக்கத்தை மூடிய பிறகு &quot;மேவு&quot; என்ற கோப்புறையை நீக்கு
 </translation>
     </message>
@@ -8412,7 +8403,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>உதாரணத்தை மறுபெயரிடுங்கள்</translation>
+        <translation type="vanished">உதாரணத்தை மறுபெயரிடுங்கள்</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -8568,15 +8559,15 @@ This can be updated only using a file in %1 format
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>பணி கைவிடப்பட்டது</translation>
+        <translation type="vanished">பணி கைவிடப்பட்டது</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
+        <translation type="vanished">பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -9689,7 +9680,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>கோப்புறை</translation>
+        <translation type="vanished">கோப்புறை</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -9727,11 +9718,11 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>இயக்கு</translation>
+        <translation type="vanished">இயக்கு</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>படம்</translation>
+        <translation type="vanished">படம்</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -9899,54 +9890,8 @@ Ignoring them may break the game.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Confirm enable</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message numerus="yes">
-        <source>The enabled mod(s) require %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Would you like to enable them as well?
-Ignoring them may break the game.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Only Enable Selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Enable Required</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Confirm disable</source>
-        <translation type="unfinished">முடக்கு உறுதிப்படுத்தவும்</translation>
-    </message>
-    <message numerus="yes">
-        <source>The disabled mod(s) are required by %n mod(s).
-</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Would you like to disable them as well?
-Ignoring them may break the game.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Only Disable Selected</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Disable Required</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">முடக்கு உறுதிப்படுத்தவும்</translation>
     </message>
     <message>
         <source>Unknown</source>
@@ -10035,11 +9980,11 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>பதிவிறக்கம் பயனரால் நிறுத்தப்பட்டது.</translation>
+        <translation type="vanished">பதிவிறக்கம் பயனரால் நிறுத்தப்பட்டது.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -10049,7 +9994,7 @@ Do you want to disable them?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -10076,7 +10021,7 @@ Are you sure you want to do this?</oldsource>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>மோட் புதுப்பிப்பு நிறுத்தப்பட்டது!</translation>
+        <translation type="vanished">மோட் புதுப்பிப்பு நிறுத்தப்பட்டது!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -10236,7 +10181,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>தனிப்பயன் மின்கிராஃப்ட் குடுவை கோப்பை உருவாக்கத் தவறிவிட்டது.</translation>
+        <translation type="vanished">தனிப்பயன் மின்கிராஃப்ட் குடுவை கோப்பை உருவாக்கத் தவறிவிட்டது.</translation>
     </message>
 </context>
 <context>
@@ -10681,42 +10626,26 @@ Please update %1!</source>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>%1 கோருகிறது</translation>
+        <translation type="vanished">%1 கோருகிறது</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>தெரியவில்லை</translation>
+        <translation type="vanished">தெரியவில்லை</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 பி/வி</translation>
-    </message>
-    <message numerus="yes">
-        <source>Request Rate Limited for %n second(s): Retry After %1</source>
-        <comment>seconds</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <source>Rate Limited: Waiting %n second(s)</source>
-        <comment>seconds</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
+        <translation type="vanished">0 பி/வி</translation>
     </message>
 </context>
 <context>
@@ -11496,24 +11425,24 @@ Error message: %3</source>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>வெளியேற்றத்தின் மூலம் பிக்ச்மேப் கேச் தவறவிடுகிறது மிக வேகமாக நடந்தது, கேச் அளவு எட்டியதால் எதுவும் செய்யவில்லை</translation>
+        <translation type="vanished">வெளியேற்றத்தின் மூலம் பிக்ச்மேப் கேச் தவறவிடுகிறது மிக வேகமாக நடந்தது, கேச் அளவு எட்டியதால் எதுவும் செய்யவில்லை</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>வெளியேற்றுவதன் மூலம் பிக்ச்மேப் கேச் தவறவிட்டது மிக வேகமாக நடந்தது, கேச் அளவை அதிகரிக்கும்</translation>
+        <translation type="vanished">வெளியேற்றுவதன் மூலம் பிக்ச்மேப் கேச் தவறவிட்டது மிக வேகமாக நடந்தது, கேச் அளவை அதிகரிக்கும்</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>பிந்தைய வெளியீட்டு கட்டளை: %1</translation>
+        <translation type="vanished">பிந்தைய வெளியீட்டு கட்டளை: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>குறியீடு %1 உடன் பிந்தைய வெளியீட்டு கட்டளை தோல்வியடைந்தது.
+        <translation type="vanished">குறியீடு %1 உடன் பிந்தைய வெளியீட்டு கட்டளை தோல்வியடைந்தது.
 
 </translation>
     </message>
@@ -11521,7 +11450,7 @@ Error message: %3</source>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>பிந்தைய வெளியீட்டு கட்டளை வெற்றிகரமாக ஓடியது.
+        <translation type="vanished">பிந்தைய வெளியீட்டு கட்டளை வெற்றிகரமாக ஓடியது.
 
 </translation>
     </message>
@@ -11530,13 +11459,13 @@ Error message: %3</source>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>முன் வெளியீட்டு கட்டளையை இயக்குகிறது: %1</translation>
+        <translation type="vanished">முன் வெளியீட்டு கட்டளையை இயக்குகிறது: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>குறியீடு %1 உடன் முன் வெளியீட்டு கட்டளை தோல்வியடைந்தது.
+        <translation type="vanished">குறியீடு %1 உடன் முன் வெளியீட்டு கட்டளை தோல்வியடைந்தது.
 
 </translation>
     </message>
@@ -11544,7 +11473,7 @@ Error message: %3</source>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>முன் வெளியீட்டு கட்டளை வெற்றிகரமாக ஓடியது.
+        <translation type="vanished">முன் வெளியீட்டு கட்டளை வெற்றிகரமாக ஓடியது.
 
 </translation>
     </message>
@@ -12262,11 +12191,11 @@ HTTP நிலை: %2</translation>
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>அறியப்படாத வடிவமைப்பு பதிப்பு!</translation>
+        <translation type="vanished">அறியப்படாத வடிவமைப்பு பதிப்பு!</translation>
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>பாதை காலியாக உள்ளது</translation>
+        <translation type="vanished">பாதை காலியாக உள்ளது</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="91"/>
@@ -12275,7 +12204,7 @@ HTTP நிலை: %2</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>பாதை ஒரு MCEDIT பாதையாகத் தெரியவில்லை</translation>
+        <translation type="vanished">பாதை ஒரு MCEDIT பாதையாகத் தெரியவில்லை</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -12294,7 +12223,7 @@ HTTP நிலை: %2</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>தவறான ஆர்டர் கோப்பு பதிப்பு, எதிர்பார்க்கப்படும் %1</translation>
+        <translation type="vanished">தவறான ஆர்டர் கோப்பு பதிப்பு, எதிர்பார்க்கப்படும் %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -12381,11 +12310,11 @@ HTTP நிலை: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>வாசிப்புக்கு %1 ஐ திறக்க முடியவில்லை: %2</translation>
+        <translation type="vanished">வாசிப்புக்கு %1 ஐ திறக்க முடியவில்லை: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>சாதொபொகு ஆக %1 ஐ அலச முடியவில்லை: %2</translation>
+        <translation type="vanished">சாதொபொகு ஆக %1 ஐ அலச முடியவில்லை: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -12517,11 +12446,11 @@ Proceed with truncation?</source>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>பதிவேற்றங்கள் நிறுத்தப்பட்டன</translation>
+        <translation type="vanished">பதிவேற்றங்கள் நிறுத்தப்பட்டன</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
+        <translation type="vanished">பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
     </message>
     <message>
         <source>Upload failed</source>
@@ -13203,11 +13132,11 @@ Do you wish to proceed?</source>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>பிணைய பிழை: %1</translation>
+        <translation type="vanished">பிணைய பிழை: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>பிழை: %1 எதிர்பாராத நிலைக் குறியீடு %2 %3 திரும்பியது</translation>
+        <translation type="vanished">பிழை: %1 எதிர்பாராத நிலைக் குறியீடு %2 %3 திரும்பியது</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -13340,7 +13269,7 @@ Error message: %3</source>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>தெரியவில்லை</translation>
+        <translation type="vanished">தெரியவில்லை</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -13353,7 +13282,7 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>தரவுப் பொதிகள்</translation>
+        <translation type="vanished">தரவுப் பொதிகள்</translation>
     </message>
 </context>
 <context>
@@ -13361,12 +13290,12 @@ Error message: %3</source>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>தரவுப் பொதிகள்</translation>
+        <translation type="vanished">தரவுப் பொதிகள்</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>தரவு பேக்</translation>
+        <translation type="vanished">தரவு பேக்</translation>
     </message>
 </context>
 <context>
@@ -13374,7 +13303,7 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>மோட்ச்</translation>
+        <translation type="vanished">மோட்ச்</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -13386,12 +13315,12 @@ Error message: %3</source>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>மோட்ச்</translation>
+        <translation type="vanished">மோட்ச்</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>மோட்</translation>
+        <translation type="vanished">மோட்</translation>
     </message>
 </context>
 <context>
@@ -13414,7 +13343,7 @@ Error message: %3</source>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>உங்களிடம் %1 தேர்ந்தெடுக்கப்பட்ட வளங்கள் உள்ளன.
+        <translation type="vanished">உங்களிடம் %1 தேர்ந்தெடுக்கப்பட்ட வளங்கள் உள்ளன.
  இந்த உரையாடலை மூட விரும்புகிறீர்களா?</translation>
     </message>
     <message>
@@ -13439,7 +13368,7 @@ Are you sure you want to close this dialog?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -13488,7 +13417,6 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>வளங்கள்</translation>
     </message>
     <message>
@@ -13541,7 +13469,7 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>வள பொதிகள்</translation>
+        <translation type="vanished">வள பொதிகள்</translation>
     </message>
 </context>
 <context>
@@ -13549,12 +13477,12 @@ Please update %1!</source>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>வள பொதிகள்</translation>
+        <translation type="vanished">வள பொதிகள்</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>வள பேக்</translation>
+        <translation type="vanished">வள பேக்</translation>
     </message>
 </context>
 <context>
@@ -13686,12 +13614,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>வளங்கள்</translation>
+        <translation type="vanished">வளங்கள்</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>வள</translation>
+        <translation type="vanished">வள</translation>
     </message>
 </context>
 <context>
@@ -13699,7 +13627,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>சேடர் பொதிகள்</translation>
+        <translation type="vanished">சேடர் பொதிகள்</translation>
     </message>
 </context>
 <context>
@@ -13707,12 +13635,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>சேடர் பொதிகள்</translation>
+        <translation type="vanished">சேடர் பொதிகள்</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>சேடர் பேக்</translation>
+        <translation type="vanished">சேடர் பேக்</translation>
     </message>
 </context>
 <context>
@@ -13720,7 +13648,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>அமைப்பு பொதிகள்</translation>
+        <translation type="vanished">அமைப்பு பொதிகள்</translation>
     </message>
 </context>
 <context>
@@ -13728,12 +13656,12 @@ The author likely blocked third-party launchers.</source>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>அமைப்பு பொதிகள்</translation>
+        <translation type="vanished">அமைப்பு பொதிகள்</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>அமைப்பு பேக்</translation>
+        <translation type="vanished">அமைப்பு பேக்</translation>
     </message>
 </context>
 <context>
@@ -13762,14 +13690,14 @@ The author likely blocked third-party launchers.</source>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 எச்சரிக்கை: இந்த சான்று குறியீடாக வேறு இடங்களிலிருந்து இணைக்கப்பட்டுள்ளது. அதைத் திருத்துவது அசலையும் மாற்றும்.
  நியமன பாதை: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 எச்சரிக்கை: இந்த சான்று வேறு இடங்களில் கடினமாக இணைக்கப்பட்டுள்ளது. அதைத் திருத்துவது அசலையும் மாற்றும்.</translation>
     </message>
     <message>
@@ -13779,7 +13707,7 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
     </message>
     <message>
         <source>Enable</source>
-        <translation>இயக்கு</translation>
+        <translation type="vanished">இயக்கு</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -13887,11 +13815,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <name>ResourcePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>இயக்கு</translation>
+        <translation type="vanished">இயக்கு</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>படம்</translation>
+        <translation type="vanished">படம்</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -14038,11 +13966,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>பதிவிறக்கம் பயனரால் நிறுத்தப்பட்டது.</translation>
+        <translation type="vanished">பதிவிறக்கம் பயனரால் நிறுத்தப்பட்டது.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -14052,7 +13980,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -14076,7 +14004,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>வள பேக் அப்டேட்டர் கைவிடப்பட்டது!</translation>
+        <translation type="vanished">வள பேக் அப்டேட்டர் கைவிடப்பட்டது!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -14106,7 +14034,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>%1 வள பொதிகளுக்கான மெட்டாடேட்டாவை நீங்கள் அகற்ற உள்ளீர்கள்.
+        <translation type="vanished">%1 வள பொதிகளுக்கான மெட்டாடேட்டாவை நீங்கள் அகற்ற உள்ளீர்கள்.
  நீங்கள் உறுதியாக இருக்கிறீர்களா?</translation>
     </message>
     <message>
@@ -14190,7 +14118,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -14480,15 +14408,15 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>திரை சாட்கள் பதிவேற்றப்பட்டவை</translation>
+        <translation type="vanished">திரை சாட்கள் பதிவேற்றப்பட்டவை</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
+        <translation type="vanished">பணி பயனரால் கைவிடப்பட்டுள்ளது.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -14505,10 +14433,20 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>நீங்கள் %1 திரை சாட்களை நீக்க உள்ளீர்கள்.
+        <translation type="vanished">நீங்கள் %1 திரை சாட்களை நீக்க உள்ளீர்கள்.
  இது நிரந்தரமாக இருக்கலாம், அவை கோப்புறையிலிருந்து போய்விடும்.
 
  நீங்கள் உறுதியாக இருக்கிறீர்களா?</translation>
+    </message>
+    <message numerus="yes">
+        <source>You are about to delete %n screenshots.
+This may be permanent and they will be gone from the folder.
+
+Are you sure?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
     <message>
         <source>You are about to delete the selected screenshot.
@@ -14837,11 +14775,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>பதிவிறக்கம் பயனரால் நிறுத்தப்பட்டது.</translation>
+        <translation type="vanished">பதிவிறக்கம் பயனரால் நிறுத்தப்பட்டது.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -14851,7 +14789,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -14875,7 +14813,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>சேடர் பேக் அப்டேட்டர் நிறுத்தப்பட்டது!</translation>
+        <translation type="vanished">சேடர் பேக் அப்டேட்டர் நிறுத்தப்பட்டது!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -14905,7 +14843,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>நீங்கள் %1 சேடர் பொதிகளுக்கு மெட்டாடேட்டாவை அகற்ற உள்ளீர்கள்.
+        <translation type="vanished">நீங்கள் %1 சேடர் பொதிகளுக்கு மெட்டாடேட்டாவை அகற்ற உள்ளீர்கள்.
  நீங்கள் உறுதியாக இருக்கிறீர்களா?</translation>
     </message>
     <message>
@@ -14926,7 +14864,7 @@ Are you sure?</source>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>சருமத்தை நீக்குகிறது</translation>
+        <translation type="vanished">சருமத்தை நீக்குகிறது</translation>
     </message>
 </context>
 <context>
@@ -15186,7 +15124,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>பயனர் UUID பதிலைப் பெறுவதில் தோல்வி</translation>
+        <translation type="vanished">பயனர் UUID பதிலைப் பெறுவதில் தோல்வி</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -15195,7 +15133,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>பயனர் சுயவிவர பதிலைப் பெறுவதில் தோல்வி</translation>
+        <translation type="vanished">பயனர் சுயவிவர பதிலைப் பெறுவதில் தோல்வி</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -15220,7 +15158,7 @@ Are you sure?</source>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>தோல் பதிவேற்றுகிறது</translation>
+        <translation type="vanished">தோல் பதிவேற்றுகிறது</translation>
     </message>
 </context>
 <context>
@@ -15296,7 +15234,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>மோட்பேக்கைப் பிரித்தெடுப்பதில் தோல்வி</translation>
+        <translation type="vanished">மோட்பேக்கைப் பிரித்தெடுப்பதில் தோல்வி</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -15342,7 +15280,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>மோட்பேக்கைப் பிரித்தெடுப்பதில் தோல்வி</translation>
+        <translation type="vanished">மோட்பேக்கைப் பிரித்தெடுப்பதில் தோல்வி</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -15359,15 +15297,15 @@ Are you sure?</source>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>&quot;பின்/Modpack.jar&quot; கோப்பைத் திறக்க முடியவில்லை!</translation>
+        <translation type="vanished">&quot;பின்/Modpack.jar&quot; கோப்பைத் திறக்க முடியவில்லை!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>&quot;Fmlversion.properties&quot; ஐ திறக்க முடியவில்லை!</translation>
+        <translation type="vanished">&quot;Fmlversion.properties&quot; ஐ திறக்க முடியவில்லை!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>&quot;பதிப்பு. சேசன்&quot; ஐ திறக்க முடியவில்லை!</translation>
+        <translation type="vanished">&quot;பதிப்பு. சேசன்&quot; ஐ திறக்க முடியவில்லை!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="80"/>
@@ -15377,7 +15315,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>&quot;Forgeversion.properties&quot; ஐ திறக்க முடியவில்லை</translation>
+        <translation type="vanished">&quot;Forgeversion.properties&quot; ஐ திறக்க முடியவில்லை</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -15449,11 +15387,11 @@ inheritsFrom is missing</source>
     <name>TexturePackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>இயக்கு</translation>
+        <translation type="vanished">இயக்கு</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>படம்</translation>
+        <translation type="vanished">படம்</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -15586,11 +15524,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>பதிவிறக்கம் பயனரால் நிறுத்தப்பட்டது.</translation>
+        <translation type="vanished">பதிவிறக்கம் பயனரால் நிறுத்தப்பட்டது.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -15600,7 +15538,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>கருக்கலைப்பு</translation>
+        <translation type="vanished">கருக்கலைப்பு</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -15624,7 +15562,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>அமைப்பு பேக் அப்டேட்டர் நிறுத்தப்பட்டது!</translation>
+        <translation type="vanished">அமைப்பு பேக் அப்டேட்டர் நிறுத்தப்பட்டது!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -15654,7 +15592,7 @@ Are you sure you want to do this?</source>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>நீங்கள் %1 அமைப்பு பொதிகளுக்கு மெட்டாடேட்டாவை அகற்ற உள்ளீர்கள்.
+        <translation type="vanished">நீங்கள் %1 அமைப்பு பொதிகளுக்கு மெட்டாடேட்டாவை அகற்ற உள்ளீர்கள்.
  நீங்கள் உறுதியாக இருக்கிறீர்களா?</translation>
     </message>
     <message>
@@ -16110,7 +16048,7 @@ Please switch to one of the following Java versions for this instance:</source>
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>நிகழ்வு சுயவிவரத்தை ஏற்ற முடியவில்லை.</translation>
+        <translation type="vanished">நிகழ்வு சுயவிவரத்தை ஏற்ற முடியவில்லை.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -16413,30 +16351,30 @@ Are you sure?</source>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>கருவிப்பட்டி செயல்களைத் தனிப்பயனாக்குங்கள்</translation>
+        <translation type="vanished">கருவிப்பட்டி செயல்களைத் தனிப்பயனாக்குங்கள்</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>இந்த உலகம் அடையாளமாக வேறு இடங்களிலிருந்து இணைக்கப்பட்டுள்ளது.</translation>
+        <translation type="vanished">இந்த உலகம் அடையாளமாக வேறு இடங்களிலிருந்து இணைக்கப்பட்டுள்ளது.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 இந்த உலகம் வேறு இடங்களில் கடினமாக இணைக்கப்பட்டுள்ளது.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>எச்சரிக்கை: இந்த உலகம் அடையாளமாக வேறு இடங்களிலிருந்து இணைக்கப்பட்டுள்ளது. அதைத் திருத்துவது அசலையும் மாற்றும்.
+        <translation type="vanished">எச்சரிக்கை: இந்த உலகம் அடையாளமாக வேறு இடங்களிலிருந்து இணைக்கப்பட்டுள்ளது. அதைத் திருத்துவது அசலையும் மாற்றும்.
  நியமன பாதை: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>எச்சரிக்கை: இந்த உலகம் வேறு இடங்களில் கடினமாக இணைக்கப்பட்டுள்ளது. அதைத் திருத்துவது அசலையும் மாற்றும்.</translation>
+        <translation type="vanished">எச்சரிக்கை: இந்த உலகம் வேறு இடங்களில் கடினமாக இணைக்கப்பட்டுள்ளது. அதைத் திருத்துவது அசலையும் மாற்றும்.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -16473,7 +16411,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>தகவல்</translation>
+        <translation type="vanished">தகவல்</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -16497,7 +16435,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>உலகத்தைப் பற்றிய தகவல்கள் மற்றும் எச்சரிக்கைகள்.</translation>
+        <translation type="vanished">உலகத்தைப் பற்றிய தகவல்கள் மற்றும் எச்சரிக்கைகள்.</translation>
     </message>
 </context>
 <context>
@@ -16534,7 +16472,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>Mcedit</translation>
+        <translation type="vanished">Mcedit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -16605,26 +16543,26 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>MCEDIT இல் திறந்த உலகம்</translation>
+        <translation type="vanished">MCEDIT இல் திறந்த உலகம்</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>எந்த MCEDIT கண்டுபிடிக்கப்படவில்லை அல்லது அமைக்கப்படவில்லை!</translation>
+        <translation type="vanished">எந்த MCEDIT கண்டுபிடிக்கப்படவில்லை அல்லது அமைக்கப்படவில்லை!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>உங்களிடம் MCEDIT அமைக்கப்படவில்லை அல்லது அது நகர்த்தப்பட்டது.
+        <translation type="vanished">உங்களிடம் MCEDIT அமைக்கப்படவில்லை அல்லது அது நகர்த்தப்பட்டது.
  நீங்கள் அதை உலகளாவிய அமைப்புகளில் அமைக்கலாம்.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEDIT தொடங்கத் தவறிவிட்டது!</translation>
+        <translation type="vanished">MCEDIT தொடங்கத் தவறிவிட்டது!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEDIT தொடங்கத் தவறிவிட்டது.
+        <translation type="vanished">MCEDIT தொடங்கத் தவறிவிட்டது.
  அதை மீண்டும் நிறுவ வேண்டியது தேவை.</translation>
     </message>
     <message>

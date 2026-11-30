@@ -1514,7 +1514,7 @@ Beberapa versi Minecraft mungkin tidak dapat dijalankan.
     </message>
     <message>
         <source>All mods found</source>
-        <translation>Semua mod yang ditemukan</translation>
+        <translation type="vanished">Semua mod yang ditemukan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.cpp" line="176"/>
@@ -1594,11 +1594,11 @@ Beberapa versi Minecraft mungkin tidak dapat dijalankan.
     <name>CapeChange</name>
     <message>
         <source>Equipping cape</source>
-        <translation>Memasang jubah</translation>
+        <translation type="vanished">Memasang jubah</translation>
     </message>
     <message>
         <source>Removing cape</source>
-        <translation>Melepas jubah</translation>
+        <translation type="vanished">Melepas jubah</translation>
     </message>
 </context>
 <context>
@@ -2185,7 +2185,7 @@ Beberapa versi Minecraft mungkin tidak dapat dijalankan.
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <oldsource>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</oldsource>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Perintah pra-luncur dijalankan sebelum instansi dan perintah pasca-keluar dijalankan setelah instansi keluar.&lt;/p&gt;&lt;p&gt;Kedua akan dijalankan dalam folder kerja peluncur dengan variabel lingkungan tambahan:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Nama instansi&lt;/li&gt;&lt;li&gt;$INST_ID - ID dari instansi (nama foldernya)&lt;/li&gt;&lt;li&gt;$INST_DIR - alamat absolut&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - alamat absolut Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - biner java yang digunakan untuk peluncuran&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Parameter baris perintah yang digunakan untuk peluncuran (peringatanL tidak akan bekerja semestinya jika terdapat spasi dalam argumen)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Perintah pembungkus memperbolehkan peluncuran menggunakan program pembungkus tambahan (seperti &apos;optirun&apos; di Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Perintah pra-luncur dijalankan sebelum instansi dan perintah pasca-keluar dijalankan setelah instansi keluar.&lt;/p&gt;&lt;p&gt;Kedua akan dijalankan dalam folder kerja peluncur dengan variabel lingkungan tambahan:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Nama instansi&lt;/li&gt;&lt;li&gt;$INST_ID - ID dari instansi (nama foldernya)&lt;/li&gt;&lt;li&gt;$INST_DIR - alamat absolut&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - alamat absolut Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - biner java yang digunakan untuk peluncuran&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - Parameter baris perintah yang digunakan untuk peluncuran (peringatanL tidak akan bekerja semestinya jika terdapat spasi dalam argumen)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Perintah pembungkus memperbolehkan peluncuran menggunakan program pembungkus tambahan (seperti &apos;optirun&apos; di Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2324,18 +2324,18 @@ Beberapa versi Minecraft mungkin tidak dapat dijalankan.
     <name>DataPack</name>
     <message>
         <source>Unrecognized</source>
-        <translation>Tidak Dikenal</translation>
+        <translation type="vanished">Tidak Dikenal</translation>
     </message>
 </context>
 <context>
     <name>DataPackFolderModel</name>
     <message>
         <source>Enable</source>
-        <translation>Aktifkan</translation>
+        <translation type="vanished">Aktifkan</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Gambar</translation>
+        <translation type="vanished">Gambar</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
@@ -2478,11 +2478,11 @@ Apakah Anda yakin?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Dibatalkan</translation>
+        <translation type="vanished">Dibatalkan</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Pengunduhan dibatalkan oleh pengguna.</translation>
+        <translation type="vanished">Pengunduhan dibatalkan oleh pengguna.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="87"/>
@@ -2493,7 +2493,7 @@ Apakah Anda yakin?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Batalkan</translation>
+        <translation type="vanished">Batalkan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
@@ -2517,7 +2517,7 @@ Apakah kamu yakin kamu ingin melakukan ini?</translation>
     </message>
     <message>
         <source>The data pack updater was aborted!</source>
-        <translation>Pembaruan data pack dibatalkan!</translation>
+        <translation type="vanished">Pembaruan data pack dibatalkan!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
@@ -2547,7 +2547,7 @@ Apakah kamu yakin kamu ingin melakukan ini?</translation>
     <message>
         <source>You are about to remove the metadata for %1 data packs.
 Are you sure?</source>
-        <translation>Kamu akan menghapus metadata untuk data pack %1.
+        <translation type="vanished">Kamu akan menghapus metadata untuk data pack %1.
 Apakah kamu yakin?</translation>
     </message>
 </context>
@@ -2841,7 +2841,7 @@ Instansi ini tidak dapat diluncurkan karena beberapa librari tidak ditemukan ata
     </message>
     <message>
         <source>Abort</source>
-        <translation>Batalkan</translation>
+        <translation type="vanished">Batalkan</translation>
     </message>
 </context>
 <context>
@@ -3004,15 +3004,15 @@ Instansi ini tidak dapat diluncurkan karena beberapa librari tidak ditemukan ata
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tugas dibatalkan</translation>
+        <translation type="vanished">Tugas dibatalkan</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tugas telah dibatalkan oleh pengguna.</translation>
+        <translation type="vanished">Tugas telah dibatalkan oleh pengguna.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Batalkan</translation>
+        <translation type="vanished">Batalkan</translation>
     </message>
 </context>
 <context>
@@ -3373,7 +3373,7 @@ Instansi ini tidak dapat diluncurkan karena beberapa librari tidak ditemukan ata
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Anda akan menghapus %1 barang.
+        <translation type="vanished">Anda akan menghapus %1 barang.
 Ini mungkin permanen dan akan menghilangkan berkas-berkas dari folder.
 
 Apakah Anda yakin?</translation>
@@ -3383,7 +3383,7 @@ Apakah Anda yakin?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>Anda akan menghapus %n barang.
 Ini mungkin permanen dan mereka akan menghilang dari folder.
 
@@ -3461,11 +3461,11 @@ Apakah Anda yakin untuk melakukan hal ini?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation type="vanished"> (%1 terpasang, %2 diaktifkan, %3 dipilih)</translation>
+        <translation> (%1 terpasang, %2 diaktifkan, %3 dipilih)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation type="vanished"> (%1 terpasang, %2 diaktifkan)</translation>
+        <translation> (%1 terpasang, %2 diaktifkan)</translation>
     </message>
     <message>
         <source>Confirm disable</source>
@@ -3479,7 +3479,7 @@ Apakah Anda yakin untuk melakukan hal ini?</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
-        <translation> (%1 terinstal, %2 dipilih)</translation>
+        <translation type="vanished"> (%1 terinstal, %2 dipilih)</translation>
     </message>
     <message>
         <source> (%1 installed)</source>
@@ -3542,7 +3542,7 @@ Apakah Anda yakin untuk melakukan hal ini?</translation>
     </message>
     <message>
         <source>&amp;MCEdit</source>
-        <translation>&amp;MCEdit</translation>
+        <translation type="vanished">&amp;MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="162"/>
@@ -3679,21 +3679,21 @@ Apakah Anda yakin untuk melakukan hal ini?</translation>
     </message>
     <message>
         <source>MCEdit Application</source>
-        <translation>Aplikasi MCEdit</translation>
+        <translation type="vanished">Aplikasi MCEdit</translation>
     </message>
     <message>
         <source>MCEdit Folder</source>
-        <translation>Folder MCEdit</translation>
+        <translation type="vanished">Folder MCEdit</translation>
     </message>
     <message>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Gagal saat memeriksa instalasi MCEdit:
+        <translation type="vanished">Gagal saat memeriksa instalasi MCEdit:
 %1</translation>
     </message>
     <message>
         <source>MCEdit setup seems to be OK</source>
-        <translation>MCEdit tampak bekerja dengan baik</translation>
+        <translation type="vanished">MCEdit tampak bekerja dengan baik</translation>
     </message>
     <message>
         <source>JSON Editor</source>
@@ -3719,7 +3719,7 @@ Apakah Anda yakin untuk melakukan hal ini?</translation>
     <name>ExtractNatives</name>
     <message>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
-        <translation>Tidak dapat mengekstrak jar asli &apos;%1&apos; ke tujuan &apos;%2&apos;</translation>
+        <translation type="vanished">Tidak dapat mengekstrak jar asli &apos;%1&apos; ke tujuan &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
@@ -4608,7 +4608,7 @@ Coba ulang lagi.</translation>
     </message>
     <message>
         <source>Search...</source>
-        <translation>pencarian...</translation>
+        <translation type="vanished">pencarian...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
@@ -4676,7 +4676,7 @@ Coba ulang lagi.</translation>
     <name>ImgurUpload</name>
     <message>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Tidak dapat membuka berkas %1 untuk dibaca: %2</translation>
+        <translation type="vanished">Tidak dapat membuka berkas %1 untuk dibaca: %2</translation>
     </message>
 </context>
 <context>
@@ -4744,7 +4744,7 @@ Coba ulang lagi.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Batalkan</translation>
+        <translation type="vanished">Batalkan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.cpp" line="213"/>
@@ -4982,32 +4982,32 @@ Apa yang ingin Anda lakukan terhadap %2?</translation>
     <message>
         <source>Error while creating new instance:
 %1</source>
-        <translation>Kesalahan ketika membuat instansi baru:
+        <translation type="vanished">Kesalahan ketika membuat instansi baru:
 %1</translation>
     </message>
     <message>
         <source>Error while creating new instance.</source>
-        <translation>Kesalahan saat membuat instansi baru.</translation>
+        <translation type="vanished">Kesalahan saat membuat instansi baru.</translation>
     </message>
     <message>
         <source>Removing old conflicting files...</source>
-        <translation>Menghapus file-file berkonflik lama...</translation>
+        <translation type="vanished">Menghapus file-file berkonflik lama...</translation>
     </message>
     <message>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Gagal menghapus file-file lama yang berkonflik.</translation>
+        <translation type="vanished">Gagal menghapus file-file lama yang berkonflik.</translation>
     </message>
     <message>
         <source>Skip</source>
-        <translation>Lewati</translation>
+        <translation type="vanished">Lewati</translation>
     </message>
     <message>
         <source>Could not download game files: %1</source>
-        <translation>Tidak dapat mengunduh berkas game: %1</translation>
+        <translation type="vanished">Tidak dapat mengunduh berkas game: %1</translation>
     </message>
     <message>
         <source>Downloading game files</source>
-        <translation>Mengunduh berkas game</translation>
+        <translation type="vanished">Mengunduh berkas game</translation>
     </message>
 </context>
 <context>
@@ -5626,7 +5626,7 @@ Pastikan bahwa nilai memori maksimum lebih rendah.</translation>
     </message>
     <message>
         <source>Unable to open supplied zip file.</source>
-        <translation>Tidak dapat membuka berkas zip yang disediakan.</translation>
+        <translation type="vanished">Tidak dapat membuka berkas zip yang disediakan.</translation>
     </message>
     <message>
         <location filename="src/launcher/java/download/ArchiveDownloadTask.cpp" line="77"/>
@@ -5699,7 +5699,7 @@ Pastikan bahwa nilai memori maksimum lebih rendah.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Batalkan</translation>
+        <translation type="vanished">Batalkan</translation>
     </message>
 </context>
 <context>
@@ -6730,7 +6730,7 @@ Apakah Anda ingin memainkan demo?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Batalkan</translation>
+        <translation type="vanished">Batalkan</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
@@ -6952,11 +6952,11 @@ Anda mungkin harus memperbaiki mod-mod Anda karena permainan masih mengelog ke b
     </message>
     <message>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mod-mod:</translation>
+        <translation type="vanished">&amp;Mod-mod:</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
-        <translation>&amp;Ikon-ikon:</translation>
+        <translation type="vanished">&amp;Ikon-ikon:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="272"/>
@@ -7214,7 +7214,7 @@ Anda mungkin harus memperbaiki mod-mod Anda karena permainan masih mengelog ke b
     </message>
     <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>Unduh Otom&amp;atis Java:</translation>
+        <translation type="vanished">Unduh Otom&amp;atis Java:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="362"/>
@@ -7399,7 +7399,7 @@ Anda mungkin harus memperbaiki mod-mod Anda karena permainan masih mengelog ke b
     </message>
     <message>
         <source>Retry Limit:</source>
-        <translation>Batasan coba lagi:</translation>
+        <translation type="vanished">Batasan coba lagi:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
@@ -7684,15 +7684,15 @@ Coba ulang lagi.</translation>
     <name>LegacyFTB::ListModel</name>
     <message>
         <source>Public Modpack</source>
-        <translation>Modpack Publik</translation>
+        <translation type="vanished">Modpack Publik</translation>
     </message>
     <message>
         <source>Third Party Modpack</source>
-        <translation>Modpack Pihak Ketiga</translation>
+        <translation type="vanished">Modpack Pihak Ketiga</translation>
     </message>
     <message>
         <source>Private Modpack</source>
-        <translation>Modpack Pribadi</translation>
+        <translation type="vanished">Modpack Pribadi</translation>
     </message>
 </context>
 <context>
@@ -7806,11 +7806,11 @@ Coba ulang lagi.</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tugas dibatalkan</translation>
+        <translation type="vanished">Tugas dibatalkan</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tugas telah dibatalkan oleh pengguna.</translation>
+        <translation type="vanished">Tugas telah dibatalkan oleh pengguna.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="217"/>
@@ -8162,11 +8162,11 @@ Alasan:
     </message>
     <message>
         <source>Could not create file</source>
-        <translation>Tidak dapat membuat berkas</translation>
+        <translation type="vanished">Tidak dapat membuat berkas</translation>
     </message>
     <message>
         <source>Could not add:</source>
-        <translation>Tidak dapat menambahkan:</translation>
+        <translation type="vanished">Tidak dapat menambahkan:</translation>
     </message>
     <message>
         <source>Could not create:</source>
@@ -8174,11 +8174,11 @@ Alasan:
     </message>
     <message>
         <source>Could not read and compress %1</source>
-        <translation>Tidak dapat membaca dan mengompres %1</translation>
+        <translation type="vanished">Tidak dapat membaca dan mengompres %1</translation>
     </message>
     <message>
         <source>A zip error occurred</source>
-        <translation>Sebuah kesalahan zip telah terjadi</translation>
+        <translation type="vanished">Sebuah kesalahan zip telah terjadi</translation>
     </message>
 </context>
 <context>
@@ -8189,7 +8189,7 @@ Alasan:
     </message>
     <message>
         <source>Failed to enumerate files in archive</source>
-        <translation>Gagal menghitung berkas-berkas dalam arsip</translation>
+        <translation type="vanished">Gagal menghitung berkas-berkas dalam arsip</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExtractZipTask.cpp" line="44"/>
@@ -8203,7 +8203,7 @@ Alasan:
     </message>
     <message>
         <source>Failed to parse file %1</source>
-        <translation>Gagal mengurai berkas %1</translation>
+        <translation type="vanished">Gagal mengurai berkas %1</translation>
     </message>
     <message>
         <source>Failed to seek to first file in zip</source>
@@ -8216,7 +8216,7 @@ Alasan:
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
-        <translation>Gagal mengekstraksi berkas %1 ke %2</translation>
+        <translation type="vanished">Gagal mengekstraksi berkas %1 ke %2</translation>
     </message>
     <message>
         <source>Could not fix permissions for %1</source>
@@ -8247,7 +8247,7 @@ Alasan:
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tugas dibatalkan</translation>
+        <translation type="vanished">Tugas dibatalkan</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
@@ -8441,7 +8441,7 @@ Alasan:
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Buka folder mod utama di dalam browser.</translation>
+        <translation type="vanished">Buka folder mod utama di dalam browser.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="203"/>
@@ -8830,7 +8830,7 @@ Alasan:
     </message>
     <message>
         <source>I&amp;con Theme</source>
-        <translation>Tema Ikon (&amp;C)</translation>
+        <translation type="vanished">Tema Ikon (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="753"/>
@@ -8839,7 +8839,7 @@ Alasan:
     </message>
     <message>
         <source>Cat Packs</source>
-        <translation>Paket-paket Kucing</translation>
+        <translation type="vanished">Paket-paket Kucing</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="764"/>
@@ -8964,7 +8964,7 @@ Alasan:
     </message>
     <message>
         <source>&amp;Instances</source>
-        <translation>&amp;Instansi-instansi</translation>
+        <translation type="vanished">&amp;Instansi-instansi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="539"/>
@@ -8973,11 +8973,11 @@ Alasan:
     </message>
     <message>
         <source>Launcher &amp;Root</source>
-        <translation>&amp;Root Launcher</translation>
+        <translation type="vanished">&amp;Root Launcher</translation>
     </message>
     <message>
         <source>&amp;Central Mods</source>
-        <translation>Mod-mod Utama (&amp;C)</translation>
+        <translation type="vanished">Mod-mod Utama (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="569"/>
@@ -8991,7 +8991,7 @@ Alasan:
     </message>
     <message>
         <source>Instance Icons</source>
-        <translation>Ikon-ikon Instansi</translation>
+        <translation type="vanished">Ikon-ikon Instansi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="583"/>
@@ -9000,7 +9000,7 @@ Alasan:
     </message>
     <message>
         <source>Logs</source>
-        <translation>Log-log</translation>
+        <translation type="vanished">Log-log</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="594"/>
@@ -9032,7 +9032,7 @@ Alasan:
     </message>
     <message>
         <source>Java</source>
-        <translation>Java</translation>
+        <translation type="vanished">Java</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="775"/>
@@ -9238,15 +9238,15 @@ Apakah Anda yakin?</translation>
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tugas dibatalkan</translation>
+        <translation type="vanished">Tugas dibatalkan</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tugas telah dibatalkan oleh pengguna.</translation>
+        <translation type="vanished">Tugas telah dibatalkan oleh pengguna.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Batalkan</translation>
+        <translation type="vanished">Batalkan</translation>
     </message>
     <message>
         <source>The launcher cannot download Minecraft or update instances unless you have at least one account added.
@@ -9509,7 +9509,7 @@ Are you sure?</source>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation>Penghapusan cache metadata Gagal!
+        <translation type="vanished">Penghapusan cache metadata Gagal!
 Untuk menghapus cache metadata secara manual, tekan Folder -&gt; Lihat Folder root Peluncur, dan setelah menutup peluncur hapus folder bernamakan &quot;meta&quot;
 </translation>
     </message>
@@ -9559,7 +9559,7 @@ Apakah Anda yakin?</translation>
     </message>
     <message>
         <source>Rename Instance</source>
-        <translation>Ubah Nama Instansi</translation>
+        <translation type="vanished">Ubah Nama Instansi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1776"/>
@@ -9715,15 +9715,15 @@ Ini hanya dapat diperbarui menggunakan berkas berformat %1
     </message>
     <message>
         <source>Task aborted</source>
-        <translation>Tugas dibatalkan</translation>
+        <translation type="vanished">Tugas dibatalkan</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tugas telah dibatalkan oleh pengguna.</translation>
+        <translation type="vanished">Tugas telah dibatalkan oleh pengguna.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Batalkan</translation>
+        <translation type="vanished">Batalkan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="96"/>
@@ -10963,7 +10963,7 @@ Kemungkinan besar kamu akan perlu mengubah path - silakan merujuk ke situs mod.<
     <name>ModFolderModel</name>
     <message>
         <source>Folder</source>
-        <translation>Folder</translation>
+        <translation type="vanished">Folder</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="100"/>
@@ -11010,11 +11010,11 @@ Peringatan: Sumber daya ini ditaut-keraskan di tempat lain. Menyuntingnya akan m
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktifkan</translation>
+        <translation type="vanished">Aktifkan</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Gambar</translation>
+        <translation type="vanished">Gambar</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -11138,12 +11138,12 @@ Mengabaikan dapat menyebabkan permainan menjadi bermasalah.</translation>
     </message>
     <message>
         <source>Confirm enable</source>
-        <translation>Konfirmasi pengaktifan</translation>
+        <translation type="vanished">Konfirmasi pengaktifan</translation>
     </message>
     <message numerus="yes">
         <source>The enabled mod(s) require %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Mod yang diaktifkan memerlukan %n mod.
 </numerusform>
         </translation>
@@ -11151,25 +11151,25 @@ Mengabaikan dapat menyebabkan permainan menjadi bermasalah.</translation>
     <message>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Apakah Anda ingin mengaktifkan mereka juga?
+        <translation type="vanished">Apakah Anda ingin mengaktifkan mereka juga?
 Mengabaikan dapat menimbulkan masalah.</translation>
     </message>
     <message>
         <source>Only Enable Selected</source>
-        <translation>Hanya Aktifkan yang Terpilih</translation>
+        <translation type="vanished">Hanya Aktifkan yang Terpilih</translation>
     </message>
     <message>
         <source>Enable Required</source>
-        <translation>Aktifkan yang Diperlukan</translation>
+        <translation type="vanished">Aktifkan yang Diperlukan</translation>
     </message>
     <message>
         <source>Confirm disable</source>
-        <translation>Konfirmasi penonaktifan</translation>
+        <translation type="vanished">Konfirmasi penonaktifan</translation>
     </message>
     <message numerus="yes">
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
-        <translation>
+        <translation type="vanished">
             <numerusform>Mod yang dinonaktifkan diperlukan oleh %n mod.
 </numerusform>
         </translation>
@@ -11177,16 +11177,16 @@ Mengabaikan dapat menimbulkan masalah.</translation>
     <message>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Apakah Anda juga ingin menonaktifkan mereka?
+        <translation type="vanished">Apakah Anda juga ingin menonaktifkan mereka?
 Mengabaikannya dapat menimbulkan masalah.</translation>
     </message>
     <message>
         <source>Only Disable Selected</source>
-        <translation>Hanya Nonaktifkan yang Dipilih</translation>
+        <translation type="vanished">Hanya Nonaktifkan yang Dipilih</translation>
     </message>
     <message>
         <source>Disable Required</source>
-        <translation>Nonaktifkan yang Diperlukan</translation>
+        <translation type="vanished">Nonaktifkan yang Diperlukan</translation>
     </message>
     <message>
         <source>Miecraft Versions</source>
@@ -11408,11 +11408,11 @@ Mengabaikannya dapat menimbulkan masalah.</translation>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Dibatalkan</translation>
+        <translation type="vanished">Dibatalkan</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Pengunduhan dibatalkan oleh pengguna.</translation>
+        <translation type="vanished">Pengunduhan dibatalkan oleh pengguna.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="209"/>
@@ -11422,7 +11422,7 @@ Mengabaikannya dapat menimbulkan masalah.</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hentikan</translation>
+        <translation type="vanished">Hentikan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
@@ -11449,7 +11449,7 @@ Apakah Anda yakin untuk melakukan hal ini?</translation>
     </message>
     <message>
         <source>The mod updater was aborted!</source>
-        <translation>Pemerbarui mod terhentikan!</translation>
+        <translation type="vanished">Pemerbarui mod terhentikan!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="276"/>
@@ -11598,7 +11598,7 @@ Apakah Anda ingin menonaktifkan mereka?</translation>
     </message>
     <message>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Gagal membuat file jar kustom minecraft.</translation>
+        <translation type="vanished">Gagal membuat file jar kustom minecraft.</translation>
     </message>
 </context>
 <context>
@@ -12184,38 +12184,38 @@ Mohon perbarui %1!</translation>
     <name>Net::NetRequest</name>
     <message>
         <source>Requesting %1</source>
-        <translation>Meminta %1</translation>
+        <translation type="vanished">Meminta %1</translation>
     </message>
     <message>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
-        <translation>%1 / %2</translation>
+        <translation type="vanished">%1 / %2</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation>tidak diketahui</translation>
+        <translation type="vanished">tidak diketahui</translation>
     </message>
     <message>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
-        <translation>%1 /s (%2)</translation>
+        <translation type="vanished">%1 /s (%2)</translation>
     </message>
     <message>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
-        <translation>0 B/s</translation>
+        <translation type="vanished">0 B/s</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Permintaan dibataslajukan untuk %n detik: Coba Lagi Setelah %1</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Batas Laju: Menunggu %n detik</numerusform>
         </translation>
     </message>
@@ -13052,24 +13052,24 @@ Pesan kesalahan: %3</translation>
     <name>PixmapCache</name>
     <message>
         <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
-        <translation>kesalahan cache pixmap oleh penggusuran terjadi terlalu cepat, tidak melakukan apa-apa karena cache mencapai batasnya</translation>
+        <translation type="vanished">kesalahan cache pixmap oleh penggusuran terjadi terlalu cepat, tidak melakukan apa-apa karena cache mencapai batasnya</translation>
     </message>
     <message>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>kesalahan cache pixmap oleh penggusuran terjadi terlalu cepat, menambah ukuran cache ke</translation>
+        <translation type="vanished">kesalahan cache pixmap oleh penggusuran terjadi terlalu cepat, menambah ukuran cache ke</translation>
     </message>
 </context>
 <context>
     <name>PostLaunchCommand</name>
     <message>
         <source>Running Post-Launch command: %1</source>
-        <translation>Menjalankan perintah Post-Launch: %1</translation>
+        <translation type="vanished">Menjalankan perintah Post-Launch: %1</translation>
     </message>
     <message>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Perintah Post-Launch gagal dengan kode %1.
+        <translation type="vanished">Perintah Post-Launch gagal dengan kode %1.
 
 </translation>
     </message>
@@ -13077,7 +13077,7 @@ Pesan kesalahan: %3</translation>
         <source>Post-Launch command ran successfully.
 
 </source>
-        <translation>Perintah Pasca-Peluncuran berjalan dengan sukses.
+        <translation type="vanished">Perintah Pasca-Peluncuran berjalan dengan sukses.
 
 </translation>
     </message>
@@ -13086,13 +13086,13 @@ Pesan kesalahan: %3</translation>
     <name>PreLaunchCommand</name>
     <message>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Menjalankan perintah Pra-Peluncuran: %1</translation>
+        <translation type="vanished">Menjalankan perintah Pra-Peluncuran: %1</translation>
     </message>
     <message>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Perintah Pra-Peluncuran gagal dengan kode %1.
+        <translation type="vanished">Perintah Pra-Peluncuran gagal dengan kode %1.
 
 </translation>
     </message>
@@ -13100,7 +13100,7 @@ Pesan kesalahan: %3</translation>
         <source>Pre-Launch command ran successfully.
 
 </source>
-        <translation>Perintah Pra-Peluncuran berjalan dengan sukses.
+        <translation type="vanished">Perintah Pra-Peluncuran berjalan dengan sukses.
 
 </translation>
     </message>
@@ -13982,11 +13982,11 @@ Lanjutkan dengan pemotongan?</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
-        <translation>Upload log dibatalkan</translation>
+        <translation type="vanished">Upload log dibatalkan</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tugas telah dibatalkan oleh pengguna.</translation>
+        <translation type="vanished">Tugas telah dibatalkan oleh pengguna.</translation>
     </message>
     <message>
         <source>Upload failed</source>
@@ -14069,11 +14069,11 @@ Lanjutkan dengan pemotongan?</translation>
     </message>
     <message>
         <source>Couldn&apos;t open %1 for reading: %2</source>
-        <translation>Tidak dapat membuka %1 untuk membaca: %2</translation>
+        <translation type="vanished">Tidak dapat membuka %1 untuk membaca: %2</translation>
     </message>
     <message>
         <source>Couldn&apos;t parse %1 as json: %2</source>
-        <translation>Tidak dapat mengurai %1 sebagai json: %2</translation>
+        <translation type="vanished">Tidak dapat mengurai %1 sebagai json: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
@@ -14137,7 +14137,7 @@ Lanjutkan dengan pemotongan?</translation>
     </message>
     <message>
         <source>Invalid order file version, expected %1</source>
-        <translation>Urutan versi file tidak valid, diharapkan %1</translation>
+        <translation type="vanished">Urutan versi file tidak valid, diharapkan %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="75"/>
@@ -14284,7 +14284,7 @@ Pesan ini akan ditampilkan sampai Anda menghapus hal ini dari argumen-argumen JV
     </message>
     <message>
         <source>Unknown format version!</source>
-        <translation>Format versi tidak diketahui!</translation>
+        <translation type="vanished">Format versi tidak diketahui!</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JProfiler.cpp" line="86"/>
@@ -14308,11 +14308,11 @@ Pesan ini akan ditampilkan sampai Anda menghapus hal ini dari argumen-argumen JV
     </message>
     <message>
         <source>Path is empty</source>
-        <translation>Path kosong</translation>
+        <translation type="vanished">Path kosong</translation>
     </message>
     <message>
         <source>Path does not seem to be a MCEdit path</source>
-        <translation>Path yang dipilih nampaknya bukan jalur menuju MCEdit</translation>
+        <translation type="vanished">Path yang dipilih nampaknya bukan jalur menuju MCEdit</translation>
     </message>
     <message>
         <source>No author(s)</source>
@@ -14849,11 +14849,11 @@ Apakah kamu ingin lanjut?</numerusform>
     </message>
     <message>
         <source>Network error: %1</source>
-        <translation>Kesalahan jaringan: %1</translation>
+        <translation type="vanished">Kesalahan jaringan: %1</translation>
     </message>
     <message>
         <source>Error: %1 returned unexpected status code %2 %3</source>
-        <translation>Kesalahan: %1 mengembalikan kode status tak terduga %2 %3</translation>
+        <translation type="vanished">Kesalahan: %1 mengembalikan kode status tak terduga %2 %3</translation>
     </message>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="153"/>
@@ -14990,7 +14990,7 @@ Pesan kesalahan: %3</translation>
     <name>Resource</name>
     <message>
         <source>Unknown</source>
-        <translation>Tidak diketahui</translation>
+        <translation type="vanished">Tidak diketahui</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
@@ -15003,7 +15003,7 @@ Pesan kesalahan: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>data pack</translation>
+        <translation type="vanished">data pack</translation>
     </message>
 </context>
 <context>
@@ -15011,12 +15011,12 @@ Pesan kesalahan: %3</translation>
     <message>
         <source>data packs</source>
         <extracomment>The plural version of &apos;data pack&apos;</extracomment>
-        <translation>data pack</translation>
+        <translation type="vanished">data pack</translation>
     </message>
     <message>
         <source>data pack</source>
         <extracomment>The singular version of &apos;data packs&apos;</extracomment>
-        <translation>data pack</translation>
+        <translation type="vanished">data pack</translation>
     </message>
 </context>
 <context>
@@ -15024,7 +15024,7 @@ Pesan kesalahan: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>mod-mod</translation>
+        <translation type="vanished">mod-mod</translation>
     </message>
     <message>
         <source>Change %1 version</source>
@@ -15036,12 +15036,12 @@ Pesan kesalahan: %3</translation>
     <message>
         <source>mods</source>
         <extracomment>The plural version of &apos;mod&apos;</extracomment>
-        <translation>mod-mod</translation>
+        <translation type="vanished">mod-mod</translation>
     </message>
     <message>
         <source>mod</source>
         <extracomment>The singular version of &apos;mods&apos;</extracomment>
-        <translation>mod</translation>
+        <translation type="vanished">mod</translation>
     </message>
     <message>
         <source>No valid version found!</source>
@@ -15072,7 +15072,7 @@ Pesan kesalahan: %3</translation>
     <message>
         <source>You have %1 selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation>Anda telah memilih %1 sumber daya.
+        <translation type="vanished">Anda telah memilih %1 sumber daya.
 Apakah Anda yakin ingin menutup dialog ini?</translation>
     </message>
     <message>
@@ -15097,7 +15097,7 @@ Apakah Anda yakin ingin menutup dialog ini?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Batalkan</translation>
+        <translation type="vanished">Batalkan</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
@@ -15146,7 +15146,6 @@ Apakah Anda yakin ingin menutup dialog ini?</numerusform>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.h" line="111"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>sumber-sumber daya</translation>
     </message>
     <message>
@@ -15207,7 +15206,7 @@ Mohon perbarui %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>paket-paket sumber daya</translation>
+        <translation type="vanished">paket-paket sumber daya</translation>
     </message>
 </context>
 <context>
@@ -15215,12 +15214,12 @@ Mohon perbarui %1!</translation>
     <message>
         <source>resource packs</source>
         <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
-        <translation>paket-paket sumber daya</translation>
+        <translation type="vanished">paket-paket sumber daya</translation>
     </message>
     <message>
         <source>resource pack</source>
         <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
-        <translation>paket sumber daya</translation>
+        <translation type="vanished">paket sumber daya</translation>
     </message>
 </context>
 <context>
@@ -15352,12 +15351,12 @@ Pencipta mungkin memblokir peluncur pihak ketiga.</translation>
     <message>
         <source>resources</source>
         <extracomment>The plural version of &apos;resource&apos;</extracomment>
-        <translation>sumber-sumber daya</translation>
+        <translation type="vanished">sumber-sumber daya</translation>
     </message>
     <message>
         <source>resource</source>
         <extracomment>The singular version of &apos;resources&apos;</extracomment>
-        <translation>sumber daya</translation>
+        <translation type="vanished">sumber daya</translation>
     </message>
 </context>
 <context>
@@ -15365,7 +15364,7 @@ Pencipta mungkin memblokir peluncur pihak ketiga.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>paket-paket shader</translation>
+        <translation type="vanished">paket-paket shader</translation>
     </message>
 </context>
 <context>
@@ -15373,12 +15372,12 @@ Pencipta mungkin memblokir peluncur pihak ketiga.</translation>
     <message>
         <source>shader packs</source>
         <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
-        <translation>paket-paket shader</translation>
+        <translation type="vanished">paket-paket shader</translation>
     </message>
     <message>
         <source>shader pack</source>
         <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
-        <translation>paket shader</translation>
+        <translation type="vanished">paket shader</translation>
     </message>
 </context>
 <context>
@@ -15386,7 +15385,7 @@ Pencipta mungkin memblokir peluncur pihak ketiga.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
-        <translation>paket-paket tekstur</translation>
+        <translation type="vanished">paket-paket tekstur</translation>
     </message>
 </context>
 <context>
@@ -15394,12 +15393,12 @@ Pencipta mungkin memblokir peluncur pihak ketiga.</translation>
     <message>
         <source>texture packs</source>
         <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
-        <translation>paket-paket tekstur</translation>
+        <translation type="vanished">paket-paket tekstur</translation>
     </message>
     <message>
         <source>texture pack</source>
         <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
-        <translation>paket tekstur</translation>
+        <translation type="vanished">paket tekstur</translation>
     </message>
 </context>
 <context>
@@ -15428,14 +15427,14 @@ Pencipta mungkin memblokir peluncur pihak ketiga.</translation>
         <source>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>
+        <translation type="vanished">
 Peringatan: Sumber daya ini secara simbolis ditaukan dari tempat lain. Menyuntingnya juga akan mengubah aslinya.
 Jalur kanonis: %1</translation>
     </message>
     <message>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>
+        <translation type="vanished">
 Peringatan: Sumber daya ini ditaut-keraskan di tempat lain. Menyuntingnya akan mengubah yang asli.</translation>
     </message>
     <message>
@@ -15445,7 +15444,7 @@ Peringatan: Sumber daya ini ditaut-keraskan di tempat lain. Menyuntingnya akan m
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktifkan</translation>
+        <translation type="vanished">Aktifkan</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -15569,11 +15568,11 @@ Sumber daya ini ditautkan secara keras ke tempat lain. Menyungtingnya juga akan 
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktifkan</translation>
+        <translation type="vanished">Aktifkan</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Gambar</translation>
+        <translation type="vanished">Gambar</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -15735,11 +15734,11 @@ Apakah Anda yakin?</numerusform>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Dibatalkan</translation>
+        <translation type="vanished">Dibatalkan</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Pengunduhan dibatalkan oleh pengguna.</translation>
+        <translation type="vanished">Pengunduhan dibatalkan oleh pengguna.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="104"/>
@@ -15749,7 +15748,7 @@ Apakah Anda yakin?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hentikan</translation>
+        <translation type="vanished">Hentikan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
@@ -15773,7 +15772,7 @@ Apakah Anda yakin ingin melakukan ini?</translation>
     </message>
     <message>
         <source>The resource pack updater was aborted!</source>
-        <translation>Pembaruan paket sumber daya dibatalkan!</translation>
+        <translation type="vanished">Pembaruan paket sumber daya dibatalkan!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="161"/>
@@ -15803,7 +15802,7 @@ Apakah Anda yakin ingin melakukan ini?</translation>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
 Are you sure?</source>
-        <translation>Anda akan menghapus metadata untuk %1 paket sumber daya.
+        <translation type="vanished">Anda akan menghapus metadata untuk %1 paket sumber daya.
 Apakah Anda yakin?</translation>
     </message>
     <message>
@@ -15883,7 +15882,7 @@ Apakah Anda yakin?</translation>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Batalkan</translation>
+        <translation type="vanished">Batalkan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="145"/>
@@ -16190,7 +16189,7 @@ Are you sure?</source>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="vanished">
+        <translation>
             <numerusform>Anda akan menghapus %n tangkapan layar.
 Ini mungkin permanen dan mereka akan tidak ada di folder.
 
@@ -16205,15 +16204,15 @@ Apakah Anda yakin?</numerusform>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hentikan</translation>
+        <translation type="vanished">Hentikan</translation>
     </message>
     <message>
         <source>Screenshots upload aborted</source>
-        <translation>Pengunggahan tangkapan layar dibatalkan</translation>
+        <translation type="vanished">Pengunggahan tangkapan layar dibatalkan</translation>
     </message>
     <message>
         <source>The task has been aborted by the user.</source>
-        <translation>Tugas telah dibatalkan oleh pengguna.</translation>
+        <translation type="vanished">Tugas telah dibatalkan oleh pengguna.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
@@ -16230,7 +16229,7 @@ Apakah Anda yakin?</numerusform>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Anda akan menghapus %1 tangkapan layar.
+        <translation type="vanished">Anda akan menghapus %1 tangkapan layar.
 Ini mungkin permanen dan gambar-gambar akan menghilang dari folder.
 
 Apakah Anda yakin?</translation>
@@ -16563,11 +16562,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Dibatalkan</translation>
+        <translation type="vanished">Dibatalkan</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Pengunduhan dibatalkan oleh pengguna.</translation>
+        <translation type="vanished">Pengunduhan dibatalkan oleh pengguna.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="99"/>
@@ -16577,7 +16576,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hentikan</translation>
+        <translation type="vanished">Hentikan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
@@ -16601,7 +16600,7 @@ Apakah Anda yakin untuk melanjutkan?</translation>
     </message>
     <message>
         <source>The shader pack updater was aborted!</source>
-        <translation>Pembaruan paket shader dibatalkan!</translation>
+        <translation type="vanished">Pembaruan paket shader dibatalkan!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="156"/>
@@ -16631,7 +16630,7 @@ Apakah Anda yakin untuk melanjutkan?</translation>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
 Are you sure?</source>
-        <translation>Anda akan menghapus metadata untuk %1 paket shader.
+        <translation type="vanished">Anda akan menghapus metadata untuk %1 paket shader.
 Apakah Anda yakin?</translation>
     </message>
     <message>
@@ -16644,7 +16643,7 @@ Apakah Anda yakin?</translation>
     <name>SkinDelete</name>
     <message>
         <source>Deleting skin</source>
-        <translation>Menghapus skin</translation>
+        <translation type="vanished">Menghapus skin</translation>
     </message>
 </context>
 <context>
@@ -16904,7 +16903,7 @@ Apakah Anda yakin?</translation>
     </message>
     <message>
         <source>failed to parse get user UUID response</source>
-        <translation>gagal menguraikan respons get user UUID</translation>
+        <translation type="vanished">gagal menguraikan respons get user UUID</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="452"/>
@@ -16913,7 +16912,7 @@ Apakah Anda yakin?</translation>
     </message>
     <message>
         <source>failed to parse get user profile response</source>
-        <translation>gagal menguraikan respons get user profile</translation>
+        <translation type="vanished">gagal menguraikan respons get user profile</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="482"/>
@@ -16938,7 +16937,7 @@ Apakah Anda yakin?</translation>
     <name>SkinUpload</name>
     <message>
         <source>Uploading skin</source>
-        <translation>Mengunggah skin</translation>
+        <translation type="vanished">Mengunggah skin</translation>
     </message>
 </context>
 <context>
@@ -17100,7 +17099,7 @@ Apakah Anda yakin?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Gagal mengekstrak modpack</translation>
+        <translation type="vanished">Gagal mengekstrak modpack</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="110"/>
@@ -17166,7 +17165,7 @@ Apakah Anda yakin?</translation>
     </message>
     <message>
         <source>Failed to extract modpack</source>
-        <translation>Gagal mengekstrak modpack</translation>
+        <translation type="vanished">Gagal mengekstrak modpack</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="190"/>
@@ -17183,15 +17182,15 @@ Apakah Anda yakin?</translation>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Gagal membuka file &quot;bin/modpack.jar&quot;!</translation>
+        <translation type="vanished">Gagal membuka file &quot;bin/modpack.jar&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Gagal membuka &quot;fmlversion.properties&quot;!</translation>
+        <translation type="vanished">Gagal membuka &quot;fmlversion.properties&quot;!</translation>
     </message>
     <message>
         <source>Unable to open &quot;version.json&quot;!</source>
-        <translation>Gagal membuka &quot;version.json&quot;!</translation>
+        <translation type="vanished">Gagal membuka &quot;version.json&quot;!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="56"/>
@@ -17216,7 +17215,7 @@ Apakah Anda yakin?</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
-        <translation>Gagal membuka &quot;forgeversion.properties&quot;</translation>
+        <translation type="vanished">Gagal membuka &quot;forgeversion.properties&quot;</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="106"/>
@@ -17300,11 +17299,11 @@ inheritsFrom hilang</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Aktifkan</translation>
+        <translation type="vanished">Aktifkan</translation>
     </message>
     <message>
         <source>Image</source>
-        <translation>Gambar</translation>
+        <translation type="vanished">Gambar</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -17452,11 +17451,11 @@ Are you sure?</source>
     </message>
     <message>
         <source>Aborted</source>
-        <translation>Dibatalkan</translation>
+        <translation type="vanished">Dibatalkan</translation>
     </message>
     <message>
         <source>Download stopped by user.</source>
-        <translation>Pengunduhan dibatalkan oleh pengguna.</translation>
+        <translation type="vanished">Pengunduhan dibatalkan oleh pengguna.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="105"/>
@@ -17466,7 +17465,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>Hentikan</translation>
+        <translation type="vanished">Hentikan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
@@ -17490,7 +17489,7 @@ Apakah Anda yakin untuk melanjutkan?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
-        <translation>Pembaruan paket tekstur dibatalkan!</translation>
+        <translation type="vanished">Pembaruan paket tekstur dibatalkan!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="162"/>
@@ -17520,7 +17519,7 @@ Apakah Anda yakin untuk melanjutkan?</translation>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
 Are you sure?</source>
-        <translation>Anda akan menghapus metadata untuk %1 paket tekstur.
+        <translation type="vanished">Anda akan menghapus metadata untuk %1 paket tekstur.
 Apakah Anda yakin?</translation>
     </message>
 </context>
@@ -18163,7 +18162,7 @@ Mohon berganti ke salah satu versi Java berikut untuk instansi ini:</translation
     </message>
     <message>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Tidak dapat memuat profil instansi.</translation>
+        <translation type="vanished">Tidak dapat memuat profil instansi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
@@ -18520,30 +18519,30 @@ Mohon tambahkan akun Mojang atau Minecraft anda.</translation>
     <name>WideBar</name>
     <message>
         <source>Customize toolbar actions</source>
-        <translation>Kustomisasi aksi-aksi toolbar</translation>
+        <translation type="vanished">Kustomisasi aksi-aksi toolbar</translation>
     </message>
 </context>
 <context>
     <name>WorldList</name>
     <message>
         <source>This world is symbolically linked from elsewhere.</source>
-        <translation>Dunia ini secara simbolis ditautkan dari tempat lain.</translation>
+        <translation type="vanished">Dunia ini secara simbolis ditautkan dari tempat lain.</translation>
     </message>
     <message>
         <source>
 This world is hard linked elsewhere.</source>
-        <translation>
+        <translation type="vanished">
 Dunia ini telah disambungkeraskan di tempat lain.</translation>
     </message>
     <message>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Peringatan: Dunia ini secara simbolis ditautkan dari tempat lain. Menyunting akan juga mengubah yang asli.
+        <translation type="vanished">Peringatan: Dunia ini secara simbolis ditautkan dari tempat lain. Menyunting akan juga mengubah yang asli.
 Path kanonis: %1</translation>
     </message>
     <message>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Perhatian: Dunia ini telah disambungkeraskan di tempat lain. Mengubah ini juga akan mengubah yang asli.</translation>
+        <translation type="vanished">Perhatian: Dunia ini telah disambungkeraskan di tempat lain. Mengubah ini juga akan mengubah yang asli.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
@@ -18580,7 +18579,7 @@ Canonical Path: %1</source>
     <message>
         <source>Info</source>
         <extracomment>special warnings?</extracomment>
-        <translation>Informasi</translation>
+        <translation type="vanished">Informasi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="271"/>
@@ -18604,7 +18603,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>Information and warnings about the world.</source>
-        <translation>Informasi dan peringatan mengenai dunia.</translation>
+        <translation type="vanished">Informasi dan peringatan mengenai dunia.</translation>
     </message>
 </context>
 <context>
@@ -18645,7 +18644,7 @@ Canonical Path: %1</source>
     </message>
     <message>
         <source>MCEdit</source>
-        <translation>MCEdit</translation>
+        <translation type="vanished">MCEdit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
@@ -18730,26 +18729,26 @@ Apakah anda ingin melanjutkan?</translation>
     </message>
     <message>
         <source>Open World in MCEdit</source>
-        <translation>Buka dunia di MCEdit</translation>
+        <translation type="vanished">Buka dunia di MCEdit</translation>
     </message>
     <message>
         <source>No MCEdit found or set up!</source>
-        <translation>Tidak ada MCEdit yang ditemukan atau ter atur!</translation>
+        <translation type="vanished">Tidak ada MCEdit yang ditemukan atau ter atur!</translation>
     </message>
     <message>
         <source>You do not have MCEdit set up or it was moved.
 You can set it up in the global settings.</source>
-        <translation>Anda belum mengatur MCEdit atau MCEdit terpindahkan.
+        <translation type="vanished">Anda belum mengatur MCEdit atau MCEdit terpindahkan.
 Anda dapat mengaturnya di pengaturan global.</translation>
     </message>
     <message>
         <source>MCEdit failed to start!</source>
-        <translation>MCEdit gagal dijalankan!</translation>
+        <translation type="vanished">MCEdit gagal dijalankan!</translation>
     </message>
     <message>
         <source>MCEdit failed to start.
 It may be necessary to reinstall it.</source>
-        <translation>MCEdit gagal dijalankan.
+        <translation type="vanished">MCEdit gagal dijalankan.
 Disarankan untuk memasang ulang MCEdit.</translation>
     </message>
     <message>
