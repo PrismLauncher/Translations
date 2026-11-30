@@ -348,7 +348,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1012"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation>Не удалось скопировать %1 в %2. Проверьте логи лаунчера для подробностей.</translation>
+        <translation>Не удалось скопировать %1 в %2. Проверьте журналы лаунчера для подробностей.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1021"/>
