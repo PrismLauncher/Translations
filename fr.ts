@@ -284,7 +284,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="947"/>
         <source>Failed to extract mods: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Échec de l&apos;extraction des mods&#xa0;: %1</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -348,7 +348,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1012"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Échec de la copie de %1 vers %2. Consultez les journaux du launcher pour plus de détails.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1021"/>
@@ -3468,9 +3468,15 @@ Ceci pourrait être permanent et il disparaîtra du dossier parent.
 These items will be sent to your %1 if possible - if not they will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Vous êtes sur le point de supprimer %n élément.
+Cet élément sera envoyé vers votre %1 si possible&#x202f;; dans le cas contraire, il sera définitivement perdu&#x202f;!
+
+Êtes-vous sûr(e)&#x202f;?</numerusform>
+            <numerusform>Vous êtes sur le point de supprimer %n éléments.
+Ces éléments seront envoyés vers votre %1 si possible&#x202f;; dans le cas contraire, ils seront définitivement perdus&#x202f;!
+
+Êtes-vous sûr(e)&#x202f;?</numerusform>
         </translation>
     </message>
     <message>
@@ -3479,7 +3485,10 @@ Are you sure?</source>
 This folder will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Vous êtes sur le point de supprimer le dossier « %1 ».
+Ce dossier sera envoyé vers votre %2 si possible&#x202f;; sinon, il sera définitivement supprimé&#x202f;!
+
+Êtes-vous sûr(e)&#x202f;?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="285"/>
@@ -5839,7 +5848,7 @@ Veuillez vérifier que la valeur mémoire maximale est plus basse.</translation>
     <message>
         <location filename="src/launcher/ui/java/InstallJavaDialog.cpp" line="222"/>
         <source>Recommended</source>
-        <translation type="unfinished">Recommandée</translation>
+        <translation>Recommandée</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/java/InstallJavaDialog.cpp" line="235"/>
@@ -6009,7 +6018,7 @@ Veuillez vérifier que la valeur mémoire maximale est plus basse.</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="39"/>
         <source>General</source>
-        <translation type="unfinished">Général</translation>
+        <translation>Général</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="80"/>
@@ -7395,7 +7404,7 @@ Vous devrez peut-être réparer vos mods car le jeu est toujours en train de gé
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="365"/>
         <source>&amp;Auto Downloaded Java:</source>
-        <translation>Téléchargé Java &amp;Automatiquement&#xa0;:</translation>
+        <translation>Java téléchargé &amp;automatiquement&#xa0;:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="282"/>
@@ -9880,7 +9889,10 @@ Veuillez vérifier votre corbeille pour les restaurer manuellement.</translation
 The instance will be sent to your %3 if possible. If this fails the instance will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Vous êtes sur le point de supprimer « %1 »%2.
+L’instance sera envoyée vers votre %3, si cela est possible. En cas d’échec, l’instance sera définitivement supprimée&#x202f;!
+
+Êtes-vous sûr(e)&#x202f;?</translation>
     </message>
     <message>
         <source>Metadata cache clear Failed!
@@ -13416,7 +13428,10 @@ NOTE&#x202f;: Assurez-vous de faire une sauvegarde des données importantes de v
 This log will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Vous êtes sur le point de supprimer « %1 ».
+Ce journal sera envoyé vers votre %2 si possible&#x202f;; dans le cas contraire, il sera définitivement perdu&#x202f;!
+
+Êtes-vous sûr(e)&#x202f;?</translation>
     </message>
     <message>
         <source>The file (%1) is not readable.</source>
@@ -14663,12 +14678,12 @@ Procéder au découpage&#x202f;?</translation>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="262"/>
         <source>Recycle Bin</source>
-        <translation type="unfinished"></translation>
+        <translation>Corbeille</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="264"/>
         <source>Trash</source>
-        <translation type="unfinished"></translation>
+        <translation>Corbeille</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
@@ -16955,9 +16970,15 @@ Vous devriez revérifier les informations personnelles.
 These screenshots will be sent to your %1 if possible - if not they will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Vous êtes sur le point de supprimer %n capture d’écran.
+Cette capture d’écran sera envoyée vers votre %1 si possible&#x202f;; dans le cas contraire, elle sera définitivement supprimée&#x202f;!
+
+Êtes-vous sûr(e)&#x202f;?</numerusform>
+            <numerusform>Vous êtes sur le point de supprimer %n captures d’écran.
+Ces captures d’écran seront envoyées vers votre %1 si possible&#x202f;; dans le cas contraire, elles seront définitivement supprimées&#x202f;!
+
+Êtes-vous sûr(e)&#x202f;?</numerusform>
         </translation>
     </message>
     <message>
@@ -16966,7 +16987,10 @@ Are you sure?</source>
 This screenshot will be sent to your %2 if possible - if not it will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Vous êtes sur le point de supprimer la capture d’écran sélectionnée.
+Cette capture d’écran sera envoyée vers votre %2 si possible&#x202f;; dans le cas contraire, elle sera définitivement supprimée&#x202f;!
+
+Êtes-vous sûr(e)&#x202f;?</translation>
     </message>
     <message numerus="yes">
         <source>You are about to delete %n screenshots.
