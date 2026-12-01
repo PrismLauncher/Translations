@@ -288,7 +288,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="947"/>
         <source>Failed to extract mods: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No se han podido extraer los mods: %1</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -352,7 +352,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1012"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se ha podido copiar %1 a %2. Consulta los registros del launcher para obtener más detalles.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1021"/>
@@ -1441,7 +1441,7 @@ Es posible que algunas versiones de Minecraft no funcionen correctamente.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="81"/>
         <source>The Java %1 path pinned in the settings does not exist: %2</source>
-        <translation type="unfinished">La ruta de Java %1 en la configuracion, no existe: %2</translation>
+        <translation>La ruta de Java %1 fijada en la configuración no existe: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="95"/>
@@ -2504,10 +2504,10 @@ Advertencia: Este recurso está vinculado de forma rígida a otra ubicación. Si
         <source>You are about to remove the metadata for %n data packs.
 Are you sure?</source>
         <translation>
-            <numerusform>Está a punto de eliminar los metadatos de los paquetes de datos %n.
-¿Seguro?</numerusform>
-            <numerusform>Está a punto de eliminar los metadatos de los paquetes de datos %n.
-¿Seguro?</numerusform>
+            <numerusform>Estás a punto de eliminar los metadatos de %n data pack.
+¿Estás seguro?</numerusform>
+            <numerusform>Estás a punto de eliminar los metadatos de %n data packs.
+¿Estás seguro?</numerusform>
         </translation>
     </message>
     <message>
@@ -5999,7 +5999,7 @@ Asegúrese de que el valor máximo de memoria es inferior.</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="39"/>
         <source>General</source>
-        <translation type="unfinished">General</translation>
+        <translation>General</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="80"/>
@@ -7546,12 +7546,12 @@ You may have to fix your mods because the game is still logging to files and lik
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="385"/>
         <source>Folder that may get copied to new instances on creation, can be toggled per instance. Useful for options.txt.</source>
-        <translation type="unfinished"></translation>
+        <translation>Carpeta que puede copiarse en nuevas instancias al crearlas; se puede activar o desactivar para cada instancia. Útil para el archivo options.txt.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="388"/>
         <source>Instance &amp;Template:</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Plantilla de instancia:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="414"/>
@@ -7663,7 +7663,7 @@ You may have to fix your mods because the game is still logging to files and lik
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="727"/>
         <source>Network Retry Limit:</source>
-        <translation type="unfinished"></translation>
+        <translation>Límite de reintentos de red:</translation>
     </message>
     <message>
         <source>Console Settings</source>
@@ -7784,7 +7784,7 @@ Se recomienda conceder acceso a Prism Launcher a través de Flatseal.</translati
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="209"/>
         <source>Instance Template Folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Carpeta de plantillas de instancias</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="219"/>
@@ -9044,12 +9044,12 @@ Motivo:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="783"/>
         <source>Instance &amp;Template</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Plantilla de instancia</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="786"/>
         <source>Open the template folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Abre la carpeta de plantillas en un explorador de archivos.</translation>
     </message>
     <message>
         <source>I&amp;con Theme</source>
@@ -9655,7 +9655,9 @@ Por favor, añade una cuenta Microsoft.</translation>
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; Launcher Data, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation type="unfinished"></translation>
+        <translation>¡Error al borrar la caché de metadatos!
+Para borrar la caché de metadatos manualmente, pulsa Carpetas -&gt; Datos del launcher y, tras cerrar el launcher, elimina la carpeta llamada meta.
+</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1490"/>
@@ -9784,7 +9786,7 @@ Esto es permanente y borrará completamente la instancia.
         <location filename="src/launcher/ui/MainWindow.cpp" line="454"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1764"/>
         <source>No Instance Selected</source>
-        <translation type="unfinished">Instancia no seleccionada</translation>
+        <translation>No se ha seleccionado ninguna instancia</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="578"/>
@@ -9794,12 +9796,12 @@ Esto es permanente y borrará completamente la instancia.
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="582"/>
         <source>Change group &amp;icon</source>
-        <translation type="unfinished"></translation>
+        <translation>Cambiar el &amp;icono del grupo</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="587"/>
         <source>Delete &amp;group icon</source>
-        <translation type="unfinished"></translation>
+        <translation>Eliminar icono del &amp;grupo</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="956"/>
@@ -9893,7 +9895,10 @@ Comprueba la papelera de reciclaje para restaurarlos manualmente.</translation>
 The instance will be sent to your %3 if possible. If this fails the instance will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Estás a punto de eliminar &quot;%1&quot;%2.
+La instancia se enviará a tu %3 si es posible. Si esto falla, ¡la instancia se eliminará de forma permanente!
+
+¿Estás seguro?</translation>
     </message>
     <message>
         <source>Metadata cache clear Failed!
@@ -10091,7 +10096,7 @@ Esta acción puede ser irreversible y eliminará por completo la instancia.
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.ui" line="181"/>
         <source>Update From URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizar desde la URL</translation>
     </message>
     <message>
         <source>Update from file</source>
@@ -10213,22 +10218,22 @@ Asegúrate también de que la URL es de confianza.
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="465"/>
         <source>Update from URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizar desde la URL</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="465"/>
         <source>Enter the download URL of the modpack file:</source>
-        <translation type="unfinished"></translation>
+        <translation>Introduce la URL de descarga del archivo del modpack:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="474"/>
         <source>Invalid URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL no válida</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="474"/>
         <source>Please enter a valid HTTP(S) URL.</source>
-        <translation type="unfinished"></translation>
+        <translation>Introduce una URL HTTP(S) válida.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="486"/>
@@ -13071,17 +13076,17 @@ NOTA: Asegúrate de haber hecho una copia de seguridad de tus datos de instancia
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="120"/>
         <source>Use instance template</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilizar plantilla de instancia</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="126"/>
         <source>Template directory does not exist.</source>
-        <translation type="unfinished"></translation>
+        <translation>El directorio de plantillas no existe.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="144"/>
         <source>On Windows, symbolic links may require admin permission to create.</source>
-        <translation type="unfinished">En Windows, los enlaces simbólicos pueden requerir permisos de administrador para su creación.</translation>
+        <translation>En Windows, es posible que se necesiten permisos de administrador para crear enlaces simbólicos.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="165"/>
@@ -13429,7 +13434,10 @@ NOTA: Asegúrate de haber hecho una copia de seguridad de tus datos de instancia
 This log will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Estás a punto de eliminar &quot;%1&quot;.
+Este registro se enviará a tu %2 si es posible; de lo contrario, se eliminará definitivamente.
+
+¿Estás seguro?</translation>
     </message>
     <message>
         <source>The file (%1) is not readable.</source>
@@ -14679,12 +14687,12 @@ Si eliges &apos;No&apos;, mclo.gs sólo mantendrá las primeras %2 líneas, cort
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="262"/>
         <source>Recycle Bin</source>
-        <translation type="unfinished"></translation>
+        <translation>Papelera de reciclaje</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="264"/>
         <source>Trash</source>
-        <translation type="unfinished"></translation>
+        <translation>Basura</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
@@ -15866,9 +15874,11 @@ Are you sure you want to close this dialog?</source>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
         <source>You have %n selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Tienes %n recurso seleccionado.
+¿Estás seguro de que quieres cerrar este cuadro de diálogo?</numerusform>
+            <numerusform>Tienes %n recursos seleccionados.
+¿Estás seguro de que quieres cerrar este cuadro de diálogo?</numerusform>
         </translation>
     </message>
     <message>
@@ -16259,13 +16269,16 @@ Are you sure you want to do this?</source>
         <source>
 This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>
+Este recurso está vinculado simbólicamente desde otra ubicación. Si lo editas, también se modificará el original.
+Ruta canónica: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.cpp" line="581"/>
         <source>
 This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation type="unfinished"></translation>
+        <translation>
+Este recurso tiene un enlace duro en otra ubicación. Si lo editas, también se modificará el original.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.cpp" line="679"/>
@@ -16491,9 +16504,11 @@ Advertencia: Este recurso está enlazado en otro sitio. Si lo editas, también s
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="206"/>
         <source>You are about to remove the metadata for %n resource packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Estás a punto de eliminar los metadatos del resource pack.
+¿Estás seguro?</numerusform>
+            <numerusform>Estás a punto de eliminar los metadatos de %n resource packs.
+¿Estás seguro?</numerusform>
         </translation>
     </message>
     <message>
@@ -16944,7 +16959,7 @@ Comprueba que no contenga información personal.
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="422"/>
         <source>Confirm Upload</source>
-        <translation type="unfinished">Confirmar Subida</translation>
+        <translation>Confirmar subida</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="444"/>
@@ -16964,9 +16979,15 @@ Comprueba que no contenga información personal.
 These screenshots will be sent to your %1 if possible - if not they will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Estás a punto de eliminar %n captura de pantalla.
+Estas capturas de pantalla se enviarán a tu %1 si es posible; de lo contrario, ¡se eliminarán definitivamente!
+
+¿Estás seguro?</numerusform>
+            <numerusform>Estás a punto de eliminar %n capturas de pantalla.
+Estas capturas de pantalla se enviarán a tu %1 si es posible; de lo contrario, ¡se eliminarán definitivamente!
+
+¿Estás seguro?</numerusform>
         </translation>
     </message>
     <message>
@@ -16975,7 +16996,10 @@ Are you sure?</source>
 This screenshot will be sent to your %2 if possible - if not it will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Estás a punto de eliminar la captura de pantalla seleccionada.
+Esta captura de pantalla se enviará a tu %2 si es posible; de lo contrario, ¡se eliminará definitivamente!
+
+¿Estás seguro?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="455"/>
@@ -17020,9 +17044,15 @@ Esta acción puede ser irreversible y desaparecerán de la carpeta.
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Estás a punto de eliminar %n captura de pantalla.
+Esta acción puede ser definitiva y las imágenes desaparecerán de la carpeta.
+
+¿Estás seguro?</numerusform>
+            <numerusform>Estás a punto de eliminar %n capturas de pantalla.
+Esta acción puede ser definitiva y las imágenes desaparecerán de la carpeta.
+
+¿Estás seguro?</numerusform>
         </translation>
     </message>
     <message>
@@ -17239,9 +17269,15 @@ Versión instalada actualmente: %1</translation>
 This is permanent and the servers will be gone from your list forever (A LONG TIME).
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Estás a punto de eliminar %n servidor seleccionado.
+Esta acción es permanente y el servidor desaparecerá de tu lista para siempre (POR MUCHO TIEMPO).
+
+¿Estás seguro?</numerusform>
+            <numerusform>Estás a punto de eliminar los %n servidores seleccionados.
+Esta acción es permanente y los servidores desaparecerán de tu lista para siempre (POR MUCHO TIEMPO).
+
+¿Estás seguro?</numerusform>
         </translation>
     </message>
     <message>
@@ -17356,9 +17392,11 @@ Esta acción es definitiva y el servidor desaparecerá de tu lista para siempre 
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="201"/>
         <source>You are about to remove the metadata for %n shader packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Estás a punto de eliminar los metadatos de %n shader pack.
+¿Estás seguro?</numerusform>
+            <numerusform>Estás a punto de eliminar los metadatos de %n shader packs.
+¿Estás seguro?</numerusform>
         </translation>
     </message>
     <message>
@@ -18139,7 +18177,7 @@ falta inheritsFrom</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
         <source>Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Versión</translation>
     </message>
     <message>
         <source>Update</source>
@@ -18246,9 +18284,11 @@ Advertencia: Este recurso está enlazado en otro sitio. Si lo editas, también s
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="207"/>
         <source>You are about to remove the metadata for %n texture packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Estás a punto de eliminar los metadatos de %n texture pack.
+¿Estás seguro?</numerusform>
+            <numerusform>Estás a punto de eliminar los metadatos de %n texture packs.
+¿Estás seguro?</numerusform>
         </translation>
     </message>
     <message>
@@ -18893,7 +18933,7 @@ Cambia a una de las versiones siguientes para esta instancia:</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="150"/>
         <source>Del</source>
-        <translation type="unfinished">Del</translation>
+        <translation>Del</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="161"/>
@@ -19402,12 +19442,13 @@ Ruta canónica: %1</translation>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="212"/>
         <source>This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Este mundo está vinculado simbólicamente a otro lugar. Si lo editas, también se modificará el original.
+Ruta canónica: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="217"/>
         <source>This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation type="unfinished"></translation>
+        <translation>Este mundo está vinculado de forma permanente a otro lugar. Si lo editas, también se modificará el original.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="256"/>
