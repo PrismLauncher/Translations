@@ -6663,22 +6663,19 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation type="vanished">கன்சோல் &amp; எழுத்துரு</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="129"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="123"/>
         <source>Instance Folder</source>
         <translation>நிகழ்வு கோப்புறை</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="100"/>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
         <translation>நீங்கள் ஒரு நிகழ்வு கோப்புறையைக் குறிப்பிட முயற்சிக்கிறீர்கள், அதில் பாதையில் குறைந்தது ஒன்று &apos;!&apos;. சாவா சிக்கல்களை ஏற்படுத்தும் என்று அறியப்படுகிறது, அப்படியானால், உங்கள் நிகழ்வுகள் (அநேகமாக) தொடங்காது!</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="105"/>
         <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
         <translation>இந்த பாதையை நீங்கள் உண்மையில் பயன்படுத்த விரும்புகிறீர்களா? &quot;இல்லை&quot; என்பதைத் தேர்ந்தெடுப்பது இதை மூடும், உங்கள் நிகழ்வு பாதையை மாற்றாது.</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="112"/>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
@@ -6693,58 +6690,74 @@ Granting %1 access to it via Flatseal is recommended.</oldsource>
  பிளேட்சல் வழியாக %1 அணுகலை வழங்குவது பரிந்துரைக்கப்படுகிறது.</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="119"/>
         <source>Do you want to proceed anyway?</source>
         <translation>நீங்கள் எப்படியும் தொடர விரும்புகிறீர்களா?</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="139"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="101"/>
+        <source>The selected folder contains an exclamation mark (&apos;!&apos;) in its path. Using this path may cause errors and game crashes due to incorrect handling by Java.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="103"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="113"/>
+        <source>Do you want to use this folder anyway?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="110"/>
+        <source>Access to the selected folder was granted temporarily via Flatpak and will be lost upon restarting %1.
+Grant access to the folder via Flatseal to keep using it after restart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="133"/>
         <source>Additional Instance Folder</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="145"/>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="150"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="139"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="144"/>
         <source>Duplicate directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="145"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="139"/>
         <source>This is already your primary instance directory.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="150"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="144"/>
         <source>This directory has already been added.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="167"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="161"/>
         <source>Icons Folder</source>
         <translation>ஐகான்ச் கோப்புறை</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="178"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="172"/>
         <source>Mods Folder</source>
         <translation>மோட்ச் கோப்புறை</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="189"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="183"/>
         <source>Downloads Folder</source>
         <translation>கோப்புறை பதிவிறக்குகிறது</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="199"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="193"/>
         <source>Java Folder</source>
         <translation>சாவா கோப்புறை</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="209"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="203"/>
         <source>Instance Template Folder</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="219"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="213"/>
         <source>Skins Folder</source>
         <translation>தோல்கள் கோப்புறை</translation>
     </message>
@@ -6812,8 +6825,6 @@ Granting %1 access to it via Flatseal is recommended.</oldsource>
         <translation type="vanished">மின்கிராஃப்ட் தொடங்க முடியவில்லை!</translation>
     </message>
     <message>
-        <location filename="src/launcher/minecraft/launch/LauncherPartLaunch.cpp" line="175"/>
-        <location filename="src/launcher/minecraft/launch/LauncherPartLaunch.cpp" line="189"/>
         <source>Game crashed.</source>
         <translation>விளையாட்டு செயலிழந்தது.</translation>
     </message>

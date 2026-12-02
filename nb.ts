@@ -7208,22 +7208,19 @@ Det kan hende at du må fikse modsene dine, siden spillet logger fortsatt til fi
         <translation type="vanished">Konsoll &amp;skrift</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="129"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="123"/>
         <source>Instance Folder</source>
         <translation>Instans-mappe</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="100"/>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
         <translation>Du prøver å spesifisere en instansmappe med en filadresse som inneholder minst en «!». Java er kjent for å skape problemer hvis dette er tilfellet, instansene dine vil (sannsynligvis) ikke starte!</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="105"/>
         <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
         <translation>Ønsker du virkelig å bruke denne filadressen? Velger du «Nei» så vil dette lukkes uten å endre instansens filadresse.</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="112"/>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
@@ -7238,58 +7235,74 @@ Dette kan forårsake problemer. Etter en omstart får ikke %1 tilgang til den ma
 Det anbefales å gi %1 tilgang til mappen via Flatseal.</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="119"/>
         <source>Do you want to proceed anyway?</source>
         <translation>Ønsker du å fortsette uansett?</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="139"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="101"/>
+        <source>The selected folder contains an exclamation mark (&apos;!&apos;) in its path. Using this path may cause errors and game crashes due to incorrect handling by Java.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="103"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="113"/>
+        <source>Do you want to use this folder anyway?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="110"/>
+        <source>Access to the selected folder was granted temporarily via Flatpak and will be lost upon restarting %1.
+Grant access to the folder via Flatseal to keep using it after restart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="133"/>
         <source>Additional Instance Folder</source>
         <translation>Ytterlig instansmappe</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="145"/>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="150"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="139"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="144"/>
         <source>Duplicate directory</source>
         <translation>Duplisert mappe</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="145"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="139"/>
         <source>This is already your primary instance directory.</source>
         <translation>Denne her er allerede hovedinstansmappen din.</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="150"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="144"/>
         <source>This directory has already been added.</source>
         <translation>Denne mappen har allerede blitt lagt til.</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="167"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="161"/>
         <source>Icons Folder</source>
         <translation>Ikon mappe</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="178"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="172"/>
         <source>Mods Folder</source>
         <translation>Mod-mappe</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="189"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="183"/>
         <source>Downloads Folder</source>
         <translation>Nedlastingsmappe</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="199"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="193"/>
         <source>Java Folder</source>
         <translation>Java mappe</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="209"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="203"/>
         <source>Instance Template Folder</source>
         <translation>Instansmalmappe</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="219"/>
+        <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="213"/>
         <source>Skins Folder</source>
         <translation>Skallmappe</translation>
     </message>
@@ -7357,8 +7370,6 @@ Det anbefales å gi %1 tilgang til mappen via Flatseal.</translation>
         <translation type="vanished">Kunne ikke starte Minecraft!</translation>
     </message>
     <message>
-        <location filename="src/launcher/minecraft/launch/LauncherPartLaunch.cpp" line="175"/>
-        <location filename="src/launcher/minecraft/launch/LauncherPartLaunch.cpp" line="189"/>
         <source>Game crashed.</source>
         <translation>Spillet kræsjet.</translation>
     </message>
