@@ -3392,7 +3392,7 @@ This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
         <translation>
-            <numerusform>%n 個の項目を削除しようとしています。
+            <numerusform>%n個の項目を削除しようとしています。
 この操作は取り消せない場合があり、フォルダから完全に削除されます。
 
 本当に削除してもよろしいですか？</numerusform>
@@ -16284,7 +16284,7 @@ This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
         <translation>
-            <numerusform>%n 枚のスクリーンショットを削除しようとしています。
+            <numerusform>%n枚のスクリーンショットを削除しようとしています。
 この操作は取り消せない場合があり、フォルダから完全に削除されます。
 
 本当に削除しますか？</numerusform>
@@ -17786,7 +17786,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/dialogs/UpdateAvailableDialog.ui" line="80"/>
         <location filename="src/launcher/ui/dialogs/UpdateAvailableDialog.cpp" line="42"/>
         <source>Version %1 is now available - you have %2 . Would you like to download it now?</source>
-        <translation>バージョン %1 が利用可能になりました。現在のバージョンは %2 です。今すぐダウンロードしますか？</translation>
+        <translation>%1 が利用可能になりました。現在のバージョンは %2 です。今すぐダウンロードしますか？</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/UpdateAvailableDialog.ui" line="93"/>
