@@ -276,7 +276,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="947"/>
         <source>Failed to extract mods: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan mods niet uitpakken: %1</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -340,7 +340,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1012"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan %1 niet kopiëren naar %2. Controleer de launcherlogboeken voor meer informatie.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1021"/>
@@ -3407,9 +3407,15 @@ Weet u het zeker?</translation>
 These items will be sent to your %1 if possible - if not they will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Je staat op het punt om %n item te verwijderen.
+Dit item wordt indien mogelijk naar je %1 verplaatst. Zo niet, dan wordt het permanent verwijderd!
+
+Weet je het zeker?</numerusform>
+            <numerusform>Je staat op het punt om %n items te verwijderen.
+Deze items worden indien mogelijk naar je %1 verplaatst. Zo niet, dan worden ze permanent verwijderd!
+
+Weet je het zeker?</numerusform>
         </translation>
     </message>
     <message>
