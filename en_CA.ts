@@ -956,12 +956,12 @@ Please update both your operating system and %1.</translation>
         <translation>Cannot display this log since the log length surpassed %1 lines.</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1677"/>
+        <location filename="src/launcher/Application.cpp" line="1678"/>
         <source>Settings</source>
         <translation>Settings</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1080"/>
+        <location filename="src/launcher/Application.cpp" line="1081"/>
         <source>This installation has a update lock file present at: %1
 
 Timestamp: %2
@@ -988,12 +988,12 @@ for details on the last update attempt.
 To delete this lock and proceed select &quot;Ignore&quot; below.</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1097"/>
+        <location filename="src/launcher/Application.cpp" line="1098"/>
         <source>Update In Progress</source>
         <translation>Please wait bud, there&apos;s an update in progress</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1125"/>
+        <location filename="src/launcher/Application.cpp" line="1126"/>
         <source>An update attempt failed
 
 Please ensure your installation is in working order before proceeding.
@@ -1008,12 +1008,12 @@ Check the Prism Launcher updater log at:
 for details on the last update attempt.</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1133"/>
+        <location filename="src/launcher/Application.cpp" line="1134"/>
         <source>Update Failed</source>
         <translation>Update Failed</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1161"/>
+        <location filename="src/launcher/Application.cpp" line="1162"/>
         <source>Update succeeded
 
 You are now running %1 .
@@ -1034,12 +1034,12 @@ Check the Prism Launcher updater log at:
 for details.</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1169"/>
+        <location filename="src/launcher/Application.cpp" line="1170"/>
         <source>Update Succeeded</source>
         <translation>Update Succeeded, Bud</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1205"/>
+        <location filename="src/launcher/Application.cpp" line="1206"/>
         <source>Your /tmp directory is currently mounted with the &apos;noexec&apos; flag enabled.
 Some versions of Minecraft may not launch.
 
@@ -1060,7 +1060,7 @@ Some versions of Minecraft may not launch.
 </translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1211"/>
+        <location filename="src/launcher/Application.cpp" line="1212"/>
         <source>Incompatible system configuration</source>
         <translation>Incompatible system configuration</translation>
     </message>
@@ -1069,22 +1069,22 @@ Some versions of Minecraft may not launch.
         <translation type="vanished">Aborted</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1972"/>
+        <location filename="src/launcher/Application.cpp" line="1973"/>
         <source>Old data from %1 was found, but you already have existing data for %2. Sadly you will need to migrate yourself. Do you want to be reminded of the pending data migration next time you start %2?</source>
         <translation>Old data from %1 was found, but you already have existing data for %2. Sadly you will need to migrate yourself. Do you want to be reminded of the pending data migration next time you start %2?</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1976"/>
+        <location filename="src/launcher/Application.cpp" line="1977"/>
         <source>It looks like you used %1 before. Do you want to migrate your data to the new location of %2?</source>
         <translation>It looks like you used %1 before. Do you want to migrate your data to the new location of %2?</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1982"/>
+        <location filename="src/launcher/Application.cpp" line="1983"/>
         <source>It looks like you used %1 on %2 before. Do you want to migrate your data to the new location of %3?</source>
         <translation>It looks like you used %1 on %2 before. Do you want to migrate your data to the new location of %3?</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="2028"/>
+        <location filename="src/launcher/Application.cpp" line="2029"/>
         <source>Migration failed! Reason: %1</source>
         <translation>Migration failed! Reason: %1</translation>
     </message>
@@ -10035,7 +10035,6 @@ Are you sure?</translation>
         <translation>Tweaks</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="662"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>&amp;Legacy Tweaks</translation>
     </message>
@@ -10228,6 +10227,11 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="586"/>
         <source>Any</source>
         <translation>Any</translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="662"/>
+        <source>&amp;Legacy Versions</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="713"/>
@@ -10484,9 +10488,13 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Versions</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="212"/>
         <source>Show all versions</source>
         <translation>Show all versions</translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="218"/>
+        <source>Allow selecting non-release versions</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="228"/>
@@ -10544,77 +10552,82 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Advanced exclusions</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="314"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="320"/>
+        <source>These filters are saved globally</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="330"/>
         <source>AI content</source>
         <translation>AI content</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="321"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="337"/>
         <source>AI content (code)</source>
         <translation>AI content (code)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="328"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="344"/>
         <source>AI content (assets)</source>
         <translation>AI content (assets)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="335"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="351"/>
         <source>AI content (text)</source>
         <translation>AI content (text)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="342"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="358"/>
         <source>AI content (functionality)</source>
         <translation>AI content (functionality)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="349"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="365"/>
         <source>Advertisements</source>
         <translation>Advertisements</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="356"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="372"/>
         <source>Epilepsy triggers</source>
         <translation>Epilepsy triggers</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="363"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="379"/>
         <source>System interactions</source>
         <translation>System interactions</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="370"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="386"/>
         <source>Telemetry</source>
         <translation>Telemetry</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="377"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="393"/>
         <source>Telemetry (opt-in)</source>
         <translation>Telemetry (opt-in)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="384"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="400"/>
         <source>Telemetry (opt-out)</source>
         <translation>Telemetry (opt-out)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="391"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="407"/>
         <source>Telemetry (always active)</source>
         <translation>Telemetry (always active)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="398"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="414"/>
         <source>Derivative work</source>
         <translation>Derivative work</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="405"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="421"/>
         <source>Paid features</source>
         <translation>Paid features</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="412"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="428"/>
         <source>Archived</source>
         <translation>Archived</translation>
     </message>

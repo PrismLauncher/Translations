@@ -947,12 +947,12 @@ Molim te ažuriraj i svoj operacijski sustav i %1.</translation>
         <translation>Nije moguće prikazati ovaj log jer dužina loga premašuje %1 linija.</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1677"/>
+        <location filename="src/launcher/Application.cpp" line="1678"/>
         <source>Settings</source>
         <translation>Postavke</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1080"/>
+        <location filename="src/launcher/Application.cpp" line="1081"/>
         <source>This installation has a update lock file present at: %1
 
 Timestamp: %2
@@ -979,12 +979,12 @@ za detalje o posljednjem pokušaju ažuriranja.
 Za brisanje ovog zaključavanja i nastavak odaberite &quot;Zanemari&quot; u nastavku.</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1097"/>
+        <location filename="src/launcher/Application.cpp" line="1098"/>
         <source>Update In Progress</source>
         <translation>Ažuriranje u tijeku</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1125"/>
+        <location filename="src/launcher/Application.cpp" line="1126"/>
         <source>An update attempt failed
 
 Please ensure your installation is in working order before proceeding.
@@ -999,12 +999,12 @@ Provjerite dnevnik ažuriranja programa Prism Launcher na:
 za detalje o posljednjem pokušaju ažuriranja.</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1133"/>
+        <location filename="src/launcher/Application.cpp" line="1134"/>
         <source>Update Failed</source>
         <translation>Ažuriranje nije uspjelo</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1161"/>
+        <location filename="src/launcher/Application.cpp" line="1162"/>
         <source>Update succeeded
 
 You are now running %1 .
@@ -1025,12 +1025,12 @@ Provjerite dnevnik ažuriranja programa Prism Launcher na:
 za detalje.</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1169"/>
+        <location filename="src/launcher/Application.cpp" line="1170"/>
         <source>Update Succeeded</source>
         <translation>Uspješno ažuriranje</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1205"/>
+        <location filename="src/launcher/Application.cpp" line="1206"/>
         <source>Your /tmp directory is currently mounted with the &apos;noexec&apos; flag enabled.
 Some versions of Minecraft may not launch.
 
@@ -1051,7 +1051,7 @@ Neke verzije Minecraft-a se neće moći pokrenuti.
 </translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1211"/>
+        <location filename="src/launcher/Application.cpp" line="1212"/>
         <source>Incompatible system configuration</source>
         <translation>Nekompatibilna konfiguracija sustava</translation>
     </message>
@@ -1060,22 +1060,22 @@ Neke verzije Minecraft-a se neće moći pokrenuti.
         <translation type="vanished">Prekinuto</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1972"/>
+        <location filename="src/launcher/Application.cpp" line="1973"/>
         <source>Old data from %1 was found, but you already have existing data for %2. Sadly you will need to migrate yourself. Do you want to be reminded of the pending data migration next time you start %2?</source>
         <translation>Stari podaci iz %1 su pronađeni, ali već imaš postojeće podatke za %2. Nažalost morat ćeš sam migrirati. Želiš li biti podsjetnut na migraciju idući put kad pokreneš %2?</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1976"/>
+        <location filename="src/launcher/Application.cpp" line="1977"/>
         <source>It looks like you used %1 before. Do you want to migrate your data to the new location of %2?</source>
         <translation>Izgleda da si već koristio %1. Želiš li migrirati podatke na novu lokaciju %2?</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1982"/>
+        <location filename="src/launcher/Application.cpp" line="1983"/>
         <source>It looks like you used %1 on %2 before. Do you want to migrate your data to the new location of %3?</source>
         <translation>Izgleda da si već koristio %1 na %2. Želiš li migrirati svoje podatke na novu lokaciju %3?</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="2028"/>
+        <location filename="src/launcher/Application.cpp" line="2029"/>
         <source>Migration failed! Reason: %1</source>
         <translation>Neuspjela migracija! Razlog: %1</translation>
     </message>
@@ -8355,7 +8355,6 @@ Jeste li sigurni?</translation>
         <translation>Ugađanja</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="662"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>&amp;Naslijeđene izmjene</translation>
     </message>
@@ -8545,6 +8544,11 @@ Najvjerojatnije ćete morati promijeniti putanju - pogledajte web stranicu moda.
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="586"/>
         <source>Any</source>
         <translation>Bilo koje</translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="662"/>
+        <source>&amp;Legacy Versions</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="713"/>
@@ -8747,9 +8751,13 @@ Najvjerojatnije ćete morati promijeniti putanju - pogledajte web stranicu moda.
         <translation>Verzije</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="212"/>
         <source>Show all versions</source>
         <translation>Prikaži sve verzije</translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="218"/>
+        <source>Allow selecting non-release versions</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="228"/>
@@ -8807,77 +8815,82 @@ Najvjerojatnije ćete morati promijeniti putanju - pogledajte web stranicu moda.
         <translation>Napredna izuzimanja</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="314"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="320"/>
+        <source>These filters are saved globally</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="330"/>
         <source>AI content</source>
         <translation>AI sadržaj</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="321"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="337"/>
         <source>AI content (code)</source>
         <translation>AI sadržaj (kod)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="328"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="344"/>
         <source>AI content (assets)</source>
         <translation>AI sadržaj (imovina)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="335"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="351"/>
         <source>AI content (text)</source>
         <translation>AI sadržaj (tekst)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="342"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="358"/>
         <source>AI content (functionality)</source>
         <translation>AI sadržaj (funkcionalnost)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="349"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="365"/>
         <source>Advertisements</source>
         <translation>Oglasi</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="356"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="372"/>
         <source>Epilepsy triggers</source>
         <translation>Okidači epilepsije</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="363"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="379"/>
         <source>System interactions</source>
         <translation>Interakcije sustava</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="370"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="386"/>
         <source>Telemetry</source>
         <translation>Telemetrija</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="377"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="393"/>
         <source>Telemetry (opt-in)</source>
         <translation>Telemetrija (opt-in)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="384"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="400"/>
         <source>Telemetry (opt-out)</source>
         <translation>Telemetrija (isključivanje)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="391"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="407"/>
         <source>Telemetry (always active)</source>
         <translation>Telemetrija (uvijek aktivna)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="398"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="414"/>
         <source>Derivative work</source>
         <translation>Izvedeni rad</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="405"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="421"/>
         <source>Paid features</source>
         <translation>Plaćene značajke</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="412"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="428"/>
         <source>Archived</source>
         <translation>Arhivirano</translation>
     </message>

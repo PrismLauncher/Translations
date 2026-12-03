@@ -993,12 +993,12 @@ Lütfen sisteminizi ve PolyMC&apos;yi güncelleyin.</translation>
         <translation>Günlük uzunluğu %1 satırı aştığı için bu günlük görüntülenemiyor.</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1677"/>
+        <location filename="src/launcher/Application.cpp" line="1678"/>
         <source>Settings</source>
         <translation>Ayarlar</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1080"/>
+        <location filename="src/launcher/Application.cpp" line="1081"/>
         <source>This installation has a update lock file present at: %1
 
 Timestamp: %2
@@ -1024,12 +1024,12 @@ Son güncelleme denemesine ilişkin ayrıntılar için Prism Launcher güncelley
 Bu kilidi silmek ve devam etmek için aşağıdaki “Yoksay” seçeneğini seçin.</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1097"/>
+        <location filename="src/launcher/Application.cpp" line="1098"/>
         <source>Update In Progress</source>
         <translation>Güncelleme Sürüyor</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1125"/>
+        <location filename="src/launcher/Application.cpp" line="1126"/>
         <source>An update attempt failed
 
 Please ensure your installation is in working order before proceeding.
@@ -1043,12 +1043,12 @@ Son güncelleme denemesiyle ilgili ayrıntılar için Prism Launcher güncelleyi
 %1</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1133"/>
+        <location filename="src/launcher/Application.cpp" line="1134"/>
         <source>Update Failed</source>
         <translation>Güncelleme Başarısız Oldu</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1161"/>
+        <location filename="src/launcher/Application.cpp" line="1162"/>
         <source>Update succeeded
 
 You are now running %1 .
@@ -1068,12 +1068,12 @@ Ayrıntılar için Prism Launcher güncelleme günlüğünü şu adresten kontro
 %2</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1169"/>
+        <location filename="src/launcher/Application.cpp" line="1170"/>
         <source>Update Succeeded</source>
         <translation>Güncelleme Başarılı Oldu</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1205"/>
+        <location filename="src/launcher/Application.cpp" line="1206"/>
         <source>Your /tmp directory is currently mounted with the &apos;noexec&apos; flag enabled.
 Some versions of Minecraft may not launch.
 
@@ -1094,7 +1094,7 @@ Minecraft&apos;ın bazı sürümleri başlatılamayabilir.
 </translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1211"/>
+        <location filename="src/launcher/Application.cpp" line="1212"/>
         <source>Incompatible system configuration</source>
         <translation>Uyumsuz sistem yapılandırması</translation>
     </message>
@@ -1103,22 +1103,22 @@ Minecraft&apos;ın bazı sürümleri başlatılamayabilir.
         <translation type="vanished">İptal edildi</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1972"/>
+        <location filename="src/launcher/Application.cpp" line="1973"/>
         <source>Old data from %1 was found, but you already have existing data for %2. Sadly you will need to migrate yourself. Do you want to be reminded of the pending data migration next time you start %2?</source>
         <translation>%1&apos;den eski veriler bulundu, ancak %2 için zaten mevcut verileriniz var. Maalesef verileri kendiniz taşımanız gerekecek. %2&apos;yi bir sonraki başlatışınızda bekleyen veri taşıma işlemi hakkında hatırlatılmak ister misiniz?</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1976"/>
+        <location filename="src/launcher/Application.cpp" line="1977"/>
         <source>It looks like you used %1 before. Do you want to migrate your data to the new location of %2?</source>
         <translation>Görünüşe göre daha önce %1&apos;i kullanmışsınız. Verilerinizi %2&apos;nin yeni konumuna taşımak ister misiniz?</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="1982"/>
+        <location filename="src/launcher/Application.cpp" line="1983"/>
         <source>It looks like you used %1 on %2 before. Do you want to migrate your data to the new location of %3?</source>
         <translation>Görünüşe göre daha önce %2 üzerinde %1&apos;i kullanmışsınız. Verilerinizi %3&apos;ün yeni konumuna taşımak ister misiniz?</translation>
     </message>
     <message>
-        <location filename="src/launcher/Application.cpp" line="2028"/>
+        <location filename="src/launcher/Application.cpp" line="2029"/>
         <source>Migration failed! Reason: %1</source>
         <translation>Taşıma başarısız! Sebep: %1</translation>
     </message>
@@ -10751,7 +10751,6 @@ Emin misiniz?</translation>
         <translation>İnce Ayarlar</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="662"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>&amp;Eski Ayarlamalar</translation>
     </message>
@@ -10944,6 +10943,11 @@ Büyük olasılıkla yolu değiştirmeniz gerekecektir - lütfen modun web sites
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="586"/>
         <source>Any</source>
         <translation>Herhangi birisi</translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="662"/>
+        <source>&amp;Legacy Versions</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="713"/>
@@ -11229,9 +11233,13 @@ Büyük olasılıkla yolu değiştirmeniz gerekecektir - lütfen modun web sites
         <translation>Sürümler</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="212"/>
         <source>Show all versions</source>
         <translation>Tüm sürümleri göster</translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="218"/>
+        <source>Allow selecting non-release versions</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="228"/>
@@ -11289,77 +11297,82 @@ Büyük olasılıkla yolu değiştirmeniz gerekecektir - lütfen modun web sites
         <translation>Gelişmiş istisnalar</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="314"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="320"/>
+        <source>These filters are saved globally</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="330"/>
         <source>AI content</source>
         <translation>AI içerik</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="321"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="337"/>
         <source>AI content (code)</source>
         <translation>AI içerik (kod)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="328"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="344"/>
         <source>AI content (assets)</source>
         <translation>AI içerik (varlıklar)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="335"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="351"/>
         <source>AI content (text)</source>
         <translation>AI içerik (metin)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="342"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="358"/>
         <source>AI content (functionality)</source>
         <translation>AI içerik (işlevsellik)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="349"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="365"/>
         <source>Advertisements</source>
         <translation>Reklamlar</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="356"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="372"/>
         <source>Epilepsy triggers</source>
         <translation>Epilepsiyi tetikleyen faktörler</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="363"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="379"/>
         <source>System interactions</source>
         <translation>Sistem etkileşimleri</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="370"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="386"/>
         <source>Telemetry</source>
         <translation>Telemetri</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="377"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="393"/>
         <source>Telemetry (opt-in)</source>
         <translation>Telemetri (isteğe bağlı)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="384"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="400"/>
         <source>Telemetry (opt-out)</source>
         <translation>Telemetri (vazgeçme seçeneği)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="391"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="407"/>
         <source>Telemetry (always active)</source>
         <translation>Telemetri (her zaman etkin)</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="398"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="414"/>
         <source>Derivative work</source>
         <translation>Türev Eser</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="405"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="421"/>
         <source>Paid features</source>
         <translation>Ücretli özellikler</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="412"/>
+        <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="428"/>
         <source>Archived</source>
         <translation>Arşivlenmiş</translation>
     </message>
