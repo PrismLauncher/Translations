@@ -603,12 +603,12 @@
       "untranslated": 181
     },
     "ru": {
-      "file": "0f35b4fd6e516cc63434ab0031ed7a0021631a07.class",
-      "sha1": "0f35b4fd6e516cc63434ab0031ed7a0021631a07",
-      "size": 370645,
-      "translated": 2419,
+      "file": "fcb9a7d0ad24ce33d072a4165dd3adf207473b1f.class",
+      "sha1": "fcb9a7d0ad24ce33d072a4165dd3adf207473b1f",
+      "size": 372297,
+      "translated": 2425,
       "fuzzy": 0,
-      "untranslated": 6
+      "untranslated": 0
     },
     "rue": {
       "file": "0199d5657f270f7ab5c128d2db6ae8df31ce05ba.class",
