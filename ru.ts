@@ -7782,19 +7782,20 @@ Granting %1 access to it via Flatseal is recommended.</oldsource>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="101"/>
         <source>The selected folder contains an exclamation mark (&apos;!&apos;) in its path. Using this path may cause errors and game crashes due to incorrect handling by Java.</source>
-        <translation type="unfinished"></translation>
+        <translation>В пути к выбранной папке присутствует восклицательный знак (&apos;!&apos;). Это может вызвать ошибки и сбои игры из-за некорректной обработки со стороны Java.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="103"/>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="113"/>
         <source>Do you want to use this folder anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>Вы всё равно хотите использовать эту папку?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="110"/>
         <source>Access to the selected folder was granted temporarily via Flatpak and will be lost upon restarting %1.
 Grant access to the folder via Flatseal to keep using it after restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Доступ к выбранной папке был предоставлен временно через Flatpak и будет потерян при перезапуске %1.
+Предоставьте доступ к папке через Flatseal, чтобы продолжить использовать её после перезапуска</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="133"/>
@@ -11091,7 +11092,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="662"/>
         <source>&amp;Legacy Versions</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Устаревшие версии</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="713"/>
@@ -11383,7 +11384,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="218"/>
         <source>Allow selecting non-release versions</source>
-        <translation type="unfinished"></translation>
+        <translation>Разрешить выбор не релизных версий</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="228"/>
@@ -11443,7 +11444,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="320"/>
         <source>These filters are saved globally</source>
-        <translation type="unfinished"></translation>
+        <translation>Эти фильтры сохраняются глобально</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="330"/>
