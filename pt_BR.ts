@@ -1437,7 +1437,7 @@ Algumas versões do Minecraft podem não iniciar.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="85"/>
         <source>The Java %1 path pinned in the settings does not exist: %2</source>
-        <translation>O caminho do Java %1 fixado nas configurações não existe: %2</translation>
+        <translation>O caminho do Java %1 fixado nas configurações não existe:%2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="99"/>
@@ -2316,7 +2316,7 @@ Algumas versões do Minecraft podem não iniciar.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="171"/>
         <source>No versions are currently available for Minecraft %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não há versões disponíveis para Minecraft %1.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="183"/>
@@ -2713,7 +2713,7 @@ Launch anyway? This may cause slowdowns in the game and your system.</source>
         <translation>Pode não haver RAM livre suficiente para iniciar esta instância com as configurações de memória atuais.
 
 Máximo alocado: %1 MiB
-Gratuito: %2 MiB (em %3 MiB total)
+Disponivel: %2 MiB (em %3 MiB total)
 
 Lançar mesmo assim? Isso pode causar lentidões no jogo e seu sistema.</translation>
     </message>
@@ -3801,7 +3801,7 @@ Você tem certeza de que quer fazer isso?</translation>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;: %3</source>
-        <translation>Não foi possivel extrair o jar nativo &apos;%1&apos; para o destino &apos;%2&apos;: %3</translation>
+        <translation>Não foi possível extrair o jar nativo &apos;%1&apos; para o destino &apos;%2&apos;: %3</translation>
     </message>
 </context>
 <context>
@@ -4168,7 +4168,7 @@ NOTA: Certifique-se de fazer um backup dos dados importantes da instância antes
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="327"/>
         <source>Failed to find version for %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao encontrar versão para %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="332"/>
@@ -4429,7 +4429,7 @@ NOTA: Certifique-se de fazer um backup dos dados importantes da instância antes
     <message>
         <location filename="src/launcher/modplatform/flame/FlamePackExportTask.cpp" line="418"/>
         <source>CurseForge packs do not support %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Pacotes do CurseForge não suportam %1</translation>
     </message>
     <message>
         <source>Could not create file</source>
@@ -7664,7 +7664,7 @@ Você talvez tenha de consertar os seus mods, pois o jogo ainda está registrand
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="549"/>
         <source>All (Release, Beta, Alpha)</source>
-        <translation>Todos (Release, Beta, Alpha)</translation>
+        <translation>Todos (Lançamento, Beta, Alpha)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="554"/>
@@ -7775,13 +7775,13 @@ Dar acesso ao %1 pelo Flatseal é recomendado.</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="101"/>
         <source>The selected folder contains an exclamation mark (&apos;!&apos;) in its path. Using this path may cause errors and game crashes due to incorrect handling by Java.</source>
-        <translation type="unfinished"></translation>
+        <translation>A pasta selecionada contém um ponto de exclamação (&apos;!&apos;) em seu caminho. O uso desse caminho pode causar erros e travamentos do jogo devido ao tratamento incorreto por parte do Java.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="103"/>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="113"/>
         <source>Do you want to use this folder anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>Você ainda deseja usar esta pasta?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="110"/>
@@ -8456,7 +8456,7 @@ Razão:
     <message>
         <location filename="src/launcher/archive/ExportToZipTask.cpp" line="47"/>
         <source>Could not add %1: %2</source>
-        <translation>Não foi possivel adicionar %1: %2</translation>
+        <translation>Não foi possível adicionar %1: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/archive/ExportToZipTask.cpp" line="68"/>
@@ -9138,7 +9138,7 @@ Razão:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="835"/>
         <source>Mods</source>
-        <translation type="unfinished">Mods</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="838"/>
@@ -9148,7 +9148,7 @@ Razão:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
         <source>Screenshots</source>
-        <translation type="unfinished">Capturas de tela</translation>
+        <translation>Capturas de tela</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
@@ -9611,7 +9611,7 @@ Razão:
         <location filename="src/launcher/ui/MainWindow.cpp" line="463"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1805"/>
         <source>No instance selected</source>
-        <translation>Nenhuma instância selecionada</translation>
+        <translation>Nenhuma Instância selecionada</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="388"/>
@@ -9889,7 +9889,7 @@ Você tem certeza?</translation>
         <location filename="src/launcher/ui/MainWindow.cpp" line="464"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1811"/>
         <source>No Instance Selected</source>
-        <translation type="unfinished">Nenhuma instância selecionada</translation>
+        <translation>Nenhuma Instância selecionada</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="588"/>
@@ -12781,7 +12781,7 @@ NOTA: Certifique-se de fazer um backup dos dados importantes da instância antes
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthPackExportTask.cpp" line="278"/>
         <source>Modrinth packs do not support %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Pacotes do Modrinth não suportam %1</translation>
     </message>
     <message>
         <source>Could not create file</source>
@@ -13219,7 +13219,7 @@ NOTA: Certifique-se de fazer um backup dos dados importantes da instância antes
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="144"/>
         <source>On Windows, symbolic links may require admin permission to create.</source>
-        <translation type="unfinished">No Windows, os links simbólicos podem exigir permissão de administrador para serem criados.</translation>
+        <translation>No Windows, os links simbólicos podem exigir permissão de administrador para serem criados.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="165"/>
@@ -14153,7 +14153,7 @@ O atualizador não poderá continuar até que o problema seja corrigido.</transl
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="520"/>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="1018"/>
         <source>Could not read manifest: %1</source>
-        <translation>Não foi possivel ler a declaração: %1</translation>
+        <translation>Não foi possível ler a declaração: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="531"/>
@@ -14293,7 +14293,7 @@ Para substituir esse bloqueio e prosseguir com esta atualização de qualquer ma
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="943"/>
         <source>Failed to write changelog: %1</source>
-        <translation>Ouve um erro ao escrever o changelog: %1</translation>
+        <translation>Erro ao escrever o registro de alterações: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="946"/>
@@ -14765,7 +14765,7 @@ Estado HTTP: %2</translation>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="109"/>
         <source>Confirm Upload</source>
-        <translation>Confirmar Upload</translation>
+        <translation>Confirmar envio</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="110"/>
@@ -14922,7 +14922,7 @@ Mensagem do erro: %1</translation>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="200"/>
         <source>Couldn&apos;t parse file: %1</source>
-        <translation>Não foi possivel analisar o arquivo: %1</translation>
+        <translation>Não foi possível analisar o arquivo: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="209"/>
@@ -15787,7 +15787,7 @@ Mensagem de erro: %3</translation>
     <message>
         <location filename="src/launcher/net/PasteUpload.cpp" line="208"/>
         <source>Unknown paste type</source>
-        <translation>Tipo de pasta desconhecida</translation>
+        <translation>Tipo de cópia desconhecida</translation>
     </message>
     <message>
         <location filename="src/launcher/tools/JVisualVM.cpp" line="85"/>
@@ -16016,7 +16016,7 @@ Are you sure you want to close this dialog?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="378"/>
         <source>mods</source>
-        <translation>Mods</translation>
+        <translation>mods</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="415"/>
@@ -17076,7 +17076,7 @@ Tem certeza?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="422"/>
         <source>Confirm Upload</source>
-        <translation type="unfinished">Confirmar Upload</translation>
+        <translation>Confirmar envio</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="444"/>
@@ -18271,7 +18271,7 @@ inheritsFrom está ausente</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
         <source>Version</source>
-        <translation type="unfinished">Versão</translation>
+        <translation>Versão</translation>
     </message>
     <message>
         <source>Update</source>
@@ -19025,7 +19025,7 @@ Por favor, troque para uma das seguintes versões do Java para esta instância:<
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="150"/>
         <source>Del</source>
-        <translation type="unfinished">Del</translation>
+        <translation>Del</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="161"/>
