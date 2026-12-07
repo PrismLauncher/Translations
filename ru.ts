@@ -9148,42 +9148,42 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="793"/>
         <source>.minecraft</source>
-        <translation type="unfinished"></translation>
+        <translation>.minecraft</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="796"/>
         <source>Open the selected instance&apos;s .minecraft folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть папку .minecraft выбранного экземпляра в файловом менеджере.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="807"/>
         <source>Mod Configs</source>
-        <translation type="unfinished"></translation>
+        <translation>Настройки модов</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="810"/>
         <source>Open the instance&apos;s config folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть папку с настройками экземпляра в файловом менеджере.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="821"/>
         <source>Instance Data</source>
-        <translation type="unfinished"></translation>
+        <translation>Данные экземпляра</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="835"/>
         <source>Mods</source>
-        <translation type="unfinished">Моды</translation>
+        <translation>Моды</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="838"/>
         <source>Open the instance&apos;s mods folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть папку с модами в файловом менеджере.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
         <source>Screenshots</source>
-        <translation type="unfinished">Снимки экрана</translation>
+        <translation>Снимки экрана</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
