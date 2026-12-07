@@ -9118,7 +9118,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
         <source>Screenshots</source>
-        <translation type="unfinished">截图</translation>
+        <translation>截图</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
