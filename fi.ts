@@ -268,12 +268,12 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="947"/>
         <source>Failed to extract mods: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Modien purkaminen epäonnistui: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1044"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei voida asentaa tukematonta lataajaa: %1</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -337,7 +337,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1012"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kohteen %1 kopioiminen kohteeseen %2 epäonnistui. Katso lisätietoja käynnistyslataajan lokeista.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1021"/>
@@ -2231,7 +2231,7 @@ Voit ratkaista tämän ongelman uudelleenliittämällä /tmp:n &apos;exec&apos; 
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="171"/>
         <source>No versions are currently available for Minecraft %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei versioita saatavana Minecraft %1:lle.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="183"/>
@@ -3334,9 +3334,15 @@ Oletko varma?</translation>
 These items will be sent to your %1 if possible - if not they will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Olet poistamassa %n kohdetta.
+Tämä kohde lähetetään sinun %1:een jos mahdollista - jos ei, se katoaa pysyvästi!
+
+Oletko varma?</numerusform>
+            <numerusform>Olet poistamassa %n kohdetta.
+Nämä kohteet lähetetään sinun %1:een jos mahdollista - jos ei, ne katoavat pysyvästi!
+
+Oletko varma?</numerusform>
         </translation>
     </message>
     <message>
@@ -3345,7 +3351,10 @@ Are you sure?</source>
 This folder will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Olet poistamassa kansion &quot;%1&quot;.
+Tämä kansio lähetetään sinun %2:een jos mahdollista - jos ei, se katoaa pysyvästi!
+
+Oletko varma?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="289"/>
@@ -3744,12 +3753,12 @@ Yritä uudelleen.</translation>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="258"/>
         <source>Unknown loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tuntematon lataaja: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="264"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei voida asentaa tukematonta lataajaa: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="301"/>
@@ -3847,7 +3856,7 @@ Yritä uudelleen.</translation>
     <message>
         <location filename="src/launcher/modplatform/import_ftb/PackInstallTask.cpp" line="75"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei voida asentaa tukematonta lataajaa: %1</translation>
     </message>
 </context>
 <context>
@@ -4002,7 +4011,7 @@ Yritä uudelleen.</translation>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="327"/>
         <source>Failed to find version for %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Version löytäminen %1:lle epäonnistui</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="332"/>
@@ -4039,7 +4048,7 @@ Yritä uudelleen.</translation>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="476"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei voitu asentaa tukematonta lataajaa: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="500"/>
@@ -4235,7 +4244,7 @@ Yritä uudelleen.</translation>
     <message>
         <location filename="src/launcher/modplatform/flame/FlamePackExportTask.cpp" line="418"/>
         <source>CurseForge packs do not support %1</source>
-        <translation type="unfinished"></translation>
+        <translation>CurseForge-pakkaukset eivät tue %1:tä</translation>
     </message>
 </context>
 <context>
