@@ -8782,7 +8782,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="326"/>
         <source>Manage &amp;Skins...</source>
-        <translation>スキンを管理(&amp;S)...</translation>
+        <translation>スキン管理(&amp;S)...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="356"/>
