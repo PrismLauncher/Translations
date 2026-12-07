@@ -268,12 +268,12 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="947"/>
         <source>Failed to extract mods: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>فشل استخراج التعديلات: 1%</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1044"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>لا يمكن تثبيت مُحمّل غير مدعوم: 1%</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -337,7 +337,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1012"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>فشل نسخ 1% إلى 2%. راجع سجلات المشغّل لمزيد من التفاصيل.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1021"/>
@@ -2219,7 +2219,7 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="171"/>
         <source>No versions are currently available for Minecraft %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>لا توجد إصدارات متاحة حاليًا لماينكرافت 1%.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="183"/>
@@ -3341,13 +3341,31 @@ Are you sure?</source>
 These items will be sent to your %1 if possible - if not they will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>أنت على وشك إزالة ‎%n‎ من العناصر.
+ستُنقل هذه العناصر إلى ‎%1‎ إن أمكن، وإلا فستُحذف نهائيًا!
+
+هل أنت متأكد؟</numerusform>
+            <numerusform>أنت على وشك إزالة عنصر واحد (‎%n‎).
+سيُنقل هذا العنصر إلى ‎%1‎ إن أمكن، وإلا فسيُحذف نهائيًا!
+
+هل أنت متأكد؟</numerusform>
+            <numerusform>أنت على وشك إزالة عنصرين (‎%n‎).
+سيُنقل هذان العنصران إلى ‎%1‎ إن أمكن، وإلا فسيُحذفان نهائيًا!
+
+هل أنت متأكد؟</numerusform>
+            <numerusform>أنت على وشك إزالة ‎%n‎ عناصر.
+ستُنقل هذه العناصر إلى ‎%1‎ إن أمكن، وإلا فستُحذف نهائيًا!
+
+هل أنت متأكد؟</numerusform>
+            <numerusform>أنت على وشك إزالة ‎%n‎ عنصرًا.
+ستُنقل هذه العناصر إلى ‎%1‎ إن أمكن، وإلا فستُحذف نهائيًا!
+
+هل أنت متأكد؟</numerusform>
+            <numerusform>أنت على وشك إزالة ‎%n‎ من العناصر.
+ستُنقل هذه العناصر إلى ‎%1‎ إن أمكن، وإلا فستُحذف نهائيًا!
+
+هل أنت متأكد؟</numerusform>
         </translation>
     </message>
     <message>
@@ -3356,7 +3374,10 @@ Are you sure?</source>
 This folder will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>أنت على وشك إزالة المجلد &quot;‎%1‎&quot;.
+سيُنقل هذا المجلد إلى ‎%2‎ إن أمكن، وإلا فسيُحذف نهائيًا!
+
+هل أنت متأكد؟</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="289"/>
@@ -3763,12 +3784,12 @@ Please try again.</source>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="258"/>
         <source>Unknown loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>مُحمّل غير معروف: ‎%1‎</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="264"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>لا يمكن تثبيت مُحمّل غير مدعوم: ‎%1‎</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="301"/>
@@ -3866,7 +3887,7 @@ Please try again.</source>
     <message>
         <location filename="src/launcher/modplatform/import_ftb/PackInstallTask.cpp" line="75"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>لا يمكن تثبيت مُحمّل غير مدعوم: ‎%1‎</translation>
     </message>
 </context>
 <context>
@@ -4016,7 +4037,7 @@ Please try again.</source>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="327"/>
         <source>Failed to find version for %1</source>
-        <translation type="unfinished"></translation>
+        <translation>فشل العثور على إصدار لـ ‎%1‎</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="332"/>
@@ -4053,7 +4074,7 @@ Please try again.</source>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="476"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>لا يمكن تثبيت مُحمّل غير مدعوم: ‎%1‎</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="500"/>
@@ -4228,7 +4249,7 @@ Please try again.</source>
     <message>
         <location filename="src/launcher/modplatform/flame/FlamePackExportTask.cpp" line="418"/>
         <source>CurseForge packs do not support %1</source>
-        <translation type="unfinished"></translation>
+        <translation>حزم CurseForge لا تدعم ‎%1‎</translation>
     </message>
 </context>
 <context>
@@ -5581,7 +5602,7 @@ Please make sure that the maximum memory value is lower.</source>
     <message>
         <location filename="src/launcher/ui/java/InstallJavaDialog.cpp" line="222"/>
         <source>Recommended</source>
-        <translation type="unfinished">الموصى به</translation>
+        <translation>موصى به</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/java/InstallJavaDialog.cpp" line="235"/>
@@ -5751,7 +5772,7 @@ Please make sure that the maximum memory value is lower.</source>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="39"/>
         <source>General</source>
-        <translation type="unfinished">عام</translation>
+        <translation>عام</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="80"/>
@@ -7330,19 +7351,20 @@ Granting %1 access to it via Flatseal is recommended.</oldsource>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="101"/>
         <source>The selected folder contains an exclamation mark (&apos;!&apos;) in its path. Using this path may cause errors and game crashes due to incorrect handling by Java.</source>
-        <translation type="unfinished"></translation>
+        <translation>يحتوي مسار المجلد المحدد على علامة تعجب (&apos;!&apos;). قد يؤدي استخدام هذا المسار إلى حدوث أخطاء وتعطّل اللعبة بسبب تعامل Java غير الصحيح معه.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="103"/>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="113"/>
         <source>Do you want to use this folder anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>هل تريد استخدام هذا المجلد رغم ذلك؟</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="110"/>
         <source>Access to the selected folder was granted temporarily via Flatpak and will be lost upon restarting %1.
 Grant access to the folder via Flatseal to keep using it after restart</source>
-        <translation type="unfinished"></translation>
+        <translation>تم منح إذن الوصول إلى المجلد المحدد مؤقتًا عبر Flatpak، وسيُفقد هذا الإذن عند إعادة تشغيل ‎%1‎.
+امنح إذن الوصول إلى المجلد عبر Flatseal لمواصلة استخدامه بعد إعادة التشغيل</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="133"/>
@@ -8709,37 +8731,37 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="793"/>
         <source>.minecraft</source>
-        <translation type="unfinished"></translation>
+        <translation>.minecraft</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="796"/>
         <source>Open the selected instance&apos;s .minecraft folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>افتح مجلد ‎.minecraft‎ للنسخة المحددة في مستعرض الملفات.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="807"/>
         <source>Mod Configs</source>
-        <translation type="unfinished"></translation>
+        <translation>إعدادات التعديلات</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="810"/>
         <source>Open the instance&apos;s config folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>افتح مجلد الإعدادات للنسخة في مستعرض الملفات.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="821"/>
         <source>Instance Data</source>
-        <translation type="unfinished"></translation>
+        <translation>بيانات النسخة</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="835"/>
         <source>Mods</source>
-        <translation type="unfinished"></translation>
+        <translation>التعديلات</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="838"/>
         <source>Open the instance&apos;s mods folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>افتح مجلد التعديلات الخاص بالنسخة في مستعرض الملفات.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
@@ -8749,7 +8771,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
         <source>Open the instance&apos;s screenshots folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>افتح مجلد لقطات الشاشة الخاص بالنسخة في مستعرض الملفات.</translation>
     </message>
     <message>
         <source>%1 &amp;Help</source>
@@ -9112,7 +9134,10 @@ Please check your trashbin to manually restore them.</source>
 The instance will be sent to your %3 if possible. If this fails the instance will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>أنت على وشك حذف &quot;‎%1‎&quot;‎%2‎.
+ستُنقل النسخة إلى ‎%3‎ إن أمكن. وإذا فشل ذلك، فستُحذف النسخة نهائيًا!
+
+هل أنت متأكد؟</translation>
     </message>
     <message>
         <source>Metadata cache clear Failed!
@@ -10126,7 +10151,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="591"/>
         <source>&amp;Legacy Versions</source>
-        <translation type="unfinished"></translation>
+        <translation>الإصدارات &amp;القديمة</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="641"/>
@@ -10336,7 +10361,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="136"/>
         <source>Allow selecting non-release versions</source>
-        <translation type="unfinished"></translation>
+        <translation>السماح بتحديد الإصدارات غير النهائية</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="146"/>
@@ -10396,7 +10421,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="238"/>
         <source>These filters are saved globally</source>
-        <translation type="unfinished"></translation>
+        <translation>تُحفظ عوامل التصفية هذه على مستوى البرنامج بالكامل.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="248"/>
@@ -11435,7 +11460,7 @@ Please update %1!</source>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="226"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>لا يمكن تثبيت مُحمّل غير مدعوم: ‎%1‎</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="245"/>
@@ -11471,7 +11496,7 @@ Please update %1!</source>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="399"/>
         <source>Dependency &apos;%1&apos; is not recognized</source>
-        <translation type="unfinished"></translation>
+        <translation>التبعية &apos;‎%1‎&apos; غير معروفة</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="409"/>
@@ -11549,7 +11574,7 @@ Please update %1!</source>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthPackExportTask.cpp" line="278"/>
         <source>Modrinth packs do not support %1</source>
-        <translation type="unfinished"></translation>
+        <translation>حزم Modrinth لا تدعم ‎%1‎</translation>
     </message>
 </context>
 <context>
@@ -12257,7 +12282,10 @@ Please update %1!</source>
 This log will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>أنت على وشك حذف &quot;‎%1‎&quot;.
+سيُنقل هذا السجل إلى ‎%2‎ إن أمكن، وإلا فسيُحذف نهائيًا!
+
+هل أنت متأكد؟</translation>
     </message>
     <message>
         <source>The file (%1) is not readable.</source>
@@ -13418,12 +13446,12 @@ Proceed with truncation?</source>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="262"/>
         <source>Recycle Bin</source>
-        <translation type="unfinished"></translation>
+        <translation>سلة المحذوفات</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="264"/>
         <source>Trash</source>
-        <translation type="unfinished"></translation>
+        <translation>سلة المهملات</translation>
     </message>
     <message>
         <source>Logs upload aborted</source>
@@ -15576,7 +15604,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="422"/>
         <source>Confirm Upload</source>
-        <translation type="unfinished">تأكيد الرفع</translation>
+        <translation>تأكيد الرفع</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="444"/>
@@ -15596,13 +15624,31 @@ Are you sure?</source>
 These screenshots will be sent to your %1 if possible - if not they will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>أنت على وشك حذف ‎%n‎ من لقطات الشاشة.
+ستُنقل هذه اللقطات إلى ‎%1‎ إن أمكن، وإلا فستُحذف نهائيًا!
+
+هل أنت متأكد؟</numerusform>
+            <numerusform>أنت على وشك حذف لقطة شاشة واحدة (‎%n‎).
+ستُنقل هذه اللقطة إلى ‎%1‎ إن أمكن، وإلا فستُحذف نهائيًا!
+
+هل أنت متأكد؟</numerusform>
+            <numerusform>أنت على وشك حذف لقطتي شاشة (‎%n‎).
+ستُنقل هاتان اللقطتان إلى ‎%1‎ إن أمكن، وإلا فستُحذفان نهائيًا!
+
+هل أنت متأكد؟</numerusform>
+            <numerusform>أنت على وشك حذف ‎%n‎ لقطات شاشة.
+ستُنقل هذه اللقطات إلى ‎%1‎ إن أمكن، وإلا فستُحذف نهائيًا!
+
+هل أنت متأكد؟</numerusform>
+            <numerusform>أنت على وشك حذف ‎%n‎ لقطة شاشة.
+ستُنقل هذه اللقطات إلى ‎%1‎ إن أمكن، وإلا فستُحذف نهائيًا!
+
+هل أنت متأكد؟</numerusform>
+            <numerusform>أنت على وشك حذف ‎%n‎ من لقطات الشاشة.
+ستُنقل هذه اللقطات إلى ‎%1‎ إن أمكن، وإلا فستُحذف نهائيًا!
+
+هل أنت متأكد؟</numerusform>
         </translation>
     </message>
     <message>
@@ -15611,7 +15657,10 @@ Are you sure?</source>
 This screenshot will be sent to your %2 if possible - if not it will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>أنت على وشك حذف لقطة الشاشة المحددة.
+ستُنقل هذه اللقطة إلى ‎%2‎ إن أمكن، وإلا فستُحذف نهائيًا!
+
+هل أنت متأكد؟</translation>
     </message>
     <message numerus="yes">
         <source>You are about to delete %n screenshots.
@@ -17407,7 +17456,7 @@ Please switch to one of the following Java versions for this instance:</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="150"/>
         <source>Del</source>
-        <translation type="unfinished">Del</translation>
+        <translation>حذف</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="161"/>
