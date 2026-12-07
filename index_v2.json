@@ -11,12 +11,12 @@
       "untranslated": 2037
     },
     "ar": {
-      "file": "f4cc2cee8814b55dddfc694ace4ae3987712df14.class",
-      "sha1": "f4cc2cee8814b55dddfc694ace4ae3987712df14",
-      "size": 337771,
-      "translated": 2405,
-      "fuzzy": 5,
-      "untranslated": 35
+      "file": "53b855d618a6eb96d083dea438873fa3b709a96c.class",
+      "sha1": "53b855d618a6eb96d083dea438873fa3b709a96c",
+      "size": 347194,
+      "translated": 2444,
+      "fuzzy": 1,
+      "untranslated": 0
     },
     "az": {
       "file": "fad4b75b9905a444c8d9f8a68d1b4db52da7cad0.class",
@@ -403,9 +403,9 @@
       "untranslated": 95
     },
     "ja": {
-      "file": "4fc8e44724eb8f2aa47f1c8d28bbec4b53fc0af4.class",
-      "sha1": "4fc8e44724eb8f2aa47f1c8d28bbec4b53fc0af4",
-      "size": 283802,
+      "file": "c84c46c5f34d1aba44c220e8a094e55a3f8737f8.class",
+      "sha1": "c84c46c5f34d1aba44c220e8a094e55a3f8737f8",
+      "size": 283800,
       "translated": 2419,
       "fuzzy": 2,
       "untranslated": 24
@@ -579,12 +579,12 @@
       "untranslated": 105
     },
     "pt_BR": {
-      "file": "e4f00bcce3231e724edf1979f2135c7c854244cc.class",
-      "sha1": "e4f00bcce3231e724edf1979f2135c7c854244cc",
-      "size": 366172,
+      "file": "99be8853e933039d220463b23a5ba7637c4c5a5e.class",
+      "sha1": "99be8853e933039d220463b23a5ba7637c4c5a5e",
+      "size": 366223,
       "translated": 2398,
-      "fuzzy": 1,
-      "untranslated": 46
+      "fuzzy": 2,
+      "untranslated": 45
     },
     "pt_PT": {
       "file": "6992432b40e92e17170d115687afaa2638d4f577.class",
@@ -603,12 +603,12 @@
       "untranslated": 199
     },
     "ru": {
-      "file": "0ade12fca71ddde875f3ea4c6ba057880597a891.class",
-      "sha1": "0ade12fca71ddde875f3ea4c6ba057880597a891",
-      "size": 372424,
-      "translated": 2425,
-      "fuzzy": 2,
-      "untranslated": 18
+      "file": "b0b9211ee40005165a555378f55428a63b15c440.class",
+      "sha1": "b0b9211ee40005165a555378f55428a63b15c440",
+      "size": 373287,
+      "translated": 2433,
+      "fuzzy": 0,
+      "untranslated": 12
     },
     "rue": {
       "file": "0199d5657f270f7ab5c128d2db6ae8df31ce05ba.class",
