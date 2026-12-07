@@ -9188,7 +9188,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
         <source>Open the instance&apos;s screenshots folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть папку со снимками экрана экземпляра в файловом менеджере.</translation>
     </message>
     <message>
         <source>I&amp;con Theme</source>
