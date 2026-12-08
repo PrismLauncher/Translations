@@ -273,7 +273,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1044"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan inte installera laddare som inte stöds: %1</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -2287,7 +2287,7 @@ Vissa versioner av Minecraft kanske inte startar.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="171"/>
         <source>No versions are currently available for Minecraft %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Inga versioner finns för närvarande tillgängliga för Minecraft %1.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="183"/>
@@ -3847,12 +3847,12 @@ Försök igen.</translation>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="258"/>
         <source>Unknown loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Okänd laddare: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="264"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan inte installera laddare som inte stöds: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="301"/>
@@ -3950,7 +3950,7 @@ Försök igen.</translation>
     <message>
         <location filename="src/launcher/modplatform/import_ftb/PackInstallTask.cpp" line="75"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan inte installera laddare som inte stöds: %1</translation>
     </message>
 </context>
 <context>
@@ -4125,7 +4125,7 @@ Obs: Se till att du har gjort en säkerhetskopia av din viktiga instansdata inna
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="327"/>
         <source>Failed to find version for %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Misslyckades med att hitta version för %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="332"/>
@@ -4162,7 +4162,7 @@ Obs: Se till att du har gjort en säkerhetskopia av din viktiga instansdata inna
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="476"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan inte installera laddare som inte stöds: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="500"/>
@@ -4358,7 +4358,7 @@ Obs: Se till att du har gjort en säkerhetskopia av din viktiga instansdata inna
     <message>
         <location filename="src/launcher/modplatform/flame/FlamePackExportTask.cpp" line="418"/>
         <source>CurseForge packs do not support %1</source>
-        <translation type="unfinished"></translation>
+        <translation>CurseForge-paket stöder inte %1</translation>
     </message>
     <message>
         <source>Could not create file</source>
@@ -7698,19 +7698,20 @@ Du rekommenderas att ge %1 åtkomst till den via Flatseal.</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="101"/>
         <source>The selected folder contains an exclamation mark (&apos;!&apos;) in its path. Using this path may cause errors and game crashes due to incorrect handling by Java.</source>
-        <translation type="unfinished"></translation>
+        <translation>Den valda katalogen innehåller ett utropstecken (”!”) i sin sökväg. Att använda denna sökväg kan orsaka fel och få spelet att krascha, på grund av felaktig hantering i Java.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="103"/>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="113"/>
         <source>Do you want to use this folder anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>Vill du använda den här katalogen ändå?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="110"/>
         <source>Access to the selected folder was granted temporarily via Flatpak and will be lost upon restarting %1.
 Grant access to the folder via Flatseal to keep using it after restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Åtkomst till den valda katalogen beviljades tillfälligt via Flatpak och kommer att gå förlorad när %1 startas om.
+Ge åtkomst till katalogen via Flatseal för att kunna fortsätta använda den efter en omstart</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="133"/>
@@ -9027,47 +9028,47 @@ Orsak:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="793"/>
         <source>.minecraft</source>
-        <translation type="unfinished"></translation>
+        <translation>.minecraft</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="796"/>
         <source>Open the selected instance&apos;s .minecraft folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Öppna den valda instansens .minecraft-mapp i en filhanterare.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="807"/>
         <source>Mod Configs</source>
-        <translation type="unfinished"></translation>
+        <translation>Modd konfigurationer</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="810"/>
         <source>Open the instance&apos;s config folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Öppna instansens konfigurationsmapp i en filhanterare.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="821"/>
         <source>Instance Data</source>
-        <translation type="unfinished"></translation>
+        <translation>Instans data</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="835"/>
         <source>Mods</source>
-        <translation type="unfinished"></translation>
+        <translation>Moddar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="838"/>
         <source>Open the instance&apos;s mods folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Öppna instansens mapp för moddar i en filhanterare.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
         <source>Screenshots</source>
-        <translation type="unfinished">Skärmbilder</translation>
+        <translation>Skärmbilder</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
         <source>Open the instance&apos;s screenshots folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Öppna instansens mapp för skärmdumpar i en filhanterare.</translation>
     </message>
     <message>
         <source>Mod List</source>
@@ -10900,7 +10901,7 @@ Det är sannolikt att du måste ändra sökvägen - var snäll och vänd dig til
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="591"/>
         <source>&amp;Legacy Versions</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Äldre versioner</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="641"/>
@@ -11182,7 +11183,7 @@ Det är sannolikt att du måste ändra sökvägen - var snäll och vänd dig til
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="136"/>
         <source>Allow selecting non-release versions</source>
-        <translation type="unfinished"></translation>
+        <translation>Tillåt val av icke-släppta versioner</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="146"/>
@@ -11242,7 +11243,7 @@ Det är sannolikt att du måste ändra sökvägen - var snäll och vänd dig til
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="238"/>
         <source>These filters are saved globally</source>
-        <translation type="unfinished"></translation>
+        <translation>Dessa filter sparas globalt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="248"/>
@@ -12404,7 +12405,7 @@ Obs: Se till att du har gjort en säkerhetskopia av din viktiga instansdata inna
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="226"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan inte installera laddare som inte stöds: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="245"/>
@@ -12435,7 +12436,7 @@ Obs: Se till att du har gjort en säkerhetskopia av din viktiga instansdata inna
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="399"/>
         <source>Dependency &apos;%1&apos; is not recognized</source>
-        <translation type="unfinished"></translation>
+        <translation>Beroendet ”%1” känns inte igen</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="553"/>
@@ -12549,7 +12550,7 @@ Obs: Se till att du har gjort en säkerhetskopia av din viktiga instansdata inna
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthPackExportTask.cpp" line="278"/>
         <source>Modrinth packs do not support %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Modrinth-paket stöder inte %1</translation>
     </message>
     <message>
         <source>Could not create file</source>
