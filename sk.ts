@@ -8875,12 +8875,12 @@ Dôvod:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="793"/>
         <source>.minecraft</source>
-        <translation type="unfinished"></translation>
+        <translation>.minecraft</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="796"/>
         <source>Open the selected instance&apos;s .minecraft folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Otvorte priečinok .minecraft vybranej inštancie v prieskumníku.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="807"/>
@@ -8895,17 +8895,17 @@ Dôvod:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="821"/>
         <source>Instance Data</source>
-        <translation type="unfinished"></translation>
+        <translation>Dáta inštancie</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="835"/>
         <source>Mods</source>
-        <translation type="unfinished">Módy</translation>
+        <translation>Módy</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="838"/>
         <source>Open the instance&apos;s mods folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Otvorte priečinok módov inštancie v prieskumníku.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
@@ -8915,7 +8915,7 @@ Dôvod:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
         <source>Open the instance&apos;s screenshots folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Otvorte priečinok so snímkami obrazovky tejto inštancie v prieskumníku.</translation>
     </message>
     <message>
         <source>%1 &amp;Help</source>
@@ -10719,37 +10719,37 @@ Je pravdepodobné, že budete musieť zmeniť jeho cestu - prosím obráťte sa 
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="238"/>
         <source>These filters are saved globally</source>
-        <translation type="unfinished"></translation>
+        <translation>Tieto filtre sú uložené globálne</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="248"/>
         <source>AI content</source>
-        <translation type="unfinished"></translation>
+        <translation>AI obsah</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="255"/>
         <source>AI content (code)</source>
-        <translation type="unfinished"></translation>
+        <translation>AI obsah (kód)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="262"/>
         <source>AI content (assets)</source>
-        <translation type="unfinished"></translation>
+        <translation>AI obsah (assety)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="269"/>
         <source>AI content (text)</source>
-        <translation type="unfinished"></translation>
+        <translation>AI obsah (text)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="276"/>
         <source>AI content (functionality)</source>
-        <translation type="unfinished"></translation>
+        <translation>AI obsah (funkčnosť)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="283"/>
         <source>Advertisements</source>
-        <translation type="unfinished"></translation>
+        <translation>Reklamy</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="290"/>
@@ -10759,7 +10759,7 @@ Je pravdepodobné, že budete musieť zmeniť jeho cestu - prosím obráťte sa 
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="297"/>
         <source>System interactions</source>
-        <translation type="unfinished"></translation>
+        <translation>Interkacie v systéme</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="304"/>
