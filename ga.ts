@@ -268,7 +268,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1044"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ní féidir luchtóir neamhthacaithe a shuiteáil: %1</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -1185,12 +1185,12 @@ Is féidir leat an fhadhb seo a réiteach trí /tmp a athfheistiú mar &apos;exe
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="148"/>
         <source>Automatic Java updates are enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Tá nuashonruithe uathoibríocha Java cumasaithe</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="156"/>
         <source>Unable to check for Java updates: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ní féidir seiceáil le haghaidh nuashonruithe Java: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="178"/>
@@ -1205,12 +1205,12 @@ Is féidir leat an fhadhb seo a réiteach trí /tmp a athfheistiú mar &apos;exe
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="220"/>
         <source>Unable to determine hash of current Java installation. Updating to latest</source>
-        <translation type="unfinished"></translation>
+        <translation>Níorbh fhéidir hash an tsuiteála Java reatha a chinneadh. Á nuashonrú go dtí an leagan is déanaí</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="222"/>
         <source>Updating to the latest build of Java version %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ag uasghrádú go dtí an leagan is déanaí de Java leagan %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="236"/>
@@ -2043,7 +2043,7 @@ Is féidir leat an fhadhb seo a réiteach trí /tmp a athfheistiú mar &apos;exe
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="171"/>
         <source>No versions are currently available for Minecraft %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Níl aon leaganacha ar fáil faoi láthair do Minecraft %1.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="183"/>
@@ -3501,12 +3501,12 @@ Déan iarracht arís.</translation>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="258"/>
         <source>Unknown loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Lódálaí anaithnid: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="264"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ní féidir luchtóir neamhthacaithe a shuiteáil: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="301"/>
@@ -3600,7 +3600,7 @@ Déan iarracht arís.</translation>
     <message>
         <location filename="src/launcher/modplatform/import_ftb/PackInstallTask.cpp" line="75"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ní féidir luchtóir neamhthacaithe a shuiteáil: %1</translation>
     </message>
 </context>
 <context>
@@ -3741,7 +3741,7 @@ Déan iarracht arís.</translation>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="327"/>
         <source>Failed to find version for %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Teip ar aimsiú leagan do %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="332"/>
@@ -3778,7 +3778,7 @@ Déan iarracht arís.</translation>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="476"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ní féidir luchtóir neamhthacaithe a shuiteáil: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="500"/>
@@ -3909,7 +3909,7 @@ Déan iarracht arís.</translation>
     <message>
         <location filename="src/launcher/modplatform/flame/FlamePackExportTask.cpp" line="418"/>
         <source>CurseForge packs do not support %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ní thacaíonn pacáistí CurseForge le %1</translation>
     </message>
 </context>
 <context>
@@ -4350,12 +4350,12 @@ Déan iarracht arís.</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.ui" line="37"/>
         <source>Search instances...</source>
-        <translation type="unfinished"></translation>
+        <translation>Cuardaigh cásanna...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.ui" line="49"/>
         <source>Show all instances</source>
-        <translation type="unfinished"></translation>
+        <translation>Taispeáin gach teagmhas</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.cpp" line="54"/>
@@ -5537,7 +5537,7 @@ Is féidir leat an leagan Java a athrú sna socruithe níos déanaí.
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="190"/>
         <source>Auto-update Mojang Java</source>
-        <translation type="unfinished"></translation>
+        <translation>Nuashonraigh Mojang Java go huathoibríoch</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="203"/>
@@ -6811,19 +6811,20 @@ Moltar rochtain a thabhairt do %1 air trí Flatseal.</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="101"/>
         <source>The selected folder contains an exclamation mark (&apos;!&apos;) in its path. Using this path may cause errors and game crashes due to incorrect handling by Java.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tá comhartha uafáis (&apos;!&apos;) sa chonair chuig an bhfillteán roghnaithe. D’fhéadfadh earráidí agus tuairteanna cluiche tarlú má úsáidtear an chonair seo, toisc nach láimhseálann Java í i gceart.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="103"/>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="113"/>
         <source>Do you want to use this folder anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>An mian leat an fillteán seo a úsáid mar sin féin?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="110"/>
         <source>Access to the selected folder was granted temporarily via Flatpak and will be lost upon restarting %1.
 Grant access to the folder via Flatseal to keep using it after restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Tugadh rochtain ar an bhfillteán roghnaithe go sealadach trí Flatpak, agus caillfear an rochtain sin nuair a atosófar %1.
+Tabhair rochtain ar an bhfillteán trí Flatseal chun leanúint de bheith á úsáid tar éis an atosaithe</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="133"/>
@@ -8025,47 +8026,47 @@ Cúis:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="793"/>
         <source>.minecraft</source>
-        <translation type="unfinished"></translation>
+        <translation>.minecraft</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="796"/>
         <source>Open the selected instance&apos;s .minecraft folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Oscail fillteán .minecraft an tsampla roghnaithe i mbrabhsálaí comhad.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="807"/>
         <source>Mod Configs</source>
-        <translation type="unfinished"></translation>
+        <translation>Cumraíochtaí Mod</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="810"/>
         <source>Open the instance&apos;s config folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Oscail fillteán cumraíochta an tsleachta i mbrabhsálaí comhad.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="821"/>
         <source>Instance Data</source>
-        <translation type="unfinished"></translation>
+        <translation>Sonraí an tSampla</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="835"/>
         <source>Mods</source>
-        <translation type="unfinished">Leasuithe</translation>
+        <translation>Modhnuithe</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="838"/>
         <source>Open the instance&apos;s mods folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Oscail fillteán modanna an cháis i mbrabhsálaí comhad.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
         <source>Screenshots</source>
-        <translation type="unfinished">Seat Scáileáin</translation>
+        <translation>Seat Scáileáin</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
         <source>Open the instance&apos;s screenshots folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Oscail fillteán na seat scáileáin den chás i mbrabhsálaí comhad.</translation>
     </message>
     <message>
         <source>%1 &amp;Help</source>
@@ -9475,7 +9476,7 @@ Is dóichí go mbeidh ort an cosán a athrú - féach ar shuíomh Gréasáin an 
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="591"/>
         <source>&amp;Legacy Versions</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Leaganacha Seanré</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="641"/>
@@ -9674,7 +9675,7 @@ Is dóichí go mbeidh ort an cosán a athrú - féach ar shuíomh Gréasáin an 
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="136"/>
         <source>Allow selecting non-release versions</source>
-        <translation type="unfinished"></translation>
+        <translation>Ceadaigh leaganacha nach leaganacha scaoilte iad a roghnú</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="146"/>
@@ -9734,7 +9735,7 @@ Is dóichí go mbeidh ort an cosán a athrú - féach ar shuíomh Gréasáin an 
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="238"/>
         <source>These filters are saved globally</source>
-        <translation type="unfinished"></translation>
+        <translation>Sábháiltear na scagairí seo go domhanda</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="248"/>
@@ -10628,7 +10629,7 @@ Nuashonraigh %1 le do thoil!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="226"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ní féidir luchtóir neamhthacaithe a shuiteáil: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="245"/>
@@ -10664,7 +10665,7 @@ Nuashonraigh %1 le do thoil!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="399"/>
         <source>Dependency &apos;%1&apos; is not recognized</source>
-        <translation type="unfinished"></translation>
+        <translation>Ní aithnítear an spleáchas &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="409"/>
@@ -10742,7 +10743,7 @@ Nuashonraigh %1 le do thoil!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthPackExportTask.cpp" line="278"/>
         <source>Modrinth packs do not support %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ní thacaíonn pacáistí Modrinth le %1</translation>
     </message>
 </context>
 <context>
@@ -14728,15 +14729,15 @@ This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
         <translation>
-            <numerusform>Tá tú ar tí %n ghabháil scáileáin a scriosadh.
+            <numerusform>Tá tú ar tí %n seat scáileáin a scriosadh.
 D’fhéadfadh sé seo a bheith buan, agus imeoidh siad ón bhfillteán.
 
 An bhfuil tú cinnte?</numerusform>
-            <numerusform>Tá tú ar tí %n ghabháil scáileáin a scriosadh.
+            <numerusform>Tá tú ar tí %n seat scáileáin a scriosadh.
 D’fhéadfadh sé seo a bheith buan, agus imeoidh siad ón bhfillteán.
 
 An bhfuil tú cinnte?</numerusform>
-            <numerusform>Tá tú ar tí %n ghabháil scáileáin a scriosadh.
+            <numerusform>Tá tú ar tí %n seat scáileáin a scriosadh.
 D’fhéadfadh sé seo a bheith buan, agus imeoidh siad ón bhfillteán.
 
 An bhfuil tú cinnte?</numerusform>
