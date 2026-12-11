@@ -290,7 +290,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="718"/>
         <source>Selecting optional mods...</source>
-        <translation>Optionele mods aan het selecteren...</translation>
+        <translation>Optionele mods selecteren...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="727"/>
@@ -340,7 +340,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="957"/>
         <source>Extracting mods...</source>
-        <translation>Mods aan het uitpakken...</translation>
+        <translation>Mods uitpakken...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1012"/>
@@ -3326,12 +3326,12 @@ Deze instantie kan niet worden gestart omdat sommige bibliotheken ontbreken of n
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="254"/>
         <source>Lock Updates</source>
-        <translation>Vergrendel Updates</translation>
+        <translation>Updates vergrendelen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="257"/>
         <source>Lock the resource to prevent it from being updated</source>
-        <translation>Vergrendel de resource om te voorkomen dat deze wordt geüpdatet</translation>
+        <translation>De bron vergrendelen om te voorkomen dat deze wordt bijgewerkt</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="262"/>
@@ -3624,17 +3624,17 @@ Weet u zeker dat je dit wilt doen?</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="106"/>
         <source>All Files (*)</source>
-        <translation>Alle Bestanden (*)</translation>
+        <translation>Alle bestanden (*)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="108"/>
         <source>Select Executable</source>
-        <translation>Selecteer Uitvoerbare</translation>
+        <translation>Uitvoerbaar bestand selecteren</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="112"/>
         <source>Invalid command</source>
-        <translation>Foute commando</translation>
+        <translation>Ongeldige opdracht</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="112"/>
