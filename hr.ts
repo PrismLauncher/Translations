@@ -4313,63 +4313,66 @@ Jeste li sigurni da to želite napraviti?</translation>
         <translation type="vanished">Pretraživanje...</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
+        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="132"/>
         <source>All</source>
         <translation>Sve</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
         <source>Modern</source>
         <translation>Moderno</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
         <source>Legacy</source>
         <translation>Naslijeđe</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
+        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="132"/>
         <source>Modpacks</source>
         <translation>Modpacki</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="135"/>
+        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="132"/>
         <source>Custom</source>
         <translation>Prilagođeno</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="162"/>
+        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="132"/>
+        <source>Built-in</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="159"/>
         <source>Add Icon</source>
         <translation>Dodaj ikonu</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="163"/>
+        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="160"/>
         <source>Remove Icon</source>
         <translation>Ukloni ikonu</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="165"/>
+        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="162"/>
         <source>Cancel</source>
         <translation>Odustani</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="166"/>
+        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="163"/>
         <source>OK</source>
         <translation>U redu</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="175"/>
+        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="172"/>
         <source>Open Folder</source>
         <translation>Otvori mapu</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="208"/>
+        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="205"/>
         <source>Select Icons</source>
         <extracomment>The title of the select icons open file dialog</extracomment>
         <translation>Odaberite Ikone</translation>
     </message>
     <message>
-        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="211"/>
+        <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="208"/>
         <source>Icons %1</source>
         <translation>Ikone %1</translation>
     </message>
