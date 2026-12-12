@@ -3824,7 +3824,7 @@ Czy na pewno chcesz to zrobić?</translation>
     <message>
         <location filename="src/launcher/minecraft/launch/ExtractNatives.cpp" line="78"/>
         <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;: %3</source>
-        <translation>Nie można wyodrębnić pliku jar &apos;%1&apos; do &apos;%2&apos;: %3</translation>
+        <translation>Nie udało się wyodrębnić natywnego pliku .jar &apos;%1&apos; do docelowego &apos;%2&apos;: %3</translation>
     </message>
 </context>
 <context>
@@ -4201,7 +4201,7 @@ Uwaga: Upewnij się, że zrobiłeś kopię zapasową istotnych danych przed aktu
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="397"/>
         <source>The overrides has a path that leads to an arbitrary location (%1). This is a security risk and isn&apos;t allowed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nadpis prowadzi do niewłaściwej ścieżki (1%). Stanowi to zagrożenie dla bezpieczeństwa i nie jest dozwolone.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="407"/>
@@ -5116,7 +5116,7 @@ Uwaga: Upewnij się, że zrobiłeś kopię zapasową istotnych danych przed aktu
         <source>%1 is known to conflict with %2, which is enabled on this instance. Having both enabled at the same time will likely break the instance.
 
 What would you like to do with %2?</source>
-        <translation>%1 jest znane z konfliktowania z %2, które jest włączone w tej instancji. Mając obie te opcje włączone jednocześnie prawdopodobnie spowoduje awarię instancji.
+        <translation>%1 jest znany z tego, że powoduje konflikty z %2, który jest obecnie włączony na tej instancji. Jednoczesne włączenie obu może powodować problemy z działaniem instancji.
 
 Co chcesz zrobić z %2?</translation>
     </message>
@@ -7712,12 +7712,12 @@ Może być konieczne naprawienie modyfikacji, ponieważ gra nadal zapisuje logi 
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="538"/>
         <source>Mod Update Channel:</source>
         <oldsource>Mod update channel:</oldsource>
-        <translation>Kanał Aktualizacji Modów:</translation>
+        <translation>Kanał aktualizacji modów:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="549"/>
         <source>All (Release, Beta, Alpha)</source>
-        <translation>Wszystkie (Wydane, Beta, Alfa)</translation>
+        <translation>Wszystkie (Wydane, Beta, Alpha)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="554"/>
@@ -7846,7 +7846,7 @@ Nadaj dostęp do foldera używając Flatseal&apos;a, aby nie znikło po zrestart
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="133"/>
         <source>Additional Instance Folder</source>
-        <translation>Dodatkowy Folder Instancji</translation>
+        <translation>Dodatkowy folder instancji</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="139"/>
@@ -7969,7 +7969,7 @@ Nadaj dostęp do foldera używając Flatseal&apos;a, aby nie znikło po zrestart
         <location filename="src/launcher/minecraft/launch/LauncherPartLaunch.cpp" line="166"/>
         <source>Could not launch Minecraft: %1</source>
         <extracomment>Error message displayed if instace can&apos;t start</extracomment>
-        <translation>Nie udało się uruchomić Minecraft: %1</translation>
+        <translation>Nie udało się uruchomić instancji Minecrafta: %1</translation>
     </message>
     <message>
         <source>Could not launch Minecraft!</source>
@@ -10521,7 +10521,7 @@ Czy na pewno chcesz kontynuować?</translation>
     <message>
         <location filename="src/launcher/minecraft/MinecraftInstance.cpp" line="330"/>
         <source>Launch &amp;As</source>
-        <translation type="unfinished"></translation>
+        <translation>Uruchom &amp;jako</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/MinecraftInstance.cpp" line="344"/>
@@ -14643,7 +14643,7 @@ Status HTTP: %2</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ProgressDialog.h" line="70"/>
         <source>Abort</source>
-        <translation type="unfinished">Przerwij</translation>
+        <translation>Przerwij</translation>
     </message>
 </context>
 <context>
@@ -16435,7 +16435,7 @@ Uwaga: Ten zasób jest twardo dowiązany skądś indziej. Edytowanie go także z
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
         <source>Version</source>
-        <translation type="unfinished">Wersja</translation>
+        <translation>Wersja</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -18068,7 +18068,7 @@ Jesteś pewien?</translation>
     <message>
         <location filename="src/launcher/tasks/Task.cpp" line="141"/>
         <source>Aborted</source>
-        <translation>Anulowano</translation>
+        <translation>Przerwano</translation>
     </message>
 </context>
 <context>
@@ -18219,7 +18219,7 @@ Jesteś pewien?</translation>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="63"/>
         <source>Unable to open &quot;fmlversion.properties&quot;: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nie można otworzyć &quot;fmlversion.properties&quot;: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="80"/>
@@ -18230,7 +18230,7 @@ Jesteś pewien?</translation>
     <message>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="93"/>
         <source>Unable to open &quot;forgeversion.properties&quot;: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nie można otworzyć &quot;forgeversion.properties&quot;: %1</translation>
     </message>
     <message>
         <source>Unable to open &quot;forgeversion.properties&quot;</source>
@@ -18245,7 +18245,7 @@ Jesteś pewien?</translation>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="74"/>
         <location filename="src/launcher/modplatform/technic/TechnicPackProcessor.cpp" line="120"/>
         <source>Unable to open &quot;version.json&quot;: %1</source>
-        <translation>Nie można otworzyć pliku &quot;version.json&quot;: %1</translation>
+        <translation>Nie można otworzyć „version.json”: %1</translation>
     </message>
     <message>
         <source>Unable to find a &quot;version.json&quot;!</source>
@@ -19868,10 +19868,19 @@ Jesteś tego pewien?</translation>
 These worlds may be gone forever (A LONG TIME).
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Zamierzasz usunąć %n świat
+Ten świat zostanie usunięty na zawsze (DOŚĆ DŁUGO)
+
+Czy chcesz kontynuować?</numerusform>
+            <numerusform>Zamierzasz usunąć %n światy
+Te światy zostaną usunięte na zawsze (DOŚĆ DŁUGO)
+
+Czy chcesz kontynuować?</numerusform>
+            <numerusform>Zamierzasz usunąć %n światów
+Te światy zostaną usunięte na zawsze (DOŚĆ DŁUGO)
+
+Czy chcesz kontynuować?</numerusform>
         </translation>
     </message>
     <message>
