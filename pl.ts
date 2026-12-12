@@ -324,7 +324,7 @@
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="794"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="879"/>
         <source>Blocked path traversal in %1</source>
-        <translation type="unfinished">Zablokowana ścieżka w %1</translation>
+        <translation>Zablokowana ścieżka w %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="845"/>
@@ -3541,12 +3541,12 @@ Czy na pewno chcesz to zrobić?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="421"/>
         <source>%1 installed and enabled</source>
-        <translation type="unfinished">%1 zainstalowany i aktywny</translation>
+        <translation>zainstalowany w %1 i aktywny</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="423"/>
         <source>%1 installed, %2 enabled</source>
-        <translation type="unfinished">%1 zainstalowany, %2 aktywny</translation>
+        <translation>zainstalowany w %1 , aktywny w %2</translation>
     </message>
     <message numerus="yes">
         <source>You are about to remove %n items.
