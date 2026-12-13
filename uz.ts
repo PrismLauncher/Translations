@@ -199,7 +199,7 @@
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="122"/>
         <source>Could not understand pack manifest:
 </source>
-        <translation type="unfinished">Paket manifestini tuşunib bölmadi.
+        <translation>Töplam manifestini tuşunib bölmadi.
 </translation>
     </message>
     <message>
@@ -235,7 +235,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="405"/>
         <source>No loader version set for modpack!</source>
-        <translation type="unfinished">Modpak uçun yuklovçi versiyasi örnatilmagan!</translation>
+        <translation>Modlar töplami uçun yuklagiç versiyasi belgilanmagan!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="537"/>
@@ -302,12 +302,12 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="947"/>
         <source>Failed to extract mods: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Modlarni çiqarib bölmadi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1044"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Qöllab-quvvatlanmaydigan yuklagiçni örnatib bölmadi: %1</translation>
     </message>
     <message>
         <source>Failed to extract mods...</source>
@@ -321,7 +321,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1012"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1ʼni %2ʼga nusxalab bölmadi. Tafsilotlar uçun launçer jurnallarini tekşiring.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1021"/>
@@ -335,7 +335,7 @@
     </message>
     <message>
         <source>Unknown loader type: </source>
-        <translation type="unfinished">Yuklovçi turi nomaʼlum: </translation>
+        <translation>Yuklagiç turi nomaʼlum: </translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1066"/>
@@ -1222,12 +1222,12 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="148"/>
         <source>Automatic Java updates are enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Javaʼni avtomatik yangilaş yoqilgan</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="156"/>
         <source>Unable to check for Java updates: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Java yangilanişlarini tekşirib bölmadi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="178"/>
@@ -1242,7 +1242,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="220"/>
         <source>Unable to determine hash of current Java installation. Updating to latest</source>
-        <translation type="unfinished"></translation>
+        <translation>Joriy Java örnatmasining xeşini aniqlab bölmadi. Eng sönggi versiyaga yangilanmoqda</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="222"/>
@@ -2037,7 +2037,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="171"/>
         <source>No versions are currently available for Minecraft %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Minecraft %1 uçun ayni paytda heç qanday versiya mavjud emas.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="183"/>
@@ -3302,12 +3302,12 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="258"/>
         <source>Unknown loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nomaʼlum yuklagiç: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="264"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Qöllab-quvvatlanmaydigan yuklagiçni örnatib bölmadi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="301"/>
@@ -3397,7 +3397,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/modplatform/import_ftb/PackInstallTask.cpp" line="75"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Qöllab-quvvatlanmaydigan yuklagiçni örnatib bölmadi: %1</translation>
     </message>
 </context>
 <context>
@@ -3522,7 +3522,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="327"/>
         <source>Failed to find version for %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 uçun versiya topilmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="332"/>
@@ -3559,7 +3559,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="476"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Qöllab-quvvatlanmaydigan yuklagiçni örnatib bölmadi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="500"/>
@@ -3690,7 +3690,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/modplatform/flame/FlamePackExportTask.cpp" line="418"/>
         <source>CurseForge packs do not support %1</source>
-        <translation type="unfinished"></translation>
+        <translation>CurseForge töplamlari %1ʼni qöllab-quvvatlamaydi</translation>
     </message>
 </context>
 <context>
@@ -4123,12 +4123,12 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.ui" line="37"/>
         <source>Search instances...</source>
-        <translation type="unfinished"></translation>
+        <translation>Nusxalarni qidiriş...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.ui" line="49"/>
         <source>Show all instances</source>
-        <translation type="unfinished"></translation>
+        <translation>Barça nusxalarni körsatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.cpp" line="54"/>
@@ -4235,7 +4235,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/InstallLoaderDialog.cpp" line="184"/>
         <source>Installing a second loader</source>
-        <translation type="unfinished">Ikkinçi yuklagiçni örnatiş</translation>
+        <translation>Ikkinçi yuklagiçni örnatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/InstallLoaderDialog.cpp" line="185"/>
@@ -4254,12 +4254,12 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/InstallLoaderDialog.cpp" line="190"/>
         <source>Disable it</source>
-        <translation type="unfinished">Uni öçirib qöying</translation>
+        <translation>Uni öçirib qöyiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/InstallLoaderDialog.cpp" line="192"/>
         <source>Uninstall it</source>
-        <translation type="unfinished">Uni öçirib taşlang</translation>
+        <translation>Uni öçirib taşlaş</translation>
     </message>
 </context>
 <context>
@@ -4579,7 +4579,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/ui/java/InstallJavaDialog.cpp" line="222"/>
         <source>Recommended</source>
-        <translation type="unfinished"></translation>
+        <translation>Tasviya etilgan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/java/InstallJavaDialog.cpp" line="235"/>
@@ -4682,7 +4682,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="39"/>
         <source>General</source>
-        <translation type="unfinished">Umumiy</translation>
+        <translation>Umumiy</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="80"/>
@@ -4830,7 +4830,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="190"/>
         <source>Auto-update Mojang Java</source>
-        <translation type="unfinished"></translation>
+        <translation>Mojang Javaʼni avtomatik yangilaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="203"/>
@@ -5196,7 +5196,7 @@ Java versiyasini keyinroq sozlamalarda özgartirişingiz mumkin.
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="68"/>
         <source>No instance specified!</source>
-        <translation type="unfinished">Heç qanday misol körsatilmagan!</translation>
+        <translation>Heç qanday nusxa körsatilmagan!</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="73"/>
@@ -6856,12 +6856,12 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="356"/>
         <source>Kill the running instance.</source>
-        <translation type="unfinished">Işlayotgan nusxani töxtating.</translation>
+        <translation>Işlayotgan nusxani töxtatiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="456"/>
         <source>Export the selected instance to supported formats.</source>
-        <translation type="unfinished">Tanlangan nusxani qöllab-quvvatlanadigan formatlarga eksport qiling.</translation>
+        <translation>Tanlangan nusxani qöllab-quvvatlanadigan formatlarga eksport qiliş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="464"/>
@@ -6971,7 +6971,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="793"/>
         <source>.minecraft</source>
-        <translation type="unfinished"></translation>
+        <translation>.minecraft</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="796"/>
@@ -6981,7 +6981,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="807"/>
         <source>Mod Configs</source>
-        <translation type="unfinished"></translation>
+        <translation>Mod konfiguratsiyasi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="810"/>
@@ -6991,12 +6991,12 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="821"/>
         <source>Instance Data</source>
-        <translation type="unfinished"></translation>
+        <translation>Nusxa maʼlumotlari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="835"/>
         <source>Mods</source>
-        <translation type="unfinished">Modlar</translation>
+        <translation>Modlar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="838"/>
@@ -7006,7 +7006,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
         <source>Screenshots</source>
-        <translation type="unfinished">Skrinşotlar</translation>
+        <translation>Skrinşotlar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
@@ -7206,9 +7206,9 @@ Sabab:
         <source>Unsupported Modrinth link.
 
 Prism Launcher currently only supports modpack links such as modrinth://modpack/fabulously-optimized.</source>
-        <translation type="unfinished">Qöllab-quvvatlanmaydigan Modrinth havolasi.
+        <translation>Qöllab-quvvatlanmaydigan Modrinth havolasi.
 
-Prism Launcher hozirda faqat modlar töplami havolalarini qöllab-quvvatlaydi, masalan modrinth://modpack/fabulously-optimized.</translation>
+Prism Launcher hozirda faqat quyidagi formatdagi modlar töplami havolalarini qöllab-quvvatlaydi: modrinth://modpack/fabulously-optimized.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1031"/>
@@ -7339,7 +7339,7 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1550"/>
         <source>Cannot Delete Running Instance</source>
-        <translation type="unfinished">Işlayotgan nusxani yöq qilib bölmaydi</translation>
+        <translation>Işlayotgan nusxani öçirib taşlab bölmaydi bölmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1551"/>
@@ -8125,7 +8125,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="591"/>
         <source>&amp;Legacy Versions</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Eskirgan versiyalar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="641"/>
@@ -8384,7 +8384,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="238"/>
         <source>These filters are saved globally</source>
-        <translation type="unfinished"></translation>
+        <translation>Uşbu filtrlar global miqyosda saqlangan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="248"/>
@@ -9071,7 +9071,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="226"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Qöllab-quvvatlanmaydigan yuklagiçni örnatib bölmadi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="245"/>
@@ -9185,7 +9185,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthPackExportTask.cpp" line="278"/>
         <source>Modrinth packs do not support %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Modrinth töplamlari %1ʼni qöllab-quvvatlamaydi</translation>
     </message>
 </context>
 <context>
@@ -12860,7 +12860,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="422"/>
         <source>Confirm Upload</source>
-        <translation type="unfinished">Yuklab qöyişni tasdiqlaş</translation>
+        <translation>Yuklab qöyişni tasdiqlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="444"/>
@@ -14092,7 +14092,10 @@ Işonçingiz komilmi?</translation>
 %2 translated
 %3 fuzzy
 %4 total</source>
-        <translation type="unfinished"></translation>
+        <translation>%1:
+%2 tarjima qilingan
+%3 noaniq
+%4 jami</translation>
     </message>
     <message>
         <location filename="src/launcher/translations/TranslationsModel.cpp" line="396"/>
@@ -14102,7 +14105,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/translations/TranslationsModel.cpp" line="399"/>
         <source>Completeness</source>
-        <translation type="unfinished">Töliqlik</translation>
+        <translation>Töliqlik</translation>
     </message>
     <message>
         <location filename="src/launcher/translations/TranslationsModel.cpp" line="405"/>
@@ -14364,7 +14367,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="185"/>
         <source>Install a mod loader.</source>
-        <translation type="unfinished">Mod loaderini örnatiş.</translation>
+        <translation>Mod yuklagiçni örnatiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="214"/>
