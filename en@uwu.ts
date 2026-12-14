@@ -1768,7 +1768,7 @@ You may sowve this issue b-by wemounting /tmp as &apos;exec&apos; or setting the
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="329"/>
         <source>CoW (Copy-on-Write) Options</source>
-        <translation>CoW (Copy-on-Write) Options</translation>
+        <translation>CoW (Cowopy-on-Write) Options</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="338"/>
@@ -1889,7 +1889,7 @@ You may sowve this issue b-by wemounting /tmp as &apos;exec&apos; or setting the
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="44"/>
         <source>Save To:</source>
-        <translation type="unfinished">Save To:</translation>
+        <translation>Syave To:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="61"/>
@@ -2038,7 +2038,7 @@ You may sowve this issue b-by wemounting /tmp as &apos;exec&apos; or setting the
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="67"/>
         <source>&amp;Pre-load Command</source>
-        <translation type="unfinished">&amp;Pre-load Command</translation>
+        <translation>&amp;Pre-woad Command</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="118"/>
@@ -2048,12 +2048,12 @@ You may sowve this issue b-by wemounting /tmp as &apos;exec&apos; or setting the
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="128"/>
         <source>P&amp;ost-exit Command</source>
-        <translation type="unfinished">P&amp;ost-exit Command</translation>
+        <translation>P&amp;owst-exit Command</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="157"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-load command runs before the instance&apos;s metadata is loaded, pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;All will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-load command runs befowe the inwstance&apos;s metadata is woaded, pre-launch command runs befowe the inwstance waunches and post-exit command runs aftew it exits.&lt;/p&gt;&lt;p&gt;Aww will be run in the wauncher&apos;s working fowdew with e-extra enviwonment vawiables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&amp;INST_NAME - Nyame of the inwstance&lt;/li&gt;&lt;li&gt;&amp;INST_ID - ID of the inwstance (its fowdew nyame)&lt;/li&gt;&lt;li&gt;&amp;INST_DIR - absowute pawth of the inwstance&lt;/li&gt;&lt;li&gt;*INST_MC_DIR - absowute pawth of Minecraft&lt;/li&gt;&lt;li&gt;&amp;INST_JAVA - Java binawy used fow waunch&lt;/li&gt;&lt;li&gt;&amp;INST_JAVA_ARGS - command-line pawametews used fow waunch (w-wawning: will nyot work cowwectly if awguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrappew command allows waunching uwusing an e-extwa wrappew program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-load command runs befowe the inwstance&apos;s metadata is woaded, pre-launch command runs befowe the inwstance waunches and post-exit command runs aftew it exits.&lt;/p&gt;&lt;p&gt;Aww will be run in the wauncher&apos;s working fowdew with e-extra enviwonment vawiables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&amp;INST_NAME - Nyame of the inwstance&lt;/li&gt;&lt;li&gt;&amp;INST_ID - ID of the inwstance (its fowdew nyame)&lt;/li&gt;&lt;li&gt;&amp;INST_DIR - absowute pawth of the inwstance&lt;/li&gt;&lt;li&gt;*INST_MC_DIR - absowute pawth of Minecraft&lt;/li&gt;&lt;li&gt;&amp;INST_JAVA - Java binawy used fow waunch&lt;/li&gt;&lt;li&gt;&amp;INST_JAVA_ARGS - command-line pawametews used fow waunch (w-wawning: will nyot work cowwectly if awguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrappew command allows waunching uwusing an e-extwa wrappew program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -2360,8 +2360,8 @@ Are you suwe you want to do this?</translation>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="188"/>
         <source>You are about to remove the metadata for %n data packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform>You awe about to wemove the metadata fow %n data packs.
+        <translation>
+            <numerusform>You awe about to wemove the metadata fow %n data pack.
 Are you suwe?</numerusform>
             <numerusform>You awe about to wemove the metadata fow %n data packs.
 Are you suwe?</numerusform>
@@ -2732,7 +2732,7 @@ This instance cannot be launched because some libraries are missing or have not 
     <message>
         <location filename="src/launcher/ui/dialogs/ExportPackDialog.cpp" line="173"/>
         <source>CurseForge pack</source>
-        <translation type="unfinished">CurseForge pack</translation>
+        <translation>CurseForge pyack</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ExportPackDialog.cpp" line="200"/>
@@ -2871,7 +2871,7 @@ This instance cannot be launched because some libraries are missing or have not 
     <message>
         <location filename="src/launcher/ui/dialogs/ExportToModListDialog.cpp" line="70"/>
         <source>Save</source>
-        <translation>Save</translation>
+        <translation>Syave</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ExportToModListDialog.cpp" line="171"/>
@@ -3887,7 +3887,7 @@ NYOTE: Make suwe you made a backup of youw impowtant instance d-data b-befowe up
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="351"/>
         <source>&lt;h1&gt;Hey there!&lt;/h1&gt;&lt;h4&gt;It seems like your Pack ID is null. This is because of a bug in older versions of the launcher.&lt;br/&gt;Unfortunately, we can&apos;t do the proper API requests without this information.&lt;br/&gt;&lt;br/&gt;So, in order for this feature to work, you will need to re-download the modpack from the built-in downloader.&lt;br/&gt;&lt;br/&gt;Don&apos;t worry though, it will ask you to update this instance instead, so you&apos;ll not lose this instance!&lt;/h4&gt;</source>
-        <translation>&lt;h1&gt;Hey thewe!&lt;/h1&gt;&lt;h4&gt;It seems w-wike youw Pack ID is nyuww. This is because of a bug i-in owdew vewsions of the waunchew.&lt;br/&gt; Unfowtunyatewy Wowtunyatewy, we c-c-can&apos;t do t-the pwopew API w-wequests w-without this infowmation.&lt;br/&gt;&lt;br/&gt;So, in owdew fow this featuwe t-t-to wowk, you wiww nyeed to we-downwoad the m-modpack fwom the buiwt-in downwoadew.&lt;br/&gt;&lt;br/&gt;Don&apos;t wowwy though, it wiww ask you to update t-this instance instead, so you&apos;ww nyot wose this instance!&lt;/h4&gt;</translation>
+        <translation>&lt;h1&gt;Hey thewe!&lt;/h1&gt;&lt;h4&gt;It seems w-wike youw Pack ID is nyuww. This is because of a bug i-in owdew vewsions of the waunchew.&lt;br/&gt;Unfowtunyatewy Wowtunyatewy, we c-c-can&apos;t do t-the pwopew API w-wequests w-without this infowmation.&lt;br/&gt;&lt;br/&gt;So, in owdew fow this featuwe t-t-to wowk, you wiww nyeed to we-downwoad the m-modpack fwom the buiwt-in downwoadew.&lt;br/&gt;&lt;br/&gt;Don&apos;t wowwy though, it wiww ask you to update t-this instance instead, so you&apos;ww nyot wose this instance!&lt;/h4&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="393"/>
@@ -3902,7 +3902,7 @@ NYOTE: Make suwe you made a backup of youw impowtant instance d-data b-befowe up
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="455"/>
         <source>CurseForge pack</source>
-        <translation type="unfinished">CurseForge pack</translation>
+        <translation>CurseForge pyack</translation>
     </message>
 </context>
 <context>
@@ -4528,7 +4528,7 @@ NYOTE: Make suwe you made a backup of youw impowtant instance d-data b-befowe up
     </message>
     <message>
         <source>NeoForge</source>
-        <translation type="unfinished">NeoForge</translation>
+        <translation>NeoForge</translation>
     </message>
     <message>
         <source>Forge</source>
@@ -9149,7 +9149,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     </message>
     <message>
         <source>NeoForge</source>
-        <translation type="unfinished">NeoForge</translation>
+        <translation>NeoForge</translation>
     </message>
     <message>
         <source>Forge</source>
@@ -9416,7 +9416,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     </message>
     <message>
         <source>NeoForge</source>
-        <translation type="unfinished">NeoForge</translation>
+        <translation>NeoForge</translation>
     </message>
     <message>
         <source>Forge</source>
@@ -9665,7 +9665,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
         <source>Size</source>
-        <translation type="unfinished">Size</translation>
+        <translation>Size</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="67"/>
@@ -10629,7 +10629,7 @@ NYOTE: Make suwe you made a backup of youw impowtant instance d-data b-befowe up
     <message>
         <location filename="src/launcher/net/Request.cpp" line="206"/>
         <source>unknown</source>
-        <translation type="unfinished">unknown</translation>
+        <translation>unknyown</translation>
     </message>
     <message>
         <location filename="src/launcher/net/Request.cpp" line="208"/>
@@ -12929,7 +12929,7 @@ Do you wish to proceed?</source>
     <message>
         <location filename="src/launcher/minecraft/ShortcutUtils.cpp" line="173"/>
         <source>Couldn&apos;t find desktop?!</source>
-        <translation type="unfinished">Couwdn&apos;t find desktop?! OwO</translation>
+        <translation>Couwdn&apos;t find desktop?!</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ShortcutUtils.cpp" line="181"/>
@@ -13522,7 +13522,7 @@ The author likely blocked third-party launchers.</source>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
         <source>Size</source>
-        <translation type="unfinished">Size</translation>
+        <translation>Size</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.h" line="261"/>
@@ -13654,7 +13654,7 @@ This resource is hard linked elsewhere. Editing it will also change the original
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
         <source>Size</source>
-        <translation type="unfinished">Size</translation>
+        <translation>Size</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="54"/>
@@ -15014,7 +15014,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/launch/TaskStepWrapper.cpp" line="22"/>
         <source>Task aborted.</source>
-        <translation type="unfinished">Task abowted!</translation>
+        <translation>Task abowted.</translation>
     </message>
     <message>
         <location filename="src/launcher/launch/TaskStepWrapper.cpp" line="41"/>
@@ -15238,7 +15238,7 @@ inhewitsFwom is missing!</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
         <source>Size</source>
-        <translation type="unfinished">Size</translation>
+        <translation>Size</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/TexturePackFolderModel.cpp" line="50"/>
@@ -15897,7 +15897,7 @@ Pwease switch to onye o-of the fowwowing Java vewsions fow this instance:</trans
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="136"/>
         <source>Move Down</source>
-        <translation type="unfinished">Move Down</translation>
+        <translation>Mowe Down</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="139"/>
@@ -16714,7 +16714,7 @@ Error: %1</source>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="69"/>
         <source>Unknown STS error for %1 services: %2</source>
         <oldsource>Failed to get authorization for %1 services. Error %2.</oldsource>
-        <translation type="unfinished">Faiwed two get auwthowization fow %1 sewvices. Ewwow %2.</translation>
+        <translation>Unknown STS ewwow fow %1 sewvices: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="73"/>
@@ -16765,7 +16765,7 @@ Error: %1</source>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="141"/>
         <source>This Microsoft account has reached its limit for playtime. This Microsoft account has been blocked from logging in.</source>
         <oldsource>This Microsoft account does not have an XBox Live profile. Buy the game on %1 first.</oldsource>
-        <translation type="unfinished">This Micwosoft account doesnt nyot have an Xbox Wive pwofile Buy the Game on %1 fiwst!</translation>
+        <translation>This Micwosoft accwount has weached its wimit fow pwaytime. This Microsoft accwount has been bwocked fwom wogging in.</translation>
     </message>
     <message>
         <source>XBox Live is not available in your country. You&apos;ve been blocked.</source>
