@@ -155,12 +155,12 @@
       "untranslated": 1240
     },
     "en@uwu": {
-      "file": "788eed4369398f8a51feadce81f65e7e261acd17.class",
-      "sha1": "788eed4369398f8a51feadce81f65e7e261acd17",
-      "size": 191082,
-      "translated": 1152,
+      "file": "663cf1ba4d51a203f48831070e9b9eea19a9cbfc.class",
+      "sha1": "663cf1ba4d51a203f48831070e9b9eea19a9cbfc",
+      "size": 192640,
+      "translated": 1159,
       "fuzzy": 286,
-      "untranslated": 1015
+      "untranslated": 1008
     },
     "en_AU": {
       "file": "0a1219a0c1d4a0c98222252d0e372bdf7401009b.class",
@@ -403,12 +403,12 @@
       "untranslated": 95
     },
     "ja": {
-      "file": "752322b7a71d03749cc149715d2b5a0019c33c61.class",
-      "sha1": "752322b7a71d03749cc149715d2b5a0019c33c61",
-      "size": 287303,
-      "translated": 2445,
+      "file": "fe974ffed35ab04a0d8fac11a5a84ae3e663325a.class",
+      "sha1": "fe974ffed35ab04a0d8fac11a5a84ae3e663325a",
+      "size": 287409,
+      "translated": 2446,
       "fuzzy": 0,
-      "untranslated": 8
+      "untranslated": 7
     },
     "jam": {
       "file": "c64b7cae71338f9e47ec27d997257c1da866a0da.class",
@@ -755,12 +755,12 @@
       "untranslated": 2038
     },
     "vi": {
-      "file": "7e5280b6d20de21c545e26b9911c6d1c47677699.class",
-      "sha1": "7e5280b6d20de21c545e26b9911c6d1c47677699",
-      "size": 343515,
-      "translated": 2343,
+      "file": "7fbcc4e7d9592dcfce0246712c8fa31f1eaf7fd0.class",
+      "sha1": "7fbcc4e7d9592dcfce0246712c8fa31f1eaf7fd0",
+      "size": 343815,
+      "translated": 2345,
       "fuzzy": 10,
-      "untranslated": 100
+      "untranslated": 98
     },
     "zh": {
       "file": "c289852bb80c14474bbd931d9be7253a6cfc9ac0.class",
