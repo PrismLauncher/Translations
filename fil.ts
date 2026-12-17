@@ -3939,7 +3939,7 @@ Subukan muli.</translation>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="308"/>
         <source>No matching version was found.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Walang nahanap na tugmang bersyon.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="379"/>
