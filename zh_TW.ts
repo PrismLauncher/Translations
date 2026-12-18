@@ -3897,7 +3897,7 @@ Please try again.</source>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="264"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">無法安裝不支援的加載器︰%1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="301"/>
@@ -3913,7 +3913,7 @@ Please try again.</source>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="316"/>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="391"/>
         <source>Blocked path traversal in %1</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">已封鎖在 %1 中的路徑遍歷</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="374"/>
@@ -3995,7 +3995,7 @@ Please try again.</source>
     <message>
         <location filename="src/launcher/modplatform/import_ftb/PackInstallTask.cpp" line="75"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">無法安裝不支援的加載器︰%1</translation>
     </message>
 </context>
 <context>
@@ -4181,7 +4181,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="308"/>
         <source>No matching version was found.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">未找到匹配版本。</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="379"/>
@@ -4208,17 +4208,17 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="445"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">無法安裝不支援的加載器︰%1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="477"/>
         <source>Loading mod loader metadata...</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">正在加載模組加載器元數據...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="500"/>
         <source>Failed to find version for %1 loader: %2</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">無法找到適用於 %1 加載器的版本︰%2</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="534"/>
@@ -12640,7 +12640,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="226"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">無法安裝不支援的加載器︰%1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="245"/>
