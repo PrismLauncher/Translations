@@ -779,12 +779,12 @@
       "untranslated": 1688
     },
     "zh_TW": {
-      "file": "37bbf3ba8beabe5c4c50ac9b444b13f48fbac5ef.class",
-      "sha1": "37bbf3ba8beabe5c4c50ac9b444b13f48fbac5ef",
-      "size": 243826,
-      "translated": 2349,
+      "file": "3ecc98e9de044f5516fe8abdb57f1fadc0975924.class",
+      "sha1": "3ecc98e9de044f5516fe8abdb57f1fadc0975924",
+      "size": 246167,
+      "translated": 2366,
       "fuzzy": 14,
-      "untranslated": 100
+      "untranslated": 83
     }
   }
 }
