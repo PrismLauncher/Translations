@@ -250,13 +250,13 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="373"/>
         <source>No matching version was found.</source>
-        <translation type="unfinished"></translation>
+        <translation>未找到匹配版本。</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="380"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="387"/>
         <source>No version was chosen.</source>
-        <translation type="unfinished"></translation>
+        <translation>未選擇版本。</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="393"/>
@@ -286,22 +286,22 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="934"/>
         <source>Failed to extract mods: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>模組解壓縮失敗︰%1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1031"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>無法安裝不支援的加載器︰%1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1061"/>
         <source>Loading mod loader metadata...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在加載模組加載器元數據...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1084"/>
         <source>Failed to find version for %1 loader: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>無法找到適用於 %1 加載器的版本︰%2</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -336,7 +336,7 @@
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="781"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="866"/>
         <source>Blocked path traversal in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>已封鎖在 %1 中的路徑遍歷</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="832"/>
@@ -365,7 +365,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="999"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>無法將 %1 複制到 %2 。 請檢查啟動器日志以取得更多細節。</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1008"/>
@@ -1441,7 +1441,7 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="93"/>
         <source>The Java %1 path pinned in the settings does not exist: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>在設定裡所固定的 Java %1 路徑不存在︰ %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="107"/>
@@ -1466,12 +1466,12 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="148"/>
         <source>Automatic Java updates are enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>已啟用自動更新 Java</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="156"/>
         <source>Unable to check for Java updates: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>無法檢查 Java 更新︰ %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="178"/>
@@ -1486,12 +1486,12 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="220"/>
         <source>Unable to determine hash of current Java installation. Updating to latest</source>
-        <translation type="unfinished"></translation>
+        <translation>無法確定目前 Java 安裝版本的哈希值。正在更新到最新版本</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="222"/>
         <source>Updating to the latest build of Java version %1</source>
-        <translation type="unfinished"></translation>
+        <translation>正在更新到最新的 Java %1 構建版本</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="236"/>
@@ -2336,7 +2336,7 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="171"/>
         <source>No versions are currently available for Minecraft %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Minecraft %1 目前沒有可用的版本。</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="183"/>
@@ -2526,8 +2526,9 @@ Warning: This resource is hard linked elsewhere. Editing it will also change the
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="188"/>
         <source>You are about to remove the metadata for %n data packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>您將要移除 %n 個資料包元數據。 
+您確定嗎要這樣做嗎？</numerusform>
         </translation>
     </message>
     <message>
@@ -3472,8 +3473,11 @@ Are you sure?</source>
 These items will be sent to your %1 if possible - if not they will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>您裝要移除 %n 個項目。 
+如果可行的話，這些項目將會被移動到您的 %1 ，否則它們將會被永久消失！ 
+ 
+您確定要這樣做嗎？</numerusform>
         </translation>
     </message>
     <message>
@@ -3504,8 +3508,8 @@ Are you sure you want to do this?</source>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="408"/>
         <source>%n items selected</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已選擇 %n 項</numerusform>
         </translation>
     </message>
     <message numerus="yes">
