@@ -305,7 +305,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1084"/>
         <source>Failed to find version for %1 loader: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 로더의 버전을 찾지 못했습니다: %2</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -503,7 +503,7 @@
         <location filename="src/launcher/minecraft/auth/AccountList.cpp" line="332"/>
         <source>MSA</source>
         <comment>Account type</comment>
-        <translation>MSA</translation>
+        <translation>마이크로소프트 계정</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/AccountList.cpp" line="335"/>
@@ -1470,12 +1470,12 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="148"/>
         <source>Automatic Java updates are enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>자동 Java 업데이트가 활성화되었습니다</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="156"/>
         <source>Unable to check for Java updates: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Java 업데이트를 확인할 수 없음: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="178"/>
@@ -1490,7 +1490,7 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="220"/>
         <source>Unable to determine hash of current Java installation. Updating to latest</source>
-        <translation type="unfinished"></translation>
+        <translation>현재 Java 설치의 해시를 확인할 수 없습니다. 최신 버전으로 업데이트합니다</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="222"/>
@@ -3902,12 +3902,12 @@ Please try again.</source>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="258"/>
         <source>Unknown loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>알 수 없는 로더: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="264"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>지원되지 않는 로더를 설치 할 수 없음: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="301"/>
