@@ -443,12 +443,12 @@
       "untranslated": 1908
     },
     "ko": {
-      "file": "c762191befe7b2ff28724ee42b75f3414406e45e.class",
-      "sha1": "c762191befe7b2ff28724ee42b75f3414406e45e",
-      "size": 283699,
-      "translated": 2430,
-      "fuzzy": 8,
-      "untranslated": 25
+      "file": "48c6bf50f964cee443133fa51eda37719285aee9.class",
+      "sha1": "48c6bf50f964cee443133fa51eda37719285aee9",
+      "size": 283824,
+      "translated": 2435,
+      "fuzzy": 5,
+      "untranslated": 23
     },
     "kxm": {
       "file": "ec6b6114a23b20f6d0c957da77ead9a2bb20d24a.class",
@@ -555,12 +555,12 @@
       "untranslated": 510
     },
     "nl": {
-      "file": "506e95f49226b5dd24cd38c11cd0c2bc1639a5a7.class",
-      "sha1": "506e95f49226b5dd24cd38c11cd0c2bc1639a5a7",
-      "size": 344883,
-      "translated": 2268,
-      "fuzzy": 16,
-      "untranslated": 179
+      "file": "1b8b16aadf7c3cb13da64c2b6a40e314cf56aeb8.class",
+      "sha1": "1b8b16aadf7c3cb13da64c2b6a40e314cf56aeb8",
+      "size": 346029,
+      "translated": 2280,
+      "fuzzy": 14,
+      "untranslated": 169
     },
     "nn": {
       "file": "90e48f632d7f0695e019c77ffdb374ca277522f4.class",
