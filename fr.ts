@@ -3574,7 +3574,7 @@ Are you sure you want to do this?</source>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation> (%1 installés, %2 activés, %3 sélectionnés)</translation>
+        <translation> (%1 installé(s), %2 activé(s), %3 sélectionné(s))</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
@@ -11008,7 +11008,7 @@ Il est donc fortement recommandé de créer une copie backup de l&apos;instance.
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="109"/>
         <source>When the game window opens, hide the launcher</source>
-        <translation>Cacher le launcher au démarrage du jeu</translation>
+        <translation>Masquer le launcher au démarrage du jeu</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="179"/>
@@ -11457,7 +11457,7 @@ Il est fort probable que vous deviez modifier le chemin d&apos;accès - veuillez
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="175"/>
         <source>Hide installed items</source>
-        <translation>Cacher les mods installés</translation>
+        <translation>Masquer les mods installés</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="182"/>
@@ -13301,7 +13301,7 @@ NOTE&#x202f;: Assurez-vous de faire une sauvegarde des données importantes de v
         <location filename="src/launcher/ui/dialogs/NewsDialog.ui" line="86"/>
         <location filename="src/launcher/ui/dialogs/NewsDialog.cpp" line="62"/>
         <source>Hide article list</source>
-        <translation>Cacher la liste des articles</translation>
+        <translation>Masquer la liste des articles</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewsDialog.cpp" line="60"/>
