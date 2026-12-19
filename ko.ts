@@ -4191,7 +4191,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="308"/>
         <source>No matching version was found.</source>
-        <translation type="unfinished">일치하는 버전을 찾을 수 없었습니다.</translation>
+        <translation>일치하는 버전을 찾을 수 없습니다.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="379"/>
@@ -9082,7 +9082,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="793"/>
         <source>.minecraft</source>
-        <translation type="unfinished"></translation>
+        <translation>.minecraft</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="796"/>
@@ -9107,7 +9107,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="835"/>
         <source>Mods</source>
-        <translation type="unfinished">모드</translation>
+        <translation>모드</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="838"/>
@@ -9117,7 +9117,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
         <source>Screenshots</source>
-        <translation type="unfinished">스크린샷</translation>
+        <translation>스크린샷</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
@@ -15782,7 +15782,7 @@ Error message: %3</source>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/atlauncher/AtlUserInteractionSupportImpl.cpp" line="100"/>
         <source>Installing</source>
-        <translation type="unfinished"></translation>
+        <translation>설치하는 중</translation>
     </message>
 </context>
 <context>
