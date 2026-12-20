@@ -483,12 +483,12 @@
       "untranslated": 286
     },
     "lt": {
-      "file": "4fe3acb5b049121344f7730231c9c89100e2e2f7.class",
-      "sha1": "4fe3acb5b049121344f7730231c9c89100e2e2f7",
-      "size": 168106,
-      "translated": 897,
+      "file": "fdf4614b1e8f5750f3ebf3e5d02ccea1eb7de6a6.class",
+      "sha1": "fdf4614b1e8f5750f3ebf3e5d02ccea1eb7de6a6",
+      "size": 170004,
+      "translated": 908,
       "fuzzy": 366,
-      "untranslated": 1200
+      "untranslated": 1189
     },
     "lv": {
       "file": "add1c7eb5b78eeda006cfea46e60796ff0c9967c.class",
