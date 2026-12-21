@@ -292,12 +292,12 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1061"/>
         <source>Loading mod loader metadata...</source>
-        <translation type="unfinished"></translation>
+        <translation>Mod betöltő metaadatának betöltése folyamatban...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1084"/>
         <source>Failed to find version for %1 loader: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzió megtalálása a(z) %1 betöltő: %2-nek sikertelen.</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
