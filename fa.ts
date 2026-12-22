@@ -242,13 +242,13 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="373"/>
         <source>No matching version was found.</source>
-        <translation type="unfinished"></translation>
+        <translation>هیچ نسخهٔ منطبقی یافت نشد.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="380"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="387"/>
         <source>No version was chosen.</source>
-        <translation type="unfinished"></translation>
+        <translation>هیچ نسخه‌ای انتخاب نشد.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="393"/>
@@ -278,12 +278,12 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="934"/>
         <source>Failed to extract mods: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>استخراج این mods ناموفق بود: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1031"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>نمی‌توان این loader پشتیبانی‌ نشده را نصب کرد: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1061"/>
