@@ -3307,12 +3307,12 @@ Are you sure you want to do this?</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="421"/>
         <source>%1 installed and enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 εγκαταστάθηκαν και ενεργοποιήθηκαν</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="423"/>
         <source>%1 installed, %2 enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 εγκαταστάθηκαν, %2 ενεργοποιήθηκαν</translation>
     </message>
     <message numerus="yes">
         <source>You are about to remove %n items.
@@ -8392,7 +8392,7 @@ Reason:
         <location filename="src/launcher/ui/MainWindow.ui" line="428"/>
         <source>Delete the selected instance.</source>
         <oldsource>View the worlds of this instance.</oldsource>
-        <translation>Διαγράψτε το επιλεγμένο στιγμιότυπο</translation>
+        <translation>Διαγράψτε το επιλεγμένο στιγμιότυπο.</translation>
     </message>
     <message>
         <source>Manage Screenshots</source>
