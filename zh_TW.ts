@@ -3486,7 +3486,10 @@ Are you sure?</source>
 This folder will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>您將要移除資料夾 %1
+如果可行的話，這個資料夾將會被移動到您的%2 ，否則它們將會永久消失！
+
+您確定要這樣做嗎？</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="289"/>
@@ -3515,8 +3518,8 @@ Are you sure you want to do this?</source>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="413"/>
         <source>%n search results</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 個搜尋結果</numerusform>
         </translation>
     </message>
     <message>
@@ -3892,7 +3895,7 @@ Please try again.</source>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="258"/>
         <source>Unknown loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>未知的加載器： %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="264"/>
