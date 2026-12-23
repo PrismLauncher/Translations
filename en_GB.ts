@@ -7033,7 +7033,7 @@ Do you want to play the demo?</translation>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="188"/>
         <source>An error occurred while refreshing &apos;%1&apos;</source>
-        <translation>An error occurred while refreshing &apos;1%&apos;</translation>
+        <translation>An error occurred while refreshing &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="191"/>
@@ -7525,7 +7525,7 @@ You may have to fix your mods because the game is still logging to files and lik
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="282"/>
         <source>Instance &amp;Icons:</source>
-        <translation>Instance &amp; Icons:</translation>
+        <translation>Instance &amp;Icons:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="302"/>
@@ -7540,7 +7540,7 @@ You may have to fix your mods because the game is still logging to files and lik
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="388"/>
         <source>Instance &amp;Template:</source>
-        <translation>Instance &amp; Template:</translation>
+        <translation>Instance &amp;Template:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="414"/>
@@ -9156,7 +9156,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="782"/>
         <source>Instance &amp;Template</source>
-        <translation>Instance &amp; Template</translation>
+        <translation>Instance &amp;Template</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="785"/>
@@ -9814,7 +9814,7 @@ Please add a Microsoft account.</translation>
 To clear the metadata cache manually, press Folders -&gt; Launcher Data, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
         <translation>Metadata cache clear Failed!
-To clear the metadata cache manually, press Folders -&gt; Launcher Data, and after closing the launcher delete the folder named &quot;meta&quot;.
+To clear the metadata cache manually, press Folders -&gt; Launcher Data, and after closing the launcher delete the folder named &quot;meta&quot;
 </translation>
     </message>
     <message>
@@ -19874,7 +19874,7 @@ These worlds may be gone forever (A LONG TIME).
 Are you sure?</source>
         <translation>
             <numerusform>You are about to delete %n world.
-This world may be gone forever (A LONG TIME).
+These worlds may be gone forever (A LONG TIME).
 
 Are you sure?</numerusform>
             <numerusform>You are about to delete %n worlds.
