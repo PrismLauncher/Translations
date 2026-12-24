@@ -3081,7 +3081,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="239"/>
         <source>World Tools</source>
-        <translation>Olam asboblari</translation>
+        <translation>Olam vositalari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="245"/>
@@ -3249,7 +3249,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.h" line="55"/>
         <source>Tools</source>
-        <translation>Asboblar</translation>
+        <translation>Vositalar</translation>
     </message>
 </context>
 <context>
@@ -5771,7 +5771,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="171"/>
         <source>&amp;Replace toolbar with menubar</source>
         <oldsource>Replace toolbar with menubar</oldsource>
-        <translation>&amp;asboblar panelini menyu paneli bilan almaştiriş</translation>
+        <translation>&amp;Vositalar panelini menyu paneli bilan almaştiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="365"/>
@@ -6582,7 +6582,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="35"/>
         <source>Main Toolbar</source>
-        <translation>Asosiy asboblar paneli</translation>
+        <translation>Asosiy vositalar paneli</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="290"/>
@@ -6671,7 +6671,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="90"/>
         <source>Instance Toolbar</source>
-        <translation>Nusxa asboblar paneli</translation>
+        <translation>Nusxa vositalar paneli</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="389"/>
@@ -6772,7 +6772,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="664"/>
         <source>&amp;Clear Metadata Cache</source>
-        <translation>&amp;metadata keşini tozalaş</translation>
+        <translation>&amp;Metamaʼlumotlar keşini tozalaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="667"/>
@@ -6794,7 +6794,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="727"/>
         <source>%1 &amp;Wiki</source>
-        <translation>%1 vikiʼsi</translation>
+        <translation>%1 vikisi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="738"/>
@@ -6957,7 +6957,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="606"/>
         <source>Report a Bug or Suggest a Feature</source>
-        <translation>Xatolik haqida xabar bering yoki funksiya taklif qiling</translation>
+        <translation>Xatolik haqida xabar beriş yoki yangi funksiya taklif qiliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="631"/>
@@ -7129,7 +7129,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="271"/>
         <source>Lock Toolbars</source>
-        <translation>Asboblar panellarini qulflaş</translation>
+        <translation>Vositalar panellarini qulflaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="598"/>
@@ -14959,12 +14959,12 @@ Kanonik yöl: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="152"/>
         <source>Tools</source>
-        <translation>Asboblar</translation>
+        <translation>Vositalar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="155"/>
         <source>Run an external tool on the selected world.</source>
-        <translation>Tanlangan olamda taşqi asbobni işga tuşiriş.</translation>
+        <translation>Tanlangan olamda taşqi vositani işga tuşiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="160"/>
@@ -15083,7 +15083,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="372"/>
         <source>No Tools Added</source>
-        <translation>Heç qanday asbob qöşilmagan</translation>
+        <translation>Heç qanday vosita qöşilmagan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="375"/>
@@ -15098,18 +15098,18 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="408"/>
         <source>The tool command is empty.</source>
-        <translation>Asbob buyruği böş.</translation>
+        <translation>Vosita buyruği böş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="417"/>
         <source>Tool failed to start!</source>
-        <translation>Asbobni işga tuşirib bölmadi!</translation>
+        <translation>Vositani işga tuşirib bölmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="418"/>
         <source>The tool could not be started.
 Error: %1</source>
-        <translation>Asbobni işga tuşirib bölmadi.
+        <translation>Vositani işga tuşirib bölmadi.
 Xatolik: %1</translation>
     </message>
     <message>
