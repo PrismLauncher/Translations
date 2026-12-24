@@ -4524,7 +4524,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/ui/InstanceWindow.cpp" line="107"/>
         <source>&amp;Kill</source>
-        <translation>&amp;Öldiriş</translation>
+        <translation>&amp;Töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/InstanceWindow.cpp" line="109"/>
@@ -5421,7 +5421,7 @@ Demoni öynamoqçimisiz?</translation>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="497"/>
         <source>Kill Minecraft?</source>
-        <translation>Minecraftʼni öldiriş?</translation>
+        <translation>Minecraft töxtatilsinmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="498"/>
@@ -6681,7 +6681,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="353"/>
         <source>&amp;Kill</source>
-        <translation>&amp;Öldiriş</translation>
+        <translation>&amp;Töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="342"/>
@@ -11831,12 +11831,12 @@ Xatolik xabari: %3</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/atlauncher/AtlUserInteractionSupportImpl.cpp" line="65"/>
         <source>Couldn&apos;t load or download the version lists!</source>
-        <translation type="unfinished">Versiyalar röyxatini yuklab bölmadi!</translation>
+        <translation>Versiyalar röyxatini yuklab yoki yuklab olib bölmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/atlauncher/AtlUserInteractionSupportImpl.cpp" line="100"/>
         <source>Installing</source>
-        <translation type="unfinished">Örnatiş</translation>
+        <translation>Örnatilmoqda</translation>
     </message>
 </context>
 <context>
@@ -11898,7 +11898,7 @@ Xatolik xabari: %3</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="86"/>
         <source>Review and confirm</source>
-        <translation>Körib çiqing va tasdiqlang</translation>
+        <translation>Körib çiqiş va tasdiqlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="87"/>
@@ -12067,7 +12067,7 @@ Iltimos, %1 ni yangilang!</translation>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="146"/>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="322"/>
         <source>Select %1 for download</source>
-        <translation>%1 f ta tanlaş yoki yuklab oliş</translation>
+        <translation>Yuklab oliş uçun %1ni tanlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="255"/>
@@ -12836,7 +12836,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ReviewMessageBox.cpp" line="143"/>
         <source>You&apos;re about to download the following %1:</source>
-        <translation>Siz quyidagi %1 ni yuklab olmoqçisiz:</translation>
+        <translation>Siz quyidagi %1ni yuklab olmoqçisiz:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ReviewMessageBox.cpp" line="144"/>
