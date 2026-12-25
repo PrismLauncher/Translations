@@ -3884,7 +3884,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/minecraft/World.cpp" line="90"/>
         <source>Creative</source>
-        <translation>Ijodkorlik</translation>
+        <translation>Ijod</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/World.cpp" line="92"/>
@@ -4770,7 +4770,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="366"/>
         <source>Find Java executable</source>
-        <translation>Java .exe faylini toping</translation>
+        <translation>Java bajariladigan faylini topiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="287"/>
@@ -4845,7 +4845,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="110"/>
         <source>Java &amp;Executable</source>
-        <translation>Java &amp;.exe fayli</translation>
+        <translation>Java &amp;bajariladigan fayli</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="52"/>
@@ -5085,7 +5085,7 @@ Java versiyasini keyinroq sozlamalarda özgartirişingiz mumkin.
     <message>
         <location filename="src/launcher/ui/widgets/JavaWizardWidget.cpp" line="308"/>
         <source>Find Java executable</source>
-        <translation>Java .exe faylini topiş</translation>
+        <translation>Java bajariladigan faylini topiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaWizardWidget.cpp" line="449"/>
