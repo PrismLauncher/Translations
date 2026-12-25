@@ -2882,7 +2882,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="221"/>
         <source>Export List</source>
-        <translation>Eksport röyxati</translation>
+        <translation>Röyxatni eksport qiliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="224"/>
