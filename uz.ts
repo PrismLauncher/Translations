@@ -1013,7 +1013,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
         <location filename="src/launcher/minecraft/update/AssetUpdateTask.cpp" line="81"/>
         <source>Getting the asset files from %1...</source>
         <oldsource>Getting the assets files from %1...</oldsource>
-        <translation>%1 dan asset fayllari olinmoqda...</translation>
+        <translation>%1ʼdan asset fayllari olinmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/update/AssetUpdateTask.cpp" line="97"/>
@@ -2384,7 +2384,7 @@ Baribir işga tuşirilsinmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/launch/EnsureAvailableMemory.cpp" line="86"/>
         <source>Low free memory</source>
-        <translation>Böş xotira kam</translation>
+        <translation>Böş xotira yetarli emas</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/EnsureAvailableMemory.cpp" line="87"/>
@@ -2394,12 +2394,12 @@ Maximum allocated: %1 MiB
 Free: %2 MiB (out of %3 MiB total)
 
 Launch anyway? This may cause slowdowns in the game and your system.</source>
-        <translation>Joriy xotira sozlamalari bilan uşbu nusxani işga tuşiriş uçun böş RAM yetarli bölmasligi mumkin.
+        <translation>Hozirgi xotira sozlamalari bilan uşbu nusxani işga tuşiriş uçun böş operativ xotira yetarli bölmasligi mumkin.
 
-Maksimal ajratilgan: %1 MiB
-Bepul: %2 MiB (jami %3 MiBdan)
+Maksimal ajratilgan xotira: %1 MiB
+Böş xotira: %2 MiB (jami %3 MiBdan)
 
-Baribir işga tuşirilsinmi? Bu öyin va tizimingizda sekinlaşuvga olib kelişi mumkin.</translation>
+Baribir işga tuşirilsinmi? Bu öyin va tizimning sekinlaşişiga olib kelişi mumkin.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/EnsureAvailableMemory.cpp" line="99"/>
@@ -12831,7 +12831,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ReviewMessageBox.cpp" line="141"/>
         <source>Confirm %1 selection</source>
-        <translation>%1 s tanlovini tasdiqlaş</translation>
+        <translation>%1 tanlovini tasdiqlang</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ReviewMessageBox.cpp" line="143"/>
@@ -12851,7 +12851,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ReviewMessageBox.ui" line="65"/>
         <source>Toggle Dependencies</source>
-        <translation>Boğliqliklarni yoqib/öçiriş</translation>
+        <translation>Boğliqliklarni yoqiş/öçiriş</translation>
     </message>
 </context>
 <context>
