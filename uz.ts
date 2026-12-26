@@ -1273,7 +1273,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="240"/>
         <source>Install Java</source>
-        <translation>Javani yuklaş</translation>
+        <translation>Javaʼni örnatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="279"/>
@@ -1307,12 +1307,12 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/setupwizard/AutoJavaWizardPage.ui" line="50"/>
         <source>Enable Auto-Download</source>
-        <translation>Avtomatik yuklaşni yoqing</translation>
+        <translation>Avtomatik yuklab olişni yoqiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/setupwizard/AutoJavaWizardPage.ui" line="63"/>
         <source>Disable Auto-Download</source>
-        <translation>Avtomatik yuklaşni öçiriş</translation>
+        <translation>Avtomatik yuklab olişni öçirib qöyiş</translation>
     </message>
 </context>
 <context>
@@ -1497,7 +1497,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="85"/>
         <source>Loading components</source>
-        <translation>Komponentlarni yuklaş</translation>
+        <translation>Komponentlar yuklanmoqda</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="220"/>
@@ -1876,12 +1876,12 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="200"/>
         <source>Note: If a shortcut is moved after creation, it won&apos;t be deleted when deleting the instance.</source>
-        <translation>Eslatma: Agar yorliq yaratilgandan söng boşqa joyga köçirilsa, u nusxani öçirişda öçirilmaydi.</translation>
+        <translation>Eslatma: Agar yorliq yaratilgandan söng boşqa joyga köçirilsa, nusxa öçirib taşlanganda uşbu yorliq öçirib taşlanmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="207"/>
         <source>You&apos;ll need to delete them manually if that is the case.</source>
-        <translation>Agar şunday bölsa, ularni qölda öçirişingiz kerak böladi.</translation>
+        <translation>Agar şunday bölsa, ularni qölda öçirib taşlaşingiz kerak böladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.cpp" line="84"/>
@@ -2253,7 +2253,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="113"/>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="205"/>
         <source>Data pack updates are unavailable when metadata is disabled!</source>
-        <translation>Metamaʼlumotlar öçirilgan bölsa, maʼlumotlar töplamini yangilab bölmaydi!</translation>
+        <translation>Metamaʼlumotlar öçirib qöyilgan bölsa, maʼlumotlar töplamini yangilab bölmaydi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="118"/>
@@ -2266,7 +2266,7 @@ Are you sure?</source>
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
         <translation>Öyin işlayotgan vaqtda maʼlumotlar töplamlarini yangilaş töplamlarni takrorlaş va öyin işdan çiqişiga olib kelişi mumkin.
-Eski fayllar işlatilayotganligi sababli ularni öçirib bölmaydi.
+Eski fayllar işlatilayotganligi sababli ularni öçirib taşlab bölmaydi.
 Haqiqatan ham buni qilmoqçimisiz?</translation>
     </message>
     <message>
@@ -2310,12 +2310,12 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/WorldTasks.cpp" line="109"/>
         <source>Deleting world...</source>
-        <translation>Olam öçirilmoqda...</translation>
+        <translation>Olam öçirib taşlanmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldTasks.cpp" line="126"/>
         <source>Failed to delete world.</source>
-        <translation>Olamni öçirib bölmadi.</translation>
+        <translation>Olamni öçirib taşlab bölmadi.</translation>
     </message>
 </context>
 <context>
@@ -2588,7 +2588,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/dialogs/ExportPackDialog.ui" line="209"/>
         <source>&amp;Mark disabled files as optional</source>
-        <translation>&amp;Öçirilgan fayllarni ixtiyoriy deb belgilaş</translation>
+        <translation>&amp;Öçirib qöyilgan fayllarni ixtiyoriy deb belgilaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ExportPackDialog.ui" line="54"/>
@@ -2801,7 +2801,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="156"/>
         <source>&amp;Disable</source>
-        <translation>&amp;Öçiriş</translation>
+        <translation>&amp;Öçirib qöyiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="148"/>
@@ -2827,12 +2827,12 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="137"/>
         <source>Remove all selected items.</source>
-        <translation>Barça tanlangan elementlarni yöq qiliş.</translation>
+        <translation>Barça tanlangan elementlarni öçirib taşlaş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="159"/>
         <source>Disable all selected items.</source>
-        <translation>Barça tanlangan elementlarni öçiriş.</translation>
+        <translation>Barça tanlangan elementlarni öçirib qöyiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="164"/>
@@ -2857,7 +2857,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="183"/>
         <source>&amp;Download</source>
-        <translation>&amp;Yuklaş oliş</translation>
+        <translation>&amp;Yuklab oliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="186"/>
@@ -2960,7 +2960,7 @@ Işonçingiz komilmi?</translation>
 This may be permanent and it will be gone from the parent folder.
 
 Are you sure?</source>
-        <translation>Siz “%1” jildini olib taşlamoqçisiz.
+        <translation type="unfinished">Siz “%1” jildini öçirib taşlamoqçisiz.
 Bu doimiy bölişi mumkin va u asosiy jilddan öçiriladi.
 
 Işonçingiz komilmi?</translation>
@@ -2992,14 +2992,14 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="304"/>
         <source>Confirm Delete</source>
-        <translation>Öçirişni tasdiqlang</translation>
+        <translation>Öçirib taşlaşni tasdiqlang</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="305"/>
         <source>If you remove this resource while the game is running it may crash your game.
 Are you sure you want to do this?</source>
-        <translation>Agar öyin işlayotgan vaqtda uşbu assetni olib taşlasangiz, öyiningiz işdan çiqişi mumkin.
-Haqiqatan ham buni qilmoqçimisiz?</translation>
+        <translation>Agar öyin işlayotgan vaqtda uşbu assetni öçirib taşlasangiz, öyiningiz işdan çiqişi mumkin.
+Rostan ham buni qilmoqçimisiz?</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="408"/>
@@ -3575,7 +3575,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="433"/>
         <source>Mysterious trailing dots removed from Minecraft version while importing pack.</source>
-        <translation>Töplamni import qilişda Minecraft versiyasidan sirli orqa nuqtalar olib taşlandi.</translation>
+        <translation type="unfinished">Töplamni import qilişda Minecraft versiyasidan sirli orqa nuqtalar öçirib taşlandi.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="445"/>
@@ -3643,12 +3643,12 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="846"/>
         <source>Removing old conflicting files...</source>
-        <translation>Eski ziddiyatli fayllar olib taşlanmoqda...</translation>
+        <translation type="unfinished">Eski ziddiyatli fayllar öçirib taşlanmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="863"/>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Eski ziddiyatli fayllarni olib taşlab bölmadi.</translation>
+        <translation>Eski ziddiyatli fayllarni öçirib taşlab bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="695"/>
@@ -4019,7 +4019,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="160"/>
         <source>Remove Icon</source>
-        <translation>Ikonkani olib taşlaş</translation>
+        <translation>Ikonkani öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="162"/>
@@ -4728,7 +4728,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="95"/>
         <source>Remove</source>
-        <translation>Olib taşlaş</translation>
+        <translation>Öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="115"/>
@@ -4756,7 +4756,7 @@ What would you like to do with %2?</source>
         <location filename="src/launcher/ui/pages/global/JavaPage.cpp" line="112"/>
         <source>You are about to remove  the Java installation named &quot;%1&quot;.
 Are you sure?</source>
-        <translation>Siz &quot;%1&quot; nomli Java örnatmasini olib taşlamoqçisiz.
+        <translation>Siz “%1” nomli Java örnatmasini öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</translation>
     </message>
     <message>
@@ -5639,7 +5639,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="432"/>
         <source>Remove</source>
-        <translation>Olib taşlaş</translation>
+        <translation>Öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="457"/>
@@ -6129,7 +6129,7 @@ Iltimos, qayta urinib köring.</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.ui" line="124"/>
         <source>Remove selected pack</source>
-        <translation>Tanlangan töplamni olib taşlaş</translation>
+        <translation>Tanlangan töplamni öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.ui" line="154"/>
@@ -6159,7 +6159,7 @@ Iltimos, qayta urinib köring.</translation>
         <source>Failed to download pack information for code %1.
 Should it be removed now?</source>
         <translation type="unfinished">%1 kodi uçun töplam maʼlumotlarini yuklab olib bölmadi.
-Uni hozir yöq qiliş kerakmi?</translation>
+Uni hozir öçirib taşlaş kerakmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="343"/>
@@ -6174,12 +6174,12 @@ Uni hozir yöq qiliş kerakmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="358"/>
         <source>Remove pack</source>
-        <translation>Töplamni olib taşlaş</translation>
+        <translation>Töplamni öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="358"/>
         <source>Are you sure you want to remove pack %1?</source>
-        <translation type="unfinished">%1 töplamni yöq qilişni xohlaysizmi?</translation>
+        <translation>Rostan ham %1 töplamini öçirib taşlamoqçimisiz?</translation>
     </message>
 </context>
 <context>
@@ -6207,10 +6207,10 @@ Uni hozir yöq qiliş kerakmi?</translation>
 
 You need to either add the files, or removed the packages that require them.
 You&apos;ll have to correct this problem manually.</source>
-        <translation type="unfinished">&apos;local&apos; deb belgilangan ayrim artifactlarda fayllar yöq:
+        <translation type="unfinished">“local” deb belgilangan ayrim artifactlarda fayllar yöq:
 %1
 
-Siz fayllarni qöşişingiz yoki ularga kerak böladigan töplamlarni yöq qilişingiz kerak.
+Siz fayllarni qöşişingiz yoki ularga kerak böladigan töplamlarni öçirib taşlaşingiz kerak.
 Bu muammoni qölda tuzatişingiz kerak böladi.</translation>
     </message>
     <message>
@@ -6616,7 +6616,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="425"/>
         <source>Dele&amp;te</source>
-        <translation>&amp;Yöq qiliş</translation>
+        <translation>&amp;Öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="697"/>
@@ -7098,7 +7098,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="279"/>
         <source>&amp;Undo Last Instance Deletion</source>
-        <translation>&amp;Oxirgi nusxani yöq qilişni bekor qiliş</translation>
+        <translation>&amp;Oxirgi nusxa öçirib taşlanişini bekor qiliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="158"/>
@@ -7114,7 +7114,7 @@ Sabab:
         <location filename="src/launcher/ui/MainWindow.ui" line="428"/>
         <source>Delete the selected instance.</source>
         <oldsource>View the worlds of this instance.</oldsource>
-        <translation>Tanlangan nusxani yöq qiliş.</translation>
+        <translation>Tanlangan nusxani öçirib taşlaş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="381"/>
@@ -7179,7 +7179,7 @@ Sabab:
         <location filename="src/launcher/ui/MainWindow.cpp" line="584"/>
         <source>&amp;Delete group</source>
         <oldsource>Delete group &apos;%1&apos;</oldsource>
-        <translation>Guruhni yö&amp;q qiliş</translation>
+        <translation>&amp;Guruhni öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="499"/>
@@ -7305,7 +7305,7 @@ Iltimos, bu resursni yana örnatişga urinişdan oldin yangi nusxa yarating.</tr
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1289"/>
         <source>Delete group</source>
-        <translation>Guruhni yöq qiliş</translation>
+        <translation>Guruhni öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1345"/>
@@ -7375,7 +7375,7 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1551"/>
         <source>The selected instance is currently running and cannot be deleted. Please stop the instance before attempting to delete it.</source>
-        <translation type="unfinished">Tanlangan nusxa hozirda işlayapti va uni yöq qilib bölmaydi. Iltimos, uni yöq qilişga urinişdan oldin nusxani töxtating.</translation>
+        <translation>Tanlangan nusxa ayni paytda işlamoqda va uni öçirib taşlab bölmaydi. Iltimos, nusxani öçirib taşlaşga urinişdan oldin uni töxtating.</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/MainWindow.cpp" line="1562"/>
@@ -7415,7 +7415,7 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1289"/>
         <source>Are you sure you want to delete the group &apos;%1&apos;?</source>
-        <translation>Rostan ham ʼ%1ʼ guruhini yöq qilmoqçimisiz?</translation>
+        <translation>Rostan ham “%1” guruhini öçirib taşlamoqçimisiz?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1325"/>
@@ -7449,15 +7449,15 @@ To clear the metadata cache manually, press Folders -&gt; Launcher Data, and aft
 This may be permanent and will completely delete the instance.
 
 Are you sure?</source>
-        <translation type="unfinished">Siz &quot;%1&quot;%2 ni yöq qiliş arafasidasiz.
-Bu qaytarib bölmas bölişi mumkin va nusxani butunlay yöq qiladi.
+        <translation type="unfinished">Siz “%1”%2ʼni öçirib taşlamoqçisiz.
+Bu qaytarib bölmas bölişi mumkin va nusxani butunlay öçirib taşlaydi.
 
 Işonçingiz komilmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1575"/>
         <source>Deleting</source>
-        <translation>Yöq qilinmoqda</translation>
+        <translation>Öçirib taşlanmoqda</translation>
     </message>
     <message>
         <source>Rename Instance</source>
@@ -7476,7 +7476,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1834"/>
         <source>This is a problem: &lt;br/&gt; - The launcher will likely be deleted without warning by the operating system &lt;br/&gt; - close the launcher now and extract it to a real location, not a temporary folder</source>
-        <translation type="unfinished">Bu muammo: &lt;br/&gt; - launçer operatsion tizim tomonidan ogohlantirişsiz yöq qilinişi ehtimoli bor &lt;br/&gt; - launçerni hozir yoping va uni vaqtinçalik jildga emas, haqiqiy joyga çiqarib oling</translation>
+        <translation type="unfinished">Bu muammo: &lt;br/&gt; - launçer operatsion tizim tomonidan ogohlantirişsiz öçirib taşlanişi ehtimoli bor &lt;br/&gt; - launçerni hozir yoping va uni vaqtinçalik jildga emas, haqiqiy joyga çiqarib oling</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1840"/>
@@ -7733,7 +7733,7 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/meta/Index.cpp" line="146"/>
         <source>Load meta for %1:%2</source>
         <comment>This is for the task name that loads the meta index.</comment>
-        <translation>%1:%2 uçun meta yuklaş</translation>
+        <translation>%1:%2 uçun metamaʼlumotlarni yuklaş</translation>
     </message>
 </context>
 <context>
@@ -7742,7 +7742,7 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/meta/VersionList.cpp" line="37"/>
         <source>Load meta for %1</source>
         <comment>This is for the task name that loads the meta index.</comment>
-        <translation>%1 uçun meta yuklaş</translation>
+        <translation>%1 uçun metamaʼlumotlarni yuklaş</translation>
     </message>
 </context>
 <context>
@@ -8672,9 +8672,9 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
         <source>%n mod(s) will be enabled
 </source>
         <translation>
-            <numerusform>%nx ta mod yoqiladi
+            <numerusform>%n ta mod yoqiladi
 </numerusform>
-            <numerusform>%nx ta mod yoqiladi
+            <numerusform>%n ta mod yoqiladi
 </numerusform>
         </translation>
     </message>
@@ -8688,16 +8688,16 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
         <source>%n mod(s) will be disabled
 </source>
         <translation>
-            <numerusform>%nx ta mod oʻchiriladi
+            <numerusform>%n ta mod öçirib qöyiladi
 </numerusform>
-            <numerusform>%nx ta mod oʻchiriladi
+            <numerusform>%n ta mod öçirib qöyiladi
 </numerusform>
         </translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="474"/>
         <source>The following mods will be disabled:</source>
-        <translation>Quyidagi modlar öçiriladi:</translation>
+        <translation>Quyidagi modlar öçirib qöyiladi:</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="479"/>
@@ -8810,31 +8810,31 @@ Ularni eʼtiborsiz qoldiriş öyinni buzişi mumkin.</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="148"/>
         <source>Confirm Delete</source>
-        <translation>Öçirişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="149"/>
         <source>If you remove mods while the game is running it may crash your game.
 Are you sure you want to do this?</source>
-        <translation type="unfinished">Agar öyin işlayotgan paytda modlarni yöq qilsangiz, öyin qulab tuşişi mumkin.
+        <translation type="unfinished">Agar öyin işlayotgan paytda modlarni öçirib taşlasangiz, öyin qulab tuşişi mumkin.
 Buni qilişni xohlaysizmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="162"/>
         <source>Confirm Disable</source>
-        <translation>Öçirişni tasdiqlaş</translation>
+        <translation>Öçirib qöyişni tasdiqlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="163"/>
         <source>The mods you are trying to delete are required by %1 mods.
 Do you want to disable them?</source>
-        <translation type="unfinished">Siz yöq qilmoqçi bölgan modlar %1x ta mod uçun kerak.
+        <translation type="unfinished">Siz öçirib taşlamoqçi bölgan modlar %1x ta mod uçun kerak.
 Ularni öçirib qöymoqçimisiz?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="168"/>
         <source>The following mods depend on the mod(s) you want to remove:</source>
-        <translation type="unfinished">Quyidagi modlar siz yöq qilmoqçi bölgan mod(lar)ga boğliq:</translation>
+        <translation type="unfinished">Quyidagi modlar siz öçirib taşlamoqçi bölgan mod(lar)ga boğliq:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="205"/>
@@ -8867,7 +8867,7 @@ Ularni öçirib qöymoqçimisiz?</translation>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="239"/>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="350"/>
         <source>Mod updates are unavailable when metadata is disabled!</source>
-        <translation>Metadata öçirilganida mod yangilanişlari mavjud emas!</translation>
+        <translation type="unfinished">Metamaʼlumotlar öçirib qöyilganda mod yangilanişlari mavjud emas!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="245"/>
@@ -8883,7 +8883,7 @@ Are you sure you want to do this?</source>
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</oldsource>
         <translation type="unfinished">Öyin işlayotgan paytda modlarni yangilaş modlarning köpayib ketişiga va öyinning qulab tuşişiga olib kelişi mumkin.
-Eski fayllar işlatilayotgani uçun yöq qilinmasligi mumkin.
+Eski fayllar işlatilayotgani uçun ular öçirib taşlanmasligi mumkin.
 Buni qilişni xohlaysizmi?</translation>
     </message>
     <message>
@@ -8903,13 +8903,13 @@ Buni qilişni xohlaysizmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="314"/>
         <source>Confirm Removal</source>
-        <translation>Yöq qilişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="315"/>
         <source>You are about to remove the metadata for %1 mods.
 Are you sure?</source>
-        <translation>Siz %1x ta mod uçun metadatani yöq qilmoqçisiz.
+        <translation>Siz %1 ta mod metamaʼlumotlarini öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</translation>
     </message>
     <message>
@@ -8922,8 +8922,8 @@ Işonçingiz komilmi?</translation>
         <source>Changing version of mods while the game is running may cause mod duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation>Öyin işlayotgan paytda modlar versiyasini özgartiriş modlarning takrorlanişiga va öyin qulaşiga olib kelişi mumkin.
-Eski fayllar işlatilayotgani uçun yöq qilinmasligi mumkin.
+        <translation type="unfinished">Öyin işlayotgan paytda modlar versiyasini özgartiriş modlarning takrorlanişiga va öyin qulaşiga olib kelişi mumkin.
+Eski fayllar işlatilayotgani uçun ular öçirib taşlanmasligi mumkin.
 Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
     </message>
     <message>
@@ -8989,7 +8989,7 @@ Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/launch/ModMinecraftJar.cpp" line="59"/>
         <source>Couldn&apos;t remove stale jar file: %1</source>
-        <translation>Eskirgan jar faylini yöq qilib bölmadi: %1</translation>
+        <translation>Eskirgan jar faylini öçirib taşlab bölmadi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/ModMinecraftJar.cpp" line="73"/>
@@ -9150,12 +9150,12 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="553"/>
         <source>Removing old conflicting files...</source>
-        <translation>Eski ziddiyatli fayllar olib taşlanmoqda...</translation>
+        <translation>Eski ziddiyatli fayllar öçirib taşlanmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="570"/>
         <source>Failed to remove old conflicting files.</source>
-        <translation>Eski ziddiyatli fayllarni olib taşlab bölmadi.</translation>
+        <translation>Eski ziddiyatli fayllarni öçirib taşlab bölmadi.</translation>
     </message>
 </context>
 <context>
@@ -9725,22 +9725,22 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="101"/>
         <source>Delete the selected log</source>
-        <translation>Tanlangan jurnalni yöq qiliş</translation>
+        <translation>Tanlangan jurnalni öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="104"/>
         <source>&amp;Delete Selected</source>
-        <translation>tanlanganlarni &amp;yöq qiliş</translation>
+        <translation>&amp;Tanlanganlarni öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="111"/>
         <source>Delete all the logs</source>
-        <translation>Barça jurnallarni yöq qiliş</translation>
+        <translation>Barça jurnallarni öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="114"/>
         <source>Delete &amp;All</source>
-        <translation>Barçasini &amp;yöq qiliş</translation>
+        <translation>&amp;Barçasini öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="125"/>
@@ -9781,7 +9781,7 @@ Iltimos, %1 ni yangilang!</translation>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="188"/>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="492"/>
         <source>Reload the contents of the log from the disk</source>
-        <translation>Log tarkibini diskdan qayta yuklaş</translation>
+        <translation>Jurnal tarkibini diskdan qayta yuklaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="191"/>
@@ -9814,15 +9814,15 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="395"/>
         <source>Confirm Deletion</source>
-        <translation>Yöq qilişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlaş</translation>
     </message>
     <message>
         <source>You are about to delete &quot;%1&quot;.
 This may be permanent and it will be gone from the logs folder.
 
 Are you sure?</source>
-        <translation>Siz &quot;%1&quot;ni yöq qilmoqçisiz.
-Bu doimiy bölişi mumkin va u loglar jildidan yöqoladi.
+        <translation>Siz “%1”ni öçirib taşlamoqçisiz.
+Bu jarayon qaytarib bölmaydigan bölişi mumkin va u jurnallar jildidan butunlay yöqoladi.
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -9834,13 +9834,13 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="423"/>
         <source>Are you sure you want to delete all log files?</source>
-        <translation>Barça log fayllarini yöq qilişni xohlaysizmi?</translation>
+        <translation>Rostan ham barça jurnal fayllarini öçirib taşlamoqçimisiz?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="426"/>
         <source>Are you sure you want to delete all these files?
 %1</source>
-        <translation>Bu fayllarning barçasini yöq qilişni xohlaysizmi?
+        <translation>Rostan ham bu fayllarning barçasini öçirib taşlamoqçimisiz?
 %1</translation>
     </message>
     <message>
@@ -9856,7 +9856,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="410"/>
         <source>Unable to delete %1: %2</source>
-        <translation>%1ni yöq qilib bölmadi: %2</translation>
+        <translation>%1ʼni öçirib taşlab bölmadi: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="88"/>
@@ -9885,13 +9885,13 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="453"/>
         <source>Couldn&apos;t delete some files!</source>
-        <translation>Baʼzi fayllarni yöq qilib bölmadi!</translation>
+        <translation>Baʼzi fayllarni öçirib taşlab bölmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="456"/>
         <source>Couldn&apos;t delete some files:
 %1</source>
-        <translation>Baʼzi fayllarni yöq qilib bölmadi:
+        <translation>Baʼzi fayllarni öçirib taşlab bölmadi:
 %1</translation>
     </message>
 </context>
@@ -10523,7 +10523,7 @@ Bu qulfni ustidan yozib, baribir uşbu yangilaşni davom ettiriş uçun quyida &
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="1074"/>
         <source>Backing up and then removing %1</source>
-        <translation>%1 zaxiralanmoqda va keyin yöq qilinmoqda</translation>
+        <translation>%1 zaxiralanmoqda va keyin öçirib taşlanmoqda</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="1078"/>
@@ -10533,7 +10533,7 @@ Bu qulfni ustidan yozib, baribir uşbu yangilaşni davom ettiriş uçun quyida &
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="1081"/>
         <source>Failed to remove %1</source>
-        <translation>%1 yöq qilinmadi</translation>
+        <translation>%1ʼni öçirib taşlab bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="1119"/>
@@ -10835,7 +10835,7 @@ HTTP holati: %2</translation>
     <message>
         <location filename="src/launcher/minecraft/OneSixVersionFormat.cpp" line="248"/>
         <source>URL for the main jar could not be determined - Mojang removed the server that we used as fallback.</source>
-        <translation>asosiy jar uçun URL aniqlanmadi - mojang biz zaxira sifatida işlatgan serverni olib taşladi.</translation>
+        <translation type="unfinished">Asosiy jar uçun URL aniqlanmadi - mojang biz zaxira sifatida işlatgan serverni öçirib taşlagan.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/OneSixVersionFormat.cpp" line="282"/>
@@ -11138,7 +11138,7 @@ There are dedicated boxes for these in the settings (Java tab, in the Memory gro
 This message will be displayed until you remove them from the JVM arguments.</oldsource>
         <translation type="unfinished">Siz JVM xotira parametrini qölda sozlaşga urindingiz (&quot;-XX:PermSize&quot;, &quot;-XX-MaxHeapSize&quot;, &quot;-XX:InitialHeapSize&quot;, &quot;-Xmx&quot; yoki &quot;-Xms&quot; dan foydalanib).
 Sozlamalarda buning uçun maxsus maydonlar bor (Java yorliği, yuqoridagi Memory guruhida).
-Bu xabar JVM argumentlaridan ularni olib taşlamaguningizça körsatiladi.</translation>
+Bu xabar JVM argumentlaridan ularni öçirib taşlamaguningizça körsatiladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/JavaCommon.cpp" line="53"/>
@@ -11151,7 +11151,7 @@ Bu xabar JVM argumentlaridan ularni olib taşlamaguningizça körsatiladi.</tran
         <source>You tried to pass required Java version argument to the JVM (using &quot;-version:xxx&quot;). This is not safe and will not be allowed.
 This message will be displayed until you remove this from the JVM arguments.</source>
         <translation type="unfinished">Siz JVM ga talab qilinadigan Java versiyasi argumentini (&quot;-version:xxx&quot; dan foydalanib) uzatişga urindingiz. Bu xavfsiz emas va bunga ruxsat berilmaydi.
-Bu xabar JVM argumentlaridan buni olib taşlamaguningizça körsatiladi.</translation>
+Bu xabar JVM argumentlaridan buni öçirib taşlamaguningizça körsatiladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/JavaCommon.cpp" line="71"/>
@@ -11223,14 +11223,14 @@ ESLATMA: yangilaşdan oldin muhim nusxa maʼlumotlaringizning zaxira nusxasini y
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="104"/>
         <source>Delete Existing Save Files</source>
-        <translation>Mavjud saqlaş fayllarini yöq qiliş</translation>
+        <translation>Mavjud saqlaş fayllarini öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="105"/>
         <source>An earlier version of this mod pack installed save files.
 Would you like to remove those existing saves as part of this update?</source>
         <translation type="unfinished">Uşbu modlar töplamining oldingi versiyasi örnatma saqlaş fayllarini örnatgan.
-Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni yöq qilişni xohlaysizmi?</translation>
+Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni öçirib taşlamoqçimisiz?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/themes/ThemeManager.cpp" line="319"/>
@@ -11418,7 +11418,7 @@ Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni yöq qilişni xohla
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="735"/>
         <source>%1 and %2 are known to not work together. It is recommended to remove one of them.</source>
-        <translation>%1 va %2 birga işlamasligi maʼlum. Ulardan birini yöq qiliş tavsiya etiladi.</translation>
+        <translation>%1 va %2 birga işlamasligi maʼlum. Ulardan birini öçirib taşlaş tavsiya etiladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/AccountList.cpp" line="276"/>
@@ -11460,7 +11460,7 @@ Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni yöq qilişni xohla
         <location filename="src/launcher/minecraft/auth/AccountList.cpp" line="288"/>
         <source>Disabled</source>
         <comment>Account status</comment>
-        <translation>Öçirilgan</translation>
+        <translation>Öçirib qöyilgan</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/AccountList.cpp" line="290"/>
@@ -12317,7 +12317,7 @@ Ogohlantiriş: bu resurs boşqa joyda qattiq boğlangan. Uni tahrirlaş asl nusx
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.cpp" line="270"/>
         <source>If you enable/disable this resource while the game is running it may crash your game.
 Are you sure you want to do this?</source>
-        <translation>Öyin işlayotgan paytda bu resursni yoqsangiz/öçirsangiz, öyiningiz qulab tuşişi mumkin.
+        <translation>Öyin işlayotgan paytda bu resursni yoqsangiz/öçirib qöysangiz, öyiningiz qulab tuşişi mumkin.
 Buni qilişni xohlayotganingizga işonçingiz komilmi?</translation>
     </message>
     <message>
@@ -12546,7 +12546,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="130"/>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="223"/>
         <source>Resource pack updates are unavailable when metadata is disabled!</source>
-        <translation type="unfinished">Metadata öçirilganida resurs töplami yangilanişlari mavjud emas!</translation>
+        <translation type="unfinished">Metamaʼlumotlar öçirib qöyilganda resurs töplami yangilanişlari mavjud emas!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="135"/>
@@ -12559,7 +12559,7 @@ Are you sure?</source>
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
         <translation type="unfinished">Öyin işlayotgan paytda resurs töplamlarini yangilaş töplam nusxalanişiga va öyin qulaşiga olib kelişi mumkin.
-Eski fayllar işlatilayotgan bölgani uçun yöq qilinmasligi mumkin.
+Eski fayllar işlatilayotgani sababli öçirib taşlanmasligi mumkin.
 Buni qilişni xohlaysizmi?</translation>
     </message>
     <message>
@@ -12869,7 +12869,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="75"/>
         <source>Delete</source>
-        <translation>Yöq qiliş</translation>
+        <translation>Öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="80"/>
@@ -12997,7 +12997,7 @@ Are you sure?</source>
 This may be permanent and it will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="unfinished">Siz tanlangan skrinşotni yöq qilmoqçisiz.
+        <translation type="unfinished">Siz tanlangan skrinşotni öçirib taşlamoqçisiz.
 Bu qaytarib bölmas bölişi mumkin va u jilddan yöqoladi.
 
 Işonçingiz komilmi?</translation>
@@ -13169,7 +13169,7 @@ Hozirda örnatilgan versiya: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="165"/>
         <source>Remove</source>
-        <translation>Olib taşlaş</translation>
+        <translation>Öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="170"/>
@@ -13223,7 +13223,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.cpp" line="755"/>
         <source>Confirm Removal</source>
-        <translation>Yöq qilişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.cpp" line="743"/>
@@ -13231,7 +13231,7 @@ Işonçingiz komilmi?</translation>
 This is permanent and the server will be gone from your list forever (A LONG TIME).
 
 Are you sure?</source>
-        <translation>Siz &quot;%1&quot; ni yöq qiliş arafasidasiz.
+        <translation type="unfinished">Siz “%1” öçirib taşlamoqçisiz.
 Bu qaytarilmaydi va server röyxatingizdan abadiy (juda uzoq vaqtga) yöqoladi.
 
 Işonçingiz komilmi?</translation>
@@ -13275,7 +13275,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/ShaderPackFolderModel.cpp" line="39"/>
         <source>Failed to remove old .index dir</source>
-        <translation type="unfinished">Eski .index jildini yöq qilib bölmadi</translation>
+        <translation type="unfinished">Eski “.index” jildini oçirib taşlab bölmadi</translation>
     </message>
 </context>
 <context>
@@ -13339,7 +13339,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="125"/>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="218"/>
         <source>Shader pack updates are unavailable when metadata is disabled!</source>
-        <translation type="unfinished">Metamaʼlumotlar öçirilganida şeyder töplami yangilanişlari mavjud emas!</translation>
+        <translation type="unfinished">Metamaʼlumotlar öçirib qöyilganda şeyder töplami yangilanişlari mavjud emas!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="130"/>
@@ -13352,7 +13352,7 @@ Are you sure?</source>
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
         <translation type="unfinished">Öyin işlayotgan paytda şeyder töplamlarini yangilaş töplam nusxalanişiga va öyin qulaşiga olib kelişi mumkin.
-Eski fayllar işlatilayotgani uçun yöq qilinmasligi mumkin.
+Eski fayllar işlatilayotgani uçun öçirib taşlanmasligi mumkin.
 Buni qilişni xohlaysizmi?</translation>
     </message>
     <message>
@@ -13498,12 +13498,12 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="185"/>
         <source>&amp;Delete Skin</source>
-        <translation>&amp;Skinni öçiriş</translation>
+        <translation>&amp;Skinni öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="188"/>
         <source>Deletes selected skin</source>
-        <translation>Tanlangan skinni yöq qiladi</translation>
+        <translation>Tanlangan skin öçirib taşlanadi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="191"/>
@@ -13578,12 +13578,12 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="322"/>
         <source>Skin Delete</source>
-        <translation>Skinni öçiriş</translation>
+        <translation>Skinni öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="322"/>
         <source>Failed to delete current skin!</source>
-        <translation>Joriy skinni yöq qiliş muvaffaqiyatsiz böldi!</translation>
+        <translation>Joriy skinni öçirib taşlab bölmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="331"/>
@@ -13593,12 +13593,12 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="372"/>
         <source>Delete error</source>
-        <translation>Yöq qiliş xatoligi</translation>
+        <translation>Öçirib taşlaşda xatolik</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="372"/>
         <source>Can not delete skin that is in use.</source>
-        <translation>Foydalanayotgan skinni yöq qilib bölmaydi.</translation>
+        <translation>Ayni paytda foydalanayotgan skinni öçirib taşlab bölmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="381"/>
@@ -13609,7 +13609,7 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="382"/>
         <source>You are about to delete &quot;%1&quot;.
 Are you sure?</source>
-        <translation>Siz &quot;%1&quot;ni yöq qilmoqçisiz.
+        <translation>Siz “%1”ni öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</translation>
     </message>
     <message>
@@ -14070,7 +14070,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="131"/>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="224"/>
         <source>Texture pack updates are unavailable when metadata is disabled!</source>
-        <translation type="unfinished">Metadata öçirilganida tekstura töplami yangilanişlari mavjud bölmaydi!</translation>
+        <translation type="unfinished">Metamaʼlumotlar öçirib qöyilganda tekstura töplami yangilanişlari mavjud bölmaydi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="136"/>
@@ -14083,7 +14083,7 @@ Are you sure?</source>
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
         <translation type="unfinished">Öyin işlayotgan paytda tekstura töplamlarini yangilaş töplam nusxalanişiga va öyin qulaşiga olib kelişi mumkin.
-Eski fayllar işlatilayotgani uçun yöq qilinmasligi mumkin.
+Eski fayllar işlatilayotgani uçun öçirib taşlanmasligi mumkin.
 Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
     </message>
     <message>
@@ -14298,7 +14298,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="144"/>
         <source>Remove</source>
-        <translation>Olib taşlaş</translation>
+        <translation>Öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="158"/>
@@ -14388,7 +14388,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="147"/>
         <source>Remove selected component from the instance.</source>
-        <translation>Tanlangan komponentni nusxadan yöq qiliş.</translation>
+        <translation>Tanlangan komponentni nusxadan öçirib taşlaş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="150"/>
@@ -14517,7 +14517,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
 This is permanent and will completely remove the custom component.
 
 Are you sure?</source>
-        <translation>Siz &quot;%1&quot;ni yöq qilmoqçisiz.
+        <translation>Siz “%1”ni öçirib taşlamoqçisiz.
 Bu qaytarib bölmaydi va maxsus komponentni butunlay yöq qiladi.
 
 Işonçingiz komilmi?</translation>
@@ -14525,7 +14525,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="276"/>
         <source>Couldn&apos;t remove file</source>
-        <translation>Faylni yöq qilib bölmadi</translation>
+        <translation>Faylni öçirib taşlab bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="285"/>
@@ -14925,7 +14925,7 @@ Kanonik yöl: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="124"/>
         <source>Delete</source>
-        <translation>Yöq qiliş</translation>
+        <translation>Öçirib taşlaş</translation>
     </message>
     <message>
         <source>MCEdit</source>
@@ -14954,7 +14954,7 @@ Kanonik yöl: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="147"/>
         <source>Remove world icon to make the game re-generate it on next load.</source>
-        <translation>Keyingi yuklaşda öyin uni qayta yaratişi uçun olam ikonkasini yöq qiling.</translation>
+        <translation type="unfinished">Keyingi yuklaşda öyin uni qayta yaratişi uçun olam ikonkasini öçirib taşlaş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="152"/>
@@ -15043,8 +15043,8 @@ Davom etişni xohlaysizmi?</translation>
 The world may be gone forever (A LONG TIME).
 
 Are you sure?</source>
-        <translation type="unfinished">Siz &quot;%1&quot;ni yöq qiliş arafasidasiz.
-Olam butunlay yöqolib ketişi mumkin (JUDA UZOQ VAQTGA).
+        <translation type="unfinished">Siz “%1”ni öçirib taşlamoqçisiz.
+Olam butunlay yöqolib ketişi mumkin (ABADIY).
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -15054,13 +15054,13 @@ Işonçingiz komilmi?</translation>
 These worlds may be gone forever (A LONG TIME).
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform>Siz %nx ta olamni yöq qiliş arafasidasiz.
-Bu olamlar butunlay yöqolib ketişi mumkin (JUDA UZOQ VAQTGA).
+        <translation>
+            <numerusform>Siz %n ta olamni öçirib taşlamoqçisiz.
+Bu olamlar butunlay yöqolib ketişi mumkin (ABADIY).
 
 Işonçingiz komilmi?</numerusform>
-            <numerusform>Siz %nx ta dunyoni yöq qiliş arafasidasiz.
-Bu olamlar butunlay yöqolib ketişi mumkin (JUDA UZOQ VAQTGA).
+            <numerusform>Siz %n ta olamni öçirib taşlamoqçisiz.
+Bu olamlar butunlay yöqolib ketişi mumkin (ABADIY).
 
 Işonçingiz komilmi?</numerusform>
         </translation>
@@ -15068,7 +15068,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="255"/>
         <source>Deleting worlds</source>
-        <translation>Olamlar yöq qilinmoqda</translation>
+        <translation>Olamlar öçirib taşlanmoqda</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="283"/>
