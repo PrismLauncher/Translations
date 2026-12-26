@@ -5643,7 +5643,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="385"/>
         <source>Folder that may get copied to new instances on creation, can be toggled per instance. Useful for options.txt.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yangi nusxalar yaratilganda ularning içiga köçirilişi mumkin bölgan jild. Buni har bir nusxa uçun alohida yoqiş mumkin. Bu “options.txt” fayli uçun foydali.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="388"/>
