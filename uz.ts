@@ -2225,9 +2225,11 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="188"/>
         <source>You are about to remove the metadata for %n data packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Siz %1 ta maʼlumotlar töplami uçun metamaʼlumotlarni öçirib taşlamoqçisiz.
+Işonçingiz komilmi?</numerusform>
+            <numerusform>Siz %1 ta maʼlumotlar töplami uçun metamaʼlumotlarni öçirib taşlamoqçisiz.
+Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
     <message>
@@ -2971,9 +2973,15 @@ Işonçingiz komilmi?</translation>
 These items will be sent to your %1 if possible - if not they will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Siz %n ta elementni öçirib taşlamoqçisiz.
+Agar imkoni bölsa, bu elementlar %1ʼga yuboriladi; aks holda, ular butunlay yöq böladi!
+
+Işonçingiz komilmi?</numerusform>
+            <numerusform>Siz %n ta elementni öçirib taşlamoqçisiz.
+Agar imkoni bölsa, bu elementlar %1ʼga yuboriladi; aks holda, ular butunlay yöq böladi!
+
+Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
     <message>
@@ -2982,7 +2990,10 @@ Are you sure?</source>
 This folder will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Siz “%1” jildini öçirib taşlamoqçisiz.
+Agar imkoni bölsa, bu jild %1ʼga yuboriladi; aks holda, u butunlay yöq böladi!
+
+Işonçingiz komilmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="289"/>
@@ -3032,9 +3043,15 @@ Rostan ham buni qilmoqçimisiz?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Siz %1 ta elementni öçirib taşlamoqçisiz.
+Bu amalni ortga qaytarib bölmasligi mumkin va ular jilddan yöqoladi.
+
+Işonçingiz komilmi?</numerusform>
+            <numerusform>Siz %1 ta elementni öçirib taşlamoqçisiz.
+Bu amalni ortga qaytarib bölmasligi mumkin va ular jilddan yöqoladi.
+
+Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
     <message>
@@ -3498,7 +3515,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="260"/>
         <source>Failed to parse fetched old files: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Qabul qilingan eski fayllarni tahlil qilib bölmadi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="267"/>
@@ -3925,7 +3942,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="185"/>
         <source>Failed to fetch information for dependency %1, it will not be installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 boğliqligi haqida ma’lumotni olib bölmadi; u örnatilmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="224"/>
@@ -3941,12 +3958,12 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="248"/>
         <source>Dependency %1 was skipped because the dependency chain is too deep.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 boğliqlik ötkazib yuborildi, çunki boğliqlik zanjiri juda çuqur.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="276"/>
         <source>Failed to resolve dependency %1, it will not be installed. The mod may not work correctly without it.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 boğliqligini aniqlab bölmadi; u örnatilmaydi. U siz mod töğri işlamasligi mumkin.</translation>
     </message>
 </context>
 <context>
@@ -4450,7 +4467,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/InstanceList.cpp" line="1027"/>
         <source>Failed to copy instance template. The instance has still been created, but contains only partial or no template files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nusxa şablonini nusxalab bölmadi. Nusxa baribir yaratildi, ammo u şablon fayllarining faqat bir qismini öz içiga oladi yoki umuman heç qanday faylni öz içiga olmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceList.cpp" line="1048"/>
@@ -4850,7 +4867,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="52"/>
         <source>Pin specific Java installations to a major version. When the launcher picks Java for an instance automatically, a pinned installation matching the required version is used before anything else gets detected or downloaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muayyan Java örnatmalarini ma’lum bir asosiy versiyaga qadab qöying. Launcher biror nusxa uçun Java örnatmasini avtomatik tarzda tanlayotganda, boşqa variantlarni qidiriş yoki yuklab olişga urinişdan avval, talab qilingan versiyaga mos keladigan va qadab qöyilgan örnatmadan foydalanadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="55"/>
@@ -4932,7 +4949,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="165"/>
         <source>Path to the Java %1 executable to use for instances that require it. Leave empty to use the automatically detected one.</source>
-        <translation type="unfinished"></translation>
+        <translation>Buni talab qiladigan nusxalar uçun foydalaniladigan Java bajariladigan fayliga (%1) yöl. Avtomatik aniqlangan variantdan foydalaniş uçun böş qoldiring.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="171"/>
@@ -4942,7 +4959,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="172"/>
         <source>Pick the Java %1 executable from the file system.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fayl tizimidan %1 Java bajariladigan faylini tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="175"/>
@@ -4952,7 +4969,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="176"/>
         <source>Pick a detected Java %1 installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aniqlangan Java %1 örnatmasini tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="194"/>
@@ -4964,7 +4981,9 @@ Işonçingiz komilmi?</translation>
         <source>The following pinned Java paths could not be found on your system. They were saved anyway, but instances needing those versions will fall back to the usual detection.
 
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Quyidagi qadab qöyilgan Java yöllarini tizimingizda topib bölmadi. Ular baribir saqlandi, ammo uşbu versiyalarni talab qiladigan nusxalar uçun avtomatik aniqlaş usuli qöllaniladi.
+
+%1</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="388"/>
@@ -9755,7 +9774,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="145"/>
         <source>Color lines</source>
-        <translation>Qatorlarni böyaş</translation>
+        <translation>Qatorlar rangli</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="168"/>
@@ -11944,9 +11963,11 @@ Uşbu dialogni yopişni xohlaysizmi?</translation>
         <location filename="src/launcher/ui/dialogs/ResourceDownloadDialog.cpp" line="116"/>
         <source>You have %n selected resources.
 Are you sure you want to close this dialog?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Siz %n ta resursni tanlagansiz.
+Rostan ham bu oynani yopmoqçimisiz?</numerusform>
+            <numerusform>Siz %n ta resursni tanlagansiz.
+Rostan ham bu oynani yopmoqçimisiz?</numerusform>
         </translation>
     </message>
     <message>
