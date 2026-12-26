@@ -242,13 +242,13 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="373"/>
         <source>No matching version was found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Versiunea potrivită nu a fost gasită.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="380"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="387"/>
         <source>No version was chosen.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a selectat o versiune.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="393"/>
@@ -278,22 +278,22 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="934"/>
         <source>Failed to extract mods: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Modurile nu au putut fi extrase: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1031"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu poate fi instalat încărcătorul fără sprijin: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1061"/>
         <source>Loading mod loader metadata...</source>
-        <translation type="unfinished"></translation>
+        <translation>Se încarcă metadata pentru încărcător...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1084"/>
         <source>Failed to find version for %1 loader: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut găsi o versiune pentru încărcătorul %1: %2</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -357,7 +357,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="999"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu sa putut copia %1 la %2. Verifică jurnalul pentru detalii.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1008"/>
@@ -1421,12 +1421,12 @@ Anumite versiuni Minecraft s-ar putea să nu se lanseze.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="148"/>
         <source>Automatic Java updates are enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizările automate pentru Java sunt activate</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="156"/>
         <source>Unable to check for Java updates: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu sa putut verifica pentru actualizari Java: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="178"/>
@@ -1441,12 +1441,12 @@ Anumite versiuni Minecraft s-ar putea să nu se lanseze.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="220"/>
         <source>Unable to determine hash of current Java installation. Updating to latest</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu sa putut determina hash-ul pentru instalația curentă de Java. Se actualizează la cea mai nouă versiune</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="222"/>
         <source>Updating to the latest build of Java version %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Se actualizează la cel mai nou build de Java versiunea %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="236"/>
@@ -1551,7 +1551,7 @@ Anumite versiuni Minecraft s-ar putea să nu se lanseze.
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.ui" line="45"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your configured global mods folder and default downloads folder are automatically checked for the downloaded mods and they will be copied to the instance if found.&lt;/p&gt;&lt;p&gt;Optionally, you may drag and drop the downloaded mods onto this dialog or add a folder to watch if you did not download the mods to a default location.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Click &apos;Open Missing&apos; to open all the download links in the browser. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Fișierul configurat de moduri globale și fișierul de descărcări ubișnuit sunt verificate automat pentru moduri descărcate și vor fi copiate în instanță dacă vor fi găsite.&lt;/p&gt;&lt;p&gt;Opțional, poti trage și lasa modurile descărcate în acest dialog sau poti adăuga un fișier pentru a vizualiza daca nu ai descărcat modurile in locația lor obișnuită.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; Apasă &apos;Deschide Lipsă&apos; pentru a deschide toate linkurile de descarcare în browser. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Folderul de moduri și folderul implicit pentru fișiere descărcate configurate global sunt verificate automat pentru moduri descărcate și sunt copiate în instanță dacă sunt găsite.&lt;/p&gt;&lt;p&gt;Opțional, poți să tragi și să plasezi modurile descărcate în acest dialog sau să adaugi un folder pentru a fi verificat dacă nu ai descărcat modurile la locația implicită.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Apasă pe &apos;Deschide lipsă&apos; ca să deschizi toate link-urile pentru descărcat in browser.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.ui" line="59"/>
@@ -2287,7 +2287,7 @@ Anumite versiuni Minecraft s-ar putea să nu se lanseze.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="171"/>
         <source>No versions are currently available for Minecraft %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu există în prezent versiuni valabile pentru Minecraft %1.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="183"/>
@@ -2384,7 +2384,7 @@ Anumite versiuni Minecraft s-ar putea să nu se lanseze.
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="148"/>
         <source>The version of the data pack.</source>
-        <translation>Versiunea acestui data pack</translation>
+        <translation>Versiunea acestui pachet de date.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="155"/>
@@ -2477,10 +2477,13 @@ Avertizare: Această resursă este legată strâns în altă parte. Editarea ei 
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="188"/>
         <source>You are about to remove the metadata for %n data packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Urmează să ștergi metadata pentru %n data pack
+Ești sigur?</numerusform>
+            <numerusform>Urmează să ștergi metadata pentru %n data pack-uri
+Ești sigur?</numerusform>
+            <numerusform>Urmează să ștergi metadata pentru %n data pack-uri
+Ești sigur?</numerusform>
         </translation>
     </message>
     <message>
@@ -3421,10 +3424,19 @@ Sunteți sigur(ă)?</translation>
 These items will be sent to your %1 if possible - if not they will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Urmează să ștergi %n articol
+Acest articol va fi trimis la %1 dacă este posibil - dacă nu, o să fie șters permanent! 
+
+Ești sigur?</numerusform>
+            <numerusform>Urmează să ștergi %n articole
+Aceste articole vor fi trimise la %1 dacă este posibil - dacă nu, o să fie șterse permanent! 
+
+Ești sigur?</numerusform>
+            <numerusform>Urmează să ștergi %n articole
+Aceste articole vor fi trimise la %1 dacă este posibil - dacă nu, o să fie șterse permanent! 
+
+Ești sigur?</numerusform>
         </translation>
     </message>
     <message>
@@ -3433,7 +3445,10 @@ Are you sure?</source>
 This folder will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Urmează să ștergi folderul &quot;%1&quot;.
+Acest folder va fi trimis la %2 dacă este posibil - dacă nu, o să fie șters permanent! 
+
+Ești sigur?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="289"/>
@@ -3455,40 +3470,49 @@ Sunteți sigur(ă) că veți face asta?</translation>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="408"/>
         <source>%n items selected</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n articol selectat</numerusform>
+            <numerusform>%n articole selectate</numerusform>
+            <numerusform>%n articole selectate</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="413"/>
         <source>%n search results</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n rezultat la cautare</numerusform>
+            <numerusform>%n rezultate la cautare</numerusform>
+            <numerusform>%n rezultate la cautare</numerusform>
         </translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="421"/>
         <source>%1 installed and enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 instalat și activat</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="423"/>
         <source>%1 installed, %2 enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 instalat, %2 activat</translation>
     </message>
     <message numerus="yes">
         <source>You are about to remove %n items.
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Urmează să ștergi %n articol.
+Această acțiune poate fi permanentă și articolul o să fie șters din folder.
+
+Ești sigur?</numerusform>
+            <numerusform>Urmează să ștergi %n articole.
+Această acțiune poate fi permanentă și articolele o să fie șterse din folder.
+
+Ești sigur?</numerusform>
+            <numerusform>Urmează să ștergi %n articole.
+Această acțiune poate fi permanentă și articolele o să fie șterse din folder.
+
+Ești sigur?</numerusform>
         </translation>
     </message>
     <message>
@@ -3560,12 +3584,12 @@ Sunteți sigur că vreți face asta?</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="264"/>
         <source>&amp;Remove</source>
-        <translation type="unfinished">&amp;Elimină</translation>
+        <translation>&amp;Elimină</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="311"/>
         <source>Name</source>
-        <translation type="unfinished">Nume</translation>
+        <translation>Nume</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="316"/>
@@ -3633,7 +3657,7 @@ Sunteți sigur că vreți face asta?</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="112"/>
         <source>Invalid command</source>
-        <translation type="unfinished"></translation>
+        <translation>Comandă invalidă</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.cpp" line="112"/>
@@ -4364,7 +4388,7 @@ Vă rugăm să încercați din nou.</translation>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.ui" line="22"/>
         <source>Note: CurseForge allows creators to block access to third-party tools like Prism Launcher. As such, you may need to manually download some mods to be able to install a modpack.</source>
         <oldsource>Note: CurseForge allows creators to block access to third-party tools like PolyMC. As such, you may need to manually download some mods to be able to install a modpack.</oldsource>
-        <translation>Notă: API-ul CurseForge este foarte instabil. CurseForge și unii autori de moduri au interzis descărcarea de moduri în aplicații terțe, cum ar fi Prism Launcher. Ca atare, este posibil să fie nevoie să descărcați manual unele moduri dacă doriți să instalați un modpack.</translation>
+        <translation>Notă: API-ul pentru CurseForge lasă creatorii să blocheze accesul la creațiile lor pentru unelte third-party cum ar fi Prism Launcher. Ca atare, s-ar putea să fi nevoit/ă să instalezi unele moduri manual pentru a putea instala un modpack.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.ui" line="37"/>
@@ -10540,12 +10564,12 @@ Cel mai probabil va trebui să modificați calea de acces - vă rugăm să consu
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="641"/>
         <source>&amp;GLFW library path:</source>
-        <translation>&amp;Calea către bibliotecă GLFW</translation>
+        <translation>&amp;Cale către libraria GLFW:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="681"/>
         <source>&amp;OpenAL library path:</source>
-        <translation>&amp;Calea pentru bibliotecă OpenAL</translation>
+        <translation>&amp;Cale către librăria OpenAL:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="714"/>
@@ -16065,7 +16089,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="494"/>
         <source>The &lt;a href=&quot;%1&quot;&gt;link  to the uploaded album&lt;/a&gt; has been placed in your clipboard.</source>
-        <translation>Link-ul &lt;a href=&quot;%1&quot;&gt;  la albumul încărcat&lt;/a&gt; a fost pus în clipboard-ul tău.</translation>
+        <translation>Link-ul &lt;a href=&quot;%1&quot;&gt;  la albumul încărcat&lt;/a&gt; a fost plasat în clipboard-ul tău.</translation>
     </message>
     <message>
         <source>You are about to delete %1 screenshots.
