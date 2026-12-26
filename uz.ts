@@ -12117,7 +12117,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="324"/>
         <source>Deselect %1 for download</source>
-        <translation>%1 f ta tanlovni bekor qiliş yoki yuklab oliş</translation>
+        <translation>Yuklab oliş uçun %1 ta tanlovni bekor qiliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="69"/>
