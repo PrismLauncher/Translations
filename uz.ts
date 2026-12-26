@@ -2417,12 +2417,12 @@ Baribir işga tuşirilsinmi? Bu öyin va tizimning sekinlaşişiga olib kelişi 
     <message>
         <location filename="src/launcher/modplatform/EnsureMetadataTask.cpp" line="171"/>
         <source>Requesting metadata information from %1...</source>
-        <translation>%1 dan metadata maʼlumotlari söralmoqda...</translation>
+        <translation>%1ʼdan metamaʼlumotlar söralmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/EnsureMetadataTask.cpp" line="173"/>
         <source>Requesting metadata information from %1 for &apos;%2&apos;...</source>
-        <translation>“%2” uçun %1 dan metadata maʼlumotlari söralmoqda...</translation>
+        <translation>“%2” uçun %1ʼdan metamaʼlumotlar söralmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/EnsureMetadataTask.cpp" line="253"/>
@@ -3071,7 +3071,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="147"/>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="207"/>
         <source>Browse</source>
-        <translation>Körib çiqiş</translation>
+        <translation>Körib çiqişds</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="74"/>
@@ -3530,7 +3530,7 @@ Are you sure?</source>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="468"/>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="494"/>
         <source>Failed to get local metadata index for %1</source>
-        <translation>%1 uçun lokal metadata indeksini olinmadi</translation>
+        <translation>%1 uçun lokal metamaʼlumotlar indeksini olib bölmadi</translation>
     </message>
     <message>
         <source>Failed to find version for %1 loader</source>
@@ -6198,7 +6198,7 @@ Uni hozir öçirib taşlaş kerakmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/update/LibrariesTask.cpp" line="31"/>
         <source>Null jar is specified in the metadata, aborting.</source>
-        <translation type="unfinished">Metadatada null jar körsatilgan, bekor qilinmoqda.</translation>
+        <translation type="unfinished">Metamaʼlumotlarda yaroqsiz jar körsatilgan, bekor qilinmoqda.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/update/LibrariesTask.cpp" line="59"/>
@@ -11393,7 +11393,7 @@ Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni öçirib taşlamoq�
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="632"/>
         <source>No version list in metadata index for %1</source>
-        <translation>%1 uçun metadata indeksida versiyalar röyxati yöq</translation>
+        <translation>Metamaʼlumotlar indeksida %1 uçun versiyalar röyxati yöq</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="705"/>
@@ -12641,12 +12641,12 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="98"/>
         <source>Metadata generation failed</source>
-        <translation>Metadata yaratiş muvaffaqiyatsiz tugadi</translation>
+        <translation>Metamaʼlumotlarni yaratib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="99"/>
         <source>Could not generate metadata for the following resources:&lt;br&gt;Do you wish to proceed without those resources?</source>
-        <translation>Quyidagi resurslar uçun metadata yaratib bölmadi:&lt;br&gt;Uşbu resurslarsiz davom etişni xohlaysizmi?</translation>
+        <translation>Quyidagi resurslar uçun metamaʼlumotlarni yaratib bölmadi:&lt;br&gt;Uşbu resurslarsiz davom etişni xohlaysizmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="112"/>
@@ -12721,17 +12721,17 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="307"/>
         <source>Looking for metadata</source>
-        <translation>Metadata qidirilmoqda</translation>
+        <translation>Metamaʼlumotlar qidirilmoqda</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="353"/>
         <source>The resource &apos;%1&apos; does not have a metadata yet. We need to generate it in order to track relevant information on how to update this mod. To do this, please select a mod provider which we can use to check for updates for this mod.</source>
-        <translation type="unfinished">Resurs &apos;%1&apos; hali metadata&apos;ga ega emas. Uşbu modni qanday yangilaş haqida tegişli maʼlumotlarni kuzatiş uçun uni yaratişimiz kerak. Buni qiliş uçun, iltimos, uşbu mod uçun yangilanişlarni tekşirişda foydalanişimiz mumkin bölgan mod provayderini tanlang.</translation>
+        <translation type="unfinished">“%1” resursi uçun metamaʼlumotlar hali yöq. Uşbu modni qanday yangilaş haqida tegişli maʼlumotlarni kuzatiş uçun uni yaratişimiz kerak. Buni qiliş uçun, iltimos, uşbu mod uçun yangilanişlarni tekşirişda foydalanişimiz mumkin bölgan mod provayderini tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="417"/>
         <source>Generating metadata...</source>
-        <translation>Metadata yaratilmoqda...</translation>
+        <translation>Metamaʼlumotlar yaratilmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ResourceUpdateDialog.cpp" line="459"/>
