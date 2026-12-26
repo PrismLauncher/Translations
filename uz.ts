@@ -666,7 +666,7 @@ Agar bu yerda yangi bölsangiz, Microsoft Akkauntingizni boğlaş uçun &quot;Mi
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.cpp" line="167"/>
         <source>Do you really want to delete this account?</source>
-        <translation>Rostan ham uşbu akkauntni yöq qilmoqçimisiz?</translation>
+        <translation>Rostan ham uşbu akkauntni öçirib taşlamoqçimisiz?</translation>
     </message>
     <message>
         <source>Skin Delete</source>
@@ -870,7 +870,7 @@ Check the Prism Launcher updater log at:
 for details on the last update attempt.
 
 To delete this lock and proceed select &quot;Ignore&quot; below.</source>
-        <translation type="unfinished">Örnatiş jarayonida quyidagi joyda yangilaniş qulf-fayli aniqlandi: %1
+        <translation>Örnatiş jarayonida quyidagi joyda yangilaniş qulf-fayli aniqlandi: %1
 
 Vaqt: %2
 %3 versiyadan %4 versiyaga yangilaş
@@ -881,7 +881,7 @@ Bu yangilaş muvaffaqiyatsiz bölganligini anglatişi mumkin. Davom etişdan old
 Sönggi yangilaş urinişining tafsilotlari uçun Prism Launcher yangilovçining jurnalini tekşiring:
 %7
 
-Uşbu qulf-faylni yöq qiliş va davom etiş uçun quyidagi &quot;Eʼtibor bermaslik&quot; tugmasini bosing.</translation>
+Uşbu qulf-faylni öçirib taşlab davom etiş uçun quyidagi &quot;Eʼtibor bermaslik&quot; tugmasini bosing.</translation>
     </message>
     <message>
         <location filename="src/launcher/Application.cpp" line="1102"/>
@@ -1876,7 +1876,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="200"/>
         <source>Note: If a shortcut is moved after creation, it won&apos;t be deleted when deleting the instance.</source>
-        <translation>Eslatma: Agar yorliq yaratilgandan keyin boşqa joyga köçirilgan bölsa, u nusxani öçirişda öçirilmaydi.</translation>
+        <translation>Eslatma: Agar yorliq yaratilgandan söng boşqa joyga köçirilsa, u nusxani öçirişda öçirilmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="207"/>
