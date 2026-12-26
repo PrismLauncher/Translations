@@ -229,7 +229,7 @@
     </message>
     <message>
         <source>Failed to find version for %1 loader</source>
-        <translation type="unfinished">%1 yuklovçi uçun versiyani topib bölmadi</translation>
+        <translation>%1 yuklagiçi uçun versiyani topib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="373"/>
@@ -558,13 +558,13 @@
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="68"/>
         <source>&amp;Set Default</source>
         <oldsource>Set Default</oldsource>
-        <translation>&amp;Birlamçi örnatiş</translation>
+        <translation>&amp;Birlamçi qiliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="76"/>
         <source>&amp;No Default</source>
         <oldsource>No Default</oldsource>
-        <translation>&amp;Birlamçi yöq</translation>
+        <translation>Birlamçi qili&amp;nmasin</translation>
     </message>
     <message>
         <source>&amp;Upload Skin</source>
@@ -1617,7 +1617,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="131"/>
         <source>Disabling this will still keep the mod loader (ex: Fabric, Quilt, etc.) but erase the mods folder and their configs.</source>
-        <translation>Buni öçirib qöysangiz, mod yuklovçi (masalan: Fabric, Quilt va h.k.) saqlanib qoladi, lekin modlar jildi va ularning konfiguratsiyasi öçiriladi.</translation>
+        <translation>Buni öçirib qöysangiz, mod yuklagiç (masalan: Fabric, Quilt va hk.) saqlanib qoladi, lekin modlar jildi va ularning konfiguratsiyasi öçirib taşlanadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="118"/>
@@ -1845,7 +1845,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="82"/>
         <source>Override the default account</source>
-        <translation>Standart akkauntni bekor qiling</translation>
+        <translation>Birlamçi akkauntni almaştiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="114"/>
@@ -1992,12 +1992,12 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.ui" line="91"/>
         <source>Betas</source>
-        <translation>Betalar</translation>
+        <translation>Beta versiyalar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.ui" line="101"/>
         <source>Alphas</source>
-        <translation>Alphaʼlar</translation>
+        <translation>Alfa versiyalar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.ui" line="111"/>
@@ -2013,12 +2013,12 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.ui" line="172"/>
         <source>Mod Loader</source>
-        <translation>Mod yuklovçi</translation>
+        <translation>Mod yuklagiçi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="66"/>
         <source>None</source>
-        <translation>Heç qaysi</translation>
+        <translation>Yöq</translation>
     </message>
     <message>
         <source>NeoForge</source>
@@ -2058,7 +2058,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="183"/>
         <source>No mod loader is selected.</source>
-        <translation>Heç qanday mod yuklovçi tanlanmagan.</translation>
+        <translation>Heç qanday mod yuklagiçi tanlanmagan.</translation>
     </message>
     <message>
         <source>No versions are currently available for Minecraft %1</source>
@@ -2758,7 +2758,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/dialogs/ExportToModListDialog.ui" line="226"/>
         <source>Copy</source>
-        <translation>Nusxa</translation>
+        <translation>Nusxalaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ExportToModListDialog.cpp" line="69"/>
@@ -2847,12 +2847,12 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="172"/>
         <source>View &amp;Folder</source>
-        <translation>Jildni köriş</translation>
+        <translation>Jildni &amp;oçiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="175"/>
         <source>Open the folder in the system file manager.</source>
-        <translation>Tizim fayl boşqaruvçisida jildni oçing.</translation>
+        <translation>Jildni tizim fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="183"/>
@@ -3025,7 +3025,7 @@ Rostan ham buni qilmoqçimisiz?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="423"/>
         <source>%1 installed, %2 enabled</source>
-        <translation>%1 örnatilgan, %2 yoqilgan</translation>
+        <translation>%1 ta örnatilgan, %2 ta yoqilgan</translation>
     </message>
     <message numerus="yes">
         <source>You are about to remove %n items.
@@ -3039,11 +3039,11 @@ Are you sure?</source>
     </message>
     <message>
         <source> (%1 installed, %2 enabled, %3 selected)</source>
-        <translation> (%1 örnatilgan, %2 yoqilgan, %3 tanlangan)</translation>
+        <translation> (%1 ta örnatilgan, %2 ta yoqilgan, %3 ta tanlangan)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 enabled)</source>
-        <translation> (%1 örnatilgan, %2 yoqilgan)</translation>
+        <translation> (%1 ta örnatilgan, %2 ta yoqilgan)</translation>
     </message>
     <message>
         <source> (%1 installed, %2 selected)</source>
@@ -3071,7 +3071,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="147"/>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="207"/>
         <source>Browse</source>
-        <translation>Körib çiqişds</translation>
+        <translation>Keziş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="74"/>
@@ -3451,12 +3451,12 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameCheckUpdate.cpp" line="91"/>
         <source>No valid version found for this resource. It&apos;s probably unavailable for the current game version / mod loader.</source>
-        <translation>Bu asset uçun yaroqli versiya topilmadi. Bu, ehtimol, joriy öyin versiyasi/mod yuklovçi uçun mavjud emas.</translation>
+        <translation>Bu asset uçun yaroqli versiya topilmadi. Bu, ehtimol, hozirgi öyin versiyasi/mod yuklagiçi uçun mavjud emas.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameCheckUpdate.cpp" line="94"/>
         <source>No valid version found for this resource. It&apos;s probably unavailable for the current game version.</source>
-        <translation>Bu asset uçun yaroqli versiya topilmadi. Ehtimol, u joriy öyin versiyasi uçun mavjud emas.</translation>
+        <translation>Bu asset uçun yaroqli versiya topilmadi. Ehtimol, u hozirgi öyin versiyasi uçun mavjud emas.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameCheckUpdate.cpp" line="147"/>
@@ -3534,7 +3534,7 @@ Are you sure?</source>
     </message>
     <message>
         <source>Failed to find version for %1 loader</source>
-        <translation>%1 yuklovçi uçun versiya topilmadi</translation>
+        <translation>%1 yuklagiçi uçun versiya topilmadi</translation>
     </message>
     <message>
         <source>Failed to find version for %1</source>
@@ -3570,7 +3570,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="400"/>
         <source>Unknown mod loader in manifest: %1</source>
-        <translation>Manifestda nomaʼlum mod yuklovçi: %1</translation>
+        <translation>Manifestda nomaʼlum mod yuklagiçi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="433"/>
@@ -3666,7 +3666,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="393"/>
         <source>%1 (Current)</source>
-        <translation>%1 (Joriy)</translation>
+        <translation>%1 (hozirgi)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="455"/>
@@ -3798,7 +3798,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.cpp" line="295"/>
         <source> by </source>
-        <translation> tomonidan </translation>
+        <translation> yaratdi </translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.cpp" line="301"/>
@@ -4060,7 +4060,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.ui" line="24"/>
         <source>Browse</source>
-        <translation>Körib çiqiş</translation>
+        <translation>Keziş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.ui" line="33"/>
@@ -4201,7 +4201,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/java/InstallJavaDialog.cpp" line="70"/>
         <source>No Java versions are currently available in the meta.</source>
         <oldsource>No java versions are currently available in the meta.</oldsource>
-        <translation>Hozirda metada Java versiyasi mavjud emas.</translation>
+        <translation type="unfinished">Ayni paytda metamaʼlumotlarda heç qanday Java versiyasi mavjud emas.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/java/InstallJavaDialog.cpp" line="71"/>
@@ -4214,7 +4214,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/java/InstallJavaDialog.cpp" line="74"/>
         <source>No Java versions are currently available for your OS.</source>
         <oldsource>No java versions are currently available for your OS.</oldsource>
-        <translation>Hozirda operatsion tizimingiz uçun Java versiyasi mavjud emas.</translation>
+        <translation>Ayni paytda operatsion tizimingiz uçun heç qanday Java versiyasi mavjud emas.</translation>
     </message>
 </context>
 <context>
@@ -4825,7 +4825,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="88"/>
         <source>&amp;Browse</source>
-        <translation>&amp;Körib çiqiş</translation>
+        <translation>&amp;Keziş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="132"/>
@@ -5119,7 +5119,7 @@ Java versiyasini keyinroq sozlamalarda özgartirişingiz mumkin.
     <message>
         <location filename="src/launcher/ui/widgets/JavaWizardWidget.cpp" line="454"/>
         <source>Browse</source>
-        <translation>Körib çiqiş</translation>
+        <translation>Keziş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaWizardWidget.cpp" line="456"/>
@@ -5274,7 +5274,7 @@ Java versiyasini keyinroq sozlamalarda özgartirişingiz mumkin.
         <source>The Minecraft authentication servers are currently unavailable, launching in offline mode.
 
 </source>
-        <translation>Minecraft autentifikatsiya serverlari hozirda mavjud emas, oflayn rejimda işga tuşirilmoqda.
+        <translation>Ayni paytda Minecraft autentifikatsiya serverlari mavjud emas, oflayn rejimda işga tuşirilmoqda.
 
 </translation>
     </message>
@@ -5513,7 +5513,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="463"/>
         <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation>Yoqilganda, resurslarni qidirişda (masalan, CurseForgeʼda bloklangan modlarni qidirişda) yuklab olişlar papkasidan taşqari uning içki papkalari ham qidiriladi.</translation>
+        <translation>Yoqilganda, resurslarni qidirişda (masalan, CurseForgeʼda bloklangan modlarni qidirişda) yuklab olişlar jildidan taşqari uning içki jildari ham qidiriladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="56"/>
@@ -5545,7 +5545,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="378"/>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="404"/>
         <source>Browse</source>
-        <translation>Körib çiqiş</translation>
+        <translation>Keziş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="62"/>
@@ -5649,7 +5649,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="466"/>
         <source>Check &amp;subfolders for blocked mods</source>
-        <translation>Bloklangan modlar uçun &amp;içki papkalarni tekşiriş</translation>
+        <translation type="unfinished">Bloklangan modlar uçun &amp;içki jildlarni tekşiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="473"/>
@@ -5659,7 +5659,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
         <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation>Hozirça bu faqat joriy Minecraft versiyasi bilan mos deb belgilab qöyilmagan modlarni körsatadi.</translation>
+        <translation type="unfinished">Ayni paytda bu faqat hozirgi Minecraft versiyasi bilan mos deb belgilab qöyilmagan modlarni körsatadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="516"/>
@@ -5786,12 +5786,12 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="302"/>
         <source>&amp;Mods (Quick Access):</source>
-        <translation>&amp;modlar (tezkor kiriş):</translation>
+        <translation>&amp;Modlar (tez kiriş):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="414"/>
         <source>Additional Instance Folders</source>
-        <translation>Qöşimça nusxa papkalari</translation>
+        <translation>Qöşimça nusxa jildlari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="476"/>
@@ -5901,7 +5901,7 @@ Grant access to the folder via Flatseal to keep using it after restart</source>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="139"/>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="144"/>
         <source>Duplicate directory</source>
-        <translation>Dublikat direktoriya</translation>
+        <translation type="unfinished">Katalog dublikati</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="139"/>
@@ -6269,7 +6269,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="90"/>
         <source>Copy the whole log into the clipboard</source>
-        <translation>Butun logni buferga nusxa oling</translation>
+        <translation>Butun jurnalni buferga nusxa oliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="93"/>
@@ -6279,7 +6279,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="100"/>
         <source>Upload the log to the paste service configured in preferences</source>
-        <translation type="unfinished">Logni sozlamalarda sozlangan paste xizmatiga yuklab qöying</translation>
+        <translation type="unfinished">Jurnalni sozlamalarda sozlangan paste xizmatiga yuklab qöying</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="103"/>
@@ -6314,7 +6314,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="144"/>
         <source>Bottom</source>
-        <translation>Past</translation>
+        <translation>Eng past</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.cpp" line="247"/>
@@ -6536,7 +6536,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/dialogs/MSALoginDialog.cpp" line="225"/>
         <source>Open %1 or scan the QR and enter the above code if needed.</source>
-        <translation>%1 o ni oçing yoki QR kodni skaner qiling va kerak bölsa yuqoridagi kodni kiriting.</translation>
+        <translation>%1 manzilini oçing yoki QR kodni skanerlang va kerak bölsa, yuqoridagi kodni kiriting.</translation>
     </message>
 </context>
 <context>
@@ -6636,7 +6636,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="609"/>
         <source>Open the bug tracker to report a bug with %1.</source>
-        <translation>%1 bilan boğliq xatolik haqida xabar beriş uçun bug trackerʼni oçing.</translation>
+        <translation>%1 bilan boğliq xatolik haqida xabar beriş uçun xatoliklar trekerini oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="642"/>
@@ -6731,7 +6731,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="538"/>
         <source>Open the instances folder in a file browser.</source>
-        <translation>Fayl brauzerida nusxalar jildini oçiş.</translation>
+        <translation>Nusxalar jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <source>Launcher &amp;Root</source>
@@ -6749,7 +6749,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="571"/>
         <source>Open the skins folder in a file browser.</source>
-        <translation>Fayl brauzerida skinlar jildini oçiş.</translation>
+        <translation>Skinlar jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <source>Instance Icons</source>
@@ -6758,7 +6758,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="582"/>
         <source>Open the instance icons folder in a file browser.</source>
-        <translation>Fayl brauzerida nusxa ikonkalari jildini oçiş.</translation>
+        <translation>Nusxa ikonkalari jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <source>Logs</source>
@@ -6767,7 +6767,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="593"/>
         <source>Open the logs folder in a file browser.</source>
-        <translation>Fayl brauzerida jurnallar jildini oçiş.</translation>
+        <translation>Jurnallar jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="664"/>
@@ -6804,7 +6804,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="741"/>
         <source>Open the widget themes folder in a file browser.</source>
-        <translation>Fayl brauzerida vidjet temalari jildini oçiş.</translation>
+        <translation>Vidjet temalari jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <source>I&amp;con Theme</source>
@@ -6813,7 +6813,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="752"/>
         <source>Open the icon theme folder in a file browser.</source>
-        <translation>Fayl brauzerida ikonka temasi jildini oçiş.</translation>
+        <translation>Ikonka temasi jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <source>Cat Packs</source>
@@ -6822,7 +6822,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="763"/>
         <source>Open the cat packs folder in a file browser.</source>
-        <translation>Fayl brauzerida muşuk töplamlari jildini oçiş.</translation>
+        <translation>Muşuk töplamlari jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <source>Java</source>
@@ -6832,7 +6832,7 @@ Sabab:
         <location filename="src/launcher/ui/MainWindow.ui" line="774"/>
         <source>Open the Java folder in a file browser. Only available if the built-in Java downloader is used.</source>
         <oldsource>Open the java folder in a file browser. Only available if the built-in Java downloader is used.</oldsource>
-        <translation>Fayl brauzerida Java jildini oçing. Faqat içki Java yuklab oluvçisi işlatilganda mavjud.</translation>
+        <translation>Java jildini fayl menejerida oçiş. Faqat içki Java yuklab oluvçisi işlatilganda mavjud.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="628"/>
@@ -6932,17 +6932,17 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="549"/>
         <source>Open the launcher&apos;s root folder in a file browser.</source>
-        <translation>Fayl brauzerida launçerning ildiz jildini oçing.</translation>
+        <translation>Launçerning ildiz jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="557"/>
         <source>&amp;Mods (Quick Access)</source>
-        <translation>&amp;Modlar (tezkor kiriş)</translation>
+        <translation>&amp;Modlar (tez kiriş)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="560"/>
         <source>Open the mods folder in a file browser.</source>
-        <translation>Modlar jildini fayl brauzerida oçiş.</translation>
+        <translation>Modlar jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="579"/>
@@ -6962,7 +6962,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="631"/>
         <source>Open %1 Matrix space.</source>
-        <translation>%1 Matrix makonini oçing.</translation>
+        <translation>%1 Matrix maydonini oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="689"/>
@@ -6997,7 +6997,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="785"/>
         <source>Open the template folder in a file browser.</source>
-        <translation>Şablon jildini fayl brauzerida oçiş.</translation>
+        <translation>Şablon jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="793"/>
@@ -7007,7 +7007,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="796"/>
         <source>Open the selected instance&apos;s .minecraft folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tanlangan nusxaning “.minecraft” jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="807"/>
@@ -7017,7 +7017,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="810"/>
         <source>Open the instance&apos;s config folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nusxaning sozlamalar jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="821"/>
@@ -7032,7 +7032,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="838"/>
         <source>Open the instance&apos;s mods folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nusxaning modlar jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
@@ -7042,7 +7042,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
         <source>Open the instance&apos;s screenshots folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nusxaning skrinşotlar jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="392"/>
@@ -7140,7 +7140,7 @@ Sabab:
         <location filename="src/launcher/ui/MainWindow.ui" line="417"/>
         <location filename="src/launcher/ui/MainWindow.ui" line="824"/>
         <source>Open the selected instance&apos;s root folder in a file browser.</source>
-        <translation>Fayl brauzerida tanlangan nusxaning ildiz jildini oçing.</translation>
+        <translation>Tanlangan nusxaning ildiz jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="439"/>
@@ -7239,7 +7239,7 @@ Sabab:
 Prism Launcher currently only supports modpack links such as modrinth://modpack/fabulously-optimized.</source>
         <translation>Qöllab-quvvatlanmaydigan Modrinth havolasi.
 
-Prism Launcher hozirda faqat quyidagi formatdagi modlar töplami havolalarini qöllab-quvvatlaydi: modrinth://modpack/fabulously-optimized.</translation>
+Ayni paytda Prism Launcher faqat quyidagi formatdagi modlar töplami havolalarini qöllab-quvvatlaydi: modrinth://modpack/fabulously-optimized.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1031"/>
@@ -7300,7 +7300,7 @@ Iltimos, bu resursni yana örnatişga urinişdan oldin yangi nusxa yarating.</tr
         <location filename="src/launcher/ui/MainWindow.cpp" line="1277"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1325"/>
         <source>Enter a new group name.</source>
-        <translation>Guruhning yangi nomini kiriting.</translation>
+        <translation>Yangi guruhning nomini kiriting.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1289"/>
@@ -7329,7 +7329,7 @@ Iltimos, ularni qölda tiklaş uçun çiqindi qutingizni tekşiring.</translatio
         <location filename="src/launcher/ui/MainWindow.cpp" line="1449"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1702"/>
         <source>This instance is not editable. It may be broken, invalid, or too old. Check logs for details.</source>
-        <translation type="unfinished">Bu nusxani tahrirlab bölmaydi. U buzilgan, yaroqsiz yoki juda eski bölişi mumkin. Tafsilotlar uçun loglarni tekşiring.</translation>
+        <translation>Bu nusxani tahrirlab bölmaydi. U buzilgan, yaroqsiz yoki juda eski bölişi mumkin. Tafsilotlar uçun jurnallarni tekşiring.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1565"/>
@@ -7501,7 +7501,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="241"/>
         <source>Open the development blog to read more news about %1.</source>
-        <translation type="unfinished">%1 haqida köproq yangiliklarni öqiş uçun işlab çiqiş blogini oçing.</translation>
+        <translation type="unfinished">%1 haqida köproq yangiliklarni öqiş uçun dasturçi blogini oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="820"/>
@@ -8071,7 +8071,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="310"/>
         <source>Browse</source>
-        <translation>Körib çiqiş</translation>
+        <translation>Keziş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="351"/>
@@ -8081,7 +8081,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="375"/>
         <source>Override &amp;Default Account</source>
-        <translation>&amp;standart akkauntni almaştiriş</translation>
+        <translation>&amp;Birlamçi akkauntni almaştiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="420"/>
@@ -9055,12 +9055,12 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthCheckUpdate.cpp" line="224"/>
         <source>No valid version found for this resource. It&apos;s probably unavailable for the current game version / mod loader.</source>
-        <translation>Uşbu resurs uçun yaroqli versiya topilmadi. Ehtimol, u joriy öyin versiyasi / mod yuklagiçi uçun mavjud emas.</translation>
+        <translation>Uşbu resurs uçun yaroqli versiya topilmadi. Ehtimol, u hozirgi öyin versiyasi / mod yuklagiçi uçun mavjud emas.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthCheckUpdate.cpp" line="227"/>
         <source>No valid version found for this resource. It&apos;s probably unavailable for the current game version.</source>
-        <translation>Uşbu resurs uçun yaroqli versiya topilmadi. Ehtimol, u joriy öyin versiyasi uçun mavjud emas.</translation>
+        <translation>Uşbu resurs uçun yaroqli versiya topilmadi. Ehtimol, u hozirgi öyin versiyasi uçun mavjud emas.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthCheckUpdate.cpp" line="94"/>
@@ -9262,7 +9262,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="265"/>
         <source>Donate information: </source>
-        <translation>Donat maʼlumoti: </translation>
+        <translation>Donat qiliş haqida maʼlumot: </translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="278"/>
@@ -9720,7 +9720,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="58"/>
         <source>&amp;Bottom</source>
-        <translation>&amp;pastga</translation>
+        <translation>&amp;Eng past</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="101"/>
@@ -9770,7 +9770,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="178"/>
         <source>Upload the log to the paste service configured in preferences</source>
-        <translation>Logni sozlamalarda belgilangan paste xizmatiga yuklab qöyiş</translation>
+        <translation>Jurnalni sozlamalarda belgilangan “paste” xizmatiga yuklab qöyiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="181"/>
@@ -9862,7 +9862,7 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="88"/>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="315"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
-        <translation>Log uzunligi %1 ta qatordan oşib ketgani uçun bu logni körsatib bölmaydi.</translation>
+        <translation>Jurnal uzunligi %1 ta qatordan oşib ketgani uçun bu logni körsatib bölmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="184"/>
@@ -10198,7 +10198,7 @@ StdErr: %2</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="89"/>
         <source>Use a custom path as application root (use &apos;.&apos; for current directory).</source>
-        <translation>Ilova ildizi sifatida maxsus yölni işlating (joriy katalog uçun &apos;.&apos; dan foydalaning).</translation>
+        <translation type="unfinished">Ilova ildizi sifatida maxsus yölni işlating (joriy katalog uçun &apos;.&apos; dan foydalaning).</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="89"/>
@@ -10743,7 +10743,7 @@ HTTP holati: %2</translation>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="97"/>
         <source>&amp;Address and Port</source>
         <oldsource>Address and Port</oldsource>
-        <translation>&amp;Adres va port</translation>
+        <translation>&amp;Manzil va port</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="154"/>
@@ -11000,7 +11000,7 @@ Qisqartiriş bilan davom etilsinmi?</translation>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="152"/>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="157"/>
         <source>Failed to upload logs!</source>
-        <translation>Loglarni yuklab qöyib bölmadi!</translation>
+        <translation>Jurnallarni yuklab qöyib bölmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="262"/>
@@ -11770,7 +11770,7 @@ Xatolik xabari: %3</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPack.cpp" line="241"/>
         <source>Unrecognized</source>
-        <translation>Tanib bölmadi</translation>
+        <translation>Aniqlab bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/DataPackPage.cpp" line="25"/>
@@ -12879,7 +12879,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="85"/>
         <source>View Folder</source>
-        <translation>Jildni köriş</translation>
+        <translation>Jildni öçiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="343"/>
@@ -13085,7 +13085,7 @@ Işonçingiz komilmi?</translation>
 Currently installed version: %1</source>
         <translation>Örnatiş uçun versiya tanlang.
 
-Hozirda örnatilgan versiya: %1</translation>
+Hozirgi örnatilgan versiya: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/UpdaterDialogs.cpp" line="60"/>
@@ -13116,7 +13116,7 @@ Hozirda örnatilgan versiya: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.cpp" line="300"/>
         <source>Address</source>
-        <translation>Adres</translation>
+        <translation>Manzil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.cpp" line="302"/>
@@ -13134,7 +13134,7 @@ Hozirda örnatilgan versiya: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="88"/>
         <source>Address</source>
-        <translation>Adres</translation>
+        <translation>Manzil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="101"/>
@@ -13174,12 +13174,12 @@ Hozirda örnatilgan versiya: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="170"/>
         <source>Move Up</source>
-        <translation>Yuqoriga kötariş</translation>
+        <translation>Yuqoriga köçiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="175"/>
         <source>Move Down</source>
-        <translation>Pastga tuşiriş</translation>
+        <translation>Pastga köçiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="180"/>
@@ -13478,7 +13478,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="135"/>
         <source>Reset Skin</source>
-        <translation>Skinni tiklaş</translation>
+        <translation>Skinni asliga qaytariş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="149"/>
@@ -13573,7 +13573,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="318"/>
         <source>Reset skin</source>
-        <translation>Skinni tiklaş</translation>
+        <translation>Skinni asliga qaytariş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="322"/>
@@ -14285,7 +14285,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/widgets/VersionListView.cpp" line="46"/>
         <source>No versions are currently available.</source>
-        <translation>Hozirda heç qanday versiya mavjud emas.</translation>
+        <translation>Ayni paytda heç qanday versiya mavjud emas.</translation>
     </message>
 </context>
 <context>
@@ -14368,7 +14368,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="128"/>
         <source>Move Up</source>
-        <translation>Yuqoriga kötariş</translation>
+        <translation>Yuqoriga köçiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="131"/>
@@ -14378,7 +14378,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="136"/>
         <source>Move Down</source>
-        <translation>Pastga tuşiriş</translation>
+        <translation>Pastga köçiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="139"/>
@@ -14570,7 +14570,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="311"/>
         <source>Some components could not be imported. Check logs for details</source>
-        <translation>Baʼzi komponentlarni import qilib bölmadi. Tafsilotlar uçun loglarni tekşiring</translation>
+        <translation>Baʼzi komponentlarni import qilib bölmadi. Tafsilotlar uçun jurnallarni tekşiring</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="320"/>
@@ -14585,7 +14585,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="372"/>
         <source>No intermediary mappings versions are currently available.</source>
-        <translation>Hozirda heç qanday oraliq mapping versiyalari mavjud emas.</translation>
+        <translation>Ayni paytda heç qanday “intermediary mappings” versiyalari mavjud emas.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="373"/>
@@ -14915,12 +14915,12 @@ Kanonik yöl: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="114"/>
         <source>Rename</source>
-        <translation>Qayta nomlaş</translation>
+        <translation>Nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="119"/>
         <source>Copy</source>
-        <translation>Nusxa</translation>
+        <translation>Nusxalaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="124"/>
@@ -14944,12 +14944,12 @@ Kanonik yöl: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="139"/>
         <source>View Folder</source>
-        <translation>Jildni köriş</translation>
+        <translation>Jildni oçiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="144"/>
         <source>Reset Icon</source>
-        <translation>Ikonkani tiklaş</translation>
+        <translation>Ikonkani asliga qaytariş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="147"/>
@@ -15213,7 +15213,7 @@ Iltimos, akkauntingizni %1 ga muvofiq sozlang.</translation>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="151"/>
         <source>This Microsoft account is currently restricted and your guardian has not given you permission to play online. Login to %1 and have your guardian change your permissions.</source>
-        <translation>Bu Microsoft akkaunti hozirda çeklangan va vasiyingiz sizga onlayn öynaşga ruxsat bermagan. %1 ga kiring va vasiyingiz ruxsatlaringizni özgartirsin.</translation>
+        <translation>Bu Microsoft akkaunti ayni paytda çeklangan va vasiyingiz sizga onlayn öynaşga ruxsat bermagan. %1ʼga kiring va vasiyingizdan ruxsatlaringizni özgartirişini sörang.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="158"/>
