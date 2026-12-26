@@ -163,7 +163,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="109"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
-        <translation>Özgartirilgan kutubxonalar uçun yoki boşqa özgartirilgan narsalar uçun bunga uçinçi tomon metadata serverini kiritişingiz mumkin.</translation>
+        <translation type="unfinished">Özgartirilgan kutubxonalar uçun yoki boşqa özgartirilgan narsalar uçun bunga uçinçi tomon metamaʼlumotlar serverini kiritişingiz mumkin.</translation>
     </message>
     <message>
         <source>Enter a custom URL for meta here.</source>
@@ -205,12 +205,12 @@
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1052"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1078"/>
         <source>Failed to get local metadata index for %1</source>
-        <translation type="unfinished">%1 uçun lokal metadata indeksini olib bölmadi</translation>
+        <translation type="unfinished">%1 uçun lokal metamaʼlumotlar indeksini olib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="147"/>
         <source>Failed to get local metadata index for &apos;%1&apos; v%2</source>
-        <translation type="unfinished">&apos;%1&apos; v%2 uçun lokal metadata indeksini olib bölmadi</translation>
+        <translation type="unfinished">&apos;%1&apos; v%2 uçun lokal metamaʼlumotlar indeksini olib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="136"/>
