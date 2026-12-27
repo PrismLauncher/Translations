@@ -172,7 +172,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="317"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Eslatma: buni faqat şaxsiy maʼlumotlarga kiriş uçun sozlaşingiz kerak. Qöşimça maʼlumot oliş uçun &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;hujjatlarni&lt;/a&gt; öqing.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Eslatma: buni faqat şaxsiy maʼlumotlarga kiriş uçun sozlaşingiz kerak. Qöşimça maʼlumot oliş uçun &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;dokumentatsiyani&lt;/a&gt; öqing.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&amp;CurseForge Core API</source>
@@ -181,7 +181,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="375"/>
         <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
-        <translation>Eʼtibor bering: agar CurseForge işlayotgan bölsa, buni özgartişingiz şart emas bölsa kerak.</translation>
+        <translation>Eslatma: agar CurseForge allaqaçon işlayotgan bölsa, buni sozlaşingiz şart emas.</translation>
     </message>
     <message>
         <source>Enter a custom API Key for CurseForge here.</source>
@@ -8024,7 +8024,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="634"/>
         <source>Use system installation of GLFW</source>
-        <translation>GLFWʼning tizim örnatmasidan foydalaniş</translation>
+        <translation>Tizimga örnatilgan GLFWʼdan foydalaniş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="85"/>
