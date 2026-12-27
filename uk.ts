@@ -1458,12 +1458,12 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="148"/>
         <source>Automatic Java updates are enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Увімкнено автоматичні оновлення Java</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="156"/>
         <source>Unable to check for Java updates: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдалося перевірити оновлення Java: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="178"/>
@@ -1478,12 +1478,12 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="220"/>
         <source>Unable to determine hash of current Java installation. Updating to latest</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдалося визначити хеш поточної інсталяції Java. Оновлення до останньої версії</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="222"/>
         <source>Updating to the latest build of Java version %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Оновлення до останньої збірки Java версії %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="236"/>
@@ -2324,7 +2324,7 @@ Some versions of Minecraft may not launch.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="171"/>
         <source>No versions are currently available for Minecraft %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не доступно жодної версії для Minecraft %1</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="183"/>
@@ -3462,10 +3462,19 @@ Are you sure?</source>
 These items will be sent to your %1 if possible - if not they will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Ви збираєтеся видалити %n елемент.
+За можливості ці елементи буде надіслано до %1 - інакше їх буде видалено назавжди!
+
+Ви впевнені?</numerusform>
+            <numerusform>Ви збираэтеся видалити %n елементи.
+За можливості ці елементи будуть надіслані до %1 - інакше їх буде видалено назавжди!
+
+Ви впевнені?</numerusform>
+            <numerusform>Ви збираєтеся видалити %n елементів.
+За можливості ці елементи будуь надіслані до %1 - інакше їх буде видалено назавжди!
+
+Ви впевнені?</numerusform>
         </translation>
     </message>
     <message>
@@ -3474,7 +3483,10 @@ Are you sure?</source>
 This folder will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Ви збираєтеся видалити папку &quot;%1&quot;.
+За можливості ця папка буде надіслана до %2- інакше вона буде видалена назаважди!
+
+Ви впевнені?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="289"/>
@@ -3496,10 +3508,10 @@ Are you sure you want to do this?</source>
     <message numerus="yes">
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="408"/>
         <source>%n items selected</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Обрано %n предмет</numerusform>
+            <numerusform>Обрано %n предмети</numerusform>
+            <numerusform>Обрано %n предметів</numerusform>
         </translation>
     </message>
     <message numerus="yes">
