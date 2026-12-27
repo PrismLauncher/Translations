@@ -1748,7 +1748,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="182"/>
         <source>Copy screenshots</source>
-        <translation>Skrinşotlarni nusxalaş</translation>
+        <translation>Ekran tasvirlarini nusxalaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.cpp" line="74"/>
@@ -7057,12 +7057,12 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
         <source>Screenshots</source>
-        <translation>Skrinşotlar</translation>
+        <translation>Ekran tasvirlari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
         <source>Open the instance&apos;s screenshots folder in a file browser.</source>
-        <translation>Profilning skrinşotlar jildini fayl menejerida oçiş.</translation>
+        <translation>Profilning ekran tasvirlari jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="392"/>
@@ -12927,7 +12927,7 @@ Işonçingiz komilmi?</translation>
 You should double-check for personal information.
 
 Are you sure?</source>
-        <translation type="unfinished">Siz %1 s ta skrinşotni %2 ga yuklab qöymoqçisiz.
+        <translation type="unfinished">Siz %1 ta ekran tasvirini %2ʼga yuklab qöymoqçisiz.
 Şaxsiy maʼlumotlar bor-yöqligini yana bir bor tekşiring.
 
 Işonçingiz komilmi?</translation>
@@ -12938,7 +12938,7 @@ Işonçingiz komilmi?</translation>
 You should double-check for personal information.
 
 Are you sure?</source>
-        <translation type="unfinished">Siz tanlangan skrinşotni %1 ga yuklab qöymoqçisiz.
+        <translation type="unfinished">Siz tanlangan ekran tasvirini %1ʼga yuklab qöymoqçisiz.
 Şaxsiy maʼlumotlar bor-yöqligini yana bir bor tekşiring.
 
 Işonçingiz komilmi?</translation>
@@ -12953,7 +12953,7 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="480"/>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="486"/>
         <source>Failed to upload screenshots!</source>
-        <translation>Skrinşotlarni yuklab qöyib bölmadi!</translation>
+        <translation>Ekran tasvirlarini yuklab qöyib bölmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="486"/>
@@ -12967,12 +12967,12 @@ These screenshots will be sent to your %1 if possible - if not they will be perm
 
 Are you sure?</source>
         <translation>
-            <numerusform>Siz %n ta skrinşotni öçirib taşlamoqçisiz.
-Agar imkoni bölsa, uşbu skrinşotlar %1ʼga yuboriladi; aks holda, ular butunlay öçirib taşlanadi!
+            <numerusform>Siz %n ta ekran tasvirini öçirib taşlamoqçisiz.
+Agar imkoni bölsa, uşbu ekran tasviri %1ʼga yuboriladi; aks holda, ular butunlay öçirib taşlanadi!
 
 Işonçingiz komilmi?</numerusform>
-            <numerusform>Siz %n ta skrinşotni öçirib taşlamoqçisiz.
-Agar imkoni bölsa, uşbu skrinşotlar %1ʼga yuboriladi; aks holda, ular butunlay öçirib taşlanadi!
+            <numerusform>Siz %n ta ekran tasvirini öçirib taşlamoqçisiz.
+Agar imkoni bölsa, uşbu ekran tasvirlari %1ʼga yuboriladi; aks holda, ular butunlay öçirib taşlanadi!
 
 Işonçingiz komilmi?</numerusform>
         </translation>
@@ -12983,8 +12983,8 @@ Işonçingiz komilmi?</numerusform>
 This screenshot will be sent to your %2 if possible - if not it will be permanently deleted!
 
 Are you sure?</source>
-        <translation>Siz tanlangan skrinşotni öçirib taşlamoqçisiz.
-Agar imkoni bölsa, uşbu skrinşot %2ʼga yuboriladi; aks holda, u butunlay öçirib taşlanadi!
+        <translation>Siz tanlangan ekran tasvirini öçirib taşlamoqçisiz.
+Agar imkoni bölsa, uşbu ekran tasviri %2ʼga yuboriladi; aks holda, u butunlay öçirib taşlanadi!
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -13009,7 +13009,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="456"/>
         <source>The &lt;a href=&quot;%1&quot;&gt;link  to the uploaded screenshot&lt;/a&gt; has been placed in your clipboard.</source>
-        <translation type="unfinished">Yuklab qöyilgan skrinşotga &lt;a href=&quot;%1&quot;&gt;havola&lt;/a&gt; vaqtinçalik xotirangizga joylandi.</translation>
+        <translation>Yuklab qöyilgan ekran tasviriga &lt;a href=&quot;%1&quot;&gt;havola&lt;/a&gt; buferga nusxalandi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="494"/>
@@ -13031,12 +13031,12 @@ Işonçingiz komilmi?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>
-            <numerusform>Siz %n ta skrinşotni öçirib taşlamoqçisiz.
+        <translation type="unfinished">
+            <numerusform>Siz %n ta ekran tasvirini öçirib taşlamoqçisiz.
 Bu amalni ortga qaytarib bölmasligi mumkin va ular jilddan butunlay yöqoladi.
 
 Işonçingiz komilmi?</numerusform>
-            <numerusform>Siz %n ta skrinşotni öçirib taşlamoqçisiz.
+            <numerusform>Siz %n ta ekran tasvirini öçirib taşlamoqçisiz.
 Bu amalni ortga qaytarib bölmasligi mumkin va ular jilddan butunlay yöqoladi.
 
 Işonçingiz komilmi?</numerusform>
@@ -13047,7 +13047,7 @@ Işonçingiz komilmi?</numerusform>
 This may be permanent and it will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="unfinished">Siz tanlangan skrinşotni öçirib taşlamoqçisiz.
+        <translation type="unfinished">Siz tanlangan ekran tasvirini öçirib taşlamoqçisiz.
 Bu qaytarib bölmas bölişi mumkin va u jilddan yöqoladi.
 
 Işonçingiz komilmi?</translation>
@@ -13060,7 +13060,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.h" line="65"/>
         <source>Screenshots</source>
-        <translation>Skrinşotlar</translation>
+        <translation>Ekran tasvirlari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="90"/>
