@@ -1446,7 +1446,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/ChooseOfflineNameDialog.ui" line="43"/>
         <source>Allow invalid usernames</source>
-        <translation>Yaroqsiz foydalanuvçi nomlariga ruxsat bering</translation>
+        <translation>Yaroqsiz foydalanuvçi nomlariga ruxsat beriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ChooseOfflineNameDialog.cpp" line="33"/>
@@ -1642,7 +1642,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="175"/>
         <source>Copy saves</source>
-        <translation>Saqlaşlarni nusxalaş</translation>
+        <translation>Saqlamalarni nusxalaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="218"/>
@@ -1677,12 +1677,12 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="288"/>
         <source>If &quot;copy saves&quot; is selected world save data will be copied instead of linked and thus not shared between instances.</source>
-        <translation type="unfinished">Agar “nusxa köçirişni saqlaydi” tanlansa, olamni saqlaş maʼlumotlari boğlangan örniga nusxalanadi va şuning uçun profillar örtasida taqsimlanmaydi.</translation>
+        <translation>Agar “Saqlamalarni nusxalaş” tanlansa, olamning saqlangan maʼlumotlari boğlanmaydi, balki nusxalanadi; şu sababli ular profillar örtasida umumiy bölmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="291"/>
         <source>Don&apos;t link saves</source>
-        <translation>Saqlaşlarni boğlamang</translation>
+        <translation>Saqlamalar boğlanmasin</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="304"/>
@@ -1708,7 +1708,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="329"/>
         <source>CoW (Copy-on-Write) Options</source>
-        <translation>CoW (Copy-on-Write) parametrlari</translation>
+        <translation>Yoziş vaqtida nusxalaş (Copy-on-Write) parametrlari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="338"/>
@@ -1753,7 +1753,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.cpp" line="74"/>
         <source>No group</source>
-        <translation>Guruh yöq</translation>
+        <translation>Guruhsiz</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.cpp" line="96"/>
@@ -9565,7 +9565,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="107"/>
         <source>No group</source>
-        <translation>Guruh yöq</translation>
+        <translation>Guruhsiz</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="120"/>
@@ -10291,7 +10291,7 @@ StdErr: %2</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="102"/>
         <source>Allow the updater to downgrade to previous versions.</source>
-        <translation>Yangilagiçga oldingi versiyalarga tuşirişga ruxsat bering.</translation>
+        <translation>Yangilagiçga avvalgi versiyalarga qaytişga ruxsat beriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="187"/>
@@ -11251,14 +11251,14 @@ ESLATMA: yangilaşdan oldin muhim profil maʼlumotlaringizning zaxira profilsini
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="104"/>
         <source>Delete Existing Save Files</source>
-        <translation>Mavjud saqlaş fayllarini öçirib taşlaş</translation>
+        <translation>Mavjud saqlama fayllarini öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="105"/>
         <source>An earlier version of this mod pack installed save files.
 Would you like to remove those existing saves as part of this update?</source>
-        <translation type="unfinished">Uşbu modlar töplamining oldingi versiyasi örnatma saqlaş fayllarini örnatgan.
-Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni öçirib taşlamoqçimisiz?</translation>
+        <translation>Uşbu modlar töplamining oldingi versiyasi saqlama fayllarini örnatgan.
+Uşbu yangilaniş doirasida mavjud saqlamalarni ham öçirib taşlaşni xohlaysizmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/themes/ThemeManager.cpp" line="319"/>
@@ -11311,7 +11311,7 @@ Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni öçirib taşlamoq�
     <message>
         <location filename="src/launcher/modplatform/ResourceType.cpp" line="29"/>
         <source>world save</source>
-        <translation type="unfinished">olam saqlovi</translation>
+        <translation>olam saqlamasi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ResourceType.cpp" line="30"/>
