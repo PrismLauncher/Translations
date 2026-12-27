@@ -13,7 +13,7 @@
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="50"/>
         <source>Paste Service &amp;Type</source>
         <oldsource>Paste Service Type</oldsource>
-        <translation>Matn almaşiş servis &amp;turi</translation>
+        <translation>Matn ulaşiş servis &amp;turi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="70"/>
@@ -143,12 +143,12 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="201"/>
         <source>User Agent</source>
-        <translation>User Agent</translation>
+        <translation>Foydalanuvçi agenti</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="214"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
-        <translation>Boşqaça User Agentni şu yerga kiriting. Maxsus bölgan $LAUNCHER_VER ning örniga launçerning versiyasi joylanadi.</translation>
+        <translation>Bu yerga maxsus foydalanuvçi agentini kiriting. $LAUNCHER_VER maxsus satri launcher versiyasi bilan almaştiriladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="103"/>
@@ -163,7 +163,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="109"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
-        <translation type="unfinished">Özgartirilgan kutubxonalar uçun yoki boşqa özgartirilgan narsalar uçun bunga uçinçi tomon metamaʼlumotlar serverini kiritişingiz mumkin.</translation>
+        <translation>Tuzatilgan kutubxonalar yoki boşqa maxsus yeçimlardan foydalaniş uçun buni uçinçi tomon metamaʼlumotlar serveriga sozlaşingiz mumkin.</translation>
     </message>
     <message>
         <source>Enter a custom URL for meta here.</source>
@@ -6299,7 +6299,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="100"/>
         <source>Upload the log to the paste service configured in preferences</source>
-        <translation>Jurnalni sozlamalarda belgilangan matn almaşiş servisiga yuklab qöyiş</translation>
+        <translation>Jurnalni sozlamalarda belgilangan matn ulaşiş servisiga yuklab qöyiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="103"/>
@@ -9795,7 +9795,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="178"/>
         <source>Upload the log to the paste service configured in preferences</source>
-        <translation>Jurnalni sozlamalarda belgilangan matn almaşiş servisiga yuklab qöyiş</translation>
+        <translation>Jurnalni sozlamalarda belgilangan matn ulaşiş servisiga yuklab qöyiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="181"/>
