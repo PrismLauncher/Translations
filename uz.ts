@@ -373,7 +373,7 @@
     <message>
         <location filename="src/launcher/ui/dialogs/AboutDialog.ui" line="116"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A custom launcher that makes managing Minecraft easier by allowing you to have multiple instances of Minecraft at once.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Minecraftʼni boşqariş oson bölişi uçun bir vaqtda bir neçta Minecraft nusxasini saqlay oladigan maxsus launçer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Minecraftʼni boşqariş oson bölişi uçun bir vaqtda bir neçta Minecraft profilsini saqlay oladigan maxsus launçer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/AboutDialog.ui" line="173"/>
@@ -1364,7 +1364,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.ui" line="45"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your configured global mods folder and default downloads folder are automatically checked for the downloaded mods and they will be copied to the instance if found.&lt;/p&gt;&lt;p&gt;Optionally, you may drag and drop the downloaded mods onto this dialog or add a folder to watch if you did not download the mods to a default location.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Click &apos;Open Missing&apos; to open all the download links in the browser. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sizning konfiguratsiya qilingan global mod jildi va standart yuklab olişlar jildi yuklab olingan modlar uçun avtomatik tekşiriladi va ular topilsa, nusxaga köçiriladi.&lt;/p&gt;&lt;p&gt;Ixtiyoriy ravişda, yuklab olingan modlarni uşbu dialog oynasiga sudrab olib taşlaşingiz yoki modlarni birlamçi joyga yuklab olmagan bölsangiz, tomoşa qiliş uçun jild qöşişingiz mumkin.&lt;/p&gt;&lt;0-web style=&quot;: fontweight;&quot;: Brauzerda barça yuklab oliş havolalarini oçiş uçun &quot;Oçiş yöqolgan&quot;. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sizning konfiguratsiya qilingan global mod jildi va standart yuklab olişlar jildi yuklab olingan modlar uçun avtomatik tekşiriladi va ular topilsa, profilga köçiriladi.&lt;/p&gt;&lt;p&gt;Ixtiyoriy ravişda, yuklab olingan modlarni uşbu dialog oynasiga sudrab olib taşlaşingiz yoki modlarni birlamçi joyga yuklab olmagan bölsangiz, tomoşa qiliş uçun jild qöşişingiz mumkin.&lt;/p&gt;&lt;0-web style=&quot;: fontweight;&quot;: Brauzerda barça yuklab oliş havolalarini oçiş uçun &quot;Oçiş yöqolgan&quot;. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.ui" line="59"/>
@@ -1522,12 +1522,12 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="502"/>
         <source>Instance has conflicting dependencies.</source>
-        <translation>Nusxada qarama-qarşi boğliqliklar mavjud.</translation>
+        <translation>Profilda qarama-qarşi boğliqliklar mavjud.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="508"/>
         <source>Instance has unresolved dependencies while loading/checking for launch.</source>
-        <translation>Yuklaş/boşlaş uçun tekşiriş paytida nusxada hal qilinmagan boğliqliklar mavjud.</translation>
+        <translation>Yuklaş/boşlaş uçun tekşiriş paytida profilda hal qilinmagan boğliqliklar mavjud.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="808"/>
@@ -1597,7 +1597,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="17"/>
         <source>Copy Instance</source>
-        <translation>Nusxadan nusxa oliş</translation>
+        <translation>Profilni nusxalaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="74"/>
@@ -1622,7 +1622,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="118"/>
         <source>Instance Copy Options</source>
-        <translation>Nusxani nusxalaş opsiyalari</translation>
+        <translation>Profilni nusxalaş parametrlari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="134"/>
@@ -1632,7 +1632,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="151"/>
         <source>Copy the in-game options like FOV, max framerate, etc.</source>
-        <translation>FOV, maksimal kadr tezligi va h.k. kabi öyin içidagi parametrlardan nusxa köçiring.</translation>
+        <translation>FOV, maksimal kadr tezligi va hk. kabi öyin içidagi parametrlarni nusxalaş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="154"/>
@@ -1647,12 +1647,12 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="218"/>
         <source>Advanced Copy Options</source>
-        <translation>Kengaytirilgan nusxa köçiriş parametrlari</translation>
+        <translation>Kengaytirilgan nusxalaş parametrlari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="230"/>
         <source>Use symbolic or hard links instead of copying files.</source>
-        <translation>Fayllarni nusxalaş örniga simvolik yoki qattiq havolalardan foydalaning.</translation>
+        <translation>Fayllarni nusxalaş örniga simvolik yoki qattiq havolalardan foydalaniş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="233"/>
@@ -1677,7 +1677,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="288"/>
         <source>If &quot;copy saves&quot; is selected world save data will be copied instead of linked and thus not shared between instances.</source>
-        <translation>Agar &quot;nusxa köçirişni saqlaydi&quot; tanlansa, olamni saqlaş maʼlumotlari boğlangan örniga nusxalanadi va şuning uçun nusxalar örtasida taqsimlanmaydi.</translation>
+        <translation type="unfinished">Agar “nusxa köçirişni saqlaydi” tanlansa, olamni saqlaş maʼlumotlari boğlangan örniga nusxalanadi va şuning uçun profillar örtasida taqsimlanmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="291"/>
@@ -1718,7 +1718,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="341"/>
         <source>Clone instead of copying</source>
-        <translation>Nusxa köçiriş örniga klonlaş</translation>
+        <translation>Nusxalaş örniga klonlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="367"/>
@@ -1820,7 +1820,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="17"/>
         <source>Create Instance Shortcut</source>
-        <translation>Nusxa uçun tezkor klavişa yaratiş</translation>
+        <translation>Profil uçun tezkor klavişa yaratiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="44"/>
@@ -1876,7 +1876,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="200"/>
         <source>Note: If a shortcut is moved after creation, it won&apos;t be deleted when deleting the instance.</source>
-        <translation>Eslatma: Agar yorliq yaratilgandan söng boşqa joyga köçirilsa, nusxa öçirib taşlanganda uşbu yorliq öçirib taşlanmaydi.</translation>
+        <translation>Eslatma: Agar yorliq yaratilgandan söng boşqa joyga köçirilsa, profil öçirib taşlanganda uşbu yorliq öçirib taşlanmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="207"/>
@@ -1921,7 +1921,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.cpp" line="195"/>
         <source>instance</source>
-        <translation>nusxa</translation>
+        <translation>profil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.cpp" line="199"/>
@@ -1959,7 +1959,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="157"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-load command runs before the instance&apos;s metadata is loaded, pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;All will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Oldindan yuklaş buyruği nusxa metamaʼlumotlari yuklanişidan oldin işga tuşadi, oldindan işga tuşiriş buyruği nusxa işga tuşişidan oldin işga tuşadi va çiqişdan keyingi buyruq u çiqqandan keyin işga tuşadi.&lt;/p&gt;&lt;p&gt;Barçasi launçerning işçi jildida qöşimça muhit özgaruvçilari bilan işga tuşiriladi:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - nusxa nomi&lt;/li&gt;&lt;li&gt;$INST_ID - nusxa IDsi (uning jild nomi)&lt;/li&gt;&lt;li&gt;$INST_DIR - nusxaning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraftʼning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_JAVA - işga tuşiriş uçun işlatiladigan Java binari&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - işga tuşiriş uçun işlatiladigan buyruq qatori parametrlari (ogohlantiriş: argumentlarda böş joylar bölsa, töğri işlamaydi)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Örovçi buyruq qöşimça örovçi dastur (masalan, Linuxʼda &apos;optirun&apos;) orqali işga tuşirişga imkon beradi.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Oldindan yuklaş buyruği profil metamaʼlumotlari yuklanişidan oldin işga tuşadi, oldindan işga tuşiriş buyruği profil işga tuşişidan oldin işga tuşadi va çiqişdan keyingi buyruq u çiqqandan keyin işga tuşadi.&lt;/p&gt;&lt;p&gt;Barçasi launçerning işçi jildida qöşimça muhit özgaruvçilari bilan işga tuşiriladi:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - profil nomi&lt;/li&gt;&lt;li&gt;$INST_ID - profil IDsi (uning jild nomi)&lt;/li&gt;&lt;li&gt;$INST_DIR - profilning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraftʼning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_JAVA - işga tuşiriş uçun işlatiladigan Java binari&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - işga tuşiriş uçun işlatiladigan buyruq qatori parametrlari (ogohlantiriş: argumentlarda böş joylar bölsa, töğri işlamaydi)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Örovçi buyruq qöşimça örovçi dastur (masalan, Linuxʼda &apos;optirun&apos;) orqali işga tuşirişga imkon beradi.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="54"/>
@@ -2396,7 +2396,7 @@ Maximum allocated: %1 MiB
 Free: %2 MiB (out of %3 MiB total)
 
 Launch anyway? This may cause slowdowns in the game and your system.</source>
-        <translation>Hozirgi xotira sozlamalari bilan uşbu nusxani işga tuşiriş uçun böş operativ xotira yetarli bölmasligi mumkin.
+        <translation>Hozirgi xotira sozlamalari bilan uşbu profilni işga tuşiriş uçun böş operativ xotira yetarli bölmasligi mumkin.
 
 Maksimal ajratilgan xotira: %1 MiB
 Böş xotira: %2 MiB (jami %3 MiBdan)
@@ -2406,7 +2406,7 @@ Baribir işga tuşirilsinmi? Bu öyin va tizimning sekinlaşişiga olib kelişi 
     <message>
         <location filename="src/launcher/minecraft/launch/EnsureAvailableMemory.cpp" line="99"/>
         <source>Not enough RAM available to launch this instance</source>
-        <translation>Uşbu nusxani işga tuşiriş uçun RAM yetarli emas</translation>
+        <translation>Uşbu profilni işga tuşiriş uçun RAM yetarli emas</translation>
     </message>
 </context>
 <context>
@@ -2448,7 +2448,7 @@ Baribir işga tuşirilsinmi? Bu öyin va tizimning sekinlaşişiga olib kelişi 
         <source>
 This instance cannot be launched because some libraries are missing or have not been downloaded yet. Please try again in online mode with a working Internet connection</source>
         <translation>
-Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali yuklab olinmagan. Iltimos, işlaydigan Internet aloqasi bilan onlayn rejimda qayta urinib köring</translation>
+Bu profilni işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali yuklab olinmagan. Iltimos, işlaydigan Internet aloqasi bilan onlayn rejimda qayta urinib köring</translation>
     </message>
 </context>
 <context>
@@ -2507,7 +2507,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/dialogs/ExportInstanceDialog.ui" line="14"/>
         <source>Export Instance</source>
-        <translation>Nusxani eksport qiliş</translation>
+        <translation>Profilni eksport qiliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ExportInstanceDialog.cpp" line="91"/>
@@ -2533,7 +2533,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/dialogs/ExportInstanceDialog.cpp" line="149"/>
         <source>Unable to export instance</source>
-        <translation>Nusxani eksport qilib bölmadi</translation>
+        <translation>Profilni eksport qilib bölmadi</translation>
     </message>
     <message>
         <source>Abort</source>
@@ -2755,7 +2755,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/dialogs/ExportToModListDialog.ui" line="212"/>
         <source>This depends on the mods&apos; metadata. To ensure it is available, run an update on the instance. Installing the updates isn&apos;t necessary.</source>
-        <translation>Bu modlarning metamaʼlumotlariga boğliq. Uning mavjudligiga işonç hosil qiliş uçun nusxada yangilanişni işga tuşiring. Yangilanişlarni örnatiş şart emas.</translation>
+        <translation>Bu modlarning metamaʼlumotlariga boğliq. Uning mavjudligiga işonç hosil qiliş uçun profilda yangilanişni işga tuşiring. Yangilanişlarni örnatiş şart emas.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ExportToModListDialog.ui" line="226"/>
@@ -3330,7 +3330,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="234"/>
         <source>Creating the instance...</source>
-        <translation>Nusxa yaratilmoqda...</translation>
+        <translation>Profil yaratilmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="258"/>
@@ -3361,12 +3361,12 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="374"/>
         <source>Copying Blocked Mods...</source>
-        <translation>Bloklangan modlardan nusxa olinmoqda...</translation>
+        <translation>Bloklangan modlar nusxalanmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="395"/>
         <source>Copying Blocked Mods (%1 out of %2 are done)</source>
-        <translation>Bloklangan modlardan nusxa olinmoqda (%2dan %1 ta bajarildi)</translation>
+        <translation>Bloklangan modlar nusxalanoqda (%2dan %1 ta bajarildi)</translation>
     </message>
 </context>
 <context>
@@ -3392,7 +3392,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.ui" line="22"/>
         <source>Note: Many recent FTB modpacks are also available from CurseForge! Also, if your FTB instances are not in the default location, select it using the button next to search.</source>
-        <translation>Eslatma: Köpgina sönggi FTB modlar töplamlari CurseForgeʼda ham mavjud! Bundan taşqari, agar sizning FTB nusxalaringiz standart joyda bölmasa, uni qidiriş yonidagi tugma yordamida tanlang.</translation>
+        <translation>Eslatma: Köpgina sönggi FTB modlar töplamlari CurseForgeʼda ham mavjud! Bundan taşqari, agar sizning FTB profillaringiz standart joyda bölmasa, uni qidiriş yonidagi tugma yordamida tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.ui" line="37"/>
@@ -3403,7 +3403,7 @@ Işonçingiz komilmi?</numerusform>
         <location filename="src/launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.ui" line="47"/>
         <location filename="src/launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.cpp" line="63"/>
         <source>Select FTBApp instances directory</source>
-        <translation>FTBApp nusxalari katalogini tanlang</translation>
+        <translation>FTBApp profillari katalogini tanlang</translation>
     </message>
 </context>
 <context>
@@ -3420,12 +3420,12 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/modplatform/import_ftb/PackInstallTask.cpp" line="33"/>
         <source>Copying files...</source>
-        <translation>Fayllardan nusxa olinmoqda...</translation>
+        <translation>Fayllar nusxalanmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/import_ftb/PackInstallTask.cpp" line="48"/>
         <source>Copying settings...</source>
-        <translation>Sozlamalardan nusxa olinmoqda...</translation>
+        <translation>Sozlamalar nusxalanmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/import_ftb/PackInstallTask.cpp" line="75"/>
@@ -3640,7 +3640,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="668"/>
         <source>The modpack is trying to download a file outside of the instance folder (%1). This is a security risk and isn&apos;t allowed.</source>
-        <translation>Modlar töplami nusxa jildidan (%1) taşqarida faylni yuklab olişga urinmoqda. Bu xavfsizlik xataridir va bunga ruxsat berilmaydi.</translation>
+        <translation>Modlar töplami profil jildidan (%1) taşqarida faylni yuklab olişga urinmoqda. Bu xavfsizlik xataridir va bunga ruxsat berilmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="690"/>
@@ -3650,12 +3650,12 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="703"/>
         <source>Copying Blocked Mods...</source>
-        <translation>Bloklangan modlardan nusxa olinmoqda...</translation>
+        <translation>Bloklangan modlar nusxalanmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="719"/>
         <source>Copying Blocked Mods (%1 out of %2 are done)</source>
-        <translation>Bloklangan modlardan nusxa olinmoqda (%2/%1 bajarildi)</translation>
+        <translation>Bloklangan modlar nusxalanmoqda (%2/%1 bajarildi)</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="846"/>
@@ -4099,7 +4099,7 @@ Işonçingiz komilmi?</numerusform>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.ui" line="63"/>
         <source>- Prism Launcher, PolyMC or MultiMC exported instances (ZIP)</source>
         <oldsource>- PolyMC / MultiMC exported instances (ZIP)</oldsource>
-        <translation type="unfinished">- Prism Launcher, PolyMC yoki MultiMC eksport nusxalari (ZIP)</translation>
+        <translation type="unfinished">- Prism Launcher, PolyMC yoki MultiMC eksport profillari (ZIP)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ImportPage.ui" line="73"/>
@@ -4161,27 +4161,27 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.ui" line="14"/>
         <source>Choose instance to import to</source>
-        <translation>Import qiliş uçun nusxani tanlang</translation>
+        <translation>Import qiliş uçun profilni tanlang</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.ui" line="20"/>
         <source>Choose the instance you would like to import this resource pack to.</source>
-        <translation>Uşbu resurs töplamini import qilmoqçi bölgan nusxani tanlang.</translation>
+        <translation>Uşbu resurs töplamini import qilmoqçi bölgan profilni tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.ui" line="37"/>
         <source>Search instances...</source>
-        <translation>Nusxalarni qidiriş...</translation>
+        <translation>Profillarni qidiriş...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.ui" line="49"/>
         <source>Show all instances</source>
-        <translation>Barça nusxalarni körsatiş</translation>
+        <translation>Barça profillarni körsatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.cpp" line="54"/>
         <source>Choose the instance you would like to import this %1 to.</source>
-        <translation>Uşbu %1ni import qilmoqçi bölgan nusxani tanlang.</translation>
+        <translation>Uşbu %1ni import qilmoqçi bölgan profilni tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ImportResourceDialog.cpp" line="55"/>
@@ -4336,17 +4336,17 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/InstanceCopyTask.cpp" line="39"/>
         <source>Copying instance %1</source>
-        <translation>Nusxa nusxasi %1</translation>
+        <translation>%1 profili nusxalanmoqda</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceCopyTask.cpp" line="126"/>
         <source>Instance folder copy failed.</source>
-        <translation>Nusxa jildini nusxalab bölmadi.</translation>
+        <translation>Profil jildini nusxalab bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceCopyTask.cpp" line="175"/>
         <source>Instance folder copy has been aborted.</source>
-        <translation>Nusxa jildini nusxalaş töxtatildi.</translation>
+        <translation>Profil jildini nusxalaş bekor qilindi.</translation>
     </message>
 </context>
 <context>
@@ -4399,7 +4399,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/InstanceImportTask.cpp" line="131"/>
         <source>Attempting to determine instance type</source>
-        <translation>Nusxa turini aniqlaşga uriniş</translation>
+        <translation>Profil turini aniqlaşga uriniş</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceImportTask.cpp" line="181"/>
@@ -4428,7 +4428,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/InstanceList.cpp" line="179"/>
         <source>%1 Instance</source>
-        <translation>%1 nusxa</translation>
+        <translation>%1 ta profil</translation>
     </message>
 </context>
 <context>
@@ -4442,7 +4442,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/InstancePageProvider.h" line="51"/>
         <source>Edit Instance (%1)</source>
-        <translation>Nusxani tahrirlaş (%1)</translation>
+        <translation>Profilni tahrirlaş (%1)</translation>
     </message>
 </context>
 <context>
@@ -4467,12 +4467,12 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/InstanceList.cpp" line="1027"/>
         <source>Failed to copy instance template. The instance has still been created, but contains only partial or no template files.</source>
-        <translation>Nusxa şablonini nusxalab bölmadi. Nusxa baribir yaratildi, ammo u şablon fayllarining faqat bir qismini öz içiga oladi yoki umuman heç qanday faylni öz içiga olmaydi.</translation>
+        <translation>Profil şablonini nusxalab bölmadi. Profil baribir yaratildi, ammo u şablon fayllarining faqat bir qismini öz içiga oladi yoki umuman heç qanday faylni öz içiga olmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceList.cpp" line="1048"/>
         <source>Failed to commit instance, even after multiple retries. It is being blocked by something.</source>
-        <translation>Bir neça marta urinişdan keyin ham nusxani amalga oşirib bölmadi. Uni nimadir tösib qöymoqda.</translation>
+        <translation>Bir neça marta urinişdan keyin ham profilni amalga oşirib bölmadi. Uni nimadir tösib qöymoqda.</translation>
     </message>
 </context>
 <context>
@@ -4508,7 +4508,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/ui/instanceview/InstanceView.cpp" line="461"/>
         <source>Click &quot;Add Instance&quot; to get started.</source>
-        <translation>Boşlaş uçun &quot;Nusxani qöşiş&quot; tugmasini bosing.</translation>
+        <translation>Boşlaş uçun &quot;Profilni qöşiş&quot; tugmasini bosing.</translation>
     </message>
 </context>
 <context>
@@ -4556,12 +4556,12 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/ui/InstanceWindow.cpp" line="108"/>
         <source>Kill the running instance</source>
-        <translation>Işlayotgan nusxani öldiring</translation>
+        <translation>Işlayotgan profilni öldiring</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/InstanceWindow.cpp" line="92"/>
         <source>Launch the instance</source>
-        <translation>Nusxani işga tuşiring</translation>
+        <translation>Profilni işga tuşiring</translation>
     </message>
 </context>
 <context>
@@ -4832,7 +4832,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="120"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
-        <translation type="unfinished">Agar yoqilgan bölsa, işga tuşirgiç tanlangan Java versiyasi bilan mos keladigan nusxani tekşirmaydi.</translation>
+        <translation type="unfinished">Agar yoqilgan bölsa, işga tuşirgiç tanlangan Java versiyasi bilan mos keladigan profilni tekşirmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="81"/>
@@ -4867,7 +4867,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="52"/>
         <source>Pin specific Java installations to a major version. When the launcher picks Java for an instance automatically, a pinned installation matching the required version is used before anything else gets detected or downloaded.</source>
-        <translation>Muayyan Java örnatmalarini ma’lum bir asosiy versiyaga qadab qöying. Launcher biror nusxa uçun Java örnatmasini avtomatik tarzda tanlayotganda, boşqa variantlarni qidiriş yoki yuklab olişga urinişdan avval, talab qilingan versiyaga mos keladigan va qadab qöyilgan örnatmadan foydalanadi.</translation>
+        <translation>Muayyan Java örnatmalarini ma’lum bir asosiy versiyaga qadab qöying. Launcher biror profil uçun Java örnatmasini avtomatik tarzda tanlayotganda, boşqa variantlarni qidiriş yoki yuklab olişga urinişdan avval, talab qilingan versiyaga mos keladigan va qadab qöyilgan örnatmadan foydalanadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="55"/>
@@ -4949,7 +4949,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="165"/>
         <source>Path to the Java %1 executable to use for instances that require it. Leave empty to use the automatically detected one.</source>
-        <translation>Buni talab qiladigan nusxalar uçun foydalaniladigan Java bajariladigan fayliga (%1) yöl. Avtomatik aniqlangan variantdan foydalaniş uçun böş qoldiring.</translation>
+        <translation>Buni talab qiladigan profillar uçun foydalaniladigan Java bajariladigan fayliga (%1) yöl. Avtomatik aniqlangan variantdan foydalaniş uçun böş qoldiring.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="171"/>
@@ -4981,7 +4981,7 @@ Işonçingiz komilmi?</translation>
         <source>The following pinned Java paths could not be found on your system. They were saved anyway, but instances needing those versions will fall back to the usual detection.
 
 %1</source>
-        <translation>Quyidagi qadab qöyilgan Java yöllarini tizimingizda topib bölmadi. Ular baribir saqlandi, ammo uşbu versiyalarni talab qiladigan nusxalar uçun avtomatik aniqlaş usuli qöllaniladi.
+        <translation>Quyidagi qadab qöyilgan Java yöllarini tizimingizda topib bölmadi. Ular baribir saqlandi, ammo uşbu versiyalarni talab qiladigan profillar uçun avtomatik aniqlaş usuli qöllaniladi.
 
 %1</translation>
     </message>
@@ -5047,7 +5047,7 @@ Iltimos, maksimal xotira qiymati pastroq ekanligiga işonç hosil qiling.</trans
         <location filename="src/launcher/ui/setupwizard/JavaWizardPage.cpp" line="80"/>
         <source>Please select how much memory to allocate to instances and if Prism Launcher should manage Java automatically or manually.</source>
         <oldsource>Please select how much memory to allocate to instances and if Prism Launcher should manage java automatically or manually.</oldsource>
-        <translation type="unfinished">Iltimos, nusxalarga qança xotira ajratişni va Prism Launcher Javaʼni avtomatik yoki qölda boşqarişi kerakligini tanlang.</translation>
+        <translation type="unfinished">Iltimos, profillarga qança xotira ajratişni va Prism Launcher Javaʼni avtomatik yoki qölda boşqarişi kerakligini tanlang.</translation>
     </message>
 </context>
 <context>
@@ -5246,7 +5246,7 @@ Java versiyasini keyinroq sozlamalarda özgartirişingiz mumkin.
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="68"/>
         <source>No instance specified!</source>
-        <translation>Heç qanday nusxa körsatilmagan!</translation>
+        <translation>Heç qanday profil körsatilmagan!</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="73"/>
@@ -5326,7 +5326,7 @@ Java versiyasini keyinroq sozlamalarda özgartirişingiz mumkin.
         <location filename="src/launcher/LaunchController.cpp" line="375"/>
         <location filename="src/launcher/LaunchController.cpp" line="376"/>
         <source>Couldn&apos;t load the instance profile.</source>
-        <translation>Nusxa profilini yuklab bölmadi.</translation>
+        <translation>Profil profilini yuklab bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="382"/>
@@ -5445,7 +5445,7 @@ Demoni öynamoqçimisiz?</translation>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="498"/>
         <source>This can cause the instance to get corrupted and should only be used if Minecraft is frozen for some reason</source>
-        <translation>Bu nusxaning buzilib qolişiga olib kelişi mumkin va faqat Minecraft qandaydir sababga köra qotib qolgan bölsa işlatilişi kerak</translation>
+        <translation>Bu profilning buzilib qolişiga olib kelişi mumkin va faqat Minecraft qandaydir sababga köra qotib qolgan bölsa işlatilişi kerak</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="99"/>
@@ -5569,12 +5569,12 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="62"/>
         <source>Instance Sorting</source>
-        <translation>Nusxalarni tartiblaş</translation>
+        <translation>Profillarni tartiblaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="115"/>
         <source>Instance Renaming</source>
-        <translation>Nusxa nomini özgartiriş</translation>
+        <translation>Profil nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="132"/>
@@ -5628,12 +5628,12 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="178"/>
         <source>Opens the edit instance window on double-clicking an instance instead of running the instance.</source>
-        <translation>Nusxani işga tuşiriş örniga, nusxani ikki marta bosganda nusxani tahrirlaş oynasini oçadi.</translation>
+        <translation>Profilni işga tuşiriş örniga, profilni ikki marta bosganda profilni tahrirlaş oynasini oçadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="181"/>
         <source>&amp;Open Edit window on instance double-click</source>
-        <translation>Nusxani ikki marta bosganda &amp;tahrirlaş oynasini oçiş</translation>
+        <translation>Profilni ikki marta bosganda &amp;tahrirlaş oynasini oçiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="352"/>
@@ -5643,12 +5643,12 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="385"/>
         <source>Folder that may get copied to new instances on creation, can be toggled per instance. Useful for options.txt.</source>
-        <translation>Yangi nusxalar yaratilganda ularning içiga köçirilişi mumkin bölgan jild. Buni har bir nusxa uçun alohida yoqiş mumkin. Bu “options.txt” fayli uçun foydali.</translation>
+        <translation>Yangi profillar yaratilganda ularning içiga köçirilişi mumkin bölgan jild. Buni har bir profil uçun alohida yoqiş mumkin. Bu “options.txt” fayli uçun qöl keladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="388"/>
         <source>Instance &amp;Template:</source>
-        <translation>&amp;Nusxa şabloni:</translation>
+        <translation>&amp;Profil şabloni:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="425"/>
@@ -5673,7 +5673,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="473"/>
         <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation>Yoqilganda, bloklangan resurslarni nusxa oliş örniga köçiradi.</translation>
+        <translation>Yoqilganda, bloklangan resurslarni nusxalaş örniga köçiradi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="513"/>
@@ -5715,17 +5715,17 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="585"/>
         <source>Instance Creation</source>
-        <translation>Nusxa yaratiş</translation>
+        <translation>Profil yaratiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="591"/>
         <source>Downloads required game files while creating the instance. Disable this to skip the initial download and fetch files when the instance is launched instead.</source>
-        <translation>Nusxa yaratilayotganda kerakli öyin fayllarini yuklab oladi. Buni öçirib qöysangiz, dastlabki yuklab oliş ötkazib yuboriladi va fayllar örniga nusxa işga tuşirilganda yuklab olinadi.</translation>
+        <translation>Profil yaratilayotganda kerakli öyin fayllarini yuklab oladi. Buni öçirib qöysangiz, dastlabki yuklab oliş ötkazib yuboriladi va fayllar örniga profil işga tuşirilganda yuklab olinadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="594"/>
         <source>Download game files during instance creation</source>
-        <translation>Nusxa yaratiş vaqtida öyin fayllarini yuklab oliş</translation>
+        <translation>Profil yaratiş vaqtida öyin fayllarini yuklab oliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="619"/>
@@ -5800,7 +5800,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="282"/>
         <source>Instance &amp;Icons:</source>
-        <translation>Nusxa &amp;ikonkalari:</translation>
+        <translation>Profil &amp;ikonkalari:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="302"/>
@@ -5810,12 +5810,12 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="414"/>
         <source>Additional Instance Folders</source>
-        <translation>Qöşimça nusxa jildlari</translation>
+        <translation>Qöşimça profil jildlari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="476"/>
         <source>Move blocked mods instead of copying them</source>
-        <translation>Bloklangan modlarni nusxa oliş örniga köçiring</translation>
+        <translation>Bloklangan modlarni nusxalaş örniga köçiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="483"/>
@@ -5840,12 +5840,12 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="523"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation type="unfinished">Yangi modlar töplami nusxasini yaratişda, buning örniga mavjud nusxani yangilaşni taklif qiling.</translation>
+        <translation type="unfinished">Yangi modlar töplami profilsini yaratişda, buning örniga mavjud profilni yangilaşni taklif qiling.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="526"/>
         <source>Suggest to update an existing instance during modpack installation</source>
-        <translation>Modlar töplami örnatilayotgan paytda mavjud nusxani yangilaşni taklif qiliş</translation>
+        <translation>Modlar töplami örnatilayotgan paytda mavjud profilni yangilaşni taklif qiliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="604"/>
@@ -5866,15 +5866,15 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="123"/>
         <source>Instance Folder</source>
-        <translation>Nusxa jildi</translation>
+        <translation>Profil jildi</translation>
     </message>
     <message>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
-        <translation>Yölida kamida bitta &apos;!&apos; bölgan nusxa jildini körsatmoqçisiz. Java bunday holatda muammolar keltirib çiqarişi mumkin, nusxalaringiz (ehtimol) işga tuşmaydi!</translation>
+        <translation>Yölida kamida bitta &apos;!&apos; bölgan profil jildini körsatmoqçisiz. Java bunday holatda muammolar keltirib çiqarişi mumkin, profillaringiz (ehtimol) işga tuşmaydi!</translation>
     </message>
     <message>
         <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation>Haqiqatan ham bu yöldan foydalanmoqçimisiz? &quot;Yöq&quot;ni tanlaş buni yopadi va nusxa yölingizni özgartirmaydi.</translation>
+        <translation>Haqiqatan ham bu yöldan foydalanmoqçimisiz? &quot;Yöq&quot;ni tanlaş buni yopadi va profil yölingizni özgartirmaydi.</translation>
     </message>
     <message>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
@@ -5885,7 +5885,7 @@ Granting %1 access to it via Flatseal is recommended.</source>
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
 Granting %1 access to it via Flatseal is recommended.</oldsource>
-        <translation>Flatpak orqali vaqtinça ruxsat berilgan nusxa jildini körsatmoqçisiz.
+        <translation>Flatpak orqali vaqtinça ruxsat berilgan profil jildini körsatmoqçisiz.
 Bu muammolar keltirib çiqarişi mumkin. Qayta işga tuşirgandan söng launçer buzilişi mumkin, çunki u endi öşa katalogga kira olmaydi.
 
 Flatseal orqali unga %1 kiriş ruxsatini beriş tavsiya etiladi.</translation>
@@ -5915,7 +5915,7 @@ Qayta işga tuşirilgandan keyin ham jilddan foydalanişni davom etiş uçun Fla
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="133"/>
         <source>Additional Instance Folder</source>
-        <translation>Qöşimça nusxa jildi</translation>
+        <translation>Qöşimça profil jildi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="139"/>
@@ -5926,7 +5926,7 @@ Qayta işga tuşirilgandan keyin ham jilddan foydalanişni davom etiş uçun Fla
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="139"/>
         <source>This is already your primary instance directory.</source>
-        <translation>Bu allaqaçon asosiy nusxa katalogingiz.</translation>
+        <translation>Bu allaqaçon asosiy profil katalogingiz.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="144"/>
@@ -5956,7 +5956,7 @@ Qayta işga tuşirilgandan keyin ham jilddan foydalanişni davom etiş uçun Fla
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="203"/>
         <source>Instance Template Folder</source>
-        <translation>Nusxa şabloni jildi</translation>
+        <translation>Profil şabloni jildi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="213"/>
@@ -6016,17 +6016,17 @@ Qayta işga tuşirilgandan keyin ham jilddan foydalanişni davom etiş uçun Fla
     <message>
         <location filename="src/launcher/minecraft/update/LegacyFMLLibrariesTask.cpp" line="89"/>
         <source>Copying FML libraries into the instance...</source>
-        <translation>FML kutubxonalari nusxaga nusxa olinmoqda...</translation>
+        <translation>FML kutubxonalari profilga nusxalanmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/update/LegacyFMLLibrariesTask.cpp" line="98"/>
         <source>Failed creating FML library folder inside the instance.</source>
-        <translation>Nusxa içida FML kutubxonasi jildini yaratib bölmadi.</translation>
+        <translation>Profil içida FML kutubxonasi jildini yaratib bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/update/LegacyFMLLibrariesTask.cpp" line="102"/>
         <source>Failed copying Forge/FML library: %1.</source>
-        <translation>Forge/FML kutubxonasidan nusxa oliş amalga oşmadi: %1.</translation>
+        <translation>Forge/FML kutubxonasini nusxalab bölmadi: %1.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/update/LegacyFMLLibrariesTask.cpp" line="115"/>
@@ -6213,7 +6213,7 @@ Uni hozir öçirib taşlaş kerakmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/update/LibrariesTask.cpp" line="23"/>
         <source>Libraries for instance %1</source>
-        <translation>%1 nusxa uçun kutubxonalar</translation>
+        <translation>%1 profil uçun kutubxonalar</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/update/LibrariesTask.cpp" line="31"/>
@@ -6597,7 +6597,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="345"/>
         <source>Launch the selected instance.</source>
-        <translation>Tanlangan nusxani işga tuşiriş.</translation>
+        <translation>Tanlangan profilni işga tuşiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="35"/>
@@ -6607,7 +6607,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="290"/>
         <source>Add a new instance.</source>
-        <translation>Yangi nusxa qöşiş.</translation>
+        <translation>Yangi profil qöşiş.</translation>
     </message>
     <message>
         <source>Open the central mods folder in a file browser.</source>
@@ -6646,7 +6646,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="700"/>
         <source>Open one of the folders shared between instances.</source>
-        <translation>Nusxalar örtasida ulaşilgan jildlardan birini oçiş.</translation>
+        <translation>Profillar örtasida ulaşilgan jildlardan birini oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="315"/>
@@ -6691,7 +6691,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="90"/>
         <source>Instance Toolbar</source>
-        <translation>Nusxa vositalar paneli</translation>
+        <translation>Profil vositalar paneli</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="389"/>
@@ -6711,7 +6711,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="287"/>
         <source>Add Instanc&amp;e...</source>
-        <translation>&amp;Nusxa qöşiş...</translation>
+        <translation>&amp;Profil qöşiş...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="181"/>
@@ -6742,7 +6742,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="491"/>
         <source>Creates a shortcut on a selected folder to launch the selected instance.</source>
-        <translation>Tanlangan nusxani işga tuşiriş uçun tanlangan jildda yorliq yaratadi.</translation>
+        <translation>Tanlangan profilni işga tuşiriş uçun tanlangan jildda yorliq yaratadi.</translation>
     </message>
     <message>
         <source>&amp;Instances</source>
@@ -6751,7 +6751,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="538"/>
         <source>Open the instances folder in a file browser.</source>
-        <translation>Nusxalar jildini fayl menejerida oçiş.</translation>
+        <translation>Profillar jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <source>Launcher &amp;Root</source>
@@ -6778,7 +6778,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="582"/>
         <source>Open the instance icons folder in a file browser.</source>
-        <translation>Nusxa ikonkalari jildini fayl menejerida oçiş.</translation>
+        <translation>Profil ikonkalari jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <source>Logs</source>
@@ -6907,12 +6907,12 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="356"/>
         <source>Kill the running instance.</source>
-        <translation>Işlayotgan nusxani töxtatiş.</translation>
+        <translation>Işlayotgan profilni töxtatiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="456"/>
         <source>Export the selected instance to supported formats.</source>
-        <translation>Tanlangan nusxani qöllab-quvvatlanadigan formatlarga eksport qiliş.</translation>
+        <translation>Tanlangan profilni qöllab-quvvatlanadigan formatlarga eksport qiliş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="464"/>
@@ -6967,7 +6967,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="579"/>
         <source>Instance &amp;Icons</source>
-        <translation>Nusxa &amp;ikonkalari</translation>
+        <translation>Profil &amp;ikonkalari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="590"/>
@@ -6997,7 +6997,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="749"/>
         <source>I&amp;con Themes</source>
-        <translation>I&amp;kona temalari</translation>
+        <translation>I&amp;konka temalari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="760"/>
@@ -7012,7 +7012,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="782"/>
         <source>Instance &amp;Template</source>
-        <translation>&amp;Nusxa şabloni</translation>
+        <translation>&amp;Profil şabloni</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="785"/>
@@ -7027,7 +7027,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="796"/>
         <source>Open the selected instance&apos;s .minecraft folder in a file browser.</source>
-        <translation>Tanlangan nusxaning “.minecraft” jildini fayl menejerida oçiş.</translation>
+        <translation>Tanlangan profilning “.minecraft” jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="807"/>
@@ -7037,12 +7037,12 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="810"/>
         <source>Open the instance&apos;s config folder in a file browser.</source>
-        <translation>Nusxaning sozlamalar jildini fayl menejerida oçiş.</translation>
+        <translation>Profilning sozlamalar jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="821"/>
         <source>Instance Data</source>
-        <translation>Nusxa maʼlumotlari</translation>
+        <translation>Profil maʼlumotlari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="835"/>
@@ -7052,7 +7052,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="838"/>
         <source>Open the instance&apos;s mods folder in a file browser.</source>
-        <translation>Nusxaning modlar jildini fayl menejerida oçiş.</translation>
+        <translation>Profilning modlar jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
@@ -7062,12 +7062,12 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
         <source>Open the instance&apos;s screenshots folder in a file browser.</source>
-        <translation>Nusxaning skrinşotlar jildini fayl menejerida oçiş.</translation>
+        <translation>Profilning skrinşotlar jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="392"/>
         <source>Change the selected instance&apos;s icon.</source>
-        <translation>Tanlangan nusxaning ikonkasini özgartiriş.</translation>
+        <translation>Tanlangan profilning ikonkasini özgartiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="367"/>
@@ -7077,7 +7077,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="370"/>
         <source>Rename the selected instance.</source>
-        <translation>Tanlangan nusxa nomini özgartiriş.</translation>
+        <translation>Tanlangan profil nomini özgartiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="359"/>
@@ -7118,7 +7118,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="279"/>
         <source>&amp;Undo Last Instance Deletion</source>
-        <translation>&amp;Oxirgi nusxa öçirib taşlanişini bekor qiliş</translation>
+        <translation>&amp;Oxirgi profil öçirib taşlanişini bekor qiliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="158"/>
@@ -7128,18 +7128,18 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="403"/>
         <source>Change the instance settings, mods and versions.</source>
-        <translation>Nusxa sozlamalari, modlar va versiyalarni özgartiriş.</translation>
+        <translation>Profil sozlamalari, modlar va versiyalarni özgartiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="428"/>
         <source>Delete the selected instance.</source>
         <oldsource>View the worlds of this instance.</oldsource>
-        <translation>Tanlangan nusxani öçirib taşlaş.</translation>
+        <translation>Tanlangan profilni öçirib taşlaş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="381"/>
         <source>Change the selected instance&apos;s group.</source>
-        <translation>Tanlangan nusxaning guruhini özgartiriş.</translation>
+        <translation>Tanlangan profilning guruhini özgartiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="686"/>
@@ -7160,7 +7160,7 @@ Sabab:
         <location filename="src/launcher/ui/MainWindow.ui" line="417"/>
         <location filename="src/launcher/ui/MainWindow.ui" line="824"/>
         <source>Open the selected instance&apos;s root folder in a file browser.</source>
-        <translation>Tanlangan nusxaning ildiz jildini fayl menejerida oçiş.</translation>
+        <translation>Tanlangan profilning ildiz jildini fayl menejerida oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="439"/>
@@ -7170,7 +7170,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="442"/>
         <source>Copy the selected instance.</source>
-        <translation>Tanlangan nusxadan nusxa oliş.</translation>
+        <translation>Tanlangan profilni nusxalaş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="488"/>
@@ -7182,7 +7182,7 @@ Sabab:
         <location filename="src/launcher/ui/MainWindow.cpp" line="463"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1807"/>
         <source>No instance selected</source>
-        <translation>Heç qanday nusxa tanlanmagan</translation>
+        <translation>Heç qanday profil tanlanmagan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="388"/>
@@ -7193,7 +7193,7 @@ Sabab:
         <location filename="src/launcher/ui/MainWindow.cpp" line="570"/>
         <source>&amp;Create instance</source>
         <oldsource>Create instance</oldsource>
-        <translation>&amp;Nusxa yaratiş</translation>
+        <translation>&amp;Profil yaratiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="584"/>
@@ -7302,14 +7302,14 @@ URL:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1162"/>
         <source>No instance!</source>
-        <translation>Nusxa yöq!</translation>
+        <translation>Profil yöq!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1163"/>
         <source>No instance available to add the resource to.
 Please create a new instance before attempting to install this resource again.</source>
-        <translation type="unfinished">Resursni qöşiş uçun mavjud nusxa yöq.
-Iltimos, bu resursni yana örnatişga urinişdan oldin yangi nusxa yarating.</translation>
+        <translation type="unfinished">Resursni qöşiş uçun mavjud profil yöq.
+Iltimos, bu resursni yana örnatişga urinişdan oldin yangi profil yarating.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1277"/>
@@ -7330,26 +7330,26 @@ Iltimos, bu resursni yana örnatişga urinişdan oldin yangi nusxa yarating.</tr
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1345"/>
         <source>Failed to undo trashing instance</source>
-        <translation type="unfinished">Nusxani çiqindiga taşlaşni bekor qilib bölmadi</translation>
+        <translation type="unfinished">Profilni çiqindiga taşlaşni bekor qilib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1346"/>
         <source>Some instances and shortcuts could not be restored.
 Please check your trashbin to manually restore them.</source>
-        <translation type="unfinished">Baʼzi nusxalar va yorliqlarni tiklab bölmadi.
+        <translation type="unfinished">Baʼzi profillar va yorliqlarni tiklab bölmadi.
 Iltimos, ularni qölda tiklaş uçun çiqindi qutingizni tekşiring.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1448"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1701"/>
         <source>Instance not editable</source>
-        <translation>Nusxani tahrirlab bölmaydi</translation>
+        <translation>Profilni tahrirlab bölmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1449"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1702"/>
         <source>This instance is not editable. It may be broken, invalid, or too old. Check logs for details.</source>
-        <translation>Bu nusxani tahrirlab bölmaydi. U buzilgan, yaroqsiz yoki juda eski bölişi mumkin. Tafsilotlar uçun jurnallarni tekşiring.</translation>
+        <translation>Bu profilni tahrirlab bölmaydi. U buzilgan, yaroqsiz yoki juda eski bölişi mumkin. Tafsilotlar uçun jurnallarni tekşiring.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1565"/>
@@ -7358,7 +7358,7 @@ The instance will be sent to your %3 if possible. If this fails the instance wil
 
 Are you sure?</source>
         <translation>Siz “%1”%2ʼni öçirib taşlamoqçisiz.
-Agar iloji bölsa, nusxa %3ʼga yuboriladi. Aks holda nusxa butunlay öçirib taşlanadi!
+Agar iloji bölsa, profil %3ʼga yuboriladi. Aks holda profil butunlay öçirib taşlanadi!
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -7393,12 +7393,12 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1550"/>
         <source>Cannot Delete Running Instance</source>
-        <translation>Işlayotgan nusxani öçirib taşlab bölmaydi</translation>
+        <translation>Işlayotgan profilni öçirib taşlab bölmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1551"/>
         <source>The selected instance is currently running and cannot be deleted. Please stop the instance before attempting to delete it.</source>
-        <translation>Tanlangan nusxa ayni paytda işlamoqda va uni öçirib taşlab bölmaydi. Iltimos, nusxani öçirib taşlaşga urinişdan oldin uni töxtating.</translation>
+        <translation>Tanlangan profil ayni paytda işlamoqda va uni öçirib taşlab bölmaydi. Iltimos, profilni öçirib taşlaşga urinişdan oldin uni töxtating.</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/ui/MainWindow.cpp" line="1562"/>
@@ -7423,7 +7423,7 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
         <location filename="src/launcher/ui/MainWindow.cpp" line="464"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1813"/>
         <source>No Instance Selected</source>
-        <translation>Hech qanday nusxa tanlanmagan</translation>
+        <translation>Hech qanday profil tanlanmagan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="592"/>
@@ -7475,7 +7475,7 @@ This may be permanent and will completely delete the instance.
 
 Are you sure?</source>
         <translation type="unfinished">Siz “%1”%2ʼni öçirib taşlamoqçisiz.
-Bu qaytarib bölmas bölişi mumkin va nusxani butunlay öçirib taşlaydi.
+Bu qaytarib bölmas bölişi mumkin va profilni butunlay öçirib taşlaydi.
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -7491,12 +7491,12 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1825"/>
         <source>Your instance folder contains &apos;!&apos; and this is known to cause Java problems!</source>
-        <translation type="unfinished">Sizning nusxa jildingizda &apos;!&apos; bor va bu Java muammolariga sabab bölişi maʼlum!</translation>
+        <translation type="unfinished">Sizning profil jildingizda &apos;!&apos; bor va bu Java muammolariga sabab bölişi maʼlum!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1826"/>
         <source>You have now two options: &lt;br/&gt; - change the instance folder in the settings &lt;br/&gt; - move this installation of %1 to a different folder</source>
-        <translation type="unfinished">Hozir sizda 2x ta variant bor: &lt;br/&gt; - sozlamalarda nusxa jildini özgartiring &lt;br/&gt; - %1 ning ushbu örnatmasini boşqa jildga köçiring</translation>
+        <translation type="unfinished">Hozir sizda 2x ta variant bor: &lt;br/&gt; - sozlamalarda profil jildini özgartiring &lt;br/&gt; - %1 ning ushbu örnatmasini boşqa jildga köçiring</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1834"/>
@@ -7506,12 +7506,12 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1840"/>
         <source>Your instance folder contains &apos;Rar$&apos; - that means you haven&apos;t extracted the launcher archive!</source>
-        <translation>Sizning nusxa jildingizda &apos;Rar$&apos; bor — bu launçer arxivini çiqarib olmaganingizni anglatadi!</translation>
+        <translation>Sizning profil jildingizda &apos;Rar$&apos; bor — bu launçer arxivini çiqarib olmaganingizni anglatadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1846"/>
         <source>Your instance folder is in a temporary folder: &apos;%1&apos;!</source>
-        <translation>Sizning nusxa jildingiz vaqtinçalik jildda: &apos;%1&apos;!</translation>
+        <translation>Sizning profil jildingiz vaqtinçalik jildda: &apos;%1&apos;!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1860"/>
@@ -7648,7 +7648,7 @@ Make sure you also trust the URL.
 </source>
         <translation>Bu lokal modlar töplami.
 Buni %1 formatidagi fayl yoki URL orqali yangilaş mumkin.
-Nusxani buzib qöyişi mumkinligi sababli, aytilganidan boşqa formatdan foydalanmang.
+Profilni buzib qöyişi mumkinligi sababli, aytilganidan boşqa formatdan foydalanmang.
 URLʼga ham işonçingiz komil bölsin.
 </translation>
     </message>
@@ -7675,7 +7675,7 @@ URLʼga ham işonçingiz komil bölsin.
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="293"/>
         <source>The instance updated to pack version %1 successfully.</source>
-        <translation>Nusxa %1 töplam versiyasiga muvaffaqiyatli yangilandi.</translation>
+        <translation>Profil %1 töplam versiyasiga muvaffaqiyatli yangilandi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="298"/>
@@ -7685,7 +7685,7 @@ URLʼga ham işonçingiz komil bölsin.
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="299"/>
         <source>The instance failed to update to pack version %1. Please check launcher logs for more information.</source>
-        <translation>Nusxani %1 töplam versiyasiga yangilab bölmadi. Qöşimça maʼlumot uçun launçer jurnalini tekşiring.</translation>
+        <translation>Profilni %1 töplam versiyasiga yangilab bölmadi. Qöşimça maʼlumot uçun launçer jurnalini tekşiring.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="466"/>
@@ -7714,9 +7714,9 @@ Irreversible changes may be made to the instance&apos;s files.
 As such, it is strongly recommended to create a backup copy of the instance.
 
 Are you sure?</source>
-        <translation type="unfinished">Siz modlar töplamini yangi versiyaga yangilamoqçisiz.
-Nusxa fayllariga qaytarib bölmaydigan özgarişlar kiritilişi mumkin.
-Şuning uçun nusxaning zaxira nusxasini yaratiş qat&apos;iy tavsiya etiladi.
+        <translation>Siz modlar töplamini yangi versiyaga yangilamoqçisiz.
+Profil fayllariga qaytarib bölmaydigan özgarişlar kiritilişi mumkin.
+Şuning uçun profilning zaxira nusxasini yaratiş qat&apos;iy tavsiya etiladi.
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -7733,8 +7733,8 @@ As such, it is strongly recommended to create a backup copy of the instance.
 
 Are you sure?</source>
         <translation>Siz modlar töplamini &quot;%1&quot; versiyasiga yangilamoqçisiz.
-Nusxa fayllariga qaytarib bölmaydigan özgarişlar kiritilişi mumkin.
-Şuning uçun nusxaning zaxira nusxasini yaratiş qatʼiy tavsiya etiladi.
+Profil fayllariga qaytarib bölmaydigan özgarişlar kiritilişi mumkin.
+Şuning uçun profilning zaxira nusxasini yaratiş qatʼiy tavsiya etiladi.
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -7859,7 +7859,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/MinecraftInstance.cpp" line="1125"/>
         <source>, has crashed.</source>
-        <translation>, qulab tuşdi.</translation>
+        <translation>, işdan çiqdi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/MinecraftInstance.cpp" line="1184"/>
@@ -7970,17 +7970,17 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="337"/>
         <source>Show time spent &amp;playing instances</source>
-        <translation>Nusxalarda öynaşga sarflangan vaqtni körsatiş</translation>
+        <translation>Profillarda öynaşga sarflangan vaqtni körsatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="344"/>
         <source>&amp;Record time spent playing instances</source>
-        <translation>Nusxalarda öynaşga sarflangan vaqtni yozib boriş</translation>
+        <translation>Profillarda öynaşga sarflangan vaqtni yozib boriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="358"/>
         <source>Show the &amp;total time played across instances</source>
-        <translation>Nusxalar böylab jami öynalgan vaqtni körsatiş</translation>
+        <translation>Profillar böylab jami öynalgan vaqtni körsatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="365"/>
@@ -8101,7 +8101,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="351"/>
         <source>&amp;Count time playing this instance into total time played</source>
-        <translation type="unfinished">&amp;bu nusxada öynalgan vaqtni jami öynalgan vaqtga qöşib hisoblaş</translation>
+        <translation type="unfinished">&amp;bu profilda öynalgan vaqtni jami öynalgan vaqtga qöşib hisoblaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="375"/>
@@ -8271,12 +8271,12 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="71"/>
         <source>Show time &amp;playing this instance</source>
-        <translation>Bu nusxada öynagan vaqtni körsatiş</translation>
+        <translation>Bu profilda öynagan vaqtni körsatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="72"/>
         <source>&amp;Record time playing this instance</source>
-        <translation type="unfinished">&amp;bu nusxada öynaş vaqtini yozib boriş</translation>
+        <translation type="unfinished">&amp;bu profilda öynaş vaqtini yozib boriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="77"/>
@@ -8841,7 +8841,7 @@ Ularni eʼtiborsiz qoldiriş öyinni buzişi mumkin.</translation>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="149"/>
         <source>If you remove mods while the game is running it may crash your game.
 Are you sure you want to do this?</source>
-        <translation type="unfinished">Agar öyin işlayotgan paytda modlarni öçirib taşlasangiz, öyin qulab tuşişi mumkin.
+        <translation>Agar öyin işlayotgan paytda modlarni öçirib taşlasangiz, öyin işdan çiqişi mumkin.
 Buni qilişni xohlaysizmi?</translation>
     </message>
     <message>
@@ -8907,7 +8907,7 @@ Are you sure you want to do this?</source>
         <oldsource>If you update mods while the game is running may cause mod duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</oldsource>
-        <translation type="unfinished">Öyin işlayotgan paytda modlarni yangilaş modlarning köpayib ketişiga va öyinning qulab tuşişiga olib kelişi mumkin.
+        <translation type="unfinished">Öyin işlayotgan paytda modlarni yangilaş modlarning köpayib ketişiga va öyinning işdan çiqişiga olib kelişi mumkin.
 Eski fayllar işlatilayotgani uçun ular öçirib taşlanmasligi mumkin.
 Buni qilişni xohlaysizmi?</translation>
     </message>
@@ -8947,7 +8947,7 @@ Işonçingiz komilmi?</translation>
         <source>Changing version of mods while the game is running may cause mod duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished">Öyin işlayotgan paytda modlar versiyasini özgartiriş modlarning takrorlanişiga va öyin qulaşiga olib kelişi mumkin.
+        <translation type="unfinished">Öyin işlayotgan paytda modlar versiyasini özgartiriş modlarning takrorlanişiga va işdan çiqişiga olib kelişi mumkin.
 Eski fayllar işlatilayotgani uçun ular öçirib taşlanmasligi mumkin.
 Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
     </message>
@@ -9508,7 +9508,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/NetworkJobFailedDialog.cpp" line="51"/>
         <source>Copy URL</source>
-        <translation>URLʼdan nusxa oliş</translation>
+        <translation>URLʼni buferga nusxalaş</translation>
     </message>
 </context>
 <context>
@@ -9545,7 +9545,7 @@ Iltimos, %1 ni yangilang!</translation>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.ui" line="17"/>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="265"/>
         <source>New Instance</source>
-        <translation>Yangi nusxa</translation>
+        <translation>Yangi profil</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.ui" line="32"/>
@@ -9570,7 +9570,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="120"/>
         <source>Use instance template</source>
-        <translation>Nusxa şablonini işlatiş</translation>
+        <translation>Profil şablonini işlatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="126"/>
@@ -9605,7 +9605,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="226"/>
         <source>The instance directory &quot;%1&quot; is no longer accessible. Please choose another location.</source>
-        <translation>&quot;%1&quot; nusxa jildi endi mavjud emas. iltimos, boşqa joylaşuvni tanlang.</translation>
+        <translation>&quot;%1&quot; profil jildi endi mavjud emas. iltimos, boşqa joylaşuvni tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="288"/>
@@ -9683,7 +9683,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/NullInstance.h" line="52"/>
         <source>Unknown instance type</source>
-        <translation>Nusxa turi nomaʼlum</translation>
+        <translation>Profil turi nomaʼlum</translation>
     </message>
 </context>
 <context>
@@ -9785,7 +9785,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="168"/>
         <source>Copy the whole log into the clipboard</source>
-        <translation>Butun jurnalni buferga nusxa oliş</translation>
+        <translation>Butun jurnalni buferga nusxalaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="171"/>
@@ -10387,7 +10387,7 @@ Bu muammoni tuzatmaguningizça yangilagiç davom eta olmaydi.</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="557"/>
         <source>Failed copy %1 to %2</source>
-        <translation>%1 ni %2 ga nusxa oliş muvaffaqiyatsiz böldi</translation>
+        <translation>%1ʼni %2ʼga nusxalab bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="575"/>
@@ -10613,7 +10613,7 @@ Bu qulfni ustidan yozib, baribir uşbu yangilaşni davom ettiriş uçun quyida &
     <message>
         <location filename="src/launcher/ui/dialogs/ProfileSelectDialog.ui" line="39"/>
         <source>Use as default for this instance only?</source>
-        <translation>Faqat şu nusxa uçun standart sifatida işlatilsinmi?</translation>
+        <translation>Faqat şu profil uçun standart sifatida işlatilsinmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ProfileSelectDialog.cpp" line="66"/>
@@ -11017,10 +11017,10 @@ The launcher can keep the first %3 and last %4 lines, trimming the middle.
 If you choose &apos;No&apos;, mclo.gs will only keep the first %2 lines, cutting off potentially useful info like crashes at the end.
 
 Proceed with truncation?</source>
-        <translation type="unfinished">Logda %1x ta qator bor, bu mclo.gs&apos;ning %2x ta limitidan oşib ketadi.
+        <translation type="unfinished">Jurnalda %1 ta qator bor, bu mclo.gs&apos;ning %2x ta limitidan oşib ketadi.
 Launçer birinçi %3x ta va oxirgi %4x ta qatorni saqlab, örtasini qisqartirişi mumkin.
 
-Agar &apos;No&apos; ni tanlasangiz, mclo.gs faqat birinçi %2x ta qatorni saqlaydi va oxiridagi qulaşlar kabi foydali maʼlumotlarni kesib taşlaşi mumkin.
+Agar &apos;No&apos; ni tanlasangiz, mclo.gs faqat birinçi %2x ta qatorni saqlaydi va oxiridagi işdan çiqişlar kabi foydali maʼlumotlarni kesib taşlaşi mumkin.
 
 Qisqartiriş bilan davom etilsinmi?</translation>
     </message>
@@ -11211,7 +11211,7 @@ Bu xabar JVM argumentlaridan buni öçirib taşlamaguningizça körsatiladi.</tr
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="17"/>
         <source>Change instance name</source>
-        <translation>Nusxa nomini özgartiriş</translation>
+        <translation>Profil nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="18"/>
@@ -11219,7 +11219,7 @@ Bu xabar JVM argumentlaridan buni öçirib taşlamaguningizça körsatiladi.</tr
 
 Old name: %1
 New name: %2</source>
-        <translation>Nusxa nomida eski versiya bor körinadi. Uni yangilamoqçimisiz?
+        <translation>Profil nomida eski versiya bor körinadi. Uni yangilamoqçimisiz?
 
 Eski nom: %1
 Yangi nom: %2</translation>
@@ -11234,19 +11234,19 @@ Yangi nom: %2</translation>
         <source>One or more of your instances are from this same modpack%1. Do you want to create a separate instance, or update the existing one?
 
 NOTE: Make sure you made a backup of your important instance data before updating, as worlds can be corrupted and some configuration may be lost (due to pack overrides).</source>
-        <translation>Nusxalaringizdan biri yoki bir neçtasi şu modlar töplamidan: %1. Alohida nusxa yaratmoqçimisiz yoki mavjud nusxani yangilamoqçimisiz?
+        <translation>Profillaringizdan biri yoki bir neçtasi şu modlar töplamidan: %1. Alohida profil yaratmoqçimisiz yoki mavjud profilni yangilamoqçimisiz?
 
-ESLATMA: yangilaşdan oldin muhim nusxa maʼlumotlaringizning zaxira nusxasini yarating, çunki olamlar buzilişi mumkin va ayrim sozlamalar yöqolişi mumkin (töplam ustiga yozişlari sababli).</translation>
+ESLATMA: yangilaşdan oldin muhim profil maʼlumotlaringizning zaxira profilsini yarating, çunki olamlar buzilişi mumkin va ayrim sozlamalar yöqolişi mumkin (töplam ustiga yozişlari sababli).</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="45"/>
         <source>Update existing instance</source>
-        <translation>Mavjud nusxani yangilaş</translation>
+        <translation>Mavjud profilni yangilaş</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="46"/>
         <source>Create new instance</source>
-        <translation>Yangi nusxa yaratiş</translation>
+        <translation>Yangi profil yaratiş</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="104"/>
@@ -11506,26 +11506,26 @@ Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni öçirib taşlamoq�
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="64"/>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="104"/>
         <source>Cannot rename instance</source>
-        <translation>Nusxa nomini özgartirib bölmaydi</translation>
+        <translation>Profil nomini özgartirib bölmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="65"/>
         <source>New instance root (%1) already exists. &lt;br /&gt;Only the metadata will be renamed.</source>
-        <translation>Yangi nusxa ildizi (%1) allaqaçon mavjud. &lt;br /&gt;Faqat metamaʼlumotlar qayta nomlanadi.</translation>
+        <translation>Yangi profil ildizi (%1) allaqaçon mavjud. &lt;br /&gt;Faqat metamaʼlumotlar qayta nomlanadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="70"/>
         <source>Cannot rename instance folder</source>
-        <translation>Nusxa jildining nomini özgartirib bölmaydi</translation>
+        <translation>Profil jildining nomini özgartirib bölmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="71"/>
         <source>The instance folder cannot be renamed while the instance is running.
 
 Only the instance name will be changed. The folder will keep its current name.</source>
-        <translation>Nusxa işlayotgan vaqtda nusxa jildining nomini özgartirib bölmaydi.
+        <translation>Profil işlayotgan vaqtda profil jildining nomini özgartirib bölmaydi.
 
-Faqat nusxa nomi özgartiriladi. Jild esa hozirgi nomini saqlab qoladi.</translation>
+Faqat profil nomi özgartiriladi. Jild esa hozirgi nomini saqlab qoladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="78"/>
@@ -11535,7 +11535,7 @@ Faqat nusxa nomi özgartiriladi. Jild esa hozirgi nomini saqlab qoladi.</transla
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="80"/>
         <source>Rename instance folder</source>
-        <translation>Nusxa jildining nomini özgartiriş</translation>
+        <translation>Profil jildining nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="81"/>
@@ -11543,7 +11543,7 @@ Faqat nusxa nomi özgartiriladi. Jild esa hozirgi nomini saqlab qoladi.</transla
 
 Old name: %1
 New name: %2</source>
-        <translation>Nusxa jildining nomini ham özgartirişni xohlaysizmi?
+        <translation>Profil jildining nomini ham özgartirişni xohlaysizmi?
 
 Eski nom: %1
 Yangi nom: %2</translation>
@@ -11556,12 +11556,12 @@ Yangi nom: %2</translation>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="105"/>
         <source>An error occurred when performing the following renaming operation: &lt;br/&gt; - Old instance root: %1&lt;br/&gt; - New instance root: %2&lt;br/&gt;Only the metadata is renamed.</source>
-        <translation>Quyidagi qayta nomlaş amalini bajariş çoğida xatolik yuz berdi: &lt;br/&gt; - Eski nusxa ildizi: %1&lt;br/&gt; - Yangi nusxa ildizi: %2&lt;br/&gt;Faqat metamaʼlumotlar qayta nomlandi.</translation>
+        <translation>Quyidagi qayta nomlaş amalini bajariş çoğida xatolik yuz berdi: &lt;br/&gt; - Eski profil ildizi: %1&lt;br/&gt; - Yangi profil ildizi: %2&lt;br/&gt;Faqat metamaʼlumotlar qayta nomlandi.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="119"/>
         <source>There are linked instances</source>
-        <translation>Boğlangan nusxalar mavjud</translation>
+        <translation>Boğlangan profillar mavjud</translation>
     </message>
     <message numerus="yes">
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="120"/>
@@ -11573,18 +11573,18 @@ Yangi nom: %2</translation>
 
 Do you wish to proceed?</source>
         <translation type="unfinished">
-            <numerusform>Quyidagi nusxa uşbu nusxadagi fayllarga murojaat qilişi mumkin:
+            <numerusform>Quyidagi profil uşbu profildagi fayllarga murojaat qilişi mumkin:
 
 %1
 
-%2 u boşqa nusxani buzib qöyişi mumkin, 
+%2 u boşqa profilni buzib qöyişi mumkin, 
 
 Davom etişni xohlaysizmi?</numerusform>
-            <numerusform>Quyidagi nusxalar uşbu nusxadagi fayllarga murojaat qilişi mumkin:
+            <numerusform>Quyidagi profillar uşbu profildagi fayllarga murojaat qilişi mumkin:
 
 %1
 
-%2 u boşqa nusxani buzib qöyişi mumkin, 
+%2 u boşqa profilni buzib qöyişi mumkin, 
 
 Davom etişni xohlaysizmi?</numerusform>
         </translation>
@@ -11695,7 +11695,7 @@ Davom etişni xohlaysizmi?</numerusform>
     <message>
         <location filename="src/launcher/minecraft/ShortcutUtils.cpp" line="202"/>
         <source>Failed to create instances folder in applications folder!</source>
-        <translation>Ilovalar jildida nusxalar jildini yaratib bölmadi!</translation>
+        <translation>Ilovalar jildida profillar jildini yaratib bölmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ShortcutUtils.cpp" line="211"/>
@@ -11876,7 +11876,7 @@ Xatolik xabari: %3</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/Resource.cpp" line="169"/>
         <source>Not marked as compatible with the instance&apos;s game version.</source>
-        <translation>Nusxaning öyin versiyasi bilan mos deb belgilab qöyilmagan.</translation>
+        <translation>Profilning öyin versiyasi bilan mos deb belgilab qöyilmagan.</translation>
     </message>
 </context>
 <context>
@@ -12347,8 +12347,8 @@ Ogohlantiriş: bu resurs boşqa joyda qattiq boğlangan. Uni tahrirlaş asl nusx
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.cpp" line="270"/>
         <source>If you enable/disable this resource while the game is running it may crash your game.
 Are you sure you want to do this?</source>
-        <translation>Öyin işlayotgan paytda bu resursni yoqsangiz/öçirib qöysangiz, öyiningiz qulab tuşişi mumkin.
-Buni qilişni xohlayotganingizga işonçingiz komilmi?</translation>
+        <translation>Öyin işlayotgan paytda bu resursni yoqsangiz/öçirib qöysangiz, öyiningiz işdan çiqişi mumkin.
+Buni qilişni xohlaysizmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.cpp" line="575"/>
@@ -12593,7 +12593,7 @@ Işonçingiz komilmi?</numerusform>
         <source>Updating resource packs while the game is running may cause pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished">Öyin işlayotgan paytda resurs töplamlarini yangilaş töplam nusxalanişiga va öyin qulaşiga olib kelişi mumkin.
+        <translation type="unfinished">Öyin işlayotgan paytda resurs töplamlarini yangilaş töplam nusxalanişiga va öyin işdan çiqişiga olib kelişi mumkin.
 Eski fayllar işlatilayotgani sababli öçirib taşlanmasligi mumkin.
 Buni qilişni xohlaysizmi?</translation>
     </message>
@@ -13066,13 +13066,13 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="90"/>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="93"/>
         <source>Copy Image</source>
-        <translation>Rasmdan nusxa oliş</translation>
+        <translation>Rasmni nusxalab oliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="98"/>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="101"/>
         <source>Copy File(s)</source>
-        <translation>Fayl(lar)dan nusxa oliş</translation>
+        <translation>Fayl(lar)ni nusxalab oliş</translation>
     </message>
 </context>
 <context>
@@ -13409,7 +13409,7 @@ Işonçingiz komilmi?</numerusform>
         <source>Updating shader packs while the game is running may pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished">Öyin işlayotgan paytda şeyder töplamlarini yangilaş töplam nusxalanişiga va öyin qulaşiga olib kelişi mumkin.
+        <translation type="unfinished">Öyin işlayotgan paytda şeyder töplamlarini yangilaş töplam nusxalanişiga va öyin işdan çiqişiga olib kelişi mumkin.
 Eski fayllar işlatilayotgani uçun öçirib taşlanmasligi mumkin.
 Buni qilişni xohlaysizmi?</translation>
     </message>
@@ -13491,7 +13491,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/skins/SkinList.cpp" line="308"/>
         <source>Unable to copy file</source>
-        <translation>Fayldan nusxa olib bölmadi</translation>
+        <translation>Faylni nusxalab olib bölmadi</translation>
     </message>
 </context>
 <context>
@@ -13793,7 +13793,7 @@ Işonçingiz komilmi?</translation>
         <source>Instance update failed because: %1
 
 </source>
-        <translation>Nusxa yangilanişi muvaffaqiyatsiz tugadi, sababi: %1
+        <translation>Profil yangilanişi muvaffaqiyatsiz tugadi, sababi: %1
 
 </translation>
     </message>
@@ -13834,7 +13834,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="125"/>
         <source>Instance import has been aborted.</source>
-        <translation>Nusxani import qiliş bekor qilindi.</translation>
+        <translation>Profilni import qiliş bekor qilindi.</translation>
     </message>
 </context>
 <context>
@@ -13880,7 +13880,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/modplatform/technic/SolderPackInstallTask.cpp" line="205"/>
         <source>Instance import has been aborted.</source>
-        <translation>Nusxa importi bekor qilindi.</translation>
+        <translation>Profil importi bekor qilindi.</translation>
     </message>
 </context>
 <context>
@@ -14142,7 +14142,7 @@ Işonçingiz komilmi?</numerusform>
         <source>Updating texture packs while the game is running may cause pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished">Öyin işlayotgan paytda tekstura töplamlarini yangilaş töplam nusxalanişiga va öyin qulaşiga olib kelişi mumkin.
+        <translation type="unfinished">Öyin işlayotgan paytda tekstura töplamlarini yangilaş töplam nusxalanişiga va öyin işdan çiqişiga olib kelişi mumkin.
 Eski fayllar işlatilayotgani uçun öçirib taşlanmasligi mumkin.
 Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
     </message>
@@ -14301,7 +14301,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/VanillaInstanceCreationTask.cpp" line="16"/>
         <source>Creating instance from version %1</source>
-        <translation>%1 versiyasidan nusxa yaratilmoqda</translation>
+        <translation>%1 versiyasidan profil yaratilmoqda</translation>
     </message>
 </context>
 <context>
@@ -14313,7 +14313,7 @@ The selected installation of Java is 32-bit and doesn&apos;t support more than 2
 The instance may not start due to this.</source>
         <translation>Ajratilgan maksimal xotira qöllab-quvvatlanadigan qiymatdan oşib ketdi.
 Tanlangan Java örnatmasi 32-bit va 2048MiB dan ortiq RAMni qöllab-quvvatlamaydi.
-Şu sababli nusxa işga tuşmasligi mumkin.</translation>
+Şu sababli profil işga tuşmasligi mumkin.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/VerifyJavaInstall.cpp" line="74"/>
@@ -14326,8 +14326,8 @@ Tanlangan Java örnatmasi 32-bit va 2048MiB dan ortiq RAMni qöllab-quvvatlamayd
         <location filename="src/launcher/minecraft/launch/VerifyJavaInstall.cpp" line="79"/>
         <source>This instance is not compatible with Java version %1.
 Please switch to one of the following Java versions for this instance:</source>
-        <translation>Bu nusxa Java %1 versiyasi bilan mos emas.
-Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translation>
+        <translation>Bu profil Java %1 versiyasi bilan mos emas.
+Iltimos, uşbu profil uçun quyidagi Java versiyalaridan biriga öting:</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/VerifyJavaInstall.cpp" line="84"/>
@@ -14337,7 +14337,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/minecraft/launch/VerifyJavaInstall.cpp" line="86"/>
         <source>Go to instance Java settings to change your Java version or disable the Java compatibility check if you know what you&apos;re doing.</source>
-        <translation>Java versiyangizni özgartiriş uçun nusxa Java sozlamalariga öting yoki nima qilayotganingizni bilsangiz, Java moslik tekşiruvini öçirib qöying.</translation>
+        <translation>Java versiyangizni özgartiriş uçun profil Java sozlamalariga öting yoki nima qilayotganingizni bilsangiz, Java moslik tekşiruvini öçirib qöying.</translation>
     </message>
 </context>
 <context>
@@ -14448,7 +14448,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="147"/>
         <source>Remove selected component from the instance.</source>
-        <translation>Tanlangan komponentni nusxadan öçirib taşlaş.</translation>
+        <translation>Tanlangan komponentni profildan öçirib taşlaş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="150"/>
@@ -14498,7 +14498,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="230"/>
         <source>Download the files needed to launch the instance now.</source>
-        <translation>Nusxani hozir işga tuşiriş uçun kerakli fayllarni yuklab oliş.</translation>
+        <translation>Profilni hozir işga tuşiriş uçun kerakli fayllarni yuklab oliş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="235"/>
@@ -14508,7 +14508,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="238"/>
         <source>Open the instance&apos;s .minecraft folder.</source>
-        <translation>Nusxaning .minecraft jildini oçiş.</translation>
+        <translation>Profilning .minecraft jildini oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="243"/>
@@ -14518,7 +14518,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="246"/>
         <source>Open the instance&apos;s local libraries folder.</source>
-        <translation type="unfinished">Nusxaning lokal kutubxonalar jildini oçiş.</translation>
+        <translation type="unfinished">Profilning lokal kutubxonalar jildini oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="251"/>
@@ -14658,13 +14658,13 @@ Işonçingiz komilmi?</translation>
 Please add a Microsoft account.</source>
         <oldsource>Cannot download Minecraft or update instances unless you have at least one account added.
 Please add your Microsoft or Mojang account.</oldsource>
-        <translation>Kamida 1x ta akkaunt qöşilmagan bölsa, Minecraftni yuklab oliş yoki nusxalarni yangilab bölmaydi.
+        <translation>Kamida 1x ta akkaunt qöşilmagan bölsa, Minecraftni yuklab oliş yoki profillarni yangilab bölmaydi.
 Iltimos, Microsoft akkauntini qöşing.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="485"/>
         <source>Error updating instance</source>
-        <translation>Nusxani yangilaşda xatolik</translation>
+        <translation>Profilni yangilaşda xatolik</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="545"/>
@@ -14994,7 +14994,7 @@ Kanonik yöl: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
         <source>Copy Seed</source>
-        <translation>Uruğdan (seed) nusxa oliş</translation>
+        <translation>Uruğni (seed) nusxalab oliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="134"/>
@@ -15083,7 +15083,7 @@ Uni qayta örnatiş kerak bölişi mumkin.</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="489"/>
         <source>Copy World</source>
-        <translation>Olam nusxasini yaratiş</translation>
+        <translation>Olamni nusxalaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="474"/>
