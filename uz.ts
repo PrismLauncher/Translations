@@ -307,7 +307,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="899"/>
         <source>%1 out of %2 complete</source>
-        <translation>%2 dan %1 bajarildi</translation>
+        <translation>%1/%2 bajarildi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="934"/>
@@ -3366,7 +3366,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="395"/>
         <source>Copying Blocked Mods (%1 out of %2 are done)</source>
-        <translation>Bloklangan modlar nusxalanoqda (%2dan %1 ta bajarildi)</translation>
+        <translation>Bloklangan modlar nusxalanoqda (%1/%2 bajarildi)</translation>
     </message>
 </context>
 <context>
@@ -3645,7 +3645,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="690"/>
         <source>%1 out of %2 complete</source>
-        <translation>%2 dan %1 bajarildi</translation>
+        <translation>%1/%2 bajarildi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="703"/>
@@ -12112,7 +12112,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="265"/>
         <source>Donate information: </source>
-        <translation>Xayriya maʼlumotlari: </translation>
+        <translation>Donat qiliş haqida maʼlumot: </translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="278"/>
@@ -12147,7 +12147,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="324"/>
         <source>Deselect %1 for download</source>
-        <translation>Yuklab oliş uçun %1 ta tanlovni bekor qiliş</translation>
+        <translation>Yuklab oliş uçun %1 tanlovini bekor qiliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="69"/>
