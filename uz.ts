@@ -1820,7 +1820,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="17"/>
         <source>Create Instance Shortcut</source>
-        <translation>Profil uçun tezkor klavişa yaratiş</translation>
+        <translation>Profil yorliğini yaratiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="44"/>
@@ -3984,7 +3984,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.ui" line="14"/>
         <source>Pick icon</source>
-        <translation>Belgini tanlang</translation>
+        <translation>Ikonkani tanlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.ui" line="22"/>
@@ -3994,7 +3994,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.ui" line="42"/>
         <source>Search Icons...</source>
-        <translation>Ikonkalardan qidirş…</translation>
+        <translation>Ikonkalarni qidriş…</translation>
     </message>
     <message>
         <source>Search...</source>
