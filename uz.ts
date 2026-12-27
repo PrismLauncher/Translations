@@ -594,7 +594,7 @@
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="89"/>
         <source>&amp;Add Microsoft</source>
         <oldsource>Add Microsoft</oldsource>
-        <translation>&amp;Microsoft qöşiş</translation>
+        <translation>&amp;Microsoft orqali kiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="99"/>
@@ -1431,7 +1431,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/ChooseOfflineNameDialog.ui" line="26"/>
         <source>Message label placeholder.</source>
-        <translation>Xabar yorliği töldiruvçisi.</translation>
+        <translation>Xabar yorliği töldirgiçi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ChooseOfflineNameDialog.ui" line="33"/>
@@ -1713,7 +1713,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="338"/>
         <source>Files cloned with reflinks take up no extra space until they are modified.</source>
-        <translation>Qayta havolalar bilan klonlangan fayllar özgartirilmagunça qöşimça joy egallamaydi.</translation>
+        <translation>Reflinkʼlar yordamida klonlangan fayllar, özgartirilmaguniga qadar, qöçimça joy egallamaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="341"/>
@@ -1723,7 +1723,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="367"/>
         <source>Your filesystem and/or OS doesn&apos;t support reflinks</source>
-        <translation>Fayl tizimingiz va/yoki OT qayta havolalarni qöllab-quvvatlamaydi</translation>
+        <translation>Fayl tizimingiz va/yoki operatsion tizimingiz reflinkʼlarni qöllab-quvvatlamaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="161"/>
@@ -1758,12 +1758,12 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.cpp" line="96"/>
         <source>Reflinks are supported on %1</source>
-        <translation>Qayta havolalar %1 da qöllab-quvvatlanadi</translation>
+        <translation>%1ʼda reflinkʼlar qöllab-quvvatlanadi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.cpp" line="98"/>
         <source>Reflinks aren&apos;t supported on %1</source>
-        <translation>Qayta havolalar %1 da qöllab-quvvatlanmaydi</translation>
+        <translation>%1ʼda reflinkʼlar qöllab-quvvatlanmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.cpp" line="104"/>
@@ -2706,10 +2706,10 @@ Bu profilni işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali 
 {url}      - Mod URL
 {version}  - Mod version
 {authors}  - Mod authors</source>
-        <translation>Uşbu matn quyidagi töldiruvçilarni qöllab-quvvatlaydi:
+        <translation>Uşbu matn quyidagi töldirgiçlarni qöllab-quvvatlaydi:
 {name} - Mod nomi
-{mod_id} - Mod identifikatori
-{url} - Mod URL
+{mod_id} - Mod IDʼsi
+{url} - Mod URL manzili
 {version} - Mod versiyasi
 {authors} - Mod mualliflari</translation>
     </message>
@@ -3103,7 +3103,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="245"/>
         <source>Custom tools launchable on worlds from the instance Worlds menu. Command supports the ${WORLD_PATH} placeholder.</source>
-        <translation type="unfinished">Maxsus vositalarni olamlar misol menyusidan işga tuşiriş mumkin. Buyruq ${WORLD_PATH} örinbosarini qöllab-quvvatlaydi.</translation>
+        <translation>Olamlar uçun maxsus vositalarni profilning “Olamlar” menyusidan işga tuşiriş mumkin. Buyruq ${WORLD_PATH} töldirgiçini qöllab-quvvatlaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="257"/>
@@ -10753,7 +10753,7 @@ HTTP holati: %2</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="64"/>
         <source>&amp;None</source>
-        <translation>&amp;Heç qaysi</translation>
+        <translation>&amp;Yöq</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="74"/>
@@ -10793,7 +10793,7 @@ HTTP holati: %2</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="190"/>
         <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
-        <translation type="unfinished">Eslatma: proksi foydalanuvçi nomi va paroli launçerni sozlaş fayli içida oddiy matn körinişida saqlanadi!</translation>
+        <translation>Eslatma: proksi foydalanuvçi nomi va paroli launçerning sozlamalar faylida oçiq matn körinişida (şifrlanmagan holda) saqlanadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.h" line="56"/>
