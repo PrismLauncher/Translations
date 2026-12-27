@@ -1944,7 +1944,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="67"/>
         <source>&amp;Pre-load Command</source>
-        <translation>Yuklaşdan &amp;oldingi buyruği</translation>
+        <translation>Yuklaşdan &amp;oldingi buyruq</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="118"/>
@@ -1959,12 +1959,12 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="157"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-load command runs before the instance&apos;s metadata is loaded, pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;All will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yuklaşdan oldingi buyruq profil metamaʼlumotlari yuklanişidan oldin işga tuşadi, oldindan işga tuşiriş buyruği profil işga tuşişidan oldin işga tuşadi va çiqişdan keyingi buyruq u çiqqandan keyin işga tuşadi.&lt;/p&gt;&lt;p&gt;Barçasi launçerning işçi jildida qöşimça muhit özgaruvçilari bilan işga tuşiriladi:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - profil nomi&lt;/li&gt;&lt;li&gt;$INST_ID - profil IDsi (uning jild nomi)&lt;/li&gt;&lt;li&gt;$INST_DIR - profilning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraftʼning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_JAVA - işga tuşiriş uçun işlatiladigan Java binari&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - işga tuşiriş uçun işlatiladigan buyruq qatori parametrlari (ogohlantiriş: argumentlarda böş joylar bölsa, töğri işlamaydi)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Örovçi buyruq qöşimça örovçi dastur (masalan, Linuxʼda &apos;optirun&apos;) orqali işga tuşirişga imkon beradi.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yuklaşdan oldingi buyruq profil metamaʼlumotlari yuklanişidan oldin işga tuşadi, oldindan işga tuşiriş buyruği profil işga tuşişidan oldin işga tuşadi va çiqişdan keyingi buyruq u çiqqandan keyin işga tuşadi.&lt;/p&gt;&lt;p&gt;Barçasi launçerning işçi jildida qöşimça muhit özgaruvçilari bilan işga tuşiriladi:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - profil nomi&lt;/li&gt;&lt;li&gt;$INST_ID - profil IDʼsi (uning jildining nomi)&lt;/li&gt;&lt;li&gt;$INST_DIR - profilning töliq yöli&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraftʼning töliq yöli&lt;/li&gt;&lt;li&gt;$INST_JAVA - işga tuşiriş uçun işlatiladigan Java fayli&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - işga tuşiriş uçun işlatiladigan buyruq satri argumentlari (eʼtibor bering: agar argumentlar tarkibida böşliqlar bölsa, ular töğri işlamaydi)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Örovçi buyruq qöşimça örovçi dastur (masalan, Linuxʼdagi “optirun”) yordamida işga tuşirişga imkon beradi.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="54"/>
         <source>&amp;Wrapper Command</source>
-        <translation type="unfinished">&amp;Öraş buyruği</translation>
+        <translation>&amp;Örovçi buyruq</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
@@ -4847,7 +4847,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="132"/>
         <source>Test S&amp;ettings</source>
-        <translation>Sozlamalarni s&amp;inaş</translation>
+        <translation>Sozlamalarni s&amp;inab köriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="139"/>
@@ -11273,7 +11273,7 @@ Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni öçirib taşlamoq�
     <message>
         <location filename="src/launcher/ui/themes/ThemeManager.cpp" line="321"/>
         <source>Rory ID 11 (flat edition, drawn by Ashtaka)</source>
-        <translation>Rory ID 11 (tekis versiya, muallif: Ashtaka)</translation>
+        <translation>Rory ID 11 (muallif: Ashtaka, tekis versiya)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/themes/ThemeManager.cpp" line="322"/>
