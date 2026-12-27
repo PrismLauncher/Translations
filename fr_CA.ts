@@ -2080,7 +2080,7 @@ Certaines versions de Minecraft pourraient ne pas se lancer.
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="157"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-load command runs before the instance&apos;s metadata is loaded, pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;All will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Les commandes de pré-chargement s&apos;exécutent avant que les métadonnées de l&apos;instance soient chargées, les commandes de pré-lancement s&apos;exécutent avant que l&apos;instance se lance et les commandes post-sortie s&apos;exécutent après qu&apos;elle se ferme.&lt;/p&gt;&lt;p&gt;Toutes seront exécutées dans le dossier de fonctionnement du launcher avec des variables d&apos;environnement en plus :&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Nom de l&apos;instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID de l&apos;instance (le nom de son dossier)&lt;/li&gt;&lt;li&gt;$INST_DIR - path absolu de l&apos;instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - path absolu de Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Binary Java utilisée pour le lancement&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - paramètres command-line utilisés pour le lancement (avertissement : ne marchera pas comme il faut si les arguments ont des espaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Les commandes wrapper permettent d&apos;utiliser un programme wrapper en plus (comme &apos;optirun&apos; sur Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="54"/>
@@ -2181,7 +2181,7 @@ Certaines versions de Minecraft pourraient ne pas se lancer.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="171"/>
         <source>No versions are currently available for Minecraft %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Il n&apos;y a aucune version disponible pour Minecraft %1 en ce moment.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.cpp" line="183"/>
@@ -2265,7 +2265,7 @@ Certaines versions de Minecraft pourraient ne pas se lancer.
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="49"/>
         <source>Version</source>
-        <translation type="unfinished">Version</translation>
+        <translation>Version</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="84"/>
@@ -2277,7 +2277,7 @@ Certaines versions de Minecraft pourraient ne pas se lancer.
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="148"/>
         <source>The version of the data pack.</source>
-        <translation type="unfinished"></translation>
+        <translation>La version du pack de données.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/DataPackFolderModel.cpp" line="155"/>
@@ -2359,9 +2359,11 @@ Avertissment : Cette ressource est liée fortement ailleurs. L&apos;éditer va a
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="188"/>
         <source>You are about to remove the metadata for %n data packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Vous allez effacer les métadonnées pour %n pack de données.
+Êtes-vous certain?</numerusform>
+            <numerusform>Vous allez effacer les métadonnées pour %n packs de données.
+Êtes-vous certain?</numerusform>
         </translation>
     </message>
     <message>
@@ -2377,7 +2379,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="163"/>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="230"/>
         <source>Warnings</source>
-        <translation type="unfinished">Avertissements</translation>
+        <translation>Avertissements</translation>
     </message>
     <message>
         <source>Abort</source>
@@ -2392,7 +2394,7 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="118"/>
         <source>Confirm Update</source>
-        <translation type="unfinished">Confirmer la mise à jour</translation>
+        <translation>Confirmer la mise à jour</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="119"/>
@@ -2410,7 +2412,7 @@ T&apos;es-tu sûr que tu veux faire ça ?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="144"/>
         <source>&apos;%1&apos; is up-to-date! :)</source>
-        <translation type="unfinished">&apos;%1&apos; est à jour ! :)</translation>
+        <translation>&apos;%1&apos; est à jour ! :)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="147"/>
@@ -2425,7 +2427,7 @@ T&apos;es-tu sûr que tu veux faire ça ?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="152"/>
         <source>Update checker</source>
-        <translation type="unfinished">Vérifieur de mise à jour</translation>
+        <translation>Vérificateur de mise à jour</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/DataPackPage.cpp" line="187"/>
@@ -2532,17 +2534,17 @@ Lancer pareil ? Ça pourrait causer des ralentissements dans le jeu ou dans ton 
     <message>
         <location filename="src/launcher/modplatform/EnsureMetadataTask.cpp" line="98"/>
         <source>Checking if resources have metadata...</source>
-        <translation type="unfinished">En train de checker si les ressources ont des métadonnées...</translation>
+        <translation>Vérification si les ressources ont des métadonnées...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/EnsureMetadataTask.cpp" line="171"/>
         <source>Requesting metadata information from %1...</source>
-        <translation type="unfinished">En train de demander les informations de métadonnées de %1...</translation>
+        <translation>En train de demander les informations de métadonnées de %1...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/EnsureMetadataTask.cpp" line="173"/>
         <source>Requesting metadata information from %1 for &apos;%2&apos;...</source>
-        <translation type="unfinished">En train de demander les informations de métadonnées de %1 pour &apos;%2&apos;...</translation>
+        <translation>En train de demander les informations de métadonnées de %1 pour &apos;%2&apos;...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/EnsureMetadataTask.cpp" line="253"/>
@@ -2574,7 +2576,7 @@ Cette instance-là peut pas être lancée parce que y&apos;a des librairies qui 
     <message>
         <location filename="src/launcher/minecraft/auth/steps/EntitlementsStep.cpp" line="21"/>
         <source>Determining game ownership.</source>
-        <translation type="unfinished">En train de déterminer le propriétaire du jeu.</translation>
+        <translation>En train de déterminer le propriétaire du jeu.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/EntitlementsStep.cpp" line="56"/>
@@ -2587,12 +2589,12 @@ Cette instance-là peut pas être lancée parce que y&apos;a des librairies qui 
     <message>
         <location filename="src/launcher/ui/widgets/EnvironmentVariables.ui" line="14"/>
         <source>Form</source>
-        <translation type="unfinished">Forme</translation>
+        <translation>Forme</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/EnvironmentVariables.ui" line="105"/>
         <source>Name</source>
-        <translation type="unfinished">Nom</translation>
+        <translation>Nom</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/EnvironmentVariables.ui" line="110"/>
@@ -2602,22 +2604,22 @@ Cette instance-là peut pas être lancée parce que y&apos;a des librairies qui 
     <message>
         <location filename="src/launcher/ui/widgets/EnvironmentVariables.ui" line="50"/>
         <source>&amp;Add</source>
-        <translation type="unfinished">&amp;Ajouter</translation>
+        <translation>&amp;Ajouter</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/EnvironmentVariables.ui" line="20"/>
         <source>Override &amp;Global Settings</source>
-        <translation type="unfinished">Remplacer les paramètres &amp;globaux</translation>
+        <translation>Remplacer les paramètres &amp;globaux</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/EnvironmentVariables.ui" line="57"/>
         <source>&amp;Remove</source>
-        <translation type="unfinished">&amp;Supprimer</translation>
+        <translation>&amp;Supprimer</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/EnvironmentVariables.ui" line="77"/>
         <source>&amp;Clear</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Effacer</translation>
     </message>
 </context>
 <context>
@@ -2637,7 +2639,7 @@ Cette instance-là peut pas être lancée parce que y&apos;a des librairies qui 
     <message>
         <location filename="src/launcher/ui/dialogs/ExportInstanceDialog.cpp" line="91"/>
         <source>Cancel</source>
-        <translation type="unfinished">Annuler</translation>
+        <translation>Annuler</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ExportInstanceDialog.cpp" line="92"/>
@@ -2653,7 +2655,7 @@ Cette instance-là peut pas être lancée parce que y&apos;a des librairies qui 
         <location filename="src/launcher/ui/dialogs/ExportInstanceDialog.cpp" line="149"/>
         <location filename="src/launcher/ui/dialogs/ExportInstanceDialog.cpp" line="157"/>
         <source>Error</source>
-        <translation type="unfinished">Erreur</translation>
+        <translation>Erreur</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ExportInstanceDialog.cpp" line="149"/>
@@ -2675,7 +2677,7 @@ Cette instance-là peut pas être lancée parce que y&apos;a des librairies qui 
     <message>
         <location filename="src/launcher/ui/dialogs/ExportPackDialog.ui" line="31"/>
         <source>&amp;Name:</source>
-        <translation type="unfinished">&amp;Nom :</translation>
+        <translation>&amp;Nom :</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ExportPackDialog.ui" line="44"/>
