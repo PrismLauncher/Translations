@@ -7,13 +7,13 @@
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="44"/>
         <source>&amp;Pastebin Service</source>
         <oldsource>Pastebin Service</oldsource>
-        <translation>&amp;Pastebin xizmati</translation>
+        <translation>&amp;Pastebin servisi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="50"/>
         <source>Paste Service &amp;Type</source>
         <oldsource>Paste Service Type</oldsource>
-        <translation>Matn ulaşiş servis &amp;turi</translation>
+        <translation>Matn almaşiş servis &amp;turi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="70"/>
@@ -265,7 +265,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="681"/>
         <source>Extracting configs...</source>
-        <translation>Konfiguratsiyalar chiqarilmoqda...</translation>
+        <translation>Konfiguratsiyalar çiqarilmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="705"/>
@@ -685,7 +685,7 @@ Agar bu yerda yangi bölsangiz, Microsoft Akkauntingizni boğlaş uçun &quot;Mi
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="94"/>
         <source>Add &amp;Offline</source>
         <oldsource>Add Offline</oldsource>
-        <translation>&amp;Oflayn qöşiş</translation>
+        <translation>&amp;Oflayn akkaunt qöşiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.cpp" line="144"/>
@@ -1944,27 +1944,27 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="67"/>
         <source>&amp;Pre-load Command</source>
-        <translation type="unfinished">&amp;Oldindan yuklaş buyruği</translation>
+        <translation>Yuklaşdan &amp;oldingi buyruği</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="118"/>
         <source>&amp;Pre-launch Command</source>
-        <translation>&amp;Işga tuşirişdan oldin buyruq</translation>
+        <translation>&amp;Işga tuşirişdan oldingi buyruq</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="128"/>
         <source>P&amp;ost-exit Command</source>
-        <translation>P&amp;ost-çiqiş buyruği</translation>
+        <translation>&amp;Yakuniy buryuq</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="157"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-load command runs before the instance&apos;s metadata is loaded, pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;All will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Oldindan yuklaş buyruği profil metamaʼlumotlari yuklanişidan oldin işga tuşadi, oldindan işga tuşiriş buyruği profil işga tuşişidan oldin işga tuşadi va çiqişdan keyingi buyruq u çiqqandan keyin işga tuşadi.&lt;/p&gt;&lt;p&gt;Barçasi launçerning işçi jildida qöşimça muhit özgaruvçilari bilan işga tuşiriladi:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - profil nomi&lt;/li&gt;&lt;li&gt;$INST_ID - profil IDsi (uning jild nomi)&lt;/li&gt;&lt;li&gt;$INST_DIR - profilning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraftʼning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_JAVA - işga tuşiriş uçun işlatiladigan Java binari&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - işga tuşiriş uçun işlatiladigan buyruq qatori parametrlari (ogohlantiriş: argumentlarda böş joylar bölsa, töğri işlamaydi)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Örovçi buyruq qöşimça örovçi dastur (masalan, Linuxʼda &apos;optirun&apos;) orqali işga tuşirişga imkon beradi.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yuklaşdan oldingi buyruq profil metamaʼlumotlari yuklanişidan oldin işga tuşadi, oldindan işga tuşiriş buyruği profil işga tuşişidan oldin işga tuşadi va çiqişdan keyingi buyruq u çiqqandan keyin işga tuşadi.&lt;/p&gt;&lt;p&gt;Barçasi launçerning işçi jildida qöşimça muhit özgaruvçilari bilan işga tuşiriladi:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - profil nomi&lt;/li&gt;&lt;li&gt;$INST_ID - profil IDsi (uning jild nomi)&lt;/li&gt;&lt;li&gt;$INST_DIR - profilning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - Minecraftʼning mutlaq yöli&lt;/li&gt;&lt;li&gt;$INST_JAVA - işga tuşiriş uçun işlatiladigan Java binari&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - işga tuşiriş uçun işlatiladigan buyruq qatori parametrlari (ogohlantiriş: argumentlarda böş joylar bölsa, töğri işlamaydi)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Örovçi buyruq qöşimça örovçi dastur (masalan, Linuxʼda &apos;optirun&apos;) orqali işga tuşirişga imkon beradi.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="54"/>
         <source>&amp;Wrapper Command</source>
-        <translation>&amp;Öraş buyruği</translation>
+        <translation type="unfinished">&amp;Öraş buyruği</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
@@ -3325,7 +3325,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="212"/>
         <source>The following files are not available for download in third party launchers.&lt;br/&gt;You will need to manually download them and add them to the instance.</source>
-        <translation type="unfinished">Quyidagi fayllarni uçinchi tomon işga tuşirgiçlarida yuklab oliş mumkin emas.&lt;br/&gt;Ularni qölda yuklab olişingiz va namunaga qöşişingiz kerak böladi.</translation>
+        <translation type="unfinished">Quyidagi fayllarni uçinçi tomon launçerlarida yuklab oliş mumkin emas.&lt;br/&gt;Ularni qölda yuklab olişingiz va namunaga qöşişingiz kerak böladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="234"/>
@@ -4827,7 +4827,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="183"/>
         <source>Skip Java setup prompt on startup</source>
-        <translation>Boşlangandagi Java örnatiş taklifini ötkazib yuboriş</translation>
+        <translation>Işga tuşiriş vaqtida Javaʼni örnatiş sörovini ötkazib yuboriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="120"/>
@@ -4906,11 +4906,11 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="238"/>
         <source>The amount of memory Minecraft is started with.</source>
-        <translation>Minecraft boşlangandagi xotira miqdori.</translation>
+        <translation type="unfinished">Minecraft boşlangandagi xotira miqdori.</translation>
     </message>
     <message>
         <source>&amp;PermGen Size:</source>
-        <translation>&amp;PermGen Hajmi:</translation>
+        <translation>&amp;PermGen hajmi:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="260"/>
@@ -4920,22 +4920,22 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="269"/>
         <source>Ma&amp;ximum Memory Usage:</source>
-        <translation>Ma&amp;ksimal Işlatilayotgan Xotira:</translation>
+        <translation>Ma&amp;ksimal xotira sarfi:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="220"/>
         <source>M&amp;inimum Memory Usage:</source>
-        <translation>M&amp;inimal Işlatilayotgan Xotira:</translation>
+        <translation>M&amp;inimal xotira sarfi:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="320"/>
         <source>Warn when there is not enough free memory</source>
-        <translation type="unfinished">Böş xotira yetarli bölmaganda ogohlantiriş</translation>
+        <translation>Böş xotira yetarli bölmasa ogohlantiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="340"/>
         <source>Java Argumen&amp;ts</source>
-        <translation>Java Argumen&amp;tlari</translation>
+        <translation>Java argumen&amp;tlari</translation>
     </message>
     <message>
         <source>The amount of memory available to store loaded Java classes.</source>
@@ -5460,13 +5460,13 @@ Demoni öynamoqçimisiz?</translation>
         <location filename="src/launcher/launch/LaunchTask.cpp" line="211"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
-        <translation>Log uzunligi %1 qatorlardan oşib ketgani uçun öyin logini kuzatiş töxtatildi.
-Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga log yozmoqda va ehtimol qattiq disk joyini xavotirli darajada behuda sarflamoqda!</translation>
+        <translation type="unfinished">Jurnal uzunligi %1 qatorlardan oşib ketgani uçun öyin jurnalini kuzatiş töxtatildi.
+Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga jurnal yozmoqda va ehtimol qattiq disk joyini xavotirli darajada behuda sarflamoqda!</translation>
     </message>
     <message>
         <location filename="src/launcher/launch/LaunchTask.cpp" line="237"/>
         <source>[Log4j Parse Error] Failed to parse log4j log event: %1</source>
-        <translation>[Log4j tahlil xatoligi] log4j log hodisasini tahlil qilib bölmadi: %1</translation>
+        <translation>[Log4j tahlil xatoligi] log4j jurnal hodisasini tahlil qilib bölmadi: %1</translation>
     </message>
 </context>
 <context>
@@ -5523,7 +5523,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="142"/>
         <source>Never rename the folder</source>
-        <translation>Jild nomini heç qaçon özgartirmang</translation>
+        <translation>Jild nomi heç qaçon özgartirilmasin</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
@@ -5543,7 +5543,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="79"/>
         <source>&amp;By last launched</source>
         <oldsource>By &amp;last launched</oldsource>
-        <translation>&amp;oxirgi işga tuşirilganiga köra</translation>
+        <translation>&amp;Oxirgi işga tuşirilgan vaqti böyiça</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="69"/>
@@ -5579,7 +5579,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="132"/>
         <source>Always rename the folder</source>
-        <translation type="unfinished">Jildni har doim nomini özgartiriş</translation>
+        <translation>Jild nomini har doim özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="191"/>
@@ -5683,7 +5683,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="516"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>Mod mos kelmasliklarini aniqlaş va körsatiş (eksperimental)</translation>
+        <translation>Modlar örtasidagi nomuvofiqliklarni aniqlaş va körsatiş (eksperimental)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="535"/>
@@ -5700,7 +5700,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="549"/>
         <source>All (Release, Beta, Alpha)</source>
-        <translation>Barçasi (Reliz, Beta, Alpha)</translation>
+        <translation>Barçasi (Reliz, Beta, Alfa)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="554"/>
@@ -5710,7 +5710,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="559"/>
         <source>Release and Beta</source>
-        <translation>Reliz va beta</translation>
+        <translation>Reliz va Beta</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="585"/>
@@ -5740,7 +5740,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="727"/>
         <source>Network Retry Limit:</source>
-        <translation>Tarmoq uçun qayta urinişlar çegarasi:</translation>
+        <translation>Tarmoq uçun qayta urinişlar limiti:</translation>
     </message>
     <message>
         <source>Retry Limit:</source>
@@ -5749,17 +5749,17 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="734"/>
         <source>Concurrent Download Limit:</source>
-        <translation>Bir vaqtdagi yuklab olişlar limiti:</translation>
+        <translation>Parallel yuklab olişlar limiti:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="744"/>
         <source>HTTP Timeout:</source>
-        <translation>HTTP taymaut:</translation>
+        <translation>HTTP taym-auti:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="770"/>
         <source>Concurrent Task Limit:</source>
-        <translation>Bir vaqtdagi vazifalar limiti:</translation>
+        <translation>Parallel topşiriqlar limiti:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="493"/>
@@ -5795,7 +5795,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="365"/>
         <source>&amp;Auto Downloaded Java:</source>
-        <translation>&amp;avtomatik yuklab olingan Java:</translation>
+        <translation>&amp;Avtomatik yuklab olingan Java:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="282"/>
@@ -5825,7 +5825,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="486"/>
         <source>Keep track of mod metadata</source>
-        <translation>Mod metamaʼlumotlarini kuzatib boring</translation>
+        <translation>Mod metamaʼlumotlarini kuzatişni davom etiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="503"/>
@@ -5856,7 +5856,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="654"/>
         <source>&amp;Stop logging when log overflows</source>
         <oldsource>Stop logging when log overflows</oldsource>
-        <translation>&amp;Log toşib ketganda loglaşni töxtatiş</translation>
+        <translation>&amp;Jurnal fayli tölganida yozişni töxtatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="635"/>
@@ -6299,7 +6299,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="100"/>
         <source>Upload the log to the paste service configured in preferences</source>
-        <translation type="unfinished">Jurnalni sozlamalarda sozlangan paste xizmatiga yuklab qöying</translation>
+        <translation>Jurnalni sozlamalarda belgilangan matn almaşiş servisiga yuklab qöyiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="103"/>
@@ -7950,12 +7950,12 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="95"/>
         <source>When the game window closes, quit the launcher</source>
-        <translation>Öyin oynasi yopilganda, launçerʼdan çiqiş</translation>
+        <translation>Öyin oynasi yopilganda launçerdan çiqiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="102"/>
         <source>Start Minecraft maximized</source>
-        <translation>Minecraftni maksimal holatda işga tuşiriş</translation>
+        <translation>Minecraftʼni töliq ekran rejimida işga tuşiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="88"/>
@@ -7965,7 +7965,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="325"/>
         <source>Game &amp;Time</source>
-        <translation>Öyin va vaqt</translation>
+        <translation>Öyin vaqti</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="337"/>
@@ -7985,7 +7985,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="365"/>
         <source>Always show durations in &amp;hours</source>
-        <translation>Davomiyliklarni doimo soatlarda körsatiş</translation>
+        <translation>Davomiyliklarni har doim soatlarda körsatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="546"/>
@@ -7999,7 +7999,7 @@ Işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>&amp;Legacy Tweaks</source>
-        <translation>Eski nozik sozlamalar</translation>
+        <translation>&amp;Eskirgan nozik sozlamalar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="603"/>
@@ -8009,12 +8009,12 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="606"/>
         <source>Enable online fixes (experimental)</source>
-        <translation>Onlayn tuzatişlarni yoqiş (tajribaviy)</translation>
+        <translation>Onlayn tuzatişlarni yoqiş (eksperimental)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="619"/>
         <source>&amp;Native Libraries</source>
-        <translation>Mahalliy kutubxonalar</translation>
+        <translation>&amp;Nativ kutubxonalar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="674"/>
@@ -8034,7 +8034,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="109"/>
         <source>When the game window opens, hide the launcher</source>
-        <translation>Öyin oynasi oçilganda, launçerʼni yaşiriş</translation>
+        <translation>Öyin oynasi oçilganda launçerni yaşiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="179"/>
@@ -8261,7 +8261,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="817"/>
         <source>Custom Commands</source>
-        <translation>Maxsus buyruq</translation>
+        <translation>Maxsus buyruqlar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="827"/>
@@ -8425,7 +8425,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="209"/>
         <source>Alpha</source>
-        <translation>Alpha</translation>
+        <translation>Alfa</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="216"/>
@@ -8819,12 +8819,12 @@ Ularni eʼtiborsiz qoldiriş öyinni buzişi mumkin.</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="94"/>
         <source>Check for Updates (Release and Beta)</source>
-        <translation>Yangilanişlarni tekşiriş (reliz va beta)</translation>
+        <translation>Yangilanişlarni tekşiriş (Reliz va Beta)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="98"/>
         <source>Check for Updates (Release, Beta and Alpha)</source>
-        <translation>Yangilanişlarni tekşiriş (reliz, beta va alpha)</translation>
+        <translation>Yangilanişlarni tekşiriş (Reliz, Beta va Alfa)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="123"/>
@@ -9795,7 +9795,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="178"/>
         <source>Upload the log to the paste service configured in preferences</source>
-        <translation>Jurnalni sozlamalarda belgilangan “paste” xizmatiga yuklab qöyiş</translation>
+        <translation>Jurnalni sozlamalarda belgilangan matn almaşiş servisiga yuklab qöyiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="181"/>
@@ -9887,7 +9887,7 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="88"/>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="315"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
-        <translation>Jurnal uzunligi %1 ta qatordan oşib ketgani uçun bu logni körsatib bölmaydi.</translation>
+        <translation>Uşbu jurnalni körsatib bölmaydi, çunki uning uzunligi %1 qatordan oşib ketdi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="184"/>
@@ -10087,7 +10087,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/setupwizard/PasteWizardPage.ui" line="37"/>
         <source>Use new default service</source>
-        <translation>Yangi standart xizmatdan foydalaniş</translation>
+        <translation>Yangi birlamçi servisdan foydalaniş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/setupwizard/PasteWizardPage.ui" line="50"/>
@@ -10281,7 +10281,7 @@ StdErr: %2</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="100"/>
         <source>Log debug to console.</source>
-        <translation>Debug logini konsolga yozing.</translation>
+        <translation>Nosozliklarni tuzatişga oid maʼlumotlarni konsolga çiqariş.</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="101"/>
@@ -10301,7 +10301,7 @@ Make sure you have write permissions to the data folder.
 (%2)
 
 The updater cannot continue until you fix this problem.</source>
-        <translation>Yangilagiç log faylini yarata olmadi - %1.
+        <translation>Yangilagiç jurnal faylini yarata olmadi - %1.
 
 Maʼlumotlar jildiga yoziş ruxsatlaringiz borligiga işonç hosil qiling.
 (%2)
@@ -11056,7 +11056,7 @@ Qisqartiriş bilan davom etilsinmi?</translation>
     <message>
         <location filename="src/launcher/ui/GuiUtil.cpp" line="165"/>
         <source>The &lt;a href=&quot;%1&quot;&gt;link to the uploaded log&lt;/a&gt; has been placed in your clipboard.</source>
-        <translation>Yuklab qoʻyilgan logga &lt;a href=&quot;%1&quot;&gt;havola&lt;/a&gt; buferingizga joylandi.</translation>
+        <translation>Yuklab qöyilgan jurnalga &lt;a href=&quot;%1&quot;&gt;havola&lt;/a&gt; buferingizga joylandi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/themes/BrightTheme.cpp" line="46"/>
@@ -11268,17 +11268,17 @@ Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni öçirib taşlamoq�
     <message>
         <location filename="src/launcher/ui/themes/ThemeManager.cpp" line="320"/>
         <source>Rory ID 11 (drawn by Ashtaka)</source>
-        <translation type="unfinished">Rory ID 11 (Ashtaka çizgan)</translation>
+        <translation>Rory ID 11 (muallif: Ashtaka)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/themes/ThemeManager.cpp" line="321"/>
         <source>Rory ID 11 (flat edition, drawn by Ashtaka)</source>
-        <translation type="unfinished">Rory ID 11 (tekis naşr, Ashtaka çizgan)</translation>
+        <translation>Rory ID 11 (tekis versiya, muallif: Ashtaka)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/themes/ThemeManager.cpp" line="322"/>
         <source>Teawie (drawn by SympathyTea)</source>
-        <translation>Teawie (SympathyTea çizgan)</translation>
+        <translation>Teawie (muallif: SympathyTea)</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/ResourceType.cpp" line="25"/>
@@ -12968,11 +12968,11 @@ These screenshots will be sent to your %1 if possible - if not they will be perm
 Are you sure?</source>
         <translation>
             <numerusform>Siz %n ta skrinşotni öçirib taşlamoqçisiz.
-Agar imkoni bölsa, uşbu skrinshotlar %1ʼga yuboriladi; aks holda, ular butunlay öçirib taşlanadi!
+Agar imkoni bölsa, uşbu skrinşotlar %1ʼga yuboriladi; aks holda, ular butunlay öçirib taşlanadi!
 
 Işonçingiz komilmi?</numerusform>
             <numerusform>Siz %n ta skrinşotni öçirib taşlamoqçisiz.
-Agar imkoni bölsa, uşbu skrinshotlar %1ʼga yuboriladi; aks holda, ular butunlay öçirib taşlanadi!
+Agar imkoni bölsa, uşbu skrinşotlar %1ʼga yuboriladi; aks holda, ular butunlay öçirib taşlanadi!
 
 Işonçingiz komilmi?</numerusform>
         </translation>
