@@ -811,7 +811,7 @@ Agar bu yerda yangi bölsangiz, Microsoft Akkauntingizni boğlaş uçun &quot;Mi
     <message>
         <location filename="src/launcher/ui/widgets/AppearanceWidget.ui" line="398"/>
         <source>Preview</source>
-        <translation>Körib çiqiş</translation>
+        <translation>Razm soliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/AppearanceWidget.cpp" line="280"/>
