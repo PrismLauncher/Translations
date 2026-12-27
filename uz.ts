@@ -552,7 +552,7 @@
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="107"/>
         <source>Remo&amp;ve</source>
         <oldsource>Remove</oldsource>
-        <translation>&amp;Öçiriş</translation>
+        <translation>&amp;Öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="68"/>
@@ -2494,7 +2494,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/widgets/EnvironmentVariables.ui" line="57"/>
         <source>&amp;Remove</source>
-        <translation>&amp;Öçiriş</translation>
+        <translation>&amp;Öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/EnvironmentVariables.ui" line="77"/>
@@ -2793,7 +2793,7 @@ Bu nusxani işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali y
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="134"/>
         <source>&amp;Remove</source>
-        <translation>&amp;Öçiriş</translation>
+        <translation>&amp;Öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="145"/>
@@ -2998,7 +2998,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="289"/>
         <source>Confirm Removal</source>
-        <translation>Öçirişni tasdiqlang</translation>
+        <translation>Öçirib taşlaşni tasdiqlang</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="304"/>
@@ -3113,7 +3113,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="264"/>
         <source>&amp;Remove</source>
-        <translation>&amp;Öçiriş</translation>
+        <translation>&amp;Öçirib taşlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="311"/>
@@ -3143,7 +3143,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="106"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
-        <translation>Profilçilarga &quot;Işga tuşiriş&quot; oçiladigan menyusi orqali kiriş mumkin.</translation>
+        <translation>Profaylerni “Işga tuşiriş” oçiladigan menyusi orqali topiş mumkin.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="132"/>
@@ -3576,7 +3576,7 @@ Işonçingiz komilmi?</numerusform>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="379"/>
         <source>Could not rename the overrides folder:
 </source>
-        <translation type="unfinished">Qayta belgilaşlar jildini qayta nomlab bölmadi:
+        <translation>Qayta yozişlar (overrides) jildining nomini özgartirib bölmadi:
 </translation>
     </message>
     <message>
@@ -4341,7 +4341,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/InstanceCopyTask.cpp" line="126"/>
         <source>Instance folder copy failed.</source>
-        <translation>Nusxa jildidan nusxa köçiriş amalga oşmadi.</translation>
+        <translation>Nusxa jildini nusxalab bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceCopyTask.cpp" line="175"/>
@@ -4767,7 +4767,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.cpp" line="111"/>
         <source>Confirm Deletion</source>
-        <translation>Öçirişni tasdiqlang</translation>
+        <translation>Öçirib taşlaşni tasdiqlang</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.cpp" line="112"/>
@@ -5523,7 +5523,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="142"/>
         <source>Never rename the folder</source>
-        <translation type="unfinished">Jildni heç qaçon qayta nomlamaş</translation>
+        <translation>Jild nomini heç qaçon özgartirmang</translation>
     </message>
     <message>
         <source>&amp;Icons:</source>
@@ -5740,7 +5740,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="727"/>
         <source>Network Retry Limit:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tarmoq uçun qayta urinişlar çegarasi:</translation>
     </message>
     <message>
         <source>Retry Limit:</source>
@@ -5897,19 +5897,20 @@ Flatseal orqali unga %1 kiriş ruxsatini beriş tavsiya etiladi.</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="101"/>
         <source>The selected folder contains an exclamation mark (&apos;!&apos;) in its path. Using this path may cause errors and game crashes due to incorrect handling by Java.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tanlangan jild yölida undov belgisi (“!”) mavjud. Java uşbu yölni notöğri qayta işlaşi mumkinligi sababli, undan foydalaniş xatoliklarga va öyinning işdan çiqişiga olib kelişi mumkin.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="103"/>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="113"/>
         <source>Do you want to use this folder anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>Baribir şu jilddan foydalanmoqçimisiz?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="110"/>
         <source>Access to the selected folder was granted temporarily via Flatpak and will be lost upon restarting %1.
 Grant access to the folder via Flatseal to keep using it after restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Tanlangan jildga Flatpak orqali vaqtinça kiriş huquqi berildi; %1 qayta işga tuşirilganda bu huquq yöqoladi.
+Qayta işga tuşirilgandan keyin ham jilddan foydalanişni davom etiş uçun Flatseal orqali jildga kiriş huquqini bering</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="133"/>
@@ -7356,7 +7357,10 @@ Iltimos, ularni qölda tiklaş uçun çiqindi qutingizni tekşiring.</translatio
 The instance will be sent to your %3 if possible. If this fails the instance will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Siz “%1”%2ʼni öçirib taşlamoqçisiz.
+Agar iloji bölsa, nusxa %3ʼga yuboriladi. Aks holda nusxa butunlay öçirib taşlanadi!
+
+Işonçingiz komilmi?</translation>
     </message>
     <message>
         <source>Metadata cache clear Failed!
@@ -7407,7 +7411,7 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1564"/>
         <source>Confirm Deletion</source>
-        <translation>Öçirişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlang</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="588"/>
@@ -7461,7 +7465,9 @@ Metadata keşini qölda tozalaş uçun Jildlar -&gt; Launçer ildiz jildini kör
         <source>Metadata cache clear Failed!
 To clear the metadata cache manually, press Folders -&gt; Launcher Data, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Metamaʼlumotlar keşini tozalab bölmadi!
+Metamaʼlumotlar keşini qölda tozalaş uçun “Jildlar” -&gt; “Launçer maʼlumotlari” bölimiga öting, söngra launçerni yoping va “meta” nomli jildni öçirib taşlang.
+</translation>
     </message>
     <message>
         <source>You are about to delete &quot;%1&quot;%2.
@@ -8374,7 +8380,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="136"/>
         <source>Allow selecting non-release versions</source>
-        <translation type="unfinished"></translation>
+        <translation>Reliz bölmagan versiyalarni tanlaşga ruxsat beriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="146"/>
@@ -8677,13 +8683,13 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="456"/>
         <source>Confirm toggle</source>
-        <translation>Yoqib-öçirişni tasdiqlaş</translation>
+        <translation>Yoqiş/öçirib qöyişni tasdiqlang</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="460"/>
         <source>Toggling these mod(s) will cause changes to other mods.
 </source>
-        <translation>Uşbu mod(lar)ni yoqib-öçiriş boşqa modlarda özgarişlarga olib keladi.
+        <translation>Uşbu modlarni yoqiş yoki öçirib qöyiş boşqa modlarning özgarişiga olib keladi.
 </translation>
     </message>
     <message numerus="yes">
@@ -8728,12 +8734,12 @@ Ularni eʼtiborsiz qoldiriş öyinni buzişi mumkin.</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="457"/>
         <source>Only Toggle Selected</source>
-        <translation>Faqat tanlanganlarini yoqib-öçiriş</translation>
+        <translation>Faqat tanlanganlarni yoqiş/öçirib qöyiş</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ModFolderModel.cpp" line="458"/>
         <source>Toggle Required Mods</source>
-        <translation>Kerakli modlarni yoqib-öçiriş</translation>
+        <translation>Kerakli modlarni yoqiş/öçirib qöyiş</translation>
     </message>
     <message>
         <source>Confirm enable</source>
@@ -9108,14 +9114,14 @@ Iltimos, %1 ni yangilang!</translation>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="191"/>
         <source>Could not rename the overrides folder:
 </source>
-        <translation type="unfinished">Overrides jildini qayta nomlab bölmadi:
+        <translation>Qayta yozişlar (overrides) jildining nomini özgartirib bölmadi:
 </translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="204"/>
         <source>Could not rename the client overrides folder:
 </source>
-        <translation type="unfinished">Client overrides jildini qayta nomlab bölmadi:
+        <translation>Kliyentning qayta yozişlar (overrides) jildining nomini özgartirib bölmadi:
 </translation>
     </message>
     <message>
@@ -9157,7 +9163,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="399"/>
         <source>Dependency &apos;%1&apos; is not recognized</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1” boğliqligi tan olinmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="409"/>
@@ -9899,7 +9905,10 @@ Işonçingiz komilmi?</translation>
 This log will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Siz “%1”ni öçirib taşlamoqçisiz.
+Agar imkoni bölsa, bu jurnal %1ʼga yuboriladi; aks holda, u butunlay öçirib taşlanadi!
+
+Işonçingiz komilmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.cpp" line="453"/>
@@ -11497,26 +11506,26 @@ Uşbu yangilanişning bir qismi sifatida mavjud saqlaşlarni öçirib taşlamoq�
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="64"/>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="104"/>
         <source>Cannot rename instance</source>
-        <translation>Nusxani qayta nomlab bölmaydi</translation>
+        <translation>Nusxa nomini özgartirib bölmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="65"/>
         <source>New instance root (%1) already exists. &lt;br /&gt;Only the metadata will be renamed.</source>
-        <translation type="unfinished">Yangi nusxa ildizi (%1) allaqaçon mavjud. &lt;br /&gt;Faqat metamaʼlumotlar qayta nomlanadi.</translation>
+        <translation>Yangi nusxa ildizi (%1) allaqaçon mavjud. &lt;br /&gt;Faqat metamaʼlumotlar qayta nomlanadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="70"/>
         <source>Cannot rename instance folder</source>
-        <translation type="unfinished">Nusxa jildini qayta nomlab bölmaydi</translation>
+        <translation>Nusxa jildining nomini özgartirib bölmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="71"/>
         <source>The instance folder cannot be renamed while the instance is running.
 
 Only the instance name will be changed. The folder will keep its current name.</source>
-        <translation type="unfinished">Nusxa işlayotgan paytda nusxa jildini qayta nomlab bölmaydi.
+        <translation>Nusxa işlayotgan vaqtda nusxa jildining nomini özgartirib bölmaydi.
 
-Faqat nusxa nomi özgartiriladi. Jild hozirgi nomini saqlab qoladi.</translation>
+Faqat nusxa nomi özgartiriladi. Jild esa hozirgi nomini saqlab qoladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="78"/>
@@ -11534,7 +11543,7 @@ Faqat nusxa nomi özgartiriladi. Jild hozirgi nomini saqlab qoladi.</translation
 
 Old name: %1
 New name: %2</source>
-        <translation type="unfinished">Nusxa jildini ham qayta nomlamoqçimisiz?
+        <translation>Nusxa jildining nomini ham özgartirişni xohlaysizmi?
 
 Eski nom: %1
 Yangi nom: %2</translation>
@@ -11547,7 +11556,7 @@ Yangi nom: %2</translation>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="105"/>
         <source>An error occurred when performing the following renaming operation: &lt;br/&gt; - Old instance root: %1&lt;br/&gt; - New instance root: %2&lt;br/&gt;Only the metadata is renamed.</source>
-        <translation type="unfinished">Quyidagi nomini özgartiriş amalini bajarişda xatolik yuz berdi: &lt;br/&gt; - Eski nusxa ildizi: %1&lt;br/&gt; - Yangi nusxa ildizi: %2&lt;br/&gt;Faqat metamaʼlumotlar qayta nomlandi.</translation>
+        <translation>Quyidagi qayta nomlaş amalini bajariş çoğida xatolik yuz berdi: &lt;br/&gt; - Eski nusxa ildizi: %1&lt;br/&gt; - Yangi nusxa ildizi: %2&lt;br/&gt;Faqat metamaʼlumotlar qayta nomlandi.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceDirUpdate.cpp" line="119"/>
@@ -12346,13 +12355,16 @@ Buni qilişni xohlayotganingizga işonçingiz komilmi?</translation>
         <source>
 This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>
+Uşbu resursga boşqa joydan simvolik havola qilingan. Uni tahrirlasangiz asl nusxani ham özgaradi.
+Kanonik yöl: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.cpp" line="581"/>
         <source>
 This resource is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation type="unfinished"></translation>
+        <translation>
+Bu resurs boşqa joyda qattiq havola orqali boğlangan. Uni tahrirlasangiz asl nusxani ham özgaradi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.cpp" line="679"/>
@@ -12540,9 +12552,11 @@ This resource is hard linked elsewhere. Editing it will also change the original
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="206"/>
         <source>You are about to remove the metadata for %n resource packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Siz %1 ta resurs töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+Işonçingiz komilmi?</numerusform>
+            <numerusform>Siz %1 ta resurs töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
     <message>
@@ -12610,7 +12624,7 @@ Buni qilişni xohlaysizmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="205"/>
         <source>Confirm Removal</source>
-        <translation>Öçirişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlaş</translation>
     </message>
     <message>
         <source>You are about to remove the metadata for %1 resource packs.
@@ -12872,7 +12886,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ReviewMessageBox.ui" line="65"/>
         <source>Toggle Dependencies</source>
-        <translation>Boğliqliklarni yoqiş/öçiriş</translation>
+        <translation>Boğliqliklarni yoqiş/öçirib qöyiş</translation>
     </message>
 </context>
 <context>
@@ -12952,9 +12966,15 @@ Işonçingiz komilmi?</translation>
 These screenshots will be sent to your %1 if possible - if not they will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Siz %n ta skrinşotni öçirib taşlamoqçisiz.
+Agar imkoni bölsa, uşbu skrinshotlar %1ʼga yuboriladi; aks holda, ular butunlay öçirib taşlanadi!
+
+Işonçingiz komilmi?</numerusform>
+            <numerusform>Siz %n ta skrinşotni öçirib taşlamoqçisiz.
+Agar imkoni bölsa, uşbu skrinshotlar %1ʼga yuboriladi; aks holda, ular butunlay öçirib taşlanadi!
+
+Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
     <message>
@@ -12963,7 +12983,10 @@ Are you sure?</source>
 This screenshot will be sent to your %2 if possible - if not it will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Siz tanlangan skrinşotni öçirib taşlamoqçisiz.
+Agar imkoni bölsa, uşbu skrinşot %2ʼga yuboriladi; aks holda, u butunlay öçirib taşlanadi!
+
+Işonçingiz komilmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="455"/>
@@ -13008,9 +13031,15 @@ Işonçingiz komilmi?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Siz %n ta skrinşotni öçirib taşlamoqçisiz.
+Bu amalni ortga qaytarib bölmasligi mumkin va ular jilddan butunlay yöqoladi.
+
+Işonçingiz komilmi?</numerusform>
+            <numerusform>Siz %n ta skrinşotni öçirib taşlamoqçisiz.
+Bu amalni ortga qaytarib bölmasligi mumkin va ular jilddan butunlay yöqoladi.
+
+Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
     <message>
@@ -13026,7 +13055,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="555"/>
         <source>Confirm Deletion</source>
-        <translation>Öçirişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.h" line="65"/>
@@ -13228,9 +13257,15 @@ Hozirgi örnatilgan versiya: %1</translation>
 This is permanent and the servers will be gone from your list forever (A LONG TIME).
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Siz tanlangan %n ta serverni öçirib taşlamoqçisiz.
+Bu amalni ortga qaytarib bölmaydi va server röyxatingizdan butunlay yöqoladi.
+
+Işonçingiz komilmi?</numerusform>
+            <numerusform>Siz tanlangan %n ta serverni öçirib taşlamoqçisiz.
+Bu amalni ortga qaytarib bölmaydi va serverlar röyxatingizdan butunlay yöqoladi.
+
+Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
     <message>
@@ -13291,7 +13326,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/ShaderPackFolderModel.cpp" line="34"/>
         <source>Failed to migrate shaderpack metadata from .index</source>
-        <translation>.index dan şaderpack metamaʼlumotlarini köçiriş muvaffaqiyatsiz böldi</translation>
+        <translation>Şeyderlar töplami metamaʼlumotlarini “.index”dan köçirib ötkazib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ShaderPackFolderModel.cpp" line="39"/>
@@ -13333,9 +13368,11 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="201"/>
         <source>You are about to remove the metadata for %n shader packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Siz %1 ta şeyderlar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+Işonçingiz komilmi?</numerusform>
+            <numerusform>Siz %1 ta şeyderlar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
     <message>
@@ -13403,7 +13440,7 @@ Buni qilişni xohlaysizmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="200"/>
         <source>Confirm Removal</source>
-        <translation>Öçirişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlaş</translation>
     </message>
     <message>
         <source>You are about to remove the metadata for %1 shader packs.
@@ -13624,7 +13661,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="381"/>
         <source>Confirm Deletion</source>
-        <translation>Öçirişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="382"/>
@@ -14064,9 +14101,11 @@ inheritsFrom yöq</translation>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="207"/>
         <source>You are about to remove the metadata for %n texture packs.
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Siz %1 ta teksturalar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+Işonçingiz komilmi?</numerusform>
+            <numerusform>Siz %1 ta teksturalar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
     <message>
@@ -14134,7 +14173,7 @@ Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="206"/>
         <source>Confirm Removal</source>
-        <translation>Öçirişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlaş</translation>
     </message>
     <message>
         <source>You are about to remove the metadata for %1 texture packs.
@@ -14530,7 +14569,7 @@ Iltimos, uşbu nusxa uçun quyidagi Java versiyalaridan biriga öting:</translat
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="262"/>
         <source>Confirm Removal</source>
-        <translation>Öçirişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="263"/>
@@ -14863,7 +14902,7 @@ Kanonik yöl: %1</translation>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="217"/>
         <source>This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu olam boşqa joyga qattiq havola qilingan. Uni tahrirlasangiz asl nusxani ham özgaradi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/WorldList.cpp" line="256"/>
@@ -15056,7 +15095,7 @@ Davom etişni xohlaysizmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="247"/>
         <source>Confirm Deletion</source>
-        <translation>Öçirişni tasdiqlaş</translation>
+        <translation>Öçirib taşlaşni tasdiqlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="235"/>
