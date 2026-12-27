@@ -205,12 +205,12 @@
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1052"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1078"/>
         <source>Failed to get local metadata index for %1</source>
-        <translation type="unfinished">%1 uçun lokal metamaʼlumotlar indeksini olib bölmadi</translation>
+        <translation>%1 uçun lokal metamaʼlumotlar indeksini olib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="147"/>
         <source>Failed to get local metadata index for &apos;%1&apos; v%2</source>
-        <translation type="unfinished">&apos;%1&apos; v%2 uçun lokal metamaʼlumotlar indeksini olib bölmadi</translation>
+        <translation>&apos;%1&apos; v%2 uçun lokal metamaʼlumotlar indeksini olib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="136"/>
@@ -292,7 +292,7 @@
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="781"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="866"/>
         <source>Blocked path traversal in %1</source>
-        <translation type="unfinished">%1 içida yöl böylab ötiş bloklandi</translation>
+        <translation type="unfinished">%1 içida yölni kesib ötiş (path traversal) bloklangan</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="832"/>
@@ -302,7 +302,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="833"/>
         <source>The following files are not available for download in third party launchers.&lt;br/&gt;You will need to manually download them and add them to the instance.</source>
-        <translation type="unfinished">Quyidagi fayllarni uçinçi tomon işga tuşiruvçilarida yuklab bölmaydi.&lt;br/&gt;Ularni qölda yuklab olib, instansiyaga qöşişingiz kerak böladi.</translation>
+        <translation>Quyidagi fayllarni uçinçi tomon launçerlarida yuklab olib bölmaydi.&lt;br/&gt;Ularni qölda yuklab olib, profilga qöşişingiz kerak böladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="899"/>
@@ -373,7 +373,7 @@
     <message>
         <location filename="src/launcher/ui/dialogs/AboutDialog.ui" line="116"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A custom launcher that makes managing Minecraft easier by allowing you to have multiple instances of Minecraft at once.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Minecraftʼni boşqariş oson bölişi uçun bir vaqtda bir neçta Minecraft profilsini saqlay oladigan maxsus launçer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bir vaqtning özida bir neçta Minecraft profillarini boşqarişga imkon beradigan hamda Minecraftʼni boşqarişni osonlaştiradigan maxsus launçer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/AboutDialog.ui" line="173"/>
@@ -621,8 +621,8 @@
         <location filename="src/launcher/ui/pages/global/AccountListPage.cpp" line="57"/>
         <source>Welcome!
 If you&apos;re new here, you can select the &quot;Add Microsoft&quot; button to link your Microsoft account.</source>
-        <translation type="unfinished">Xuş kelibsiz!
-Agar bu yerda yangi bölsangiz, Microsoft Akkauntingizni boğlaş uçun &quot;Microsoft qöşiş&quot; tugmasini bosişingiz mumkin.</translation>
+        <translation>Xuş kelibsiz!
+Agar bu yerga birinçi marta kelgan bölsangiz, Microsoft akkauntingizni ulaş uçun “Microsoft orqali kiriş” tugmasini bosing.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.cpp" line="105"/>
@@ -1517,12 +1517,12 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="485"/>
         <source>Conflicting requirements detected during dependency checking!</source>
-        <translation>Qaramlikni tekşiriş paytida ziddiyatli talablar aniqlandi!</translation>
+        <translation>Boğliqliklarni tekşiriş paytida ziddiyatli talablar aniqlandi!</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="502"/>
         <source>Instance has conflicting dependencies.</source>
-        <translation>Profilda qarama-qarşi boğliqliklar mavjud.</translation>
+        <translation>Profilda ziddiyatli boğliqliklar mavjud.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="508"/>
@@ -1632,7 +1632,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="151"/>
         <source>Copy the in-game options like FOV, max framerate, etc.</source>
-        <translation>FOV, maksimal kadr tezligi va hk. kabi öyin içidagi parametrlarni nusxalaş.</translation>
+        <translation>Köriş maydoni, maksimal kadr tezligi va hk. kabi öyin içidagi parametrlarni nusxalaş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="154"/>
@@ -2399,14 +2399,14 @@ Launch anyway? This may cause slowdowns in the game and your system.</source>
         <translation>Hozirgi xotira sozlamalari bilan uşbu profilni işga tuşiriş uçun böş operativ xotira yetarli bölmasligi mumkin.
 
 Maksimal ajratilgan xotira: %1 MiB
-Böş xotira: %2 MiB (jami %3 MiBdan)
+Böş xotira: %2 MiB (%3 MiBʼdan)
 
 Baribir işga tuşirilsinmi? Bu öyin va tizimning sekinlaşişiga olib kelişi mumkin.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/EnsureAvailableMemory.cpp" line="99"/>
         <source>Not enough RAM available to launch this instance</source>
-        <translation>Uşbu profilni işga tuşiriş uçun RAM yetarli emas</translation>
+        <translation>Uşbu profilni işga tuşiriş uçun operativ xotira yetarli emas</translation>
     </message>
 </context>
 <context>
@@ -14312,7 +14312,7 @@ Işonçingiz komilmi?</translation>
 The selected installation of Java is 32-bit and doesn&apos;t support more than 2048MiB of RAM.
 The instance may not start due to this.</source>
         <translation>Ajratilgan maksimal xotira qöllab-quvvatlanadigan qiymatdan oşib ketdi.
-Tanlangan Java örnatmasi 32-bit va 2048MiB dan ortiq RAMni qöllab-quvvatlamaydi.
+Tanlangan Java örnatmasi 32 bitli bölib, 2048 MiBʼdan ortiq operativ xotirani qöllab-quvvatlamaydi.
 Şu sababli profil işga tuşmasligi mumkin.</translation>
     </message>
     <message>
