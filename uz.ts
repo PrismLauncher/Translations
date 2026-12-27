@@ -8019,7 +8019,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="674"/>
         <source>Use system installation of OpenAL</source>
-        <translation>OpenALʼning tizim örnatmasidan foydalaniş</translation>
+        <translation>Tizimga örnatilgan OpenALʼdan foydalaniş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="634"/>
@@ -8196,7 +8196,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="714"/>
         <source>Use system installation of SDL</source>
-        <translation>SDLʼning tizim örnatmasidan foydalaniş</translation>
+        <translation>Tizimga örnatilgan SDLʼdan foydalaniş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="721"/>
