@@ -4516,7 +4516,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/ui/InstanceWindow.cpp" line="58"/>
         <source>Console window for </source>
-        <translation>Quyidagi uçun konsol oynasi: </translation>
+        <translation>Konsol oynasi: </translation>
     </message>
     <message>
         <location filename="src/launcher/ui/InstanceWindow.cpp" line="83"/>
