@@ -8231,12 +8231,12 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="776"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;asosiy GPU örniga diskret GPU dan foydalaniş.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Asosiy videokarta örniga alohida videokartadan foydalaniş.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="779"/>
         <source>Use discrete GPU</source>
-        <translation>Diskret GPUʼdan foydalaniş</translation>
+        <translation>Alohida videokartadan foydalaniş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="786"/>
@@ -8246,7 +8246,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="789"/>
         <source>Use Zink</source>
-        <translation>Zink işlatiş</translation>
+        <translation>Zinkʼdan foydalaniş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="387"/>
