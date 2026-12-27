@@ -7496,7 +7496,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1826"/>
         <source>You have now two options: &lt;br/&gt; - change the instance folder in the settings &lt;br/&gt; - move this installation of %1 to a different folder</source>
-        <translation type="unfinished">Hozir sizda 2x ta variant bor: &lt;br/&gt; - sozlamalarda profil jildini özgartiring &lt;br/&gt; - %1 ning ushbu örnatmasini boşqa jildga köçiring</translation>
+        <translation type="unfinished">Hozir sizda 2 ta variant bor: &lt;br/&gt; - sozlamalarda profil jildini özgartiring &lt;br/&gt; - %1 ning uşbu örnatmasini boşqa jildga köçiring</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="1834"/>
@@ -8853,7 +8853,7 @@ Buni qilişni xohlaysizmi?</translation>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="163"/>
         <source>The mods you are trying to delete are required by %1 mods.
 Do you want to disable them?</source>
-        <translation type="unfinished">Siz öçirib taşlamoqçi bölgan modlar %1x ta mod uçun kerak.
+        <translation type="unfinished">Siz öçirib taşlamoqçi bölgan modlar %1 ta mod uçun kerak.
 Ularni öçirib qöymoqçimisiz?</translation>
     </message>
     <message>
@@ -10638,7 +10638,7 @@ Bu qulfni ustidan yozib, baribir uşbu yangilaşni davom ettiriş uçun quyida &
         <source>You just need to take one more step to be able to play Minecraft on this account.
 
 Choose your name carefully:</source>
-        <translation type="unfinished">Uşbu akkauntda Minecraft öynay oliş uçun yana 1x ta qadam qolgan.
+        <translation type="unfinished">Uşbu akkauntda Minecraft öynay oliş uçun yana 1 ta qadam qolgan.
 
 Nomingizni ehtiyotkorlik bilan tanlang:</translation>
     </message>
@@ -11018,7 +11018,7 @@ If you choose &apos;No&apos;, mclo.gs will only keep the first %2 lines, cutting
 
 Proceed with truncation?</source>
         <translation type="unfinished">Jurnalda %1 ta qator bor, bu mclo.gs&apos;ning %2x ta limitidan oşib ketadi.
-Launçer birinçi %3x ta va oxirgi %4x ta qatorni saqlab, örtasini qisqartirişi mumkin.
+Launçer birinçi %3 ta va oxirgi %4x ta qatorni saqlab, örtasini qisqartirişi mumkin.
 
 Agar &apos;No&apos; ni tanlasangiz, mclo.gs faqat birinçi %2x ta qatorni saqlaydi va oxiridagi işdan çiqişlar kabi foydali maʼlumotlarni kesib taşlaşi mumkin.
 
@@ -14658,7 +14658,7 @@ Işonçingiz komilmi?</translation>
 Please add a Microsoft account.</source>
         <oldsource>Cannot download Minecraft or update instances unless you have at least one account added.
 Please add your Microsoft or Mojang account.</oldsource>
-        <translation>Kamida 1x ta akkaunt qöşilmagan bölsa, Minecraftni yuklab oliş yoki profillarni yangilab bölmaydi.
+        <translation>Kamida 1 ta akkaunt qöşilmagunça, Minecraftʼni yuklab oliş yoki profillarni yangilaş mumkin emas.
 Iltimos, Microsoft akkauntini qöşing.</translation>
     </message>
     <message>
@@ -15268,7 +15268,7 @@ Iltimos, akkauntingizni %1 ga muvofiq sozlang.</translation>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="145"/>
         <source>This Microsoft account was banned by Xbox for violating one or more Community Standards for Xbox and is unable to be used.</source>
-        <translation>Bu Microsoft akkaunti Xbox hamjamiyat standartlaridan 1x ta yoki undan köproğini buzganligi uçun Xbox tomonidan ban qilingan va undan foydalanib bölmaydi.</translation>
+        <translation>Uşbu Microsoft akkaunti Xbox hamjamiyat standartlaridan buzganligi uçun bloklangan va undan foydalanib bölmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="151"/>
