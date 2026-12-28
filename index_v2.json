@@ -251,12 +251,12 @@
       "untranslated": 811
     },
     "fi": {
-      "file": "815fd6848aea66d590bce2abfefce53b390e0e75.class",
-      "sha1": "815fd6848aea66d590bce2abfefce53b390e0e75",
-      "size": 364870,
-      "translated": 2421,
-      "fuzzy": 7,
-      "untranslated": 35
+      "file": "61b87f256d2a8ff53640f7a7280ebb69797250df.class",
+      "sha1": "61b87f256d2a8ff53640f7a7280ebb69797250df",
+      "size": 367053,
+      "translated": 2443,
+      "fuzzy": 0,
+      "untranslated": 20
     },
     "fil": {
       "file": "442c85ee05ca00451e4597f5e12fc1928b2f43cc.class",
@@ -275,12 +275,12 @@
       "untranslated": 0
     },
     "fr_CA": {
-      "file": "f2e4ff3e13a4db198fdef1a1f5af234f85e6e040.class",
-      "sha1": "f2e4ff3e13a4db198fdef1a1f5af234f85e6e040",
-      "size": 266768,
+      "file": "edc56016f9d8205d114b34639a61a5bf3de78af3.class",
+      "sha1": "edc56016f9d8205d114b34639a61a5bf3de78af3",
+      "size": 269423,
       "translated": 1608,
-      "fuzzy": 176,
-      "untranslated": 679
+      "fuzzy": 190,
+      "untranslated": 665
     },
     "fur": {
       "file": "f4556ad37a38f5df9e97e7098864d86e1e9242e4.class",
