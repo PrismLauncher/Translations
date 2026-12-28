@@ -3953,7 +3953,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="239"/>
         <source>Dependency %1 could not be resolved to a valid project, it will not be installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 boğliqligini yaroqli loyiha sifatida aniqlab bölmadi; u örnatilmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="248"/>
@@ -4026,7 +4026,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="132"/>
         <source>Built-in</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Örnatilgan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/IconPickerDialog.cpp" line="159"/>
@@ -5509,7 +5509,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="342"/>
         <source>I&amp;nstances:</source>
-        <translation>Nu&amp;sxalar:</translation>
+        <translation>&amp;Profillar:</translation>
     </message>
     <message>
         <source>&amp;Mods:</source>
@@ -6942,7 +6942,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="535"/>
         <source>I&amp;nstances</source>
-        <translation>Nu&amp;sxalar</translation>
+        <translation>&amp;Profillar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="546"/>
