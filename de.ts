@@ -2712,9 +2712,9 @@ This may lead to lag or slowdowns.
 If possible, close other applications before continuing.
 
 Launch anyway?</source>
-        <translation>Der RAM läuft zunehmend voll.
+        <translation>Der Arbeitsspeicher läuft zunehmend voll.
 Dies kann zu Rucklern und Verlangsamungen führen.
-Wenn möglich, schließe andere Programme vor dem Fortfahren.
+Wenn möglich, schließe andere Anwendungen bevor du fortfährst.
 
 Trotzdem starten?</translation>
     </message>
@@ -2725,9 +2725,9 @@ This may lead to severe slowdowns, crashes or system instability.
 It is recommended to close other applications or restart your system.
 
 Launch anyway?</source>
-        <translation>Der RAM ist beinahe komplett vollgelaufen.
+        <translation>Der Arbeitsspeicher ist beinahe komplett vollgelaufen.
 Dies kann zu starken Rucklern, Abstürzen oder Systeminstabilität führen.
-Es wird empfohlen, andere Programme zu schließen, oder den Computer neu zu starten.
+Es wird empfohlen, andere Anwendungen zu schließen, oder das System neu zu starten.
 
 Trotzdem starten?</translation>
     </message>
@@ -4355,7 +4355,7 @@ HINWEIS: Stellen Sie sicher, dass Sie vor der Aktualisierung eine Sicherungskopi
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="351"/>
         <source>&lt;h1&gt;Hey there!&lt;/h1&gt;&lt;h4&gt;It seems like your Pack ID is null. This is because of a bug in older versions of the launcher.&lt;br/&gt;Unfortunately, we can&apos;t do the proper API requests without this information.&lt;br/&gt;&lt;br/&gt;So, in order for this feature to work, you will need to re-download the modpack from the built-in downloader.&lt;br/&gt;&lt;br/&gt;Don&apos;t worry though, it will ask you to update this instance instead, so you&apos;ll not lose this instance!&lt;/h4&gt;</source>
-        <translation>&lt;h1&gt;Hallo du da!&lt;/h1&gt;&lt;h4&gt; Es scheint, als ob deine Pack ID null ist. Dies liegt an einem Fehler in älteren Versionen des Launchers.&lt;br/&gt;Leider können wir ohne diese Informationen keine korrekten API-Anfragen stellen.&lt;br/&gt;&lt;br/&gt;Damit diese Funktion funktioniert, müsst ihr das Modpack über den integrierten Downloader erneut herunterladen.&lt;br/&gt;&lt;br/&gt;Aber keine Sorge, es wird dich bitten, stattdessen diese Instanz zu aktualisieren, so dass du diese Instanz nicht verlieren wirst!&lt;/h4&gt;</translation>
+        <translation>&lt;h1&gt;Hallo du da!&lt;/h1&gt;&lt;h4&gt;Es scheint, als ob deine Pack-ID null ist. Dies liegt an einem Fehler in älteren Versionen des Launchers.&lt;br/&gt;Leider können wir ohne diese Informationen keine korrekten API-Anfragen stellen.&lt;br/&gt;&lt;br/&gt;Damit diese Funktion funktioniert, müsst ihr das Modpack über den integrierten Downloader erneut herunterladen.&lt;br/&gt;&lt;br/&gt;Aber keine Sorge, es wird dich bitten, stattdessen diese Instanz zu aktualisieren, sodass du diese Instanz nicht verlieren wirst!&lt;/h4&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="393"/>
@@ -6804,14 +6804,14 @@ Sie können die Java-Version in den Einstellungen später ändern.
     <message>
         <location filename="src/launcher/launch/steps/LaunchCommand.cpp" line="55"/>
         <source>%1 command is empty, skipping.</source>
-        <translation>%1-Befehl ist leer. Wird übersprungen.</translation>
+        <translation>%1 Befehl ist leer, überspringe.</translation>
     </message>
     <message>
         <location filename="src/launcher/launch/steps/LaunchCommand.cpp" line="67"/>
         <source>%1 command failed with code %2.
 
 </source>
-        <translation>%1-Befehl ist mit Code %2 gescheitert.
+        <translation>Der Befehl %1 ist mit dem Code %2 fehlgeschlagen.
 
 </translation>
     </message>
@@ -6820,7 +6820,7 @@ Sie können die Java-Version in den Einstellungen später ändern.
         <source>%1 command ran successfully.
 
 </source>
-        <translation>%1-Befehl erfolgreich ausgeführt.
+        <translation>Der Befehl %1 wurde erfolgreich ausgeführt.
 
 </translation>
     </message>
@@ -7001,7 +7001,7 @@ Möchtest du die Demo starten?</translation>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="444"/>
         <source>Disable profiler on next launch</source>
-        <translation>Deaktiviere den Profiler beim nächsten Start</translation>
+        <translation>Profiler beim nächsten Start deaktivieren</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="445"/>
@@ -8546,7 +8546,7 @@ Grund:
     <message>
         <location filename="src/launcher/archive/ExportToZipTask.cpp" line="74"/>
         <source>Failed to close output file: %1</source>
-        <translation>Die Ausgabedatei %1 konnte nicht geschlossen werden.</translation>
+        <translation>Das Schließen der Ausgabedatei %1 ist fehlgeschlagen</translation>
     </message>
     <message>
         <source>Could not create file</source>
@@ -9384,7 +9384,7 @@ Grund:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="480"/>
         <source>CurseForge (zip)</source>
-        <translation>CurseForge (zip)</translation>
+        <translation>CurseForge (ZIP)</translation>
     </message>
     <message>
         <source>Mod List</source>
@@ -11157,7 +11157,7 @@ Du musst wahrscheinlich den Pfad ändern - berücksichtige hierzu die Mods Websi
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="496"/>
         <source>Always use the latest minecraft version</source>
-        <translation>Benutze immer die aktuellste Minecraft-Version</translation>
+        <translation>Immer die neueste Minecraft-Version verwenden</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="505"/>
@@ -11549,7 +11549,7 @@ Du musst wahrscheinlich den Pfad ändern - berücksichtige hierzu die Mods Websi
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="290"/>
         <source>Epilepsy triggers</source>
-        <translation>Epilepsieauslöser</translation>
+        <translation>Epilepsie-Trigger</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="297"/>
@@ -11564,12 +11564,12 @@ Du musst wahrscheinlich den Pfad ändern - berücksichtige hierzu die Mods Websi
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="311"/>
         <source>Telemetry (opt-in)</source>
-        <translation>Telemetrie (opt-in)</translation>
+        <translation>Telemetrie (Opt-in)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="318"/>
         <source>Telemetry (opt-out)</source>
-        <translation>Telemetrie (opt-out)</translation>
+        <translation>Telemetrie (Opt-out)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="325"/>
@@ -13148,8 +13148,8 @@ HINWEIS: Stellen Sie sicher, dass Sie vor der Aktualisierung eine Sicherungskopi
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
         <comment>seconds</comment>
         <translation>
-            <numerusform>Anforderungsrate für %n Sekunde begrenzt: Versuchen Sie es nach %1 erneut</numerusform>
-            <numerusform>Anforderungsrate für %n Sekunden begrenzt: Versuchen Sie es nach %1 erneut</numerusform>
+            <numerusform>Anforderungsrate für %n Sekunde begrenzt: Versuche es nach %1 erneut</numerusform>
+            <numerusform>Anforderungsrate für %n Sekunden begrenzt: Versuche es nach %1 erneut</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -17170,7 +17170,7 @@ You should double-check for personal information.
 
 Are you sure?</source>
         <translation>Du lädst gleich %1 Screenshots zu %2 hoch.
-Vergewissere dich UNBEDINGT zuerst, dass darauf keine persönlichen Informationen zu sehen sind.
+Vergewissere dich zuerst, dass darauf keine persönlichen Informationen zu sehen sind.
 
 Möchtest du jetzt mit dem Hochladen fortfahren?</translation>
     </message>
@@ -17181,7 +17181,7 @@ You should double-check for personal information.
 
 Are you sure?</source>
         <translation>Du lädst gleich den gewählten Screenshot zu %1 hoch.
-Vergewissere dich UNBEDINGT zuerst, dass darauf keine persönlichen Informationen zu sehen sind.
+Vergewissere dich zuerst, dass darauf keine persönlichen Informationen zu sehen sind.
 
 Möchtest du jetzt mit dem Hochladen fortfahren?</translation>
     </message>
