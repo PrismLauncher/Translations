@@ -248,7 +248,7 @@
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="380"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="387"/>
         <source>No version was chosen.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nebola vybraná žiadna verzia.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="393"/>
@@ -912,7 +912,7 @@ Prosím aktualizujte váš operačný systém a aj %1.</translation>
     <message>
         <location filename="src/launcher/ui/widgets/AppearanceWidget.ui" line="209"/>
         <source>Enable cat</source>
-        <translation type="unfinished"></translation>
+        <translation>Povoliť mačku</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/AppearanceWidget.ui" line="351"/>
@@ -1446,12 +1446,12 @@ Niektoré verzie Minecraftu sa nemusia spustiť.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="148"/>
         <source>Automatic Java updates are enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatické aktualizácie Javy sú zapnuté</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="156"/>
         <source>Unable to check for Java updates: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodarilo sa skontrolovať aktualizácie Javy:% 1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="178"/>
@@ -1466,7 +1466,7 @@ Niektoré verzie Minecraftu sa nemusia spustiť.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="220"/>
         <source>Unable to determine hash of current Java installation. Updating to latest</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodarilo sa určiť hash aktuálnej inštalácie Javy. Aktualizácia na najnovšiu</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="222"/>
