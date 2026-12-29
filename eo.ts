@@ -242,13 +242,13 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="373"/>
         <source>No matching version was found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neniu kongrua versio trovita.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="380"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="387"/>
         <source>No version was chosen.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neniu versio elektita.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="393"/>
@@ -1019,18 +1019,18 @@ Check the Prism Launcher updater log at:
 for details on the last update attempt.
 
 To delete this lock and proceed select &quot;Ignore&quot; below.</source>
-        <translation type="unfinished">Ĉi tiu instalaĵo havas ĝisdatigan seruran dosieran donacon ĉe: %1
+        <translation>Tiu ĉi instalaĵo havas ĝisdatigbaran dosieron ĉe: %1
 
-Timestamp: %2
+Tempindiko: %2
 Ĝisdatiganta de versio %3 al %4
-Cela instala vojo: %5
-Datuma Vojo: %6
-Tio ĉi probable signifas, ke ĝisdatiga provo malsukcesis. Bonvolu certigi, ke via instalaĵo estas en laboranta ordon antaŭ ol procedi.
-Kontroli la ŝtipon de Prism Launcher ĝisdatigilo ĉe: 
+Cela instala dosierindiko: %5
+Datuma dosierindiko: %6
+Tio ĉi probable signifas, ke ĝisdatiga provo malsukcesis. Bonvolu certiĝi, ke via instalaĵo estas funkcianta antaŭ ol daŭrigi.
+Kontrolu la protokolon de la ĝisdatigilo de Prism Launcher ĉe: 
 %7
 por detaloj pri la lasta ĝisdatiga provo.
 
-Por forigi ĉi tiun seruron kaj procedi elektitu &quot;Ignoras&quot; malsupre.</translation>
+Por forigi ĉi tiun ŝloson kaj daurigi, alklaku &quot;Ignori&quot;.</translation>
     </message>
     <message>
         <location filename="src/launcher/Application.cpp" line="1102"/>
@@ -1709,7 +1709,7 @@ Vi povas solvi ĉi tiun problemon remuntante /tmp kiel &apos;exec&apos; aŭ agor
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="815"/>
         <source>Component metadata update task failed while downloading from remote server:
 %1</source>
-        <translation type="unfinished">Tasko por ĝisdatigo de metadatumoj de komponanto malsukcesis dum elŝuto de malproksima servilo:
+        <translation>Ĝisdatigo de metadatumoj de komponanto malsukcesis dum elŝuto el malproksima servilo:
 %1</translation>
     </message>
 </context>
@@ -1718,7 +1718,7 @@ Vi povas solvi ĉi tiun problemon remuntante /tmp kiel &apos;exec&apos; aŭ agor
     <message>
         <location filename="src/launcher/tasks/ConcurrentTask.cpp" line="94"/>
         <source>Failed to abort all running tasks.</source>
-        <translation type="unfinished">Malsukcesis aborti ĉiujn kurentajn taskojn.</translation>
+        <translation type="unfinished">Malsukcesis ĉesigi ĉiujn kurantajn taskojn.</translation>
     </message>
     <message>
         <source>One or more subtasks failed</source>
@@ -1797,7 +1797,7 @@ Vi povas solvi ĉi tiun problemon remuntante /tmp kiel &apos;exec&apos; aŭ agor
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="118"/>
         <source>Instance Copy Options</source>
-        <translation type="unfinished">Kopio-Opcioj de Ekzemplero</translation>
+        <translation type="unfinished">Opcioj por kopii la instancon</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="134"/>
@@ -1807,37 +1807,37 @@ Vi povas solvi ĉi tiun problemon remuntante /tmp kiel &apos;exec&apos; aŭ agor
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="151"/>
         <source>Copy the in-game options like FOV, max framerate, etc.</source>
-        <translation type="unfinished">Kopii la enludajn opciojn, kiel ekzemple FOV (vidokampo), maksima bildorapido, ktp.</translation>
+        <translation>Kopii la enludajn agordojn, kiel ekz. FOV (vidokampo), maksima bildorapido, ktp.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="154"/>
         <source>Copy game options</source>
-        <translation type="unfinished">Kopii ludo-opciojn</translation>
+        <translation>Kopii enludajn agordojn</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="175"/>
         <source>Copy saves</source>
-        <translation type="unfinished">Kopii konservitajn ludojn</translation>
+        <translation>Kopii mondojn</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="218"/>
         <source>Advanced Copy Options</source>
-        <translation type="unfinished">Progresitaj Kopio-Opcioj</translation>
+        <translation type="unfinished">Altnivelaj kopio-opcioj</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="230"/>
         <source>Use symbolic or hard links instead of copying files.</source>
-        <translation type="unfinished">Uzi simbolajn aŭ fortajn ligilojn anstataŭ kopii dosierojn.</translation>
+        <translation type="unfinished">Uzi simbolajn aŭ senperajn ligilojn anstataŭ kopii dosierojn.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="233"/>
         <source>Symbolic and Hard Link Options</source>
-        <translation type="unfinished">Simbolaj kaj Fortaj Ligilo-Opcioj</translation>
+        <translation>Opcioj por simbolaj kaj senperaj ligiloj</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="248"/>
         <source>Links are supported on most filesystems except FAT</source>
-        <translation type="unfinished">Ligiloj estas subtenataj en laego de plej multaj dosierosistemoj, krom FAT</translation>
+        <translation>Ligiloj estas subtenataj en plimulto da dosierosistemoj, krom FAT</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="275"/>
