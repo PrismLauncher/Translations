@@ -288,12 +288,12 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1061"/>
         <source>Loading mod loader metadata...</source>
-        <translation type="unfinished"></translation>
+        <translation>در حال دریافت اطلاعات مود لودر...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1084"/>
         <source>Failed to find version for %1 loader: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>نسخه ای برای ورژن 1% لودر: 2% پیدا نشد</translation>
     </message>
     <message>
         <source>Failed to open pack configs %1!</source>
@@ -328,7 +328,7 @@
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="781"/>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="866"/>
         <source>Blocked path traversal in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>دسترسی به مسیر غیرمجاز در %1 مسدود شد</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="832"/>
@@ -338,7 +338,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="833"/>
         <source>The following files are not available for download in third party launchers.&lt;br/&gt;You will need to manually download them and add them to the instance.</source>
-        <translation>این ‌فایل‌ها در لانچرهای شخص ثالث برای دانلود در دسترس نیستند. باید به صورت دستی دانلود کرده و به اینستنس اضافه کنید.</translation>
+        <translation>این ‌فایل‌ها در لانچرهای شخص ثالث برای دانلود در دسترس نیستند.&lt;br/&gt;باید به صورت دستی دانلود کرده و به اینستنس اضافه کنید.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="899"/>
@@ -357,7 +357,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="999"/>
         <source>Failed to copy %1 to %2. Check the launcher logs for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>کپی کردن 1% به 2% ناموفق بود. برای برسی بیشتر لاگ های لانچر رو برسی کنید.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1008"/>
@@ -371,7 +371,7 @@
     </message>
     <message>
         <source>Unknown loader type: </source>
-        <translation>نوع لودر ناشناخته است: </translation>
+        <translation>نوع لودر ناشناخته است: • </translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1112"/>
@@ -389,7 +389,7 @@
     <message>
         <location filename="src/launcher/ui/dialogs/AboutDialog.ui" line="116"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A custom launcher that makes managing Minecraft easier by allowing you to have multiple instances of Minecraft at once.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;یک لانچر شخصی سازی شده که مدیریت ماینکرفت رو توسط قابلیت داشتن چندین اینتنس ماینکرفت همزمان راحت تر میکنه.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;لانچری اختصاصی که با امکان اجرای چند نسخه جداگانه از ماینکرفت، مدیریت بازی را آسان‌تر می‌کند.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Version:</source>
