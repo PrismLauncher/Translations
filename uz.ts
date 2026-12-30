@@ -1223,17 +1223,17 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="113"/>
         <source>No compatible Java version was found. Using the default one.</source>
-        <translation>Heç qanday mos keluvçi Java versiyasi topilmadi. Standartdan foydalaniş.</translation>
+        <translation>Mos keladigan Java versiyasi topilmadi. Birlamçi versiya foydalanildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="124"/>
         <source>Your system (%1-%2) is not compatible with automatic Java installation. Using the default Java path.</source>
-        <translation>Tizimingiz (%1-%2) Java-ni avtomatik örnatişga mos kelmaydi. Standart Java yölidan foydalaniş.</translation>
+        <translation>Tizimingiz (%1-%2) Javaʼni avtomatik örnatiş uçun mos kelmaydi. Birlamçi Java yölidan foydalanildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="132"/>
         <source>Your meta information is out of date or doesn&apos;t have the information necessary to determine what installation of Java should be used. Using the default Java path.</source>
-        <translation type="unfinished">Sizning meta-maʼlumotlaringiz eskirgan yoki Javaʼning qaysi örnatilişini işlatiş kerakligini aniqlaş uçun zarur bölgan maʼlumotlarga ega emas. Standart Java yölidan foydalaniş.</translation>
+        <translation>Sizning metamaʼlumotlaringiz eskirgan yoki Javaʼning qaysi örnatmasini işlatiş kerakligini aniqlaş uçun zarur bölgan maʼlumotlarga ega emas. Birlamçi Java yölidan foydalanildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="148"/>
@@ -1253,7 +1253,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="195"/>
         <source>No compatible Java version was found (the binary file does not exist). Using the default one.</source>
-        <translation>Heç qanday mos keluvçi Java versiyasi topilmadi (ikkilik fayl mavjud emas). Standartdan foydalaniş.</translation>
+        <translation>Mos keladigan Java versiyasi topilmadi (bajariladigan fayl mavjud emas). Birlamçi versiya foydalanildi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="220"/>
@@ -1283,7 +1283,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="281"/>
         <source>No compatible version of Java was found. Using the default one.</source>
-        <translation>Heç qanday mos keluvçi Java versiyasi topilmadi. Standartdan foydalaniş.</translation>
+        <translation>Mos keladigan Java versiyasi topilmadi. Birlamçi versiya foydalanildi.</translation>
     </message>
 </context>
 <context>
@@ -1364,7 +1364,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.ui" line="45"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your configured global mods folder and default downloads folder are automatically checked for the downloaded mods and they will be copied to the instance if found.&lt;/p&gt;&lt;p&gt;Optionally, you may drag and drop the downloaded mods onto this dialog or add a folder to watch if you did not download the mods to a default location.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Click &apos;Open Missing&apos; to open all the download links in the browser. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sizning konfiguratsiya qilingan global mod jildi va standart yuklab olişlar jildi yuklab olingan modlar uçun avtomatik tekşiriladi va ular topilsa, profilga köçiriladi.&lt;/p&gt;&lt;p&gt;Ixtiyoriy ravişda, yuklab olingan modlarni uşbu dialog oynasiga sudrab olib taşlaşingiz yoki modlarni birlamçi joyga yuklab olmagan bölsangiz, tomoşa qiliş uçun jild qöşişingiz mumkin.&lt;/p&gt;&lt;0-web style=&quot;: fontweight;&quot;: Brauzerda barça yuklab oliş havolalarini oçiş uçun &quot;Oçiş yöqolgan&quot;. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sizning konfiguratsiya qilingan global mod jildi va birlamçi yuklab olişlar jildi yuklab olingan modlar uçun avtomatik tekşiriladi va ular topilsa, profilga köçiriladi.&lt;/p&gt;&lt;p&gt;Ixtiyoriy ravişda, yuklab olingan modlarni uşbu dialog oynasiga sudrab olib taşlaşingiz yoki modlarni birlamçi joyga yuklab olmagan bölsangiz, tomoşa qiliş uçun jild qöşişingiz mumkin.&lt;/p&gt;&lt;0-web style=&quot;: fontweight;&quot;: Brauzerda barça yuklab oliş havolalarini oçiş uçun &quot;Oçiş yöqolgan&quot;. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.ui" line="59"/>
@@ -1840,7 +1840,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="79"/>
         <source>Use a different account than the default specified.</source>
-        <translation>Standart belgilanganidan boşqa akkauntdan foydalaning.</translation>
+        <translation>Birlamçi akkauntdan boşqa bir akkauntdan foydalaning.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CreateShortcutDialog.ui" line="82"/>
@@ -3392,7 +3392,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.ui" line="22"/>
         <source>Note: Many recent FTB modpacks are also available from CurseForge! Also, if your FTB instances are not in the default location, select it using the button next to search.</source>
-        <translation>Eslatma: Köpgina sönggi FTB modlar töplamlari CurseForgeʼda ham mavjud! Bundan taşqari, agar sizning FTB profillaringiz standart joyda bölmasa, uni qidiriş yonidagi tugma yordamida tanlang.</translation>
+        <translation>Eslatma: Köpgina sönggi FTB modlar töplamlari CurseForgeʼda ham mavjud! Bundan taşqari, agar sizning FTB profillaringiz birlamçi joyda bölmasa, uni qidiriş yonidagi tugma yordamida tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.ui" line="37"/>
@@ -3971,7 +3971,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/GetSkinStep.cpp" line="12"/>
         <source>Getting skin.</source>
-        <translation>Skinni oliş.</translation>
+        <translation>Skin olinmoqda.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/GetSkinStep.cpp" line="36"/>
@@ -4508,7 +4508,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/ui/instanceview/InstanceView.cpp" line="461"/>
         <source>Click &quot;Add Instance&quot; to get started.</source>
-        <translation>Boşlaş uçun &quot;Profilni qöşiş&quot; tugmasini bosing.</translation>
+        <translation>Boşlaş uçun “Profil qöşiş” tugmasini bosing.</translation>
     </message>
 </context>
 <context>
@@ -6289,7 +6289,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="90"/>
         <source>Copy the whole log into the clipboard</source>
-        <translation>Butun jurnalni buferga nusxa oliş</translation>
+        <translation>Butun jurnalni buferga nusxalaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="93"/>
@@ -6329,7 +6329,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="141"/>
         <source>Scroll all the way to bottom</source>
-        <translation>Oxirigaça pastga aylantiring</translation>
+        <translation>Oxirigaça pastga aylantiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="144"/>
@@ -8029,7 +8029,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="85"/>
         <source>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</source>
-        <translation type="unfinished"></translation>
+        <translation>Asosiy öyin faqat tasvir aniqligini qöllab-quvvatlaydi. Töliq ekran rejimini taqlid qiliş uçun ekranning maksimal ölçamiga yaqin qiymatdan foydalaniladi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="109"/>
@@ -10082,7 +10082,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/setupwizard/PasteWizardPage.ui" line="20"/>
         <source>The default paste service has changed to mclo.gs, please choose what you want to do with your settings.</source>
-        <translation>Standart paste xizmati mclo.gs ga özgardi, iltimos sozlamalaringiz bilan nima qilişni tanlang.</translation>
+        <translation>Birlamçi jurnalni joylaş xizmati mclo.gs deb özgartirildi, iltimos sozlamalaringiz bilan nima qilişni tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/setupwizard/PasteWizardPage.ui" line="37"/>
@@ -10613,7 +10613,7 @@ Bu qulfni ustidan yozib, baribir uşbu yangilaşni davom ettiriş uçun quyida &
     <message>
         <location filename="src/launcher/ui/dialogs/ProfileSelectDialog.ui" line="39"/>
         <source>Use as default for this instance only?</source>
-        <translation>Faqat şu profil uçun standart sifatida işlatilsinmi?</translation>
+        <translation>Faqat şu profil uçun birlamçi sifatida işlatilsinmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ProfileSelectDialog.cpp" line="66"/>
@@ -11101,7 +11101,7 @@ Qisqartiriş bilan davom etilsinmi?</translation>
     <message>
         <location filename="src/launcher/ui/themes/SystemTheme.cpp" line="93"/>
         <source>The default Qt widget style</source>
-        <translation>Standart Qt vidjet uslubi</translation>
+        <translation>Birlamçi Qt vidjet stili</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/themes/SystemTheme.cpp" line="95"/>
@@ -13066,13 +13066,13 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="90"/>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="93"/>
         <source>Copy Image</source>
-        <translation>Rasmni nusxalab oliş</translation>
+        <translation>Rasmdan nusxa oliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="98"/>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.ui" line="101"/>
         <source>Copy File(s)</source>
-        <translation>Fayl(lar)ni nusxalab oliş</translation>
+        <translation>Fayl(lar)dan nusxa oliş</translation>
     </message>
 </context>
 <context>
@@ -13491,7 +13491,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/skins/SkinList.cpp" line="308"/>
         <source>Unable to copy file</source>
-        <translation>Faylni nusxalab olib bölmadi</translation>
+        <translation>Fayldan nusxa olib bölmadi</translation>
     </message>
 </context>
 <context>
@@ -14373,7 +14373,7 @@ Iltimos, uşbu profil uçun quyidagi Java versiyalaridan biriga öting:</transla
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="174"/>
         <source>Revert</source>
-        <translation>Qaytariş</translation>
+        <translation>Asliga qaytariş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="190"/>
@@ -14468,7 +14468,7 @@ Iltimos, uşbu profil uçun quyidagi Java versiyalaridan biriga öting:</transla
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="177"/>
         <source>Revert the selected component to default.</source>
-        <translation>Tanlangan komponentni standart holatga qaytariş.</translation>
+        <translation>Tanlangan komponentni birlamçi holatga qaytariş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="182"/>
@@ -14508,7 +14508,7 @@ Iltimos, uşbu profil uçun quyidagi Java versiyalaridan biriga öting:</transla
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="238"/>
         <source>Open the instance&apos;s .minecraft folder.</source>
-        <translation>Profilning .minecraft jildini oçiş.</translation>
+        <translation>Profilning “.minecraft” jildini oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="243"/>
@@ -14528,7 +14528,7 @@ Iltimos, uşbu profil uçun quyidagi Java versiyalaridan biriga öting:</transla
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="254"/>
         <source>Import existing component JSON files.</source>
-        <translation>Mavjud komponent JSON fayllarini import qiliş.</translation>
+        <translation>Mavjud komponentlarning JSON fayllarini import qiliş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.cpp" line="178"/>
@@ -14994,7 +14994,7 @@ Kanonik yöl: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="129"/>
         <source>Copy Seed</source>
-        <translation>Uruğni (seed) nusxalab oliş</translation>
+        <translation>Uruğdan (seed) nusxa oliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.ui" line="134"/>
@@ -15268,7 +15268,7 @@ Iltimos, akkauntingizni %1 ga muvofiq sozlang.</translation>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="145"/>
         <source>This Microsoft account was banned by Xbox for violating one or more Community Standards for Xbox and is unable to be used.</source>
-        <translation>Uşbu Microsoft akkaunti Xbox hamjamiyat standartlaridan buzganligi uçun bloklangan va undan foydalanib bölmaydi.</translation>
+        <translation>Uşbu Microsoft akkaunti Xbox hamjamiyat standartlarini buzganligi uçun bloklangan va undan foydalanib bölmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="151"/>
