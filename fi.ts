@@ -1421,12 +1421,12 @@ Voit ratkaista tämän ongelman uudelleenliittämällä /tmp:n &apos;exec&apos; 
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="220"/>
         <source>Unable to determine hash of current Java installation. Updating to latest</source>
-        <translation type="unfinished"></translation>
+        <translation>Nykyisen Java-asennuksen tiivistettä ei voitu määrittää. Päivitetään viimeisimpään</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="222"/>
         <source>Updating to the latest build of Java version %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Päivitetään Java-version %1 uusimpaan koontiversioon</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/AutoInstallJava.cpp" line="236"/>
@@ -3372,11 +3372,11 @@ These items will be sent to your %1 if possible - if not they will be permanentl
 Are you sure?</source>
         <translation>
             <numerusform>Olet poistamassa %n kohdetta.
-Tämä kohde lähetetään sinun %1:een jos mahdollista - jos ei, se katoaa pysyvästi!
+Tämä kohde lähetetään sinun %1in jos mahdollista - jos ei, se katoaa pysyvästi!
 
 Oletko varma?</numerusform>
             <numerusform>Olet poistamassa %n kohdetta.
-Nämä kohteet lähetetään sinun %1:een jos mahdollista - jos ei, ne katoavat pysyvästi!
+Nämä kohteet lähetetään sinun %1in jos mahdollista - jos ei, ne katoavat pysyvästi!
 
 Oletko varma?</numerusform>
         </translation>
@@ -3388,7 +3388,7 @@ This folder will be sent to your %2 if possible - if not it will be permanently 
 
 Are you sure?</source>
         <translation>Olet poistamassa kansion &quot;%1&quot;.
-Tämä kansio lähetetään sinun %2:een jos mahdollista - jos ei, se katoaa pysyvästi!
+Tämä kansio lähetetään sinun %2isi jos mahdollista - jos ei, se katoaa pysyvästi!
 
 Oletko varma?</translation>
     </message>
@@ -4099,7 +4099,7 @@ Yritä uudelleen.</translation>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="500"/>
         <source>Failed to find version for %1 loader: %2</source>
-        <translation type="unfinished">Version löytäminen %1 lataajalle ei onnistunut: %2</translation>
+        <translation>Version löytäminen %1 lataajalle ei onnistunut: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="534"/>
@@ -4530,7 +4530,7 @@ Yritä uudelleen.</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="185"/>
         <source>Failed to fetch information for dependency %1, it will not be installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiedon noutaminen riippuvuudelle %1 epäonnistui, sitä ei asenneta.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="224"/>
@@ -6165,7 +6165,7 @@ Voit muuttaa Java-version myöhemmin asetuksista.
     </message>
     <message>
         <source>&amp;PermGen Size:</source>
-        <translation>&amp;PermGen koko:</translation>
+        <translation>&amp;PermGen-koko:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="260"/>
@@ -7057,7 +7057,7 @@ Sinun tarvitsee ehkä korjata modisi, koska peli jatkaa silti lokin kirjoittamis
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="282"/>
         <source>Instance &amp;Icons:</source>
-        <translation>Instanssi &amp;Kuvakkeet:</translation>
+        <translation>Instanssi&amp;kuvakkeet:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="302"/>
@@ -7256,7 +7256,7 @@ Sinun tarvitsee ehkä korjata modisi, koska peli jatkaa silti lokin kirjoittamis
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="388"/>
         <source>Instance &amp;Template:</source>
-        <translation>Instanssi &amp;Malli:</translation>
+        <translation>Instanssi&amp;malli:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="425"/>
@@ -7478,7 +7478,7 @@ Luvan myöntäminen %1:lle Flatseal:illa on suositeltua.</translation>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="101"/>
         <source>The selected folder contains an exclamation mark (&apos;!&apos;) in its path. Using this path may cause errors and game crashes due to incorrect handling by Java.</source>
-        <translation type="unfinished"></translation>
+        <translation>Valittu kansio sisältää huutomerkin (&quot;!&quot;) polussaan. Tämän polun käyttäminen saattaa aiheuttaa virheitä ja pelin kaatumisia Javan suorittaman virheellisen käsittelyn vuoksi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="103"/>
@@ -7490,7 +7490,8 @@ Luvan myöntäminen %1:lle Flatseal:illa on suositeltua.</translation>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="110"/>
         <source>Access to the selected folder was granted temporarily via Flatpak and will be lost upon restarting %1.
 Grant access to the folder via Flatseal to keep using it after restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Valitun kansion käyttöoikeus myönnettiin väliaikaisesti Flatpakin kautta, ja se menetetään, kun %1 käynnistetään uudelleen.
+Myönnä kansioon käyttöoikeus Flatsealin kautta, jotta voit käyttää sitä myös uudelleenkäynnistyksen jälkeen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="133"/>
@@ -8851,7 +8852,7 @@ Syy:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="579"/>
         <source>Instance &amp;Icons</source>
-        <translation>Instanssi &amp;Kuvakkeet</translation>
+        <translation>Instanssi&amp;kuvakkeet</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="590"/>
@@ -8891,7 +8892,7 @@ Syy:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="782"/>
         <source>Instance &amp;Template</source>
-        <translation>Instanssi &amp;Malli</translation>
+        <translation>Instanssi&amp;malli</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="785"/>
@@ -8911,17 +8912,17 @@ Syy:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="807"/>
         <source>Mod Configs</source>
-        <translation type="unfinished"></translation>
+        <translation>Modikonfiguraatiot</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="810"/>
         <source>Open the instance&apos;s config folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Avaa instanssin konfiguraatiokansio tiedostonhallintaohjelmassa.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="821"/>
         <source>Instance Data</source>
-        <translation type="unfinished"></translation>
+        <translation>Instanssitiedot</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="835"/>
@@ -8931,7 +8932,7 @@ Syy:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="838"/>
         <source>Open the instance&apos;s mods folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Avaa instanssin modikansio tiedostonhallintaohjelmassa.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="849"/>
@@ -8941,7 +8942,7 @@ Syy:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="852"/>
         <source>Open the instance&apos;s screenshots folder in a file browser.</source>
-        <translation type="unfinished"></translation>
+        <translation>Avaa instanssin kuvakaappauskansio tiedostonhallintaohjelmassa.</translation>
     </message>
     <message>
         <source>%1 &amp;Help</source>
@@ -9364,7 +9365,10 @@ Tarkista roskakorisi palauttaaksesi ne käsin.</translation>
 The instance will be sent to your %3 if possible. If this fails the instance will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Olet poistamassa &quot;%1&quot;%2.
+Instanssi lähetetään sinun %3in, jos mahdollista. Jos tämä epäonnistuu, instanssi poistetaan pysyvästi!
+
+Oletko varma?</translation>
     </message>
     <message>
         <source>Metadata cache clear Failed!
@@ -10523,7 +10527,7 @@ Sinun on myös todennäköisesti vaihdettava polkua - saat lisätietoja modin ne
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="591"/>
         <source>&amp;Legacy Versions</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Aiemmat versiot</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="641"/>
@@ -10783,7 +10787,7 @@ Sinun on myös todennäköisesti vaihdettava polkua - saat lisätietoja modin ne
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="136"/>
         <source>Allow selecting non-release versions</source>
-        <translation type="unfinished"></translation>
+        <translation>Salli ei-julkaisuversioiden valitseminen</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="146"/>
@@ -11878,7 +11882,7 @@ Päivitä %1!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="226"/>
         <source>Cannot install unsupported loader: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei voi asentaa ei-tuettua lataajaa: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="245"/>
@@ -11914,7 +11918,7 @@ Päivitä %1!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="399"/>
         <source>Dependency &apos;%1&apos; is not recognized</source>
-        <translation type="unfinished"></translation>
+        <translation>Riippuvuutta &apos;%1&apos; ei tunnistettu</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="409"/>
@@ -12702,7 +12706,10 @@ Päivitä %1!</translation>
 This log will be sent to your %2 if possible - if not it will be permanently gone!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Olet poistamassa &quot;%1&quot;.
+Tämä loki lähetetään sinun %2isi, jos mahdollista - jos ei, se on pysyvästi poissa!
+
+Oletko varma?</translation>
     </message>
     <message>
         <source>The file (%1) is not readable.</source>
@@ -14918,7 +14925,7 @@ Virheilmoitus: %3</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/atlauncher/AtlUserInteractionSupportImpl.cpp" line="61"/>
         <source>No versions are currently available for Minecraft %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Versioita ei ole tällä hetkellä saatavilla Minecraft %1:lle</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/atlauncher/AtlUserInteractionSupportImpl.cpp" line="63"/>
@@ -16114,9 +16121,15 @@ Oletko varma?</translation>
 These screenshots will be sent to your %1 if possible - if not they will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Olet poistamassa %n kuvakaappausta.
+Tämä kuvakaappaus lähetetään sinun %1isi, jos mahdollista - jos ei, ne poistetaan pysyvästi!
+
+Oletko varma?</numerusform>
+            <numerusform>Olet poistamassa %n kuvakaappausta.
+Nämä kuvakaappaukset lähetetään sinun %1isi, jos mahdollista - jos ei, ne poistetaan pysyvästi!
+
+Oletko varma?</numerusform>
         </translation>
     </message>
     <message>
@@ -16125,7 +16138,10 @@ Are you sure?</source>
 This screenshot will be sent to your %2 if possible - if not it will be permanently deleted!
 
 Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>Olet poistamassa valittua kuvakaappausta.
+Tämä kuvakaappaus lähetetään %2isi, jos mahdollista - jos ei, se poistetaan pysyvästi.
+
+Oletko varma?</translation>
     </message>
     <message numerus="yes">
         <source>You are about to delete %n screenshots.
