@@ -1112,7 +1112,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/pages/modplatform/atlauncher/AtlPage.ui" line="22"/>
         <source>Warning: This is still a work in progress. If you run into issues with the imported modpack, it may be a bug.</source>
-        <translation>Ogohlantiriş: Bu hali davom etayotgan iş. Import qilingan modlar töplami bilan boğliq muammolarga duç kelsangiz, bu xato bölişi mumkin.</translation>
+        <translation>Ogohlantiriş: Uşbu funksiya hali işlab çiqiş bosqiçida. Agar import qilingan modlar töplami bilan boğliq muammolarga duç kelsangiz, bu xatolik (bag) sabab bölişi mumkin.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/atlauncher/AtlPage.ui" line="80"/>
@@ -1479,7 +1479,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/ChooseProviderDialog.ui" line="59"/>
         <source>Confirm for all</source>
-        <translation>Hamma uçun tasdiqlang</translation>
+        <translation>Hammasi uçun tasdiqlaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ChooseProviderDialog.ui" line="66"/>
@@ -1489,7 +1489,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/ChooseProviderDialog.ui" line="78"/>
         <source>Try to automatically use other providers if the chosen one fails</source>
-        <translation>Agar tanlangani muvaffaqiyatsiz bölsa, avtomatik ravişda boşqa taʼminotçilardan foydalanişga urinib qiliş</translation>
+        <translation>Agar tanlangan taʼminotçidan foydalanib bölmasa, boşqalarini avtomatik ravişda urinib köriş</translation>
     </message>
 </context>
 <context>
@@ -3678,7 +3678,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="351"/>
         <source>&lt;h1&gt;Hey there!&lt;/h1&gt;&lt;h4&gt;It seems like your Pack ID is null. This is because of a bug in older versions of the launcher.&lt;br/&gt;Unfortunately, we can&apos;t do the proper API requests without this information.&lt;br/&gt;&lt;br/&gt;So, in order for this feature to work, you will need to re-download the modpack from the built-in downloader.&lt;br/&gt;&lt;br/&gt;Don&apos;t worry though, it will ask you to update this instance instead, so you&apos;ll not lose this instance!&lt;/h4&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;Assalomu alaykum!&lt;/h1&gt;&lt;h4&gt;Paket identifikatoringiz nolga öxşaydi. Buning sababi işga tuşirgiçning eski versiyalaridagi xatolikdir.&lt;br/&gt;Afsuski, biz bu maʼlumotsiz tegişli API sörovlarini bajara olmaymiz.&lt;br/&gt;&lt;br/&gt;Şuning uçun bu funksiya işlaşi uçun modpakni örnatilgan yuklab oluvçidan qayta yuklab olişingiz kerak böladi.&lt;br/&gt;&lt;br/&gt;Xavotir olmang, bu holatda sizdan bu yangilanişni yöqotib qöymasligingiz kerak!&lt;/h4&gt;</translation>
+        <translation>&lt;h1&gt;Salom!&lt;/h1&gt;&lt;h4&gt;Uşbu töplamda ID yetişmayotgan körinadi. Bu launçerning eski versiyalaridagi xatolik tufayli yuzaga kelgan.&lt;br/&gt;Afsuski, uşbu maʼlumot bölmasa, API sörovlarini töğri amalga oşirib bölmaydi.&lt;br/&gt;&lt;br/&gt;Uşbu funksiyadan foydalaniş uçun molar töplamini ilova içidagi yuklab olgiç yordamida qayta yuklab olişingiz kerak böladi.&lt;br/&gt;&lt;br/&gt;Xavotir olmang! Töliq qayta yuklab olişning örniga, sizga mavjud töplamni yangilaş taklif etiladi — şuning uçun heç narsa yöqolmaydi!&lt;/h4&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="393"/>
@@ -3757,7 +3757,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.ui" line="37"/>
         <source>Filter options</source>
-        <translation>Filtr opsiyalari</translation>
+        <translation>Filtr parametrlari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.ui" line="44"/>
@@ -3769,7 +3769,7 @@ Işonçingiz komilmi?</numerusform>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.cpp" line="82"/>
         <source>Sort by Featured</source>
         <oldsource>Sort by featured</oldsource>
-        <translation>Tanlanganlar böyiça tartiblaş</translation>
+        <translation>Tavsiya etilgani böyiça tartiblaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.cpp" line="83"/>
@@ -3888,7 +3888,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/pages/instance/GameOptionsPage.h" line="60"/>
         <source>Game Options</source>
-        <translation>Öyin opsiyalari</translation>
+        <translation>Öyin parametrlari</translation>
     </message>
 </context>
 <context>
@@ -4852,7 +4852,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="139"/>
         <source>Open Java &amp;Downloader</source>
-        <translation>Java yuklab &amp;oluvçisini oçiş</translation>
+        <translation>Java yuklab &amp;olgiçini oçiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="123"/>
@@ -6129,7 +6129,7 @@ Iltimos, qayta urinib köring.</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.ui" line="35"/>
         <source>Public</source>
-        <translation>Ommaviy</translation>
+        <translation>Hammaga oçiq</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.ui" line="65"/>
@@ -6334,7 +6334,7 @@ Sabab:
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.ui" line="144"/>
         <source>Bottom</source>
-        <translation>Eng past</translation>
+        <translation>Pastga</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/LogPage.cpp" line="247"/>
@@ -6852,7 +6852,7 @@ Sabab:
         <location filename="src/launcher/ui/MainWindow.ui" line="774"/>
         <source>Open the Java folder in a file browser. Only available if the built-in Java downloader is used.</source>
         <oldsource>Open the java folder in a file browser. Only available if the built-in Java downloader is used.</oldsource>
-        <translation>Java jildini fayl menejerida oçiş. Faqat içki Java yuklab oluvçisi işlatilganda mavjud.</translation>
+        <translation>Java jildini fayl menejerida oçiş. Faqat içki Java yuklab olgiçi işlatilganda mavjud.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="628"/>
@@ -7935,7 +7935,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="32"/>
         <source>The settings here are overrides for global settings.</source>
-        <translation>Bu yerdagi sozlamalar global sozlamalarni almaştiradi.</translation>
+        <translation>Bu yerdagi sozlamalar global sozlamalardan ustun turadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="43"/>
@@ -9323,7 +9323,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.ui" line="19"/>
         <source>Filter options</source>
-        <translation>Filtr sozlamalari</translation>
+        <translation>Filtr parametrlari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.ui" line="26"/>
@@ -9745,7 +9745,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="58"/>
         <source>&amp;Bottom</source>
-        <translation>&amp;Eng past</translation>
+        <translation>&amp;Pastga</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/OtherLogsPage.ui" line="101"/>
@@ -11328,7 +11328,7 @@ Uşbu yangilaniş doirasida mavjud saqlamalarni ham öçirib taşlaşni xohlaysi
     <message>
         <location filename="src/launcher/modplatform/flame/FlameAPI.cpp" line="130"/>
         <source>Sort by Featured</source>
-        <translation>Tanlanganlar böyiça tartiblaş</translation>
+        <translation>Tavsiya etilgani böyiça tartiblaş</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameAPI.cpp" line="131"/>
@@ -11675,7 +11675,7 @@ Davom etişni xohlaysizmi?</numerusform>
     <message>
         <location filename="src/launcher/minecraft/ShortcutUtils.cpp" line="158"/>
         <source>Failed to create %1 shortcut!</source>
-        <translation type="unfinished">%1 yorliq yaratib bölmadi!</translation>
+        <translation>%1 yorliğini yaratib bölmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ShortcutUtils.cpp" line="173"/>
@@ -12091,7 +12091,7 @@ Iltimos, %1 ni yangilang!</translation>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="145"/>
         <source>Search for %1...</source>
         <extracomment>String in the search bar of the mod downloading dialog</extracomment>
-        <translation>%1 ni qidiriş...</translation>
+        <translation>%1ni qidiriş...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="146"/>
@@ -12648,7 +12648,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.ui" line="19"/>
         <source>Filter options</source>
-        <translation>Filtr sozlamalari</translation>
+        <translation>Filtr parametrlari</translation>
     </message>
 </context>
 <context>
