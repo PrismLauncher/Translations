@@ -905,7 +905,7 @@ Oxirgi yangilaş urinişi haqida batafsil maʼlumot uçun Prism Launcher yangila
     <message>
         <location filename="src/launcher/Application.cpp" line="1138"/>
         <source>Update Failed</source>
-        <translation>Yangilaniş muvaffaqiyatsiz</translation>
+        <translation>Yangilab bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/Application.cpp" line="1166"/>
@@ -5840,7 +5840,7 @@ Modlaringizni tuzatişingiz kerak bölişi mumkin, çunki öyin hanuz fayllarga 
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="523"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation type="unfinished">Yangi modlar töplami profilsini yaratişda, buning örniga mavjud profilni yangilaşni taklif qiling.</translation>
+        <translation>Yangi modlar töplami profilini yaratilayotganda buning örniga mavjud profilni yangilaşni taklif qiliş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="526"/>
@@ -6242,8 +6242,8 @@ Bu muammoni qölda tuzatişingiz kerak böladi.</translation>
         <source>Game update failed: it was impossible to fetch the required libraries.
 Reason:
 %1</source>
-        <translation type="unfinished">Öyinni yangilaş muvaffaqiyatsiz tugadi: kerakli kutubxonalarni olib bölmadi.
-Sabab:
+        <translation>Öyinni yangilab bölmadi: kerakli kutubxonalarni olib bölmadi.
+Sababi:
 %1</translation>
     </message>
 </context>
@@ -6482,12 +6482,12 @@ Sabab:
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="118"/>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="126"/>
         <source>Device authorization failed: %1</source>
-        <translation>Qurilmani avtorizatsiya qiliş muvaffaqiyatsiz tugadi: %1</translation>
+        <translation>Qurilmani avtorizatsiya qilib bölmadi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="131"/>
         <source>Device authorization failed: required fields missing</source>
-        <translation>Qurilmani avtorizatsiya qiliş muvaffaqiyatsiz tugadi: kerakli maydonlar yetişmayapti</translation>
+        <translation>Qurilmani avtorizatsiya qilib bölmadi: kerakli maydonlar yetişmayapti</translation>
     </message>
     <message>
         <source>Task aborted</source>
@@ -6496,7 +6496,7 @@ Sabab:
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="256"/>
         <source>Device Access failed: %1</source>
-        <translation>Qurilmaga kiriş muvaffaqiyatsiz tugadi: %1</translation>
+        <translation>Qurilmaga kirişda xatolik: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="271"/>
@@ -6574,7 +6574,7 @@ Sabab:
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSAStep.cpp" line="160"/>
         <source>Microsoft user authentication failed.</source>
-        <translation>Microsoft foydalanuvçisini autentifikatsiya qiliş muvaffaqiyatsiz tugadi.</translation>
+        <translation>Microsoft foydalanuvçisini autentifikatsiya qilib bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSAStep.cpp" line="162"/>
@@ -6584,12 +6584,12 @@ Sabab:
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSAStep.cpp" line="190"/>
         <source>Microsoft user authentication failed - client identification has changed.</source>
-        <translation>Microsoft foydalanuvçisini autentifikatsiya qiliş muvaffaqiyatsiz tugadi — mijoz identifikatsiyasi özgargan.</translation>
+        <translation>Microsoft foydalanuvçisini autentifikatsiya qilib bölmadi — kliyent identifikatsiyasi özgargan.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MSAStep.cpp" line="194"/>
         <source>Microsoft user authentication failed - refresh token is empty.</source>
-        <translation>Microsoft foydalanuvçisini autentifikatsiya qiliş muvaffaqiyatsiz tugadi — yangilaş tokeni böş.</translation>
+        <translation>Microsoft foydalanuvçisini autentifikatsiya qilib bölmadi — yangilaş tokeni böş.</translation>
     </message>
 </context>
 <context>
@@ -7655,12 +7655,12 @@ URLʼga ham işonçingiz komil bölsin.
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="184"/>
         <source>Failed to search for available versions.</source>
-        <translation>Mavjud versiyalarni qidiriş muvaffaqiyatsiz tugadi.</translation>
+        <translation>Mavjud versiyalarni qidirib bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="187"/>
         <source>Failed to request changelog data for this modpack.</source>
-        <translation type="unfinished">Uşbu modlar töplami uçun özgarişlar jurnali maʼlumotlarini söraş muvaffaqiyatsiz tugadi.</translation>
+        <translation>Uşbu modlar töplami uçun özgarişlar röyxatini olib bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="189"/>
@@ -7670,7 +7670,7 @@ URLʼga ham işonçingiz komil bölsin.
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="292"/>
         <source>Update Successful</source>
-        <translation>Muvaffaqiyatli yangilandi</translation>
+        <translation>…Muvaffaqiyatli yangilandi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.cpp" line="293"/>
@@ -8450,7 +8450,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="255"/>
         <source>AI content (code)</source>
-        <translation>SI content (kod)</translation>
+        <translation>SI kontent (kod)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="262"/>
@@ -8460,12 +8460,12 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="269"/>
         <source>AI content (text)</source>
-        <translation>SI content (matn)</translation>
+        <translation>SI kontent (matn)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="276"/>
         <source>AI content (functionality)</source>
-        <translation>ai kontent (funksionallik)</translation>
+        <translation>SI kontent (funksionallik)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="283"/>
@@ -8475,12 +8475,12 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="290"/>
         <source>Epilepsy triggers</source>
-        <translation>Epilepsiya qözğatuvçilari</translation>
+        <translation>Epilepsiya qözğatuvçi omillar</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="297"/>
         <source>System interactions</source>
-        <translation>Tizim bilan özaro aloqalar</translation>
+        <translation>Tizim bilan interfaol</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="304"/>
@@ -8490,17 +8490,17 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="311"/>
         <source>Telemetry (opt-in)</source>
-        <translation>Telemetriya (ixtiyoriy qöşiliş)</translation>
+        <translation>Telemetriya (ixtiyoriy)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="318"/>
         <source>Telemetry (opt-out)</source>
-        <translation>Telemetriya (ixtiyoriy çiqiş)</translation>
+        <translation>Telemetriya (öçirib qöyiş mumkin)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="325"/>
         <source>Telemetry (always active)</source>
-        <translation>Telemetriya (har doim faol)</translation>
+        <translation>Telemetriya (öçirib qöyib bölmaydi)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/ModFilterWidget.ui" line="332"/>
@@ -9473,7 +9473,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/NetworkJobFailedDialog.ui" line="29"/>
         <source>A network operation has failed: %1</source>
-        <translation>tarmoq amaliyoti muvaffaqiyatsiz tugadi: %1</translation>
+        <translation>Tarmoq operatsiyasi muvaffaqiyatsiz yakunlandi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NetworkJobFailedDialog.ui" line="65"/>
@@ -9498,7 +9498,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/NetworkJobFailedDialog.cpp" line="37"/>
         <source>Out of %1 requests, %2 have failed after %3 attempts</source>
-        <translation type="unfinished">%1 ta sörovdan %2 tasi %3 ta urinişdan keyin muvaffaqiyatsiz tugadi</translation>
+        <translation>%1 ta sörovdan %2 tasi %3 ta urinişdan söng muvaffaqiyatsiz yakunlandi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NetworkJobFailedDialog.cpp" line="40"/>
@@ -10159,7 +10159,7 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/updater/PrismExternalUpdater.cpp" line="130"/>
         <location filename="src/launcher/updater/PrismExternalUpdater.cpp" line="150"/>
         <source>Update Check Failed</source>
-        <translation>Yangilanişni tekşiriş muvaffaqiyatsiz tugadi</translation>
+        <translation>Yangilanişni tekşirib bölmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/PrismExternalUpdater.cpp" line="131"/>
@@ -11234,9 +11234,9 @@ Yangi nom: %2</translation>
         <source>One or more of your instances are from this same modpack%1. Do you want to create a separate instance, or update the existing one?
 
 NOTE: Make sure you made a backup of your important instance data before updating, as worlds can be corrupted and some configuration may be lost (due to pack overrides).</source>
-        <translation>Profillaringizdan biri yoki bir neçtasi şu modlar töplamidan: %1. Alohida profil yaratmoqçimisiz yoki mavjud profilni yangilamoqçimisiz?
+        <translation type="unfinished">Profillaringizdan biri yoki bir neçtasi şu modlar töplamidan: %1. Alohida profil yaratmoqçimisiz yoki mavjud profilni yangilamoqçimisiz?
 
-ESLATMA: yangilaşdan oldin muhim profil maʼlumotlaringizning zaxira profilsini yarating, çunki olamlar buzilişi mumkin va ayrim sozlamalar yöqolişi mumkin (töplam ustiga yozişlari sababli).</translation>
+ESLATMA: yangilaşdan oldin muhim profil maʼlumotlaringizning zaxira profilini yarating, çunki olamlar buzilişi mumkin va ayrim sozlamalar yöqolişi mumkin (töplam ustiga yozişlari sababli).</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="45"/>
@@ -13194,7 +13194,7 @@ Hozirgi örnatilgan versiya: %1</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="112"/>
         <source>Ask to download</source>
-        <translation>Yuklab oliş uçun söraş</translation>
+        <translation>Yuklab olişni söraş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="117"/>
@@ -13793,7 +13793,7 @@ Işonçingiz komilmi?</translation>
         <source>Instance update failed because: %1
 
 </source>
-        <translation>Profil yangilanişi muvaffaqiyatsiz tugadi, sababi: %1
+        <translation>Profilni yangilab bölmadi, sababi: %1
 
 </translation>
     </message>
@@ -14846,7 +14846,7 @@ Işonçingiz komilmi?</translation>
         <location filename="src/launcher/ui/widgets/VersionSelectWidget.cpp" line="154"/>
         <source>List update failed:
 %1</source>
-        <translation>Röyxatni yangilaş muvaffaqiyatsiz tugadi:
+        <translation>Röyxatni yangilab bölmadi:
 %1</translation>
     </message>
 </context>
@@ -15301,7 +15301,7 @@ Iltimos, akkauntingizni %1 ga muvofiq sozlang.</translation>
         <location filename="src/launcher/minecraft/auth/steps/XboxUserStep.cpp" line="60"/>
         <location filename="src/launcher/minecraft/auth/steps/XboxUserStep.cpp" line="63"/>
         <source>Xbox user authentication failed: %1</source>
-        <translation>Xbox foydalanuvçisini autentifikatsiya qiliş muvaffaqiyatsiz tugadi: %1</translation>
+        <translation>Xbox foydalanuvçisini autentifikatsiya qilib bölmadi: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/XboxUserStep.cpp" line="71"/>
