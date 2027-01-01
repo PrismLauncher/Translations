@@ -9318,7 +9318,7 @@ Iltimos, %1 ni yangilang!</translation>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="91"/>
         <source>Sort by Newest</source>
         <oldsource>Sort by newest</oldsource>
-        <translation>Eng yangilari böyiça tartiblaş</translation>
+        <translation>Avval eng yangilari</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.ui" line="19"/>
@@ -11380,7 +11380,7 @@ Uşbu yangilaniş doirasida mavjud saqlamalarni ham öçirib taşlaşni xohlaysi
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthAPI.cpp" line="273"/>
         <source>Sort by Newest</source>
-        <translation>Eng yangilari böyiça tartiblaş</translation>
+        <translation>Avval eng yangilari</translation>
     </message>
     <message>
         <location filename="src/launcher/filelink/FileLink.cpp" line="49"/>
