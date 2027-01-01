@@ -299,12 +299,12 @@
       "untranslated": 2457
     },
     "ga": {
-      "file": "47806d00774986d4d7e59006c913a6577add3f15.class",
-      "sha1": "47806d00774986d4d7e59006c913a6577add3f15",
-      "size": 393137,
-      "translated": 2451,
-      "fuzzy": 4,
-      "untranslated": 8
+      "file": "c29ccaf8fbdd3f1e4b9f2e7db2ad96bfc3bed0db.class",
+      "sha1": "c29ccaf8fbdd3f1e4b9f2e7db2ad96bfc3bed0db",
+      "size": 394376,
+      "translated": 2463,
+      "fuzzy": 0,
+      "untranslated": 0
     },
     "gl": {
       "file": "257bca1ae4d900b093a9d30df35cb079cf078597.class",
@@ -739,11 +739,11 @@
       "untranslated": 2447
     },
     "uz": {
-      "file": "b1973359cddbfe7eb25044b703264b12937740a2.class",
-      "sha1": "b1973359cddbfe7eb25044b703264b12937740a2",
-      "size": 383644,
-      "translated": 2328,
-      "fuzzy": 135,
+      "file": "ad2442992a5c68e57f59363303e0369c5c6f0172.class",
+      "sha1": "ad2442992a5c68e57f59363303e0369c5c6f0172",
+      "size": 383242,
+      "translated": 2331,
+      "fuzzy": 132,
       "untranslated": 0
     },
     "vec": {
