@@ -34,7 +34,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="90"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
-        <translation>Eʼtibor bering: paste servis turini özgartirganingizdan söng, bazaviy URLʼni özgartirişingiz yoki tozalaşingiz kerak bölişi mumkin.</translation>
+        <translation>Eslatma: matn ulaşiş servis turini özgartirganingizdan söng, bazaviy URLʼni özgartirişingiz yoki tozalaşingiz kerak bölişi mumkin.</translation>
     </message>
     <message>
         <source>Refresh on launch</source>
@@ -103,7 +103,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="259"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
-        <translation>Eʼtibor bering: agar Microsoft autentifikatsiya orqali kiriş işlayotgan bölsa, buni sozlaşingiz hojati yöq.</translation>
+        <translation>Eslatma: agar Microsoft autentifikatsiya orqali kiriş işlayotgan bölsa, buni sozlaşingiz hojati yöq.</translation>
     </message>
     <message>
         <source>(Default)</source>
@@ -351,7 +351,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1020"/>
         <source>Failed to create libraries component</source>
-        <translation>Kutubxonalar komponentini yaratib bo‘lmadi</translation>
+        <translation>Kutubxonalar komponentini yaratib bölmadi</translation>
     </message>
     <message>
         <source>Unknown loader type: </source>
@@ -360,7 +360,7 @@
     <message>
         <location filename="src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="1112"/>
         <source>Failed to create pack component</source>
-        <translation>Paket komponentini yaratib bo‘lmadi</translation>
+        <translation>Paket komponentini yaratib bölmadi</translation>
     </message>
 </context>
 <context>
@@ -1364,7 +1364,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.ui" line="45"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your configured global mods folder and default downloads folder are automatically checked for the downloaded mods and they will be copied to the instance if found.&lt;/p&gt;&lt;p&gt;Optionally, you may drag and drop the downloaded mods onto this dialog or add a folder to watch if you did not download the mods to a default location.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Click &apos;Open Missing&apos; to open all the download links in the browser. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sizning konfiguratsiya qilingan global mod jildi va birlamçi yuklab olişlar jildi yuklab olingan modlar uçun avtomatik tekşiriladi va ular topilsa, profilga köçiriladi.&lt;/p&gt;&lt;p&gt;Ixtiyoriy ravişda, yuklab olingan modlarni uşbu dialog oynasiga sudrab olib taşlaşingiz yoki modlarni birlamçi joyga yuklab olmagan bölsangiz, tomoşa qiliş uçun jild qöşişingiz mumkin.&lt;/p&gt;&lt;0-web style=&quot;: fontweight;&quot;: Brauzerda barça yuklab oliş havolalarini oçiş uçun &quot;Oçiş yöqolgan&quot;. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sizning konfiguratsiya qilingan global mod jildi va birlamçi yuklab olişlar jildi yuklab olingan modlar uçun avtomatik tekşiriladi va ular topilsa, profilga köçiriladi.&lt;/p&gt;&lt;p&gt;Ixtiyoriy ravişda, yuklab olingan modlarni uşbu dialog oynasiga sudrab olib taşlaşingiz yoki modlarni birlamçi joyga yuklab olmagan bölsangiz, tomoşa qiliş uçun jild qöşişingiz mumkin.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Brauzerda barça yuklab oliş havolalarini oçiş uçun “Yetişmayotganlarni körsatiş” tugmasini bosing. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/BlockedModsDialog.ui" line="59"/>
@@ -1512,7 +1512,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="249"/>
         <source>Downloading metadata for %1 components</source>
-        <translation>%1 komponent uçun metamaʼlumotlar yuklab olinmoqda</translation>
+        <translation>%1 ta komponent uçun metamaʼlumotlar yuklab olinmoqda</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="485"/>
@@ -2226,9 +2226,9 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
         <source>You are about to remove the metadata for %n data packs.
 Are you sure?</source>
         <translation>
-            <numerusform>Siz %1 ta maʼlumotlar töplami uçun metamaʼlumotlarni öçirib taşlamoqçisiz.
+            <numerusform>Siz %n ta maʼlumotlar töplami uçun metamaʼlumotlarni öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</numerusform>
-            <numerusform>Siz %1 ta maʼlumotlar töplami uçun metamaʼlumotlarni öçirib taşlamoqçisiz.
+            <numerusform>Siz %n ta maʼlumotlar töplami uçun metamaʼlumotlarni öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
@@ -2438,7 +2438,7 @@ Baribir işga tuşirilsinmi? Bu öyin va tizimning sekinlaşişiga olib kelişi 
         <location filename="src/launcher/modplatform/EnsureMetadataTask.cpp" line="447"/>
         <location filename="src/launcher/modplatform/EnsureMetadataTask.cpp" line="488"/>
         <source>Parsing API response from CurseForge for &apos;%1&apos;...</source>
-        <translation>&quot;%1&quot; uçun CurseForgeʼdan API javobi tahlil qilinmoqda...</translation>
+        <translation>“%1” uçun CurseForgeʼdan API javobi tahlil qilinmoqda...</translation>
     </message>
 </context>
 <context>
@@ -2844,7 +2844,7 @@ Bu profilni işga tuşirib bölmaydi, çunki baʼzi kutubxonalar yöq yoki hali 
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="167"/>
         <source>Open the &apos;config&apos; folder in the system file manager.</source>
-        <translation>Tizim fayl boşqaruvçisida &quot;config&quot; jildini oçiş.</translation>
+        <translation>Tizim fayl boşqaruvçisida “config” jildini oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="172"/>
@@ -2991,7 +2991,7 @@ This folder will be sent to your %2 if possible - if not it will be permanently 
 
 Are you sure?</source>
         <translation>Siz “%1” jildini öçirib taşlamoqçisiz.
-Agar imkoni bölsa, bu jild %1ʼga yuboriladi; aks holda, u butunlay yöq böladi!
+Agar imkoni bölsa, bu jild %2ʼga yuboriladi; aks holda, u butunlay yöq böladi!
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -3031,7 +3031,7 @@ Rostan ham buni qilişni xohlaysizmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="421"/>
         <source>%1 installed and enabled</source>
-        <translation>%1 örnatilgan va yoqilgan</translation>
+        <translation>%1 ta örnatilgan va yoqilgan</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="423"/>
@@ -3044,11 +3044,11 @@ This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
         <translation>
-            <numerusform>Siz %1 ta elementni öçirib taşlamoqçisiz.
+            <numerusform>Siz %n ta elementni öçirib taşlamoqçisiz.
 Bu amalni ortga qaytarib bölmasligi mumkin va ular jilddan butunlay yöqoladi.
 
 Işonçingiz komilmi?</numerusform>
-            <numerusform>Siz %1 ta elementni öçirib taşlamoqçisiz.
+            <numerusform>Siz %n ta elementni öçirib taşlamoqçisiz.
 Bu amalni ortga qaytarib bölmasligi mumkin va ular jilddan butunlay yöqoladi.
 
 Işonçingiz komilmi?</numerusform>
@@ -3463,7 +3463,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameCheckUpdate.cpp" line="85"/>
         <source>Parsing the API response from CurseForge for &apos;%1&apos;...</source>
-        <translation>&quot;%1&quot; uçun CurseForgeʼdan API javobi tahlil qilinmoqda...</translation>
+        <translation>“%1” uçun CurseForgeʼdan API javobi tahlil qilinmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameCheckUpdate.cpp" line="91"/>
@@ -3479,7 +3479,7 @@ Işonçingiz komilmi?</numerusform>
         <location filename="src/launcher/modplatform/flame/FlameCheckUpdate.cpp" line="147"/>
         <location filename="src/launcher/modplatform/flame/FlameCheckUpdate.cpp" line="172"/>
         <source>Parsing API response from CurseForge for &apos;%1&apos;...</source>
-        <translation>&quot;%1&quot; uçun CurseForgeʼdan API javobi tahlil qilinmoqda...</translation>
+        <translation>“%1” uçun CurseForgeʼdan API javobi tahlil qilinmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameCheckUpdate.cpp" line="150"/>
@@ -3655,7 +3655,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="719"/>
         <source>Copying Blocked Mods (%1 out of %2 are done)</source>
-        <translation>Bloklangan modlar nusxalanmoqda (%2/%1 bajarildi)</translation>
+        <translation>Bloklangan modlar nusxalanmoqda (%1/%2 bajarildi)</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="846"/>
@@ -3723,7 +3723,7 @@ Işonçingiz komilmi?</numerusform>
         <location filename="src/launcher/modplatform/flame/FlamePackExportTask.cpp" line="260"/>
         <location filename="src/launcher/modplatform/flame/FlamePackExportTask.cpp" line="296"/>
         <source>Parsing API response from CurseForge for &apos;%1&apos;...</source>
-        <translation>&quot;%1&quot; uçun CurseForgeʼdan API javobi tahlil qilinmoqda...</translation>
+        <translation>“%1” uçun CurseForgeʼdan API javobi tahlil qilinmoqda...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlamePackExportTask.cpp" line="241"/>
@@ -3942,7 +3942,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="185"/>
         <source>Failed to fetch information for dependency %1, it will not be installed.</source>
-        <translation>%1 boğliqligi haqida ma’lumotni olib bölmadi; u örnatilmaydi.</translation>
+        <translation>%1 boğliqligi haqida maʼlumotni olib bölmadi; u örnatilmaydi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/tasks/GetModDependenciesTask.cpp" line="224"/>
@@ -4867,7 +4867,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="52"/>
         <source>Pin specific Java installations to a major version. When the launcher picks Java for an instance automatically, a pinned installation matching the required version is used before anything else gets detected or downloaded.</source>
-        <translation>Muayyan Java örnatmalarini ma’lum bir asosiy versiyaga qadab qöying. Launçer biror profil uçun Java örnatmasini avtomatik tarzda tanlayotganda, boşqa variantlarni qidiriş yoki yuklab olişga urinişdan avval, talab qilingan versiyaga mos keladigan va qadab qöyilgan örnatmadan foydalanadi.</translation>
+        <translation>Muayyan Java örnatmalarini maʼlum bir asosiy versiyaga qadab qöying. Launçer biror profil uçun Java örnatmasini avtomatik tarzda tanlayotganda, boşqa variantlarni qidiriş yoki yuklab olişga urinişdan avval, talab qilingan versiyaga mos keladigan va qadab qöyilgan örnatmadan foydalanadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.ui" line="55"/>
@@ -5016,7 +5016,6 @@ Işonçingiz komilmi?</translation>
 This installation does not support more than 2048MiB of RAM.
 Please make sure that the maximum memory value is lower.</source>
         <translation>Siz Javaʼning 32 bitli versiyasini tanladingiz.
-
 Uşbu örnatma 2048 MiB dan ortiq operativ xotirani qöllab-quvvatlamaydi.
 Iltimos, xotira uçun belgilangan maksimal qiymat bundan pastroq ekanligiga işonç hosil qiling.</translation>
     </message>
@@ -5870,7 +5869,7 @@ Ehtimol, modlaringizni tuzatişingiz kerak, çunki öyin hanuz fayllarga yozişd
     </message>
     <message>
         <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation>Haqiqatan ham bu yöldan foydalanmoqçimisiz? &quot;Yöq&quot;ni tanlaş buni yopadi va profil yölingizni özgartirmaydi.</translation>
+        <translation type="unfinished">Haqiqatan ham bu yöldan foydalanmoqçimisiz? “Yöq”ni tanlaş buni yopadi va profil yölingizni özgartirmaydi.</translation>
     </message>
     <message>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
@@ -5980,7 +5979,7 @@ Qayta işga tuşirilgandan keyin ham jilddan foydalanişni davom etiş uçun Fla
     <message>
         <location filename="src/launcher/minecraft/launch/LauncherPartLaunch.cpp" line="139"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
-        <translation>&quot;%1&quot; wrapper buyruği topilmadi.</translation>
+        <translation>“%1” örovçi buyruq topilmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/launch/LauncherPartLaunch.cpp" line="166"/>
@@ -6863,7 +6862,7 @@ Sababi:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="639"/>
         <source>Sub&amp;reddit</source>
-        <translation>Sub&amp;reddit</translation>
+        <translation>&amp;Reddit</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="650"/>
@@ -7728,7 +7727,7 @@ Irreversible changes may be made to the instance&apos;s files.
 As such, it is strongly recommended to create a backup copy of the instance.
 
 Are you sure?</source>
-        <translation>Siz modlar töplamini &quot;%1&quot; versiyasiga yangilamoqçisiz.
+        <translation>Siz modlar töplamini “%1” versiyasiga yangilamoqçisiz.
 Profil fayllariga qaytarib bölmaydigan özgarişlar kiritilişi mumkin.
 Şuning uçun profilning zaxira nusxasini yaratiş qatʼiy tavsiya etiladi.
 
@@ -9347,7 +9346,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/tasks/MultipleOptionsTask.cpp" line="60"/>
         <source>Attempting task %1 out of %2</source>
-        <translation>%2 dan %1 o ta vazifa bajarilmoqda</translation>
+        <translation>%1/%2 ta vazifa bajarilmoqda</translation>
     </message>
 </context>
 <context>
@@ -9601,7 +9600,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="226"/>
         <source>The instance directory &quot;%1&quot; is no longer accessible. Please choose another location.</source>
-        <translation>&quot;%1&quot; profil jildi endi mavjud emas. iltimos, boşqa joylaşuvni tanlang.</translation>
+        <translation>“%1” profil jildi endi mavjud emas. iltimos, boşqa joylaşuvni tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="288"/>
@@ -9902,7 +9901,7 @@ This log will be sent to your %2 if possible - if not it will be permanently gon
 
 Are you sure?</source>
         <translation>Siz “%1”ni öçirib taşlamoqçisiz.
-Agar imkoni bölsa, bu jurnal %1ʼga yuboriladi; aks holda, u butunlay öçirib taşlanadi!
+Agar imkoni bölsa, bu jurnal %2ʼga yuboriladi; aks holda, u butunlay öçirib taşlanadi!
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -10378,7 +10377,7 @@ Bu muammoni tuzatmaguningizça yangilagiç davom eta olmaydi.</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="553"/>
         <source>Installing %1 from %2</source>
-        <translation>%2 dan %1 f örnatilmoqda</translation>
+        <translation>%2ʼdan %1 örnatilmoqda</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="557"/>
@@ -10563,7 +10562,7 @@ Bu qulfni ustidan yozib, baribir uşbu yangilaşni davom ettiriş uçun quyida &
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="1119"/>
         <source>Extracted the following to &quot;%1&quot;:
   %2</source>
-        <translation>Quyidagilar &quot;%1&quot; ga çiqarib olindi:
+        <translation>Quyidagilar “%1” ga çiqarib olindi:
   %2</translation>
     </message>
     <message>
@@ -10844,7 +10843,7 @@ HTTP holati: %2</translation>
     <message>
         <location filename="src/launcher/minecraft/ProfileUtils.cpp" line="93"/>
         <source>Unable to process the version file %1: %2 at line %3 column %4.</source>
-        <translation>%1 versiya falyini qayta işlab bölmadi: %3-qator %4-ustunda %2.</translation>
+        <translation>%1 versiya faylini qayta işlab bölmadi: %3-qator %4-ustunda %2.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/OneSixVersionFormat.cpp" line="120"/>
@@ -10859,7 +10858,7 @@ HTTP holati: %2</translation>
     <message>
         <location filename="src/launcher/minecraft/OneSixVersionFormat.cpp" line="248"/>
         <source>URL for the main jar could not be determined - Mojang removed the server that we used as fallback.</source>
-        <translation type="unfinished">Asosiy jar uçun URL aniqlanmadi - mojang biz zaxira sifatida işlatgan serverni öçirib taşlagan.</translation>
+        <translation>Asosiy jar fayli uçun URL manzilini aniqlab bölmadi - Mojang biz zaxira sifatida foydalangan serverni öçirib taşlagan.</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/OneSixVersionFormat.cpp" line="282"/>
@@ -10949,7 +10948,7 @@ HTTP holati: %2</translation>
         <location filename="src/launcher/ui/widgets/JavaWizardWidget.cpp" line="346"/>
         <source>The specified Java binary returned unexpected results:&lt;br /&gt;</source>
         <oldsource>The specified java binary returned unexpected results:&lt;br /&gt;</oldsource>
-        <translation>Koʻrsatilgan Java binari kutilmagan natijalarni qaytardi:&lt;br /&gt;</translation>
+        <translation>Körsatilgan Java fayli kutilmagan natijani qaytardi:&lt;br /&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaWizardWidget.cpp" line="356"/>
@@ -10995,7 +10994,7 @@ HTTP holati: %2</translation>
 You should double-check for personal information.
 
 Are you sure?</source>
-        <translation>Siz &quot;%1&quot; ni %2 ga yuklab qöymoqçisiz.
+        <translation>Siz “%1”ni %2ʼga yuklab qöymoqçisiz.
 Şaxsiy maʼlumotlar bor-yöqligini yana bir bor tekşirişingiz kerak.
 
 Işonçingiz komilmi?</translation>
@@ -11013,10 +11012,10 @@ The launcher can keep the first %3 and last %4 lines, trimming the middle.
 If you choose &apos;No&apos;, mclo.gs will only keep the first %2 lines, cutting off potentially useful info like crashes at the end.
 
 Proceed with truncation?</source>
-        <translation type="unfinished">Jurnalda %1 ta qator bor, bu mclo.gs&apos;ning %2x ta limitidan oşib ketadi.
-Launçer birinçi %3 ta va oxirgi %4x ta qatorni saqlab, örtasini qisqartirişi mumkin.
+        <translation type="unfinished">Jurnalda %1 ta qator bor, bu mclo.gsʼning %2 ta limitidan oşib ketadi.
+Launçer birinçi %3 ta va oxirgi %4 ta qatorni saqlab, örtasini qisqartirişi mumkin.
 
-Agar &apos;No&apos; ni tanlasangiz, mclo.gs faqat birinçi %2x ta qatorni saqlaydi va oxiridagi işdan çiqişlar kabi foydali maʼlumotlarni kesib taşlaşi mumkin.
+Agar “Yöq”ni tanlasangiz, mclo.gs faqat birinçi %2 ta qatorni saqlaydi va oxiridagi işdan çiqişlar kabi foydali maʼlumotlarni kesib taşlaşi mumkin.
 
 Qisqartiriş bilan davom etilsinmi?</translation>
     </message>
@@ -11412,7 +11411,7 @@ Uşbu yangilaniş doirasida mavjud saqlamalarni ham öçirib taşlaşni xohlaysi
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="626"/>
         <source>No compatible version of %1 found for %2 %3</source>
-        <translation>%2 %3 uçun %1 found mos versiyasi topilmadi</translation>
+        <translation>%2 %3 uçun %1 mos versiya topilmadi</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/ComponentUpdateTask.cpp" line="632"/>
@@ -12549,9 +12548,9 @@ Bu resurs boşqa joyda qattiq havola orqali boğlangan. Uni tahrirlasangiz asl n
         <source>You are about to remove the metadata for %n resource packs.
 Are you sure?</source>
         <translation>
-            <numerusform>Siz %1 ta resurs töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+            <numerusform>Siz %n ta resurs töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</numerusform>
-            <numerusform>Siz %1 ta resurs töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+            <numerusform>Siz %n ta resurs töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
@@ -13149,7 +13148,7 @@ Hozirgi örnatilgan versiya: %1</translation>
     <message>
         <location filename="src/launcher/tasks/SequentialTask.cpp" line="53"/>
         <source>Executing task %1 out of %2</source>
-        <translation>%2/%1 vazifa bajarilmoqda</translation>
+        <translation>%1/%2 vazifa bajarilmoqda</translation>
     </message>
 </context>
 <context>
@@ -13365,9 +13364,9 @@ Işonçingiz komilmi?</translation>
         <source>You are about to remove the metadata for %n shader packs.
 Are you sure?</source>
         <translation>
-            <numerusform>Siz %1 ta şeyderlar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+            <numerusform>Siz %n ta şeyderlar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</numerusform>
-            <numerusform>Siz %1 ta şeyderlar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+            <numerusform>Siz %n ta şeyderlar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
@@ -14098,9 +14097,9 @@ inheritsFrom yöq</translation>
         <source>You are about to remove the metadata for %n texture packs.
 Are you sure?</source>
         <translation>
-            <numerusform>Siz %1 ta teksturalar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+            <numerusform>Siz %n ta teksturalar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</numerusform>
-            <numerusform>Siz %1 ta teksturalar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
+            <numerusform>Siz %n ta teksturalar töplamining metamaʼlumotlarini öçirib taşlamoqçisiz.
 Işonçingiz komilmi?</numerusform>
         </translation>
     </message>
@@ -14200,9 +14199,9 @@ Işonçingiz komilmi?</translation>
 %3 fuzzy
 %4 total</source>
         <translation>%1:
-%2 tarjima qilingan
-%3 noaniq
-%4 jami</translation>
+Tarjima qilindi: %2
+Noaniq tarjima: %3
+Jami: %4</translation>
     </message>
     <message>
         <location filename="src/launcher/translations/TranslationsModel.cpp" line="396"/>
@@ -14217,7 +14216,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/translations/TranslationsModel.cpp" line="405"/>
         <source>The native language name.</source>
-        <translation>Ona tilidagi nomi.</translation>
+        <translation>Tilning nomi.</translation>
     </message>
     <message>
         <location filename="src/launcher/translations/TranslationsModel.cpp" line="408"/>
@@ -14673,7 +14672,7 @@ Iltimos, Microsoft akkauntini qöşing.</translation>
 This is permanent and will completely revert your customizations.
 
 Are you sure?</source>
-        <translation>Siz &quot;%1&quot;ni qaytarişga tayyorsiz.
+        <translation>Siz “%1”ni asliga qaytarişga tayyorsiz.
 Bu doimiy va barça moslaştirişlaringizni töliq qaytaradi.
 
 Işonçingiz komilmi?</translation>
