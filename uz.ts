@@ -2008,7 +2008,7 @@ Minecraftning ba&apos;zi versiyalari ishga tushmashi mumkin.
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.ui" line="134"/>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.ui" line="198"/>
         <source>Refresh</source>
-        <translation>Yangilaş</translation>
+        <translation>Qayta yuklaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/CustomPage.ui" line="172"/>
@@ -3068,7 +3068,7 @@ Işonçingiz komilmi?</numerusform>
     </message>
     <message>
         <source> (%1 installed)</source>
-        <translation> (%1 örnatilgan)</translation>
+        <translation> (%1 ta örnatilgan)</translation>
     </message>
 </context>
 <context>
@@ -4239,7 +4239,7 @@ Işonçingiz komilmi?</numerusform>
     <message>
         <location filename="src/launcher/ui/dialogs/InstallLoaderDialog.cpp" line="108"/>
         <source>&amp;Refresh</source>
-        <translation>&amp;Yangilaş</translation>
+        <translation>&amp;Qayta yuklaş</translation>
     </message>
     <message>
         <source>Ok</source>
@@ -4750,7 +4750,7 @@ What would you like to do with %2?</source>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="115"/>
         <source>Refresh</source>
-        <translation>Yangilaş</translation>
+        <translation>Qayta yuklaş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.cpp" line="69"/>
@@ -5800,7 +5800,7 @@ Ehtimol, modlaringizni tuzatişingiz kerak, çunki öyin hanuz fayllarga yozişd
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="302"/>
         <source>&amp;Mods (Quick Access):</source>
-        <translation>&amp;Modlar (tez kiriş):</translation>
+        <translation>&amp;Modlar (tez ötiş):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="414"/>
@@ -6952,7 +6952,7 @@ Sababi:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="557"/>
         <source>&amp;Mods (Quick Access)</source>
-        <translation>&amp;Modlar (tez kiriş)</translation>
+        <translation>&amp;Modlar (tez ötiş)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="560"/>
@@ -7139,7 +7139,7 @@ Sababi:
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="686"/>
         <source>Install to &amp;PATH</source>
-        <translation>&amp;YÖLGA örnatiş</translation>
+        <translation>&amp;PATHʼga örnatiş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="271"/>
@@ -7814,7 +7814,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/MinecraftInstance.cpp" line="354"/>
         <source>&amp;No Profiler</source>
-        <translation>Profayler &amp;yöq</translation>
+        <translation>Profayler&amp;siz</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/MinecraftInstance.cpp" line="1047"/>
@@ -8116,7 +8116,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="482"/>
         <source>Override Mod Download &amp;Loaders</source>
-        <translation>Mod &amp;yuklab oliş yuklagiçlarini almaştiriş</translation>
+        <translation>Mod &amp;yuklab olgiçlar va yuklagiçlarni almaştiriş</translation>
     </message>
     <message>
         <source>NeoForge</source>
@@ -9346,7 +9346,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/tasks/MultipleOptionsTask.cpp" line="60"/>
         <source>Attempting task %1 out of %2</source>
-        <translation>%1/%2 ta vazifa bajarilmoqda</translation>
+        <translation>%1/%2 vazifa bajarişga urinilmoqda</translation>
     </message>
 </context>
 <context>
@@ -13566,7 +13566,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="196"/>
         <source>&amp;Rename Skin</source>
-        <translation>&amp;Skinni nomini özgartiriş</translation>
+        <translation>&amp;Skin nomini özgartiriş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/skins/SkinManageDialog.ui" line="199"/>
