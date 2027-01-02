@@ -7522,7 +7522,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/MainWindow.ui" line="241"/>
         <source>Open the development blog to read more news about %1.</source>
-        <translation type="unfinished">%1 haqida köproq yangiliklarni öqiş uçun dasturçi blogini oçiş.</translation>
+        <translation>%1 haqida köproq yangiliklar bilan tanişiş uçun işlab çiqiş blogini oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="820"/>
@@ -7590,7 +7590,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.ui" line="202"/>
         <source>No changelog available for this version!</source>
-        <translation type="unfinished">Bu versiya uçun özgarişlar jurnali mavjud emas!</translation>
+        <translation>Uşbu versiya uçun özgarişlar röyxati topilmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ManagedPackPage.ui" line="217"/>
@@ -7956,7 +7956,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="88"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option may not be fully supported on all Minecraft versions.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;ogohlantiriş&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: kattalaştirilgan parametri barça minecraft versiyalarida töliq qöllab-quvvatlanmasligi mumkin.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Diqqat&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: töliq ekran rejimi Minecraftʼning barça versiyalarida qöllab-quvvatlanmasligi mumkin.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="325"/>
@@ -8000,7 +8000,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="603"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;endi işlamayotgan eski onlayn xizmatlardan foydalanişni taqlid qiladi.&lt;/p&gt;&lt;p&gt;joriy tuzatişlar quyidagilarni öz içiga oladi: skin va onlayn rejimni qöllab-quvvatlaş.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Endi işlamayotgan eski onlayn servislaridan foydalanişni taqlid qiladi.&lt;/p&gt;&lt;p&gt;Mavjud tuzatişlar qatoriga quyidagilar kiradi: skin va onlayn rejim.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="606"/>
@@ -8217,7 +8217,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="766"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;MangoHudʼning yaxşilangan performans overleyini yoqiş.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;MangoHudʼning yaxşilangan performans interfeysini yoqiş.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.ui" line="769"/>
@@ -8277,7 +8277,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="77"/>
         <source>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option is not fully supported on this Minecraft version.&lt;/span&gt;</source>
-        <translation type="unfinished">&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Ogohlantiriş&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Kattalaştirilgan rejim ushbu Minecraft versiyasida töliq qöllab-quvvatlanmaydi.&lt;/span&gt;</translation>
+        <translation>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Diqqat&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Töliq ekran rejimi uşbu Minecraft versiyalarida töliq qöllab-quvvatlanmaydi.&lt;/span&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="160"/>
@@ -8294,7 +8294,7 @@ Katta ehtimol bilan yölni özgartirişingiz kerak böladi — modning veb-sayti
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="244"/>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="251"/>
         <source>Path to %1 library file</source>
-        <translation type="unfinished">%1 kutubxona fayliga yöl</translation>
+        <translation>%1 kutubxona fayliga yöl</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="595"/>
@@ -8849,13 +8849,13 @@ Rostan ham buni qilişni xohlaysizmi?</translation>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="163"/>
         <source>The mods you are trying to delete are required by %1 mods.
 Do you want to disable them?</source>
-        <translation type="unfinished">Siz öçirib taşlamoqçi bölgan modlar %1 ta mod uçun kerak.
-Ularni öçirib qöymoqçimisiz?</translation>
+        <translation>Siz öçirib taşlamoqçi bölgan modlar %1 ta mod uçun kerak.
+Ularni öçirib qöyişni xohlaysizmi?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="168"/>
         <source>The following mods depend on the mod(s) you want to remove:</source>
-        <translation type="unfinished">Quyidagi modlar siz öçirib taşlamoqçi bölgan mod(lar)ga boğliq:</translation>
+        <translation>Quyidagi modlar siz öçirib taşlamoqçi bölgan mod(lar)ga boğliq:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="205"/>
@@ -8943,9 +8943,9 @@ Işonçingiz komilmi?</translation>
         <source>Changing version of mods while the game is running may cause mod duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished">Öyin işlayotgan paytda modlar versiyasini özgartiriş modlarning takrorlanişiga va işdan çiqişiga olib kelişi mumkin.
-Eski fayllar işlatilayotgani uçun ular öçirib taşlanmasligi mumkin.
-Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
+        <translation>Agar öyin işlayotgan paytda modlar versiyasini özgartirsangiz, bu modlarning takrorlanişiga va öyinning işdan çiqişiga olib kelişi mumkin.
+Eski fayllar ayni paytda foydalanilayotgani sababli ular öçirib taşlanmasligi mumkin.
+Rostan ham şunday qilmoqçimisiz?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ModFolderPage.cpp" line="428"/>
@@ -9138,7 +9138,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="269"/>
         <source>The file &apos;%1&apos; is missing a download link. This is invalid in the pack format.</source>
-        <translation type="unfinished">&apos;%1&apos; faylida yuklab oliş havolasi yöq. Bu töplam formatida yaroqsiz.</translation>
+        <translation>&apos;%1&apos; faylida yuklab oliş havolasi yöq. Bu töplam formatiga muvofiq emas.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="303"/>
@@ -9154,7 +9154,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="371"/>
         <source>Download URL for %1 is not a correctly formatted URL</source>
-        <translation type="unfinished">%1 uçun yuklab oliş URL manzili töğri formatlangan URL emas</translation>
+        <translation>%1 uçun yuklab oliş URL manzili töğri formatlanmagan</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="399"/>
@@ -9278,7 +9278,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="260"/>
         <source>&lt;b&gt;This project has been archived. It will not receive any further updates unless the author decides to unarchive the project.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;bu loyiha arxivlangan. muallif loyihani arxivdan çiqarmagunça, unga boşqa yangilanişlar berilmaydi.&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Uşbu loyiha arxivlangan. Muallif uni arxivdan çiqarmas ekan, loyiha boşqa yangilanmaydi.&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="265"/>
@@ -9451,7 +9451,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/net/NetJob.cpp" line="137"/>
         <source>Failed to abort all tasks in the NetJob!</source>
-        <translation type="unfinished">NetJob içidagi barça vazifalarni bekor qilib bölmadi!</translation>
+        <translation>NetJobʼdagi barça vazifalarni töxtatib bölmadi!</translation>
     </message>
     <message>
         <location filename="src/launcher/net/NetJob.cpp" line="164"/>
@@ -9499,7 +9499,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/NetworkJobFailedDialog.cpp" line="40"/>
         <source>Out of %1 requests, only %2 succeeded after %3 attempts</source>
-        <translation type="unfinished">%1 ta sörovdan faqat %2 tasi %3 ta urinişdan keyin muvaffaqiyatli böldi</translation>
+        <translation>%1 ta sörovdan faqat %2 tasi %3 ta urinişdan keyin muvaffaqiyatli böldi</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NetworkJobFailedDialog.cpp" line="51"/>
@@ -9576,7 +9576,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="144"/>
         <source>On Windows, symbolic links may require admin permission to create.</source>
-        <translation type="unfinished">Windows tizimida simvolik havolalar yaratiş uçun administrator ruxsati talab qilinişi mumkin.</translation>
+        <translation>Windows tizimida simvolik havolalarni yaratiş uçun administrator huquqlari talab qilinişi mumkin.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="165"/>
@@ -10222,7 +10222,7 @@ StdErr: %2</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="89"/>
         <source>Use a custom path as application root (use &apos;.&apos; for current directory).</source>
-        <translation type="unfinished">Ilova ildizi sifatida maxsus yölni işlating (joriy katalog uçun &apos;.&apos; dan foydalaning).</translation>
+        <translation>Ilova ildizi sifatida maxsus yöldan foydalaniş (joriy katalog uçun “.” belgisini işlating).</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="89"/>
@@ -10232,7 +10232,7 @@ StdErr: %2</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="91"/>
         <source>Use this version as the installed launcher version. (provided because stdout can not be reliably captured on windows)</source>
-        <translation type="unfinished">Uşbu versiyani örnatilgan launçer versiyasi sifatida işlating. (windowsda stdoutni işonçli tarzda uşlab bölmagani uçun taqdim etilgan)</translation>
+        <translation>Uşbu versiyani örnatilgan launçer versiyasi sifatida işlatiş. (Windowsʼda stdoutʼni işonçli tarzda tutib oliş imkoni yöqligi sababli uşbu usul tadqim etilmoqda)</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="92"/>
@@ -10257,7 +10257,7 @@ StdErr: %2</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="96"/>
         <source>Only check if an update is needed. Exit status 100 if true, 0 if false (or non 0 if there was an error).</source>
-        <translation type="unfinished">Faqat yangilaş kerakligini tekşiring. Agar rost bölsa çiqiş holati 100, yolğon bölsa 0 (yoki xatolik bölsa 0 bölmagan).</translation>
+        <translation>Faqat yangilaş kerak-kerakmasligini tekşiradi. Agar yangilaş kerak bölsa, 100 kodini, aks holda 0 kodini qaytaradi (xatolik yuz bergan taqdirda esa 0 dan farqli böşqa qiymat qaytaradi).</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="97"/>
@@ -10282,7 +10282,7 @@ StdErr: %2</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="101"/>
         <source>Select the version to install with a GUI.</source>
-        <translation type="unfinished">GUI orqali örnatiş uçun versiyani tanlang.</translation>
+        <translation>Grafik interfeys yordamida örnatiş uçun versiyani tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="102"/>
@@ -10312,7 +10312,7 @@ Bu muammoni tuzatmaguningizça yangilagiç davom eta olmaydi.</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="288"/>
         <source>The updater does not support installations on MacOS</source>
-        <translation type="unfinished">Yangilagiç MacOSʼdagi örnatmalarni qöllab-quvvatlamaydi</translation>
+        <translation>macOS tizimida yangilanişlarni örnatiş qöllab-quvvatlanmaydi</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="295"/>
@@ -10323,7 +10323,7 @@ Bu muammoni tuzatmaguningizça yangilagiç davom eta olmaydi.</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="296"/>
         <source>Updater is running as misconfigured AppImage? ($APPIMAGE environment variable is missing)</source>
-        <translation type="unfinished">Yangilagiç notöğri sozlangan AppImage sifatida işlayaptimi? ($APPIMAGE muhit özgaruvçisi yöq)</translation>
+        <translation>Yangilagiç notöğri sozlangan AppImage sifatida işlayaptimi? ($APPIMAGE muhit özgaruvçisi yöq)</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="308"/>
@@ -10343,7 +10343,7 @@ Bu muammoni tuzatmaguningizça yangilagiç davom eta olmaydi.</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="458"/>
         <source>Actions outside of checking if an update is available are not supported when running the flatpak version of Prism Launcher.</source>
-        <translation type="unfinished">Prism Launcherʼning flatpak versiyasi işga tuşirilganda, yangilaniş mavjudligini tekşirişdan taşqari amallar qöllab-quvvatlanmaydi.</translation>
+        <translation>Prism Launcherʼning Flatpak versiyasidan foydalanilganda, faqat yangilanişlarni tekşiriş imkoniyati mavjud.</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/PrismUpdater.cpp" line="517"/>
@@ -10634,7 +10634,7 @@ Bu qulfni ustidan yozib, baribir uşbu yangilaşni davom ettiriş uçun quyida &
         <source>You just need to take one more step to be able to play Minecraft on this account.
 
 Choose your name carefully:</source>
-        <translation type="unfinished">Uşbu akkauntda Minecraft öynay oliş uçun yana 1 ta qadam qolgan.
+        <translation>Uşbu akkauntda Minecraft öynay olişingiz uçun yana bir qadam qoldi.
 
 Nomingizni ehtiyotkorlik bilan tanlang:</translation>
     </message>
@@ -10672,7 +10672,7 @@ Nomingizni ehtiyotkorlik bilan tanlang:</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/ProfileSetupDialog.cpp" line="197"/>
         <source>Failed to check name availability.</source>
-        <translation type="unfinished">Nom mavjudligini tekşirib bölmadi.</translation>
+        <translation>Nomning mavjudligini tekşirib bölmadi.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/ProfileSetupDialog.cpp" line="276"/>
@@ -10932,7 +10932,7 @@ HTTP holati: %2</translation>
     <message>
         <location filename="src/launcher/minecraft/PackProfile.cpp" line="221"/>
         <source>Couldn&apos;t parse %1 : bad file format</source>
-        <translation type="unfinished">%1 ni tahlil qilib bölmadi: yomon fayl formati</translation>
+        <translation>%1ʼni qayta işlab bölmadi: fayl formati notöğri</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaWizardWidget.cpp" line="332"/>
@@ -10943,7 +10943,7 @@ HTTP holati: %2</translation>
         <location filename="src/launcher/ui/widgets/JavaWizardWidget.cpp" line="336"/>
         <source>The specified Java binary didn&apos;t start properly.&lt;br /&gt;</source>
         <oldsource>The specified java binary didn&apos;t start properly.&lt;br /&gt;</oldsource>
-        <translation type="unfinished">Körsatilgan Java binar fayl töğri işga tuşmadi.&lt;br /&gt;</translation>
+        <translation>Körsatilgan Java fayli töğri işga tuşmadi.&lt;br /&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaWizardWidget.cpp" line="346"/>
@@ -11185,13 +11185,13 @@ Bu xabar JVM argumentlaridan buni öçirib taşlamaguningizça körsatiladi.</tr
     <message>
         <location filename="src/launcher/JavaCommon.cpp" line="79"/>
         <source>&lt;br /&gt;Warnings:&lt;br /&gt;&lt;font color=&quot;orange&quot;&gt;%1&lt;/font&gt;</source>
-        <translation type="unfinished">&lt;br /&gt;Ogohlantirişlar:&lt;br /&gt;&lt;font color=&quot;orange&quot;&gt;%1&lt;/font&gt;</translation>
+        <translation>&lt;br /&gt;Ogohlantirişlar:&lt;br /&gt;&lt;font color=&quot;orange&quot;&gt;%1&lt;/font&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/JavaCommon.cpp" line="89"/>
         <source>The specified Java binary didn&apos;t work with the arguments you provided:&lt;br /&gt;</source>
         <oldsource>The specified java binary didn&apos;t work with the arguments you provided:&lt;br /&gt;</oldsource>
-        <translation type="unfinished">Körsatilgan Java binari siz bergan argumentlar bilan işlamadi:&lt;br /&gt;</translation>
+        <translation>Körsatilgan Java fayli beilrgan argumentlar bilan işlamadi:&lt;br /&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/JavaCommon.cpp" line="97"/>
@@ -11202,7 +11202,7 @@ Bu xabar JVM argumentlaridan buni öçirib taşlamaguningizça körsatiladi.</tr
         <location filename="src/launcher/JavaCommon.cpp" line="106"/>
         <source>Java checker library could not be found. Please check your installation.</source>
         <oldsource>Java checker library could not be found. Please check your installation</oldsource>
-        <translation type="unfinished">Java tekşiruvçi kutubxonasi topilmadi. Iltimos, örnatmangizni tekşiring.</translation>
+        <translation>Java tekşiriş kutubxonasi topilmadi. Iltimos, örnatmangiz butunligini tekşiring.</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="17"/>
@@ -11230,9 +11230,9 @@ Yangi nom: %2</translation>
         <source>One or more of your instances are from this same modpack%1. Do you want to create a separate instance, or update the existing one?
 
 NOTE: Make sure you made a backup of your important instance data before updating, as worlds can be corrupted and some configuration may be lost (due to pack overrides).</source>
-        <translation type="unfinished">Profillaringizdan biri yoki bir neçtasi şu modlar töplamidan: %1. Alohida profil yaratmoqçimisiz yoki mavjud profilni yangilamoqçimisiz?
+        <translation>Biri yoki bir neçta profillar bir xil modlar töplamidan foydalanmoqda: %1. Yangi alohida profil yaratmoqçimisiz yoki mavjud profilni yangilamoqçimisiz?
 
-ESLATMA: yangilaşdan oldin muhim profil maʼlumotlaringizning zaxira profilini yarating, çunki olamlar buzilişi mumkin va ayrim sozlamalar yöqolişi mumkin (töplam ustiga yozişlari sababli).</translation>
+ESLATMA: Yangilaşdan oldin muhim profilingizning zaxira nusxasini yarating. Çunki yangilaş paytida olamlar buzilişi yoki baʼzi sozlamalar yöqolişi mumkin (modlar töplami ustiga yangisi yozilişi sababli).</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceTask.cpp" line="45"/>
@@ -11845,12 +11845,12 @@ Xatolik xabari: %3</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/atlauncher/AtlUserInteractionSupportImpl.cpp" line="61"/>
         <source>No versions are currently available for Minecraft %1</source>
-        <translation type="unfinished">Minecraft %1 uçun hozirça heç qanday versiya mavjud emas</translation>
+        <translation>Ayni paytda Minecraft %1 uçun heç qanday versiya mavjud emas</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/atlauncher/AtlUserInteractionSupportImpl.cpp" line="63"/>
         <source>No versions are currently available</source>
-        <translation type="unfinished">Hozirça heç qanday versiya mavjud emas</translation>
+        <translation>Ayni paytda heç qanday versiya mavjud emas</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/atlauncher/AtlUserInteractionSupportImpl.cpp" line="65"/>
@@ -12103,7 +12103,7 @@ Iltimos, %1 ni yangilang!</translation>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="260"/>
         <source>&lt;b&gt;This project has been archived. It will not receive any further updates unless the author decides to unarchive the project.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Uşbu loyiha arxivlangan. Muallif loyihani arxivdan çiqarmagunça, u boşqa yangilanişlarni olmaydi.&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Uşbu loyiha arxivlangan. Muallif uni arxivdan çiqarmas ekan, loyiha boşqa yangilanmaydi.&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ResourcePage.cpp" line="265"/>
@@ -12524,12 +12524,12 @@ Bu resurs boşqa joyda qattiq havola orqali boğlangan. Uni tahrirlasangiz asl n
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="49"/>
         <source>Download resource packs from online mod platforms</source>
-        <translation type="unfinished">Onlayn mod platformalaridan resurs töplamlarini yuklab oliş</translation>
+        <translation>Onlayn mod platformalaridan resurs töplamlarini yuklab oliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="55"/>
         <source>Try to check or update all selected resource packs (all resource packs if none are selected)</source>
-        <translation type="unfinished">Tanlangan barça resurs töplamlarini tekşiriş yoki yangilaşga urinib köring (agar heç biri tanlanmagan bölsa, barça resurs töplamlari)</translation>
+        <translation>Tanlangan barça resurs töplamlarini tekşiriş yoki yangilaşga urinib köring (agar heç biri tanlanmagan bölsa, barça resurs töplamlari)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="69"/>
@@ -12610,7 +12610,7 @@ Rostan ham buni qilişni xohlaysizmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="166"/>
         <source>All selected resource packs are up-to-date! :)</source>
-        <translation type="unfinished">Tanlangan barça resurs töplamlari yangilangan! :)</translation>
+        <translation>Tanlangan barça resurs töplamlari yangilangan! :)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ResourcePackPage.cpp" line="169"/>
@@ -12923,8 +12923,8 @@ Işonçingiz komilmi?</translation>
 You should double-check for personal information.
 
 Are you sure?</source>
-        <translation type="unfinished">Siz %1 ta ekran tasvirini %2ʼga yuklab qöymoqçisiz.
-Şaxsiy maʼlumotlar bor-yöqligini yana bir bor tekşiring.
+        <translation>Siz %2ʼga %1 ta ekran tasvirini yuklab qöymoqçisiz.
+Şaxsiy maʼlumotlar yöqligini yana bir bor tekşirib köring.
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -12934,8 +12934,8 @@ Işonçingiz komilmi?</translation>
 You should double-check for personal information.
 
 Are you sure?</source>
-        <translation type="unfinished">Siz tanlangan ekran tasvirini %1ʼga yuklab qöymoqçisiz.
-Şaxsiy maʼlumotlar bor-yöqligini yana bir bor tekşiring.
+        <translation>Siz tanlangan ekran tasvirini %1ʼga yuklab qöymoqçisiz.
+Şaxsiy maʼlumotlar yöqligini yana bir bor tekşirib köring.
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -13010,7 +13010,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ScreenshotsPage.cpp" line="494"/>
         <source>The &lt;a href=&quot;%1&quot;&gt;link  to the uploaded album&lt;/a&gt; has been placed in your clipboard.</source>
-        <translation type="unfinished">Yuklab qöyilgan albomga &lt;a href=&quot;%1&quot;&gt;havola&lt;/a&gt; vaqtinçalik xotirangizga joylandi.</translation>
+        <translation>&lt;a href=&quot;%1&quot;&gt;Yuklab qöyilgan albomga havola&lt;/a&gt; buferga nusxalandi.</translation>
     </message>
     <message>
         <source>You are about to delete %1 screenshots.
@@ -13112,7 +13112,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/updater/prismupdater/SelectReleaseDialog.ui" line="23"/>
         <source>Please select the release you wish to update to.</source>
-        <translation type="unfinished">Iltimos, yangilamoqçi bölgan relizni tanlang.</translation>
+        <translation>Yangilamoqçi bölgan relizni tanlang.</translation>
     </message>
     <message>
         <location filename="src/launcher/updater/prismupdater/UpdaterDialogs.cpp" line="45"/>
@@ -13283,8 +13283,8 @@ Işonçingiz komilmi?</translation>
 This is permanent and the server will be gone from your list forever (A LONG TIME).
 
 Are you sure?</source>
-        <translation type="unfinished">Siz “%1” öçirib taşlamoqçisiz.
-Bu qaytarilmaydi va server röyxatingizdan abadiy (juda uzoq vaqtga) yöqoladi.
+        <translation>Siz “%1”ni öçirib taşlamoqçisiz.
+Bu amalni ortga qaytarib bölmaydi va server röyxatdan butunlay yöqoladi.
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -13327,7 +13327,7 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/ShaderPackFolderModel.cpp" line="39"/>
         <source>Failed to remove old .index dir</source>
-        <translation type="unfinished">Eski “.index” jildini oçirib taşlab bölmadi</translation>
+        <translation>Eski “.index” katalogini oçirib taşlab bölmadi</translation>
     </message>
 </context>
 <context>
@@ -13340,17 +13340,17 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="52"/>
         <source>Download shader packs from online mod platforms</source>
-        <translation type="unfinished">Onlayn mod platformalaridan şeyder töplamlarini yuklab oliş</translation>
+        <translation>Onlayn mod platformalaridan şeyder töplamlarini yuklab oliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="58"/>
         <source>Try to check or update all selected shader packs (all shader packs if none are selected)</source>
-        <translation type="unfinished">Tanlangan barça şeyder töplamlarini tekşiriş yoki yangilaşga urinib köring (agar heç biri tanlanmagan bölsa, barça şeyder töplamlari)</translation>
+        <translation>Tanlangan barça şeyder töplamlarini tekşiriş yoki yangilaşga urinib köring (agar heç biri tanlanmagan bölsa, barça şeyder töplamlari)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="72"/>
         <source>Change a shader pack&apos;s version.</source>
-        <translation type="unfinished">Şeyder töplami versiyasini özgartiriş.</translation>
+        <translation>Şeyder töplami versiyasini özgartiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="94"/>
@@ -13421,12 +13421,12 @@ Rostan ham buni qilişni xohlaysizmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="159"/>
         <source>All shader packs are up-to-date! :)</source>
-        <translation type="unfinished">Barça şeyder töplamlari yangilangan! :)</translation>
+        <translation>Barça şeyder töplamlari yangilangan! :)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="161"/>
         <source>All selected shader packs are up-to-date! :)</source>
-        <translation type="unfinished">Tanlangan barça şeyder töplamlari yangilangan! :)</translation>
+        <translation>Tanlangan barça şeyder töplamlari yangilangan! :)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ShaderPackPage.cpp" line="164"/>
@@ -14068,22 +14068,22 @@ inheritsFrom yöq</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="49"/>
         <source>Download texture packs from online mod platforms</source>
-        <translation type="unfinished">Onlayn mod platformalaridan tekstura töplamlarini yuklab oliş</translation>
+        <translation>Onlayn mod platformalaridan tekstura töplamlarini yuklab oliş</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="55"/>
         <source>Try to check or update all selected texture packs (all texture packs if none are selected)</source>
-        <translation type="unfinished">Tanlangan barça tekstura töplamlarini tekşiriş yoki yangilaşga urinib köriş (agar heç biri tanlanmagan bölsa, barça tekstura töplamlari)</translation>
+        <translation>Tanlangan barça tekstura töplamlarini tekşiriş yoki yangilaşga urinib köring (agar heç biri tanlanmagan bölsa, barça tekstura töplamlari)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="69"/>
         <source>Change a texture pack&apos;s version.</source>
-        <translation type="unfinished">Tekstura töplamining versiyasini özgartiriş.</translation>
+        <translation>Tekstura töplamining versiyasini özgartiriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="73"/>
         <source>View the homepages of all selected texture packs.</source>
-        <translation type="unfinished">Tanlangan barça tekstura töplamlarining boş sahifalarini köriş.</translation>
+        <translation>Tanlangan barça tekstura töplamlarining boş sahifalarini köriş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="100"/>
@@ -14138,9 +14138,9 @@ Işonçingiz komilmi?</numerusform>
         <source>Updating texture packs while the game is running may cause pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation type="unfinished">Öyin işlayotgan paytda tekstura töplamlarini yangilaş töplam nusxalanişiga va öyin işdan çiqişiga olib kelişi mumkin.
-Eski fayllar işlatilayotgani uçun öçirib taşlanmasligi mumkin.
-Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
+        <translation>Agar öyin işlayotgan paytda tekstura töplamlarini yangilasangiz, bu töplamlar takrorlanişiga va öyin işdan çiqişiga olib kelişi mumkin.
+Eski fayllar işlatilayotgani sababli öçirib taşlanmasligi mumkin.
+Rostan ham buni qilişni xohlaysizmi?</translation>
     </message>
     <message>
         <source>The texture pack updater was aborted!</source>
@@ -14154,12 +14154,12 @@ Buni qilişni xohlaşingizga işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="165"/>
         <source>All texture packs are up-to-date! :)</source>
-        <translation type="unfinished">Barça tekstura töplamlari yangilangan! :)</translation>
+        <translation>Barça tekstura töplamlari yangilangan! :)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="167"/>
         <source>All selected texture packs are up-to-date! :)</source>
-        <translation type="unfinished">Tanlangan barça tekstura töplamlari yangilangan! :)</translation>
+        <translation>Tanlangan barça tekstura töplamlari yangilangan! :)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/TexturePackPage.cpp" line="170"/>
@@ -14235,17 +14235,17 @@ Işonçingiz komilmi?</translation>
     <message>
         <location filename="src/launcher/ui/dialogs/UntrustedModsDialog.ui" line="20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The modpack you are installing includes mods which are not hosted on Modrinth or CurseForge:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Siz örnatayotgan modlar töplami Modrinth yoki CurseForge’da joylaştirilmagan modlarni öz içiga oladi:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Siz örnatayotgan modlar töplami tarkibida Modrinth yoki CurseForge platformalarida joylaştirilmagan modlarni mavjud:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/UntrustedModsDialog.ui" line="30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;b&gt;Malicious mods are often distributed through links sent on platforms such as Discord.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;We strongly recommend only importing modpacks from trusted sources.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;b&gt;Zararli modlar köpinça Discord kabi platformalarda yuborilgan havolalar orqali tarqatiladi.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Biz modlar töplamlarini faqat işonçli manbalardan import qilişni qatʼiy tavsiya qilamiz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;b&gt;Zararli modlar köpinça Discord kabi platformalarda yuborilgan havolalar orqali tarqatiladi.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Modlar töplamlarini faqat işonçli manbalardan import qilişingizni qatʼiy tavsiya qilamiz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/UntrustedModsDialog.ui" line="37"/>
         <source>I trust this modpack and wish to proceed regardless</source>
-        <translation type="unfinished">Men bu modlar töplamiga işonaman va baribir davom etmoqçiman</translation>
+        <translation>Men bu modlar töplamiga işonaman va baribir davom etmoqçiman</translation>
     </message>
 </context>
 <context>
@@ -14514,7 +14514,7 @@ Iltimos, uşbu profil uçun quyidagi Java versiyalaridan biriga öting:</transla
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="246"/>
         <source>Open the instance&apos;s local libraries folder.</source>
-        <translation type="unfinished">Profilning lokal kutubxonalar jildini oçiş.</translation>
+        <translation>Profilning lokal kutubxonalar jildini oçiş.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="251"/>
@@ -15085,7 +15085,7 @@ Uni qayta örnatiş kerak bölişi mumkin.</translation>
         <location filename="src/launcher/ui/pages/instance/WorldListPage.cpp" line="474"/>
         <source>Changing a world while Minecraft is running is potentially unsafe.
 Do you wish to proceed?</source>
-        <translation type="unfinished">Minecraft işlayotgan paytda olamni özgartiriş potensial xavfli.
+        <translation>Minecraft işlayotgan paytda olamni özgartiriş xavfli bölişi mumkin.
 Davom etişni xohlaysizmi?</translation>
     </message>
     <message>
@@ -15099,8 +15099,8 @@ Davom etişni xohlaysizmi?</translation>
 The world may be gone forever (A LONG TIME).
 
 Are you sure?</source>
-        <translation type="unfinished">Siz “%1”ni öçirib taşlamoqçisiz.
-Olam butunlay yöqolib ketişi mumkin (ABADIY).
+        <translation>Siz “%1”ni öçirib taşlamoqçisiz.
+Olam butunlay yöqolişi mumkin.
 
 Işonçingiz komilmi?</translation>
     </message>
@@ -15200,12 +15200,12 @@ Xatolik: %1</translation>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="69"/>
         <source>Unknown STS error for %1 services: %2</source>
-        <translation type="unfinished">%1 services uçun nomaʼlum STS xatoligi: %2</translation>
+        <translation>%1 servislari uçun nomaʼlum STS xatoligi: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="73"/>
         <source>Failed to get authorization for %1 services: %2</source>
-        <translation type="unfinished">%1 services uçun avtorizatsiyani olib bölmadi: %2</translation>
+        <translation>%1 servislari uçun avtorizatsiya qilib bölmadi: %2</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp" line="81"/>
